@@ -1,0 +1,147 @@
+environment:
+  id: i802-eqlgb-parallel
+  name: i802 EQL-GB South Australia parallel local Docker
+  status: ready
+version:
+  id: i802-eqlgb-parallel-v1
+  environmentId: i802-eqlgb-parallel
+  version: 1
+  status: published
+  networkModel: local
+  interferenceModel: observed
+  costModel: free
+  configurationHash: i802-eqlgb-parallel-v1
+runtimes:
+  - environmentVersionId: i802-eqlgb-parallel-v1
+    id: i802-eqlgb-local
+    name: Offline parallel local Docker
+    driver: local
+    mode: execution
+    role: compute
+    capabilities:
+      batch: true
+      container: true
+resources:
+  - id: i802-eqlgb-slot-0
+    environmentVersionId: i802-eqlgb-parallel-v1
+    type: machine
+    name: Local Docker slot 0
+    providerId: local-docker-slot-0
+    cpuCores: 1
+    cpuCapacity: 1
+    memoryBytes: 4294967296
+    storageBytes: 21474836480
+    computeSpeedup: 1
+    pricePerSecond: 0
+    bootOverheadSeconds: 0
+    containerOverheadSeconds: 0
+    schedulable: true
+  - id: i802-eqlgb-slot-1
+    environmentVersionId: i802-eqlgb-parallel-v1
+    type: machine
+    name: Local Docker slot 1
+    providerId: local-docker-slot-1
+    cpuCores: 1
+    cpuCapacity: 1
+    memoryBytes: 4294967296
+    storageBytes: 21474836480
+    computeSpeedup: 1
+    pricePerSecond: 0
+    bootOverheadSeconds: 0
+    containerOverheadSeconds: 0
+    schedulable: true
+  - id: i802-eqlgb-slot-2
+    environmentVersionId: i802-eqlgb-parallel-v1
+    type: machine
+    name: Local Docker slot 2
+    providerId: local-docker-slot-2
+    cpuCores: 1
+    cpuCapacity: 1
+    memoryBytes: 4294967296
+    storageBytes: 21474836480
+    computeSpeedup: 1
+    pricePerSecond: 0
+    bootOverheadSeconds: 0
+    containerOverheadSeconds: 0
+    schedulable: true
+  - id: i802-eqlgb-slot-3
+    environmentVersionId: i802-eqlgb-parallel-v1
+    type: machine
+    name: Local Docker slot 3
+    providerId: local-docker-slot-3
+    cpuCores: 1
+    cpuCapacity: 1
+    memoryBytes: 4294967296
+    storageBytes: 21474836480
+    computeSpeedup: 1
+    pricePerSecond: 0
+    bootOverheadSeconds: 0
+    containerOverheadSeconds: 0
+    schedulable: true
+  - id: i802-eqlgb-slot-4
+    environmentVersionId: i802-eqlgb-parallel-v1
+    type: machine
+    name: Local Docker slot 4
+    providerId: local-docker-slot-4
+    cpuCores: 1
+    cpuCapacity: 1
+    memoryBytes: 4294967296
+    storageBytes: 21474836480
+    computeSpeedup: 1
+    pricePerSecond: 0
+    bootOverheadSeconds: 0
+    containerOverheadSeconds: 0
+    schedulable: true
+  - id: i802-eqlgb-slot-5
+    environmentVersionId: i802-eqlgb-parallel-v1
+    type: machine
+    name: Local Docker slot 5
+    providerId: local-docker-slot-5
+    cpuCores: 1
+    cpuCapacity: 1
+    memoryBytes: 4294967296
+    storageBytes: 21474836480
+    computeSpeedup: 1
+    pricePerSecond: 0
+    bootOverheadSeconds: 0
+    containerOverheadSeconds: 0
+    schedulable: true
+  - id: i802-eqlgb-slot-6
+    environmentVersionId: i802-eqlgb-parallel-v1
+    type: machine
+    name: Local Docker slot 6
+    providerId: local-docker-slot-6
+    cpuCores: 1
+    cpuCapacity: 1
+    memoryBytes: 4294967296
+    storageBytes: 21474836480
+    computeSpeedup: 1
+    pricePerSecond: 0
+    bootOverheadSeconds: 0
+    containerOverheadSeconds: 0
+    schedulable: true
+storages: []
+connections: []
+activityResourceProfiles: []
+resourceRuntimeBindings:
+  - resourceId: i802-eqlgb-slot-0
+    runtimeId: i802-eqlgb-local
+    enabled: true
+  - resourceId: i802-eqlgb-slot-1
+    runtimeId: i802-eqlgb-local
+    enabled: true
+  - resourceId: i802-eqlgb-slot-2
+    runtimeId: i802-eqlgb-local
+    enabled: true
+  - resourceId: i802-eqlgb-slot-3
+    runtimeId: i802-eqlgb-local
+    enabled: true
+  - resourceId: i802-eqlgb-slot-4
+    runtimeId: i802-eqlgb-local
+    enabled: true
+  - resourceId: i802-eqlgb-slot-5
+    runtimeId: i802-eqlgb-local
+    enabled: true
+  - resourceId: i802-eqlgb-slot-6
+    runtimeId: i802-eqlgb-local
+    enabled: true

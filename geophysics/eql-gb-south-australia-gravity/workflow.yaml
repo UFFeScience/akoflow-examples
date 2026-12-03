@@ -1,0 +1,99 @@
+name: i802-eqlgb-portable-r1
+spec:
+  namespace: community-explorer
+  activities:
+    - name: stage-inputs
+      runtime: i802-eqlgb-local
+      command:
+        executable: &portable_image
+          source:
+            type: build
+            artifactBuildRef: recipe-build-8a1216b04ff74a6c77359c22317a4e623fd5fe7fe0b5a654b97c2d4bdac303bd
+          delivery:
+            strategy: auto
+            targetFormat: oci
+        entrypoint: python
+        arguments: ["/app/workflow.py", stage, --input, /opt/frozen-input, --output, .]
+      cpuLimit: "1"
+      memoryLimit: 3Gi
+    - name: cv-shard-0
+      runtime: i802-eqlgb-local
+      command:
+        executable: *portable_image
+        entrypoint: python
+        arguments: ["/app/workflow.py", cv-shard, --input, ., --output, ., --damping-index, "0"]
+      cpuLimit: "1"
+      memoryLimit: 3Gi
+      dependsOn: [stage-inputs]
+    - name: cv-shard-1
+      runtime: i802-eqlgb-local
+      command:
+        executable: *portable_image
+        entrypoint: python
+        arguments: ["/app/workflow.py", cv-shard, --input, ., --output, ., --damping-index, "1"]
+      cpuLimit: "1"
+      memoryLimit: 3Gi
+      dependsOn: [stage-inputs]
+    - name: cv-shard-2
+      runtime: i802-eqlgb-local
+      command:
+        executable: *portable_image
+        entrypoint: python
+        arguments: ["/app/workflow.py", cv-shard, --input, ., --output, ., --damping-index, "2"]
+      cpuLimit: "1"
+      memoryLimit: 3Gi
+      dependsOn: [stage-inputs]
+    - name: cv-shard-3
+      runtime: i802-eqlgb-local
+      command:
+        executable: *portable_image
+        entrypoint: python
+        arguments: ["/app/workflow.py", cv-shard, --input, ., --output, ., --damping-index, "3"]
+      cpuLimit: "1"
+      memoryLimit: 3Gi
+      dependsOn: [stage-inputs]
+    - name: cv-shard-4
+      runtime: i802-eqlgb-local
+      command:
+        executable: *portable_image
+        entrypoint: python
+        arguments: ["/app/workflow.py", cv-shard, --input, ., --output, ., --damping-index, "4"]
+      cpuLimit: "1"
+      memoryLimit: 3Gi
+      dependsOn: [stage-inputs]
+    - name: cv-shard-5
+      runtime: i802-eqlgb-local
+      command:
+        executable: *portable_image
+        entrypoint: python
+        arguments: ["/app/workflow.py", cv-shard, --input, ., --output, ., --damping-index, "5"]
+      cpuLimit: "1"
+      memoryLimit: 3Gi
+      dependsOn: [stage-inputs]
+    - name: cv-shard-6
+      runtime: i802-eqlgb-local
+      command:
+        executable: *portable_image
+        entrypoint: python
+        arguments: ["/app/workflow.py", cv-shard, --input, ., --output, ., --damping-index, "6"]
+      cpuLimit: "1"
+      memoryLimit: 3Gi
+      dependsOn: [stage-inputs]
+    - name: fit-grid
+      runtime: i802-eqlgb-local
+      command:
+        executable: *portable_image
+        entrypoint: python
+        arguments: ["/app/workflow.py", fit-grid, --input, ., --output, .]
+      cpuLimit: "1"
+      memoryLimit: 3Gi
+      dependsOn: [cv-shard-0, cv-shard-1, cv-shard-2, cv-shard-3, cv-shard-4, cv-shard-5, cv-shard-6]
+    - name: gallery
+      runtime: i802-eqlgb-local
+      command:
+        executable: *portable_image
+        entrypoint: python
+        arguments: ["/app/workflow.py", gallery, --input, ., --output, .]
+      cpuLimit: "1"
+      memoryLimit: 3Gi
+      dependsOn: [fit-grid]

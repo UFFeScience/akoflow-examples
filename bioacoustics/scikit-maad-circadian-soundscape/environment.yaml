@@ -1,0 +1,164 @@
+environment:
+  id: community-i803-maad-parallel
+  name: Community scikit-maad parallel local Docker
+  status: ready
+version:
+  id: community-i803-maad-parallel-v1
+  environmentId: community-i803-maad-parallel
+  version: 1
+  status: published
+  networkModel: local
+  interferenceModel: observed
+  costModel: free
+  configurationHash: community-i803-maad-parallel-v1
+runtimes:
+  - environmentVersionId: community-i803-maad-parallel-v1
+    id: community-i803-maad-local
+    name: Offline parallel local Docker
+    driver: local
+    mode: execution
+    role: compute
+    capabilities:
+      batch: true
+      container: true
+resources:
+  - id: community-i803-maad-slot-0
+    environmentVersionId: community-i803-maad-parallel-v1
+    type: machine
+    name: Local Docker slot 0
+    providerId: local-docker-slot-0
+    cpuCores: 1
+    cpuCapacity: 1
+    memoryBytes: 2147483648
+    storageBytes: 21474836480
+    computeSpeedup: 1
+    pricePerSecond: 0
+    bootOverheadSeconds: 0
+    containerOverheadSeconds: 0
+    schedulable: true
+  - id: community-i803-maad-slot-1
+    environmentVersionId: community-i803-maad-parallel-v1
+    type: machine
+    name: Local Docker slot 1
+    providerId: local-docker-slot-1
+    cpuCores: 1
+    cpuCapacity: 1
+    memoryBytes: 2147483648
+    storageBytes: 21474836480
+    computeSpeedup: 1
+    pricePerSecond: 0
+    bootOverheadSeconds: 0
+    containerOverheadSeconds: 0
+    schedulable: true
+  - id: community-i803-maad-slot-2
+    environmentVersionId: community-i803-maad-parallel-v1
+    type: machine
+    name: Local Docker slot 2
+    providerId: local-docker-slot-2
+    cpuCores: 1
+    cpuCapacity: 1
+    memoryBytes: 2147483648
+    storageBytes: 21474836480
+    computeSpeedup: 1
+    pricePerSecond: 0
+    bootOverheadSeconds: 0
+    containerOverheadSeconds: 0
+    schedulable: true
+  - id: community-i803-maad-slot-3
+    environmentVersionId: community-i803-maad-parallel-v1
+    type: machine
+    name: Local Docker slot 3
+    providerId: local-docker-slot-3
+    cpuCores: 1
+    cpuCapacity: 1
+    memoryBytes: 2147483648
+    storageBytes: 21474836480
+    computeSpeedup: 1
+    pricePerSecond: 0
+    bootOverheadSeconds: 0
+    containerOverheadSeconds: 0
+    schedulable: true
+  - id: community-i803-maad-slot-4
+    environmentVersionId: community-i803-maad-parallel-v1
+    type: machine
+    name: Local Docker slot 4
+    providerId: local-docker-slot-4
+    cpuCores: 1
+    cpuCapacity: 1
+    memoryBytes: 2147483648
+    storageBytes: 21474836480
+    computeSpeedup: 1
+    pricePerSecond: 0
+    bootOverheadSeconds: 0
+    containerOverheadSeconds: 0
+    schedulable: true
+  - id: community-i803-maad-slot-5
+    environmentVersionId: community-i803-maad-parallel-v1
+    type: machine
+    name: Local Docker slot 5
+    providerId: local-docker-slot-5
+    cpuCores: 1
+    cpuCapacity: 1
+    memoryBytes: 2147483648
+    storageBytes: 21474836480
+    computeSpeedup: 1
+    pricePerSecond: 0
+    bootOverheadSeconds: 0
+    containerOverheadSeconds: 0
+    schedulable: true
+  - id: community-i803-maad-slot-6
+    environmentVersionId: community-i803-maad-parallel-v1
+    type: machine
+    name: Local Docker slot 6
+    providerId: local-docker-slot-6
+    cpuCores: 1
+    cpuCapacity: 1
+    memoryBytes: 2147483648
+    storageBytes: 21474836480
+    computeSpeedup: 1
+    pricePerSecond: 0
+    bootOverheadSeconds: 0
+    containerOverheadSeconds: 0
+    schedulable: true
+  - id: community-i803-maad-slot-7
+    environmentVersionId: community-i803-maad-parallel-v1
+    type: machine
+    name: Local Docker slot 7
+    providerId: local-docker-slot-7
+    cpuCores: 1
+    cpuCapacity: 1
+    memoryBytes: 2147483648
+    storageBytes: 21474836480
+    computeSpeedup: 1
+    pricePerSecond: 0
+    bootOverheadSeconds: 0
+    containerOverheadSeconds: 0
+    schedulable: true
+storages: []
+connections: []
+activityResourceProfiles: []
+resourceRuntimeBindings:
+  - resourceId: community-i803-maad-slot-0
+    runtimeId: community-i803-maad-local
+    enabled: true
+  - resourceId: community-i803-maad-slot-1
+    runtimeId: community-i803-maad-local
+    enabled: true
+  - resourceId: community-i803-maad-slot-2
+    runtimeId: community-i803-maad-local
+    enabled: true
+  - resourceId: community-i803-maad-slot-3
+    runtimeId: community-i803-maad-local
+    enabled: true
+  - resourceId: community-i803-maad-slot-4
+    runtimeId: community-i803-maad-local
+    enabled: true
+  - resourceId: community-i803-maad-slot-5
+    runtimeId: community-i803-maad-local
+    enabled: true
+  - resourceId: community-i803-maad-slot-6
+    runtimeId: community-i803-maad-local
+    enabled: true
+  - resourceId: community-i803-maad-slot-7
+    runtimeId: community-i803-maad-local
+    enabled: true

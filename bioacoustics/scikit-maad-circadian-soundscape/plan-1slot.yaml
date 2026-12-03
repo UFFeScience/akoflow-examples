@@ -1,0 +1,69 @@
+plan:
+  id: community-i803-maad-plan-1slot-r1
+  workflowVersionId: community-i803-maad-portable-r1-v1
+  executionScopeId: community-i803-maad-parallel-scope
+  networkTopologyId: community-i803-maad-parallel-topology
+  source: imported
+  algorithm: manual
+  algorithmVersion: "1"
+  objective: custom
+  predicted:
+    makespanSeconds: 120
+    cost: 0
+    feasible: true
+  assignments:
+    - id: community-i803-maad-r1-1slot-stage-inputs
+      activityId: community-i803-maad-portable-r1-stage-inputs
+      resourceId: community-i803-maad-slot-0
+      orderOnResource: 0
+      metadata: {runtimeId: community-i803-maad-local}
+    - id: community-i803-maad-r1-1slot-extract-b0
+      activityId: community-i803-maad-portable-r1-extract-b0
+      resourceId: community-i803-maad-slot-0
+      orderOnResource: 1
+      metadata: {runtimeId: community-i803-maad-local}
+    - id: community-i803-maad-r1-1slot-extract-b1
+      activityId: community-i803-maad-portable-r1-extract-b1
+      resourceId: community-i803-maad-slot-0
+      orderOnResource: 2
+      metadata: {runtimeId: community-i803-maad-local}
+    - id: community-i803-maad-r1-1slot-extract-b2
+      activityId: community-i803-maad-portable-r1-extract-b2
+      resourceId: community-i803-maad-slot-0
+      orderOnResource: 3
+      metadata: {runtimeId: community-i803-maad-local}
+    - id: community-i803-maad-r1-1slot-extract-b3
+      activityId: community-i803-maad-portable-r1-extract-b3
+      resourceId: community-i803-maad-slot-0
+      orderOnResource: 4
+      metadata: {runtimeId: community-i803-maad-local}
+    - id: community-i803-maad-r1-1slot-extract-b4
+      activityId: community-i803-maad-portable-r1-extract-b4
+      resourceId: community-i803-maad-slot-0
+      orderOnResource: 5
+      metadata: {runtimeId: community-i803-maad-local}
+    - id: community-i803-maad-r1-1slot-extract-b5
+      activityId: community-i803-maad-portable-r1-extract-b5
+      resourceId: community-i803-maad-slot-0
+      orderOnResource: 6
+      metadata: {runtimeId: community-i803-maad-local}
+    - id: community-i803-maad-r1-1slot-extract-b6
+      activityId: community-i803-maad-portable-r1-extract-b6
+      resourceId: community-i803-maad-slot-0
+      orderOnResource: 7
+      metadata: {runtimeId: community-i803-maad-local}
+    - id: community-i803-maad-r1-1slot-extract-b7
+      activityId: community-i803-maad-portable-r1-extract-b7
+      resourceId: community-i803-maad-slot-0
+      orderOnResource: 8
+      metadata: {runtimeId: community-i803-maad-local}
+    - id: community-i803-maad-r1-1slot-assemble
+      activityId: community-i803-maad-portable-r1-assemble
+      resourceId: community-i803-maad-slot-0
+      orderOnResource: 9
+      metadata: {runtimeId: community-i803-maad-local}
+    - id: community-i803-maad-r1-1slot-gallery
+      activityId: community-i803-maad-portable-r1-gallery
+      resourceId: community-i803-maad-slot-0
+      orderOnResource: 10
+      metadata: {runtimeId: community-i803-maad-local}

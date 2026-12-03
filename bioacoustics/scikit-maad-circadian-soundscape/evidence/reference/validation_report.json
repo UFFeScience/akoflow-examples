@@ -1,0 +1,126 @@
+{
+  "checks": {
+    "all96RecordingsProcessed": true,
+    "timestamps00_00_to_23_45": true,
+    "noNaNInfInCoreIndices": true,
+    "dawnHigherBioEnergy_ACI_nROI_NDSI_than_night": true,
+    "dawnMedianNDSI_above_0.2": false,
+    "dawnMeanNROI_at_least_2x_night": true
+  },
+  "ecologicalDiel": {
+    "dawnWindow": "05:00-08:45",
+    "nightWindow": "00:00-02:45",
+    "NDSImedianDawn": -0.78097813775,
+    "NDSImedianNight": -0.8715964870499999,
+    "nROImeanDawn": 697.2382447875,
+    "nROImeanNight": 18.5729410045,
+    "BioEnergyMeanDawn": 0.003074546171031875,
+    "BioEnergyMeanNight": 3.9590510559166666e-05,
+    "ACIMeanDawn": 323.67632572499997,
+    "ACIMeanNight": 295.26670210833333,
+    "BIMeanDawn": 119.21857283187501,
+    "BIMeanNight": 19.1421528675
+  },
+  "coreAgreementWithReference": {
+    "ACI": {
+      "pearsonR": 1.0,
+      "medianRelativeError": 8.270246252281932e-11,
+      "medianSignedDiff": -5.375312639444019e-09,
+      "agrees": true
+    },
+    "NDSI": {
+      "pearsonR": 0.3616972464325915,
+      "medianRelativeError": 2.3365497655372987,
+      "medianSignedDiff": -1.6211399777287947,
+      "agrees": false
+    },
+    "BI": {
+      "pearsonR": -0.03400780599764914,
+      "medianRelativeError": 2.4475234787103504,
+      "medianSignedDiff": 29.465426721542634,
+      "agrees": false
+    },
+    "ADI": {
+      "pearsonR": null,
+      "medianRelativeError": 1735253502000.0,
+      "medianSignedDiff": 1.735253502,
+      "agrees": false
+    },
+    "AEI": {
+      "pearsonR": 0.5848547099099821,
+      "medianRelativeError": 0.48385727548571433,
+      "medianSignedDiff": -0.1550925134211864,
+      "agrees": false
+    },
+    "Hf": {
+      "pearsonR": 0.9999999999999993,
+      "medianRelativeError": 7.517856198052747e-11,
+      "medianSignedDiff": 2.9111435484452386e-12,
+      "agrees": true
+    },
+    "LEQt": {
+      "pearsonR": 0.9999999999999997,
+      "medianRelativeError": 0.11681908228459294,
+      "medianSignedDiff": -6.0205999137415915,
+      "agrees": false
+    }
+  },
+  "coreAgreementAllPassed": false,
+  "indicesAgreeingWithReference": [
+    "ZCR",
+    "BGNt",
+    "SNRt",
+    "MED",
+    "Ht",
+    "ACTtFraction",
+    "ACTtCount",
+    "ACTtMean",
+    "EVNtFraction",
+    "EVNtMean",
+    "EVNtCount",
+    "NBPEAKS",
+    "ENRf",
+    "Hf",
+    "ACI",
+    "ROU"
+  ],
+  "indicesDisagreeingWithReference": [
+    "LEQt",
+    "LEQf",
+    "BGNf",
+    "SNRf",
+    "EAS",
+    "ECU",
+    "ECV",
+    "EPS",
+    "EPS_KURT",
+    "EPS_SKEW",
+    "NDSI",
+    "rBA",
+    "AnthroEnergy",
+    "BioEnergy",
+    "BI",
+    "ADI",
+    "AEI",
+    "LFC",
+    "MFC",
+    "HFC",
+    "ACTspFract",
+    "ACTspCount",
+    "ACTspMean",
+    "EVNspFract",
+    "EVNspMean",
+    "EVNspCount",
+    "TFSD",
+    "H_Havrda",
+    "H_Renyi",
+    "H_pairedShannon",
+    "H_gamma",
+    "H_GiniSimpson",
+    "RAOQ",
+    "AGI",
+    "nROI",
+    "aROI"
+  ],
+  "note": "The reference indices.csv was generated with an earlier scikit-maad release (ROItotal/ROIcover columns, different NDSI/BI/ADI/AEI/TFSD results and a constant +6.02 dB LEQ offset); only columns present in both tables are compared, matched by chronological order of the value rows."
+}

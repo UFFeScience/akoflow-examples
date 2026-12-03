@@ -1,0 +1,108 @@
+name: community-i803-maad-portable-r1
+spec:
+  namespace: community-explorer
+  activities:
+    - name: stage-inputs
+      runtime: community-i803-maad-local
+      command:
+        executable: &portable_image
+          source:
+            type: build
+            artifactBuildRef: recipe-build-1915f443c043da15be6679e3fe53ed84df00cfc1e6ac144bd5dde3069cd95d6a
+          delivery:
+            strategy: auto
+            targetFormat: oci
+        entrypoint: python
+        arguments: ["/app/workflow.py", stage, "--input", "/opt/frozen-input", "--output", "."]
+      cpuLimit: "1"
+      memoryLimit: 2Gi
+    - name: extract-b0
+      runtime: community-i803-maad-local
+      command:
+        executable: *portable_image
+        entrypoint: python
+        arguments: ["/app/workflow.py", extract, "--block", "0", "--input", ".", "--output", "."]
+      cpuLimit: "1"
+      memoryLimit: 2Gi
+      dependsOn: [stage-inputs]
+    - name: extract-b1
+      runtime: community-i803-maad-local
+      command:
+        executable: *portable_image
+        entrypoint: python
+        arguments: ["/app/workflow.py", extract, "--block", "1", "--input", ".", "--output", "."]
+      cpuLimit: "1"
+      memoryLimit: 2Gi
+      dependsOn: [stage-inputs]
+    - name: extract-b2
+      runtime: community-i803-maad-local
+      command:
+        executable: *portable_image
+        entrypoint: python
+        arguments: ["/app/workflow.py", extract, "--block", "2", "--input", ".", "--output", "."]
+      cpuLimit: "1"
+      memoryLimit: 2Gi
+      dependsOn: [stage-inputs]
+    - name: extract-b3
+      runtime: community-i803-maad-local
+      command:
+        executable: *portable_image
+        entrypoint: python
+        arguments: ["/app/workflow.py", extract, "--block", "3", "--input", ".", "--output", "."]
+      cpuLimit: "1"
+      memoryLimit: 2Gi
+      dependsOn: [stage-inputs]
+    - name: extract-b4
+      runtime: community-i803-maad-local
+      command:
+        executable: *portable_image
+        entrypoint: python
+        arguments: ["/app/workflow.py", extract, "--block", "4", "--input", ".", "--output", "."]
+      cpuLimit: "1"
+      memoryLimit: 2Gi
+      dependsOn: [stage-inputs]
+    - name: extract-b5
+      runtime: community-i803-maad-local
+      command:
+        executable: *portable_image
+        entrypoint: python
+        arguments: ["/app/workflow.py", extract, "--block", "5", "--input", ".", "--output", "."]
+      cpuLimit: "1"
+      memoryLimit: 2Gi
+      dependsOn: [stage-inputs]
+    - name: extract-b6
+      runtime: community-i803-maad-local
+      command:
+        executable: *portable_image
+        entrypoint: python
+        arguments: ["/app/workflow.py", extract, "--block", "6", "--input", ".", "--output", "."]
+      cpuLimit: "1"
+      memoryLimit: 2Gi
+      dependsOn: [stage-inputs]
+    - name: extract-b7
+      runtime: community-i803-maad-local
+      command:
+        executable: *portable_image
+        entrypoint: python
+        arguments: ["/app/workflow.py", extract, "--block", "7", "--input", ".", "--output", "."]
+      cpuLimit: "1"
+      memoryLimit: 2Gi
+      dependsOn: [stage-inputs]
+    - name: assemble
+      runtime: community-i803-maad-local
+      command:
+        executable: *portable_image
+        entrypoint: python
+        arguments: ["/app/workflow.py", assemble, "--input", ".", "--output", "."]
+      cpuLimit: "1"
+      memoryLimit: 2Gi
+      dependsOn: [extract-b0, extract-b1, extract-b2, extract-b3, extract-b4, extract-b5, extract-b6, extract-b7]
+    - name: gallery
+      runtime: community-i803-maad-local
+      command:
+        executable: *portable_image
+        entrypoint: python
+        arguments: ["/app/workflow.py", gallery, "--input", ".", "--output", "."]
+      cpuLimit: "1"
+      memoryLimit: 2Gi
+      dependsOn: [assemble]

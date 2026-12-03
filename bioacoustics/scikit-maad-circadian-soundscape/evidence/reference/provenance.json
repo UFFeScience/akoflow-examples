@@ -1,0 +1,147 @@
+{
+  "workflow": "scikit-maad-circadian-soundscape",
+  "issue": "UFFeScience/akoflow-community-explorer#803",
+  "software": {
+    "python": "3.12.3",
+    "scikit-maad": "1.5.2",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "pandas": "3.1.2",
+    "scikit-image": "0.26.0",
+    "scikit-learn": "1.9.1",
+    "matplotlib": "3.11.2"
+  },
+  "parameters": {
+    "sensitivityDBV": -35,
+    "gainDB": 42,
+    "dB_threshold": 3,
+    "rejectDuration": 0.01,
+    "spectrogram": "hann nperseg=1024 noverlap=512",
+    "flim_low": [
+      0,
+      1500
+    ],
+    "flim_mid": [
+      1500,
+      8000
+    ],
+    "flim_hi": [
+      8000,
+      20000
+    ],
+    "R_compatible": "soundecology",
+    "mask_param1": 6,
+    "mask_param2": 0.5
+  },
+  "data": {
+    "repository": "scikit-maad/scikit-maad",
+    "tag": "v1.5.2",
+    "path": "data/indices"
+  },
+  "outputs": {
+    "blocks.json": {
+      "sha256": "836bab9a2c222a2445d64a0e808c77850a6b1d93e9be587c4abd0c410cca949e",
+      "sizeBytes": 4363
+    },
+    "circadian_soundscape.gif": {
+      "sha256": "99fb9b9a632fcf26ad880e7390cc516f2cd258d33feaeceed8b88095a4dee957",
+      "sizeBytes": 1797914
+    },
+    "diel_index_curves.png": {
+      "sha256": "6c99ee8457edb0da262a7536b389397adba321c4312929515aa4473ac36cd2a0",
+      "sizeBytes": 253665
+    },
+    "false_color_spectrogram.png": {
+      "sha256": "ce843e455248a9023270591041e52863157505aadb4135c4ada5c23b87c4039f",
+      "sizeBytes": 157321
+    },
+    "index_correlation_map.png": {
+      "sha256": "796aa3f7d8ddecd2f6fa64aed09f26b7b56421673c3e780621d897ee0cd8fe4f",
+      "sizeBytes": 135812
+    },
+    "per_bin_indices_24h.npz": {
+      "sha256": "8ba0b12d3448bcf3494226221057ce98f92e5d6d129880d026286b2c5c22427f",
+      "sizeBytes": 7487018
+    },
+    "perbin_block_0.npz": {
+      "sha256": "1bc83c728a2c8fd53524feadb643af9caa0d2efcc2dd36376a3b9b12912847eb",
+      "sizeBytes": 940394
+    },
+    "perbin_block_1.npz": {
+      "sha256": "f8fcb4b932670a13673c73b23fd51f665f64070c48249c9dd0fd7c880b1b4676",
+      "sizeBytes": 940394
+    },
+    "perbin_block_2.npz": {
+      "sha256": "0ddb61323d9596f86a5685b97205d3db7f11d7fa64003224f93c5440efb77999",
+      "sizeBytes": 940394
+    },
+    "perbin_block_3.npz": {
+      "sha256": "03712d34041165fb3a87155cb66de06790697a2b20e0a6f0e48a13c7131a6cf7",
+      "sizeBytes": 940394
+    },
+    "perbin_block_4.npz": {
+      "sha256": "7121e7833f99c64224168dbe407f8d909d52572fb86c35448c2f82697c9c7b65",
+      "sizeBytes": 940394
+    },
+    "perbin_block_5.npz": {
+      "sha256": "9b57434fbd5e93ff423a8b265096d94cb08a049db92b225089be82bdb065479f",
+      "sizeBytes": 940394
+    },
+    "perbin_block_6.npz": {
+      "sha256": "37f712cca86e855a602175e89c6f7b6bdd85102d71ac58b7e2b30a7e6151fd5b",
+      "sizeBytes": 940394
+    },
+    "perbin_block_7.npz": {
+      "sha256": "441609d95d7f5c1d04ee913fb87f7acc6ed2e24a9844a971bb3de4006a72a38f",
+      "sizeBytes": 940394
+    },
+    "reference_comparison.csv": {
+      "sha256": "716412662d4811ba6ae639d343a8abe2adadf8936e7d41c6ec2d79895f8bc8fb",
+      "sizeBytes": 4592
+    },
+    "scalar_block_0.csv": {
+      "sha256": "893215e17046a84617f55e8dba00d549679cba66f88a647edd13a1a2cee4fe8a",
+      "sizeBytes": 10162
+    },
+    "scalar_block_1.csv": {
+      "sha256": "a097b1365e996146bc3d355884095111c968e294445f2d5298e52f71ae7309c7",
+      "sizeBytes": 10129
+    },
+    "scalar_block_2.csv": {
+      "sha256": "8640dcb8431630dbfd7d4fd1a2e04b9dd13095e216d257a107aa2d1ca5074a75",
+      "sizeBytes": 10049
+    },
+    "scalar_block_3.csv": {
+      "sha256": "23431b589d03590f8216cba82db3b22bc27002c89f4712cd088da96cbb46fea0",
+      "sizeBytes": 10060
+    },
+    "scalar_block_4.csv": {
+      "sha256": "05675b2daa01bfc704dc4d0d9637f250bd041aa292d295adeda15c80b9acdf91",
+      "sizeBytes": 10092
+    },
+    "scalar_block_5.csv": {
+      "sha256": "5c8662ec4b2c67eb7e82947c5dac0e8efd5553b299e696153ce03e580d852863",
+      "sizeBytes": 10056
+    },
+    "scalar_block_6.csv": {
+      "sha256": "d544a014504fb6de3c67e8faaf68c4c0f809d170065fb796feaf06aab2f5584a",
+      "sizeBytes": 10083
+    },
+    "scalar_block_7.csv": {
+      "sha256": "553968bbd09a8b52075720d1a98376f187d304a1af74c364192bded8200776b3",
+      "sizeBytes": 10126
+    },
+    "scalar_indices_24h.csv": {
+      "sha256": "3d186ed10e11d891fbb51a440f42ab2bed8a40b3453a9010970ab02e598b0c36",
+      "sizeBytes": 77838
+    },
+    "staged-manifest.json": {
+      "sha256": "355a54522233698cf7bffa2c0454d0c89607358f459b6228c880c7ac693b5148",
+      "sizeBytes": 10211
+    },
+    "validation_report.json": {
+      "sha256": "7607c3968fb7c4d4664d95d01803e6128c21d7d15b14e4b2f70603feb857fc41",
+      "sizeBytes": 3147
+    }
+  }
+}

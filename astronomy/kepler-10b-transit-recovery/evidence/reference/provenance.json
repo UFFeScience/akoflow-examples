@@ -1,0 +1,109 @@
+{
+  "workflow": "kepler-10b-transit-recovery",
+  "issue": "UFFeScience/akoflow-community-explorer#801",
+  "software": {
+    "python": "3.11.18",
+    "lightkurve": "2.5.1",
+    "astropy": "8.0.3",
+    "numpy": "2.4.6",
+    "matplotlib": "3.9.2"
+  },
+  "units": {
+    "time": "BJD_TDB (days, including FITS BJDREFI + BJDREFF)",
+    "period": "days",
+    "duration": "days (and hours in plots)",
+    "depth": "ppm (parts per million)"
+  },
+  "inputs": [
+    {
+      "quarter": 2,
+      "stamp": "2009259160929",
+      "filename": "kplr011904151-2009259160929_llc.fits",
+      "sha256": "1c944c1735a13739a7e3098bbd02ce021e6c3a529257f6c0c79252208a865ea1",
+      "branch": "q2q3"
+    },
+    {
+      "quarter": 3,
+      "stamp": "2009350155506",
+      "filename": "kplr011904151-2009350155506_llc.fits",
+      "sha256": "445b4e6b14416019f69948993900c67860227828482ddf8a68b14f6f420154e6",
+      "branch": "q2q3"
+    },
+    {
+      "quarter": 4,
+      "stamp": "2010009091648",
+      "filename": "kplr011904151-2010009091648_llc.fits",
+      "sha256": "c7fd79673b6159e3c8fb1d6a6426ca36fd21e638356dc85282232bd99812a773",
+      "branch": "q4q5"
+    },
+    {
+      "quarter": 5,
+      "stamp": "2010174085026",
+      "filename": "kplr011904151-2010174085026_llc.fits",
+      "sha256": "c9c5ab283f94c08942ee80f685337c99879ed7f0933da3bb449539dcfc30d8e5",
+      "branch": "q4q5"
+    }
+  ],
+  "outputs": {
+    "cross_prediction_metrics.json": {
+      "sha256": "471c377a5c35cc377fc2d5e423c5c680d90da57e8be7395c26f03ecbe0f2a86f",
+      "sizeBytes": 2020
+    },
+    "heldout_phase_bins_q2q3_from_q4q5.csv": {
+      "sha256": "b9b3bf9d708e82dcf017b4f49c6fca9d7259ab3462466c0c639b0ca0c20dea8f",
+      "sizeBytes": 2180
+    },
+    "heldout_phase_bins_q4q5_from_q2q3.csv": {
+      "sha256": "3dc50ab2073eb665c32650989f9446b59f55ec8cfedaca61e5c93b7064d88e71",
+      "sizeBytes": 2186
+    },
+    "kepler10b-cumulative-transit.gif": {
+      "sha256": "05ca4a6d0d4e82916f70c45ed3956f9a8c6372a042a338a5c88287fb3ba42491",
+      "sizeBytes": 198659
+    },
+    "kepler10b-light-curve.png": {
+      "sha256": "8053d8d2da08dc53f873691ade0543262dc73d8a395d9231c4441133ce5c00a3",
+      "sizeBytes": 394784
+    },
+    "kepler10b-phase-fold.png": {
+      "sha256": "317cb675f9bb56e30d292eedcec0e06d625f91f50344023e4e46baa4f46ae9b0",
+      "sizeBytes": 296603
+    },
+    "kepler10b-result.png": {
+      "sha256": "0ee6ec2b1717df626693462bb232c0e7b5eac4c1846716b3e837b87903943d81",
+      "sizeBytes": 195531
+    },
+    "search_q2q3_clean.csv": {
+      "sha256": "11d79fc498deff27e06e7b51ed773ccb6bf1555089003cd236a88f2c7965e9d5",
+      "sizeBytes": 330399
+    },
+    "search_q2q3_periodogram.csv": {
+      "sha256": "2cb60e0cdd7ae48006de726468dbdb041cb50541aa9739093762bb7aeaa3301c",
+      "sizeBytes": 214875
+    },
+    "search_q2q3_summary.json": {
+      "sha256": "8eb03769ba2484732ea4e47b8475f412ad2297ef70c46b26384f9e2090056282",
+      "sizeBytes": 863
+    },
+    "search_q4q5_clean.csv": {
+      "sha256": "366eda0ef0613a4e1a519b004f3bdcc403bc3393e0b81c38fbdbc69a3e7e1c7f",
+      "sizeBytes": 234284
+    },
+    "search_q4q5_periodogram.csv": {
+      "sha256": "b5a81ed7c3ff727232aeb7cad688368a2464a2fe2d1cac58a8652630f358e811",
+      "sizeBytes": 215593
+    },
+    "search_q4q5_summary.json": {
+      "sha256": "52d8782dd25bd780c88aafc5168083b390f05585f64a8046a1216d7ecaed31d0",
+      "sizeBytes": 863
+    },
+    "staged-manifest.json": {
+      "sha256": "23d327d975d1caa6904626a62655b14f7fe2958fc526b217bb0382b18cd5a525",
+      "sizeBytes": 1949
+    },
+    "validation.json": {
+      "sha256": "e4418c26c9f1f7bae6b2507925b2dc2b815b0d07b40b87c4dd1248fe9ef24236",
+      "sizeBytes": 558
+    }
+  }
+}

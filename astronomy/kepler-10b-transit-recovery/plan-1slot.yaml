@@ -1,0 +1,39 @@
+plan:
+  id: community-kepler10b-plan-1slot-v3
+  workflowVersionId: community-kepler10b-portable-v1
+  executionScopeId: community-kepler10b-parallel-scope
+  networkTopologyId: community-kepler10b-parallel-topology
+  source: imported
+  algorithm: manual
+  algorithmVersion: "1"
+  objective: custom
+  predicted:
+    makespanSeconds: 180
+    cost: 0
+    feasible: true
+  assignments:
+    - id: community-kepler10b-p2-1slot-stage
+      activityId: community-kepler10b-portable-stage-inputs
+      resourceId: community-kepler10b-slot-0
+      orderOnResource: 0
+      metadata: {runtimeId: community-kepler10b-local}
+    - id: community-kepler10b-p2-1slot-q2q3
+      activityId: community-kepler10b-portable-search-q2q3
+      resourceId: community-kepler10b-slot-0
+      orderOnResource: 1
+      metadata: {runtimeId: community-kepler10b-local}
+    - id: community-kepler10b-p2-1slot-q4q5
+      activityId: community-kepler10b-portable-search-q4q5
+      resourceId: community-kepler10b-slot-0
+      orderOnResource: 2
+      metadata: {runtimeId: community-kepler10b-local}
+    - id: community-kepler10b-p2-1slot-cross
+      activityId: community-kepler10b-portable-cross-predict
+      resourceId: community-kepler10b-slot-0
+      orderOnResource: 3
+      metadata: {runtimeId: community-kepler10b-local}
+    - id: community-kepler10b-p2-1slot-gallery
+      activityId: community-kepler10b-portable-gallery
+      resourceId: community-kepler10b-slot-0
+      orderOnResource: 4
+      metadata: {runtimeId: community-kepler10b-local}

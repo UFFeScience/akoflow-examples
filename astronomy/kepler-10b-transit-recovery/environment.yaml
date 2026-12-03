@@ -1,0 +1,62 @@
+environment:
+  id: community-kepler10b-parallel
+  name: Community Kepler-10b parallel local Docker
+  status: ready
+version:
+  id: community-kepler10b-parallel-v1
+  environmentId: community-kepler10b-parallel
+  version: 1
+  status: published
+  networkModel: local
+  interferenceModel: observed
+  costModel: free
+  configurationHash: community-kepler10b-parallel-v1
+runtimes:
+  - environmentVersionId: community-kepler10b-parallel-v1
+    id: community-kepler10b-local
+    name: Offline parallel local Docker
+    driver: local
+    mode: execution
+    role: compute
+    capabilities:
+      batch: true
+      container: true
+resources:
+  - id: community-kepler10b-slot-0
+    environmentVersionId: community-kepler10b-parallel-v1
+    type: machine
+    name: Local Docker slot 0
+    providerId: local-docker-slot-0
+    cpuCores: 1
+    cpuCapacity: 1
+    memoryBytes: 2147483648
+    storageBytes: 21474836480
+    computeSpeedup: 1
+    pricePerSecond: 0
+    bootOverheadSeconds: 0
+    containerOverheadSeconds: 0
+    schedulable: true
+  - id: community-kepler10b-slot-1
+    environmentVersionId: community-kepler10b-parallel-v1
+    type: machine
+    name: Local Docker slot 1
+    providerId: local-docker-slot-1
+    cpuCores: 1
+    cpuCapacity: 1
+    memoryBytes: 2147483648
+    storageBytes: 21474836480
+    computeSpeedup: 1
+    pricePerSecond: 0
+    bootOverheadSeconds: 0
+    containerOverheadSeconds: 0
+    schedulable: true
+storages: []
+connections: []
+activityResourceProfiles: []
+resourceRuntimeBindings:
+  - resourceId: community-kepler10b-slot-0
+    runtimeId: community-kepler10b-local
+    enabled: true
+  - resourceId: community-kepler10b-slot-1
+    runtimeId: community-kepler10b-local
+    enabled: true

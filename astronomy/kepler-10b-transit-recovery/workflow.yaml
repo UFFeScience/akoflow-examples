@@ -1,0 +1,54 @@
+name: community-kepler10b-portable
+spec:
+  namespace: community-explorer
+  activities:
+    - name: stage-inputs
+      runtime: community-kepler10b-local
+      command:
+        executable: &portable_image
+          source:
+            type: build
+            artifactBuildRef: recipe-build-3f4cea4ce38a7d6600fe42b8331310b112b8e11662fd551596453fb2379bdef5
+          delivery:
+            strategy: auto
+            targetFormat: oci
+        entrypoint: python
+        arguments: ["/app/workflow.py", stage, --input, /opt/frozen-input, --output, .]
+      cpuLimit: "1"
+      memoryLimit: 1Gi
+    - name: search-q2q3
+      runtime: community-kepler10b-local
+      command:
+        executable: *portable_image
+        entrypoint: python
+        arguments: ["/app/workflow.py", search, --input, /opt/frozen-input, --output, ., --branch, q2q3]
+      cpuLimit: "1"
+      memoryLimit: 1Gi
+      dependsOn: [stage-inputs]
+    - name: search-q4q5
+      runtime: community-kepler10b-local
+      command:
+        executable: *portable_image
+        entrypoint: python
+        arguments: ["/app/workflow.py", search, --input, /opt/frozen-input, --output, ., --branch, q4q5]
+      cpuLimit: "1"
+      memoryLimit: 1Gi
+      dependsOn: [stage-inputs]
+    - name: cross-predict
+      runtime: community-kepler10b-local
+      command:
+        executable: *portable_image
+        entrypoint: python
+        arguments: ["/app/workflow.py", cross-predict, --input, ., --output, .]
+      cpuLimit: "1"
+      memoryLimit: 1Gi
+      dependsOn: [search-q2q3, search-q4q5]
+    - name: gallery
+      runtime: community-kepler10b-local
+      command:
+        executable: *portable_image
+        entrypoint: python
+        arguments: ["/app/workflow.py", gallery, --input, ., --output, .]
+      cpuLimit: "1"
+      memoryLimit: 1Gi
+      dependsOn: [cross-predict]

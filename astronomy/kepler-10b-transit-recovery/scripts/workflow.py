@@ -666,6 +666,77 @@ def cmd_gallery(args: argparse.Namespace) -> None:
     b_a = metrics["branches"]["q2q3"]
     b_b = metrics["branches"]["q4q5"]
 
+    # 1b. Light-curve and full phase-fold figures built from the cleaned series.
+    def _fold_hours(t, period, t0):
+        return (((t - t0 + 0.5 * period) % period) - 0.5 * period) * 24.0
+
+    def _bin_median(x, y, edges):
+        idx = np.digitize(x, edges)
+        cx, cy = [], []
+        for k in range(1, len(edges)):
+            m = idx == k
+            if m.sum() >= 5:
+                cx.append(0.5 * (edges[k - 1] + edges[k]))
+                cy.append(float(np.median(y[m])))
+        return np.asarray(cx), np.asarray(cy)
+
+    fig_lc, axs = plt.subplots(2, 1, figsize=(12.5, 7.0), dpi=150)
+    for ax, t, f, b, label, color in [
+        (axs[0], t_a, f_a, b_a, "Q2–Q3 (branch A)", "#1d4ed8"),
+        (axs[1], t_b, f_b, b_b, "Q4–Q5 (branch B)", "#047857"),
+    ]:
+        ppm = (f - 1.0) * 1e6
+        ax.plot(t, ppm, ".", ms=1.4, color="#9ca3af", alpha=0.6, label="Flattened PDCSAP cadences (30 min)")
+        edges = np.arange(t.min(), t.max() + 0.5, 0.5)
+        bx, by = _bin_median(t, ppm, edges)
+        gaps = np.where(np.diff(bx) > 1.0)[0] + 1
+        bx = np.insert(bx, gaps, np.nan)
+        by = np.insert(by, gaps, np.nan)
+        ax.plot(bx, by, "-", lw=0.9, color=color, label="12 h binned median")
+        n0 = int(np.ceil((t.min() - b["transitTimeBjdTdb"]) / b["periodDays"]))
+        n1 = int(np.floor((t.max() - b["transitTimeBjdTdb"]) / b["periodDays"]))
+        marks = b["transitTimeBjdTdb"] + b["periodDays"] * np.arange(n0, n1 + 1)
+        ax.vlines(marks, -450, -380, color="#dc2626", lw=0.6, label=f"Predicted transits (P = {b['periodDays']:.6f} d)")
+        ax.set_ylim(-480, 480)
+        ax.set_title(f"Kepler-10 (KIC 11904151) light curve, {label}", fontsize=11, fontweight="bold")
+        ax.set_xlabel("Time (BJD_TDB, days)")
+        ax.set_ylabel("Relative flux (ppm)")
+        ax.grid(alpha=0.25)
+        ax.legend(fontsize=8, loc="upper right", markerscale=4)
+    fig_lc.suptitle("Cleaned Kepler photometry used by each independent search", fontsize=13, fontweight="bold")
+    fig_lc.tight_layout(rect=(0, 0, 1, 0.96))
+    fig_lc.savefig(out_dir / "kepler10b-light-curve.png", dpi=150)
+    plt.close(fig_lc)
+
+    fig_pf, axs = plt.subplots(1, 2, figsize=(12.5, 5.2), dpi=150)
+    for t, f, b, label, color in [
+        (t_a, f_a, b_a, "Q2–Q3 data at its own ephemeris", "#1d4ed8"),
+        (t_b, f_b, b_b, "Q4–Q5 data at its own ephemeris", "#047857"),
+    ]:
+        ppm = (f - 1.0) * 1e6
+        ph = _fold_hours(t, b["periodDays"], b["transitTimeBjdTdb"])
+        half = 0.5 * b["periodDays"] * 24.0
+        for ax, lim, step in [(axs[0], half, 0.5), (axs[1], 6.0, 0.25)]:
+            m = np.abs(ph) <= lim
+            if ax is axs[1]:
+                ax.plot(ph[m], ppm[m], ".", ms=1.6, color=color, alpha=0.12)
+            bx, by = _bin_median(ph[m], ppm[m], np.arange(-lim, lim + step, step))
+            ax.plot(bx, by, "o-", ms=3.2, lw=1.0, color=color, label=label)
+    axs[0].set_title("Full orbital phase (all cadences, 30-min bins)", fontsize=11, fontweight="bold")
+    axs[1].set_title("Zoom on transit (±6 h)", fontsize=11, fontweight="bold")
+    axs[1].set_ylim(-400, 250)
+    axs[0].set_ylim(-300, 150)
+    for ax in axs:
+        ax.axhline(0.0, color="#6b7280", ls="--", lw=0.9)
+        ax.set_xlabel("Phase time from mid-transit (hours)")
+        ax.set_ylabel("Relative flux (ppm)")
+        ax.grid(alpha=0.25)
+        ax.legend(fontsize=8.5, loc="lower right")
+    fig_pf.suptitle("Kepler-10b phase-folded transit from each independent search", fontsize=13, fontweight="bold")
+    fig_pf.tight_layout(rect=(0, 0, 1, 0.95))
+    fig_pf.savefig(out_dir / "kepler10b-phase-fold.png", dpi=150)
+    plt.close(fig_pf)
+
     n_frames = 12
     frames: list[Image.Image] = []
     for k in range(1, n_frames + 1):
@@ -782,7 +853,7 @@ def cmd_gallery(args: argparse.Namespace) -> None:
     (out_dir / "provenance.json").write_text(
         json.dumps(provenance, indent=2) + "\n", encoding="utf-8"
     )
-    print(f"Generated {png_path.name}, {gif_path.name} ({n_frames} frames), and provenance.json")
+    print(f"Generated {png_path.name}, kepler10b-light-curve.png, kepler10b-phase-fold.png, {gif_path.name} ({n_frames} frames), and provenance.json")
 
 
 def main() -> None:

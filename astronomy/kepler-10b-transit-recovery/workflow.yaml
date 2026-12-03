@@ -1,4 +1,4 @@
-name: community-kepler10b-portable
+name: community-kepler10b-portable-r3
 spec:
   namespace: community-explorer
   activities:
@@ -8,7 +8,7 @@ spec:
         executable: &portable_image
           source:
             type: build
-            artifactBuildRef: recipe-build-3f4cea4ce38a7d6600fe42b8331310b112b8e11662fd551596453fb2379bdef5
+            artifactBuildRef: recipe-build-31a5743ec04af9335c0ef6a8bd76836963b6e544217c0a104c2a185c83d4d190
           delivery:
             strategy: auto
             targetFormat: oci

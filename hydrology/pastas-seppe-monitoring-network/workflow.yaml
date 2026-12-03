@@ -1,0 +1,72 @@
+name: community-i806-pastas-portable-r1
+spec:
+  namespace: community-explorer
+  activities:
+    - name: stage-inputs
+      runtime: community-i806-pastas-local
+      command:
+        executable: &portable_image
+          source:
+            type: build
+            artifactBuildRef: recipe-build-f4ea27a257bc31e6a761ab249613de1a950679676fe513ac354513cb873e2f9a
+          delivery:
+            strategy: auto
+            targetFormat: oci
+        entrypoint: python
+        arguments: ["/app/workflow.py", stage, "--input", "/opt/frozen-input", "--output", "."]
+      cpuLimit: "1"
+      memoryLimit: 3Gi
+    - name: calibrate-shard-0
+      runtime: community-i806-pastas-local
+      command:
+        executable: *portable_image
+        entrypoint: python
+        arguments: ["/app/workflow.py", calibrate, "--shard", "0", "--input", ".", "--output", "."]
+      cpuLimit: "1"
+      memoryLimit: 3Gi
+      dependsOn: [stage-inputs]
+    - name: calibrate-shard-1
+      runtime: community-i806-pastas-local
+      command:
+        executable: *portable_image
+        entrypoint: python
+        arguments: ["/app/workflow.py", calibrate, "--shard", "1", "--input", ".", "--output", "."]
+      cpuLimit: "1"
+      memoryLimit: 3Gi
+      dependsOn: [stage-inputs]
+    - name: calibrate-shard-2
+      runtime: community-i806-pastas-local
+      command:
+        executable: *portable_image
+        entrypoint: python
+        arguments: ["/app/workflow.py", calibrate, "--shard", "2", "--input", ".", "--output", "."]
+      cpuLimit: "1"
+      memoryLimit: 3Gi
+      dependsOn: [stage-inputs]
+    - name: calibrate-shard-3
+      runtime: community-i806-pastas-local
+      command:
+        executable: *portable_image
+        entrypoint: python
+        arguments: ["/app/workflow.py", calibrate, "--shard", "3", "--input", ".", "--output", "."]
+      cpuLimit: "1"
+      memoryLimit: 3Gi
+      dependsOn: [stage-inputs]
+    - name: compare
+      runtime: community-i806-pastas-local
+      command:
+        executable: *portable_image
+        entrypoint: python
+        arguments: ["/app/workflow.py", compare, "--input", ".", "--output", "."]
+      cpuLimit: "1"
+      memoryLimit: 3Gi
+      dependsOn: [calibrate-shard-0, calibrate-shard-1, calibrate-shard-2, calibrate-shard-3]
+    - name: gallery
+      runtime: community-i806-pastas-local
+      command:
+        executable: *portable_image
+        entrypoint: python
+        arguments: ["/app/workflow.py", gallery, "--input", ".", "--output", "."]
+      cpuLimit: "1"
+      memoryLimit: 3Gi
+      dependsOn: [compare]

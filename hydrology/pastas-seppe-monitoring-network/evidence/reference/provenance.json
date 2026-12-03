@@ -1,0 +1,94 @@
+{
+ "workflow": "pastas-seppe-monitoring-network",
+ "issue": "UFFeScience/akoflow-community-explorer#806",
+ "software": {
+  "python": "3.12.16",
+  "pastas": "2.0.1",
+  "lmfit": "1.3.4",
+  "numpy": "2.5.5",
+  "pandas": "3.1.2",
+  "scipy": "1.18.1",
+  "numba": "0.68.1",
+  "matplotlib": "3.11.2"
+ },
+ "data": {
+  "repository": "pastas/pastas",
+  "tag": "v2.0.1",
+  "commit": "b1fe3a5983dc59d12786333f810a6a553a4a1e95",
+  "base": "doc/examples/groundwater_paper/Ex2_monitoring_network"
+ },
+ "outputs": {
+  "annual_drawdown_shard0.csv": {
+   "sha256": "047df641a0a32ebde54f7a74c7e4c8b833b7f3330505ac54bb4cd4bc4e748f5f",
+   "sizeBytes": 13033
+  },
+  "annual_drawdown_shard1.csv": {
+   "sha256": "278d2c9db8b490a419ae5012bd35430e0d6c63b01bd99a741efe0c496d67fd5c",
+   "sizeBytes": 11261
+  },
+  "annual_drawdown_shard2.csv": {
+   "sha256": "b13e12cc0e027543d4126d3c104dee2a8f0b7ea6535063cf1347ad680d85022f",
+   "sizeBytes": 10267
+  },
+  "annual_drawdown_shard3.csv": {
+   "sha256": "87b6b6c55d887cc91bb1b4d7f465368ba591cada2ddc9a1b6370b44e6b900563",
+   "sizeBytes": 2385
+  },
+  "calibrate_shard0.json": {
+   "sha256": "a48539f25de0a2c15f63b346f970a8564a3b6f2afb07c95b969e7d5bbf56e790",
+   "sizeBytes": 3523
+  },
+  "calibrate_shard1.json": {
+   "sha256": "44e0fa90afd04897e910e69e79e475b0fbf9339235810a86d8a6052c9c2eb0ff",
+   "sizeBytes": 3522
+  },
+  "calibrate_shard2.json": {
+   "sha256": "1a8847b8ac94a1bd21365275495092278a0b868ec7efe87141479928e103ba4a",
+   "sizeBytes": 3486
+  },
+  "calibrate_shard3.json": {
+   "sha256": "eb6e3741d94d10e9153f5acc4ff5eb25b490ab77b4ab3adc901b3dca69a55f4e",
+   "sizeBytes": 3311
+  },
+  "decomposition_B49F0232_5.csv": {
+   "sha256": "cd1febd4bb5334dc1e726e10e4b52ab05bf347e2525ddfa28ebb252f8c592139",
+   "sizeBytes": 691941
+  },
+  "seppe_B49F0232_5_decomposition.png": {
+   "sha256": "e73cf843cb1b197cb14223ba08b924f068c0a5e02e97d7d239f6d1b591327610",
+   "sizeBytes": 267261
+  },
+  "seppe_drawdown_evolution.gif": {
+   "sha256": "9a9b326c1e25d11b79ce3726eb625b78eeb72cf997bcb51d772ff9539398e198",
+   "sizeBytes": 394086
+  },
+  "seppe_pumping_and_evp.png": {
+   "sha256": "39b7d1304b6e49555c18d9b3ce138a271569e06a9b3c2e663520e805c46c54c6",
+   "sizeBytes": 103510
+  },
+  "seppe_radial_drawdown.png": {
+   "sha256": "c592f0aa3b6deaff88286db8eb8a70156343ac2561bb4b5a078bf17394e8f41d",
+   "sizeBytes": 80416
+  },
+  "shards.json": {
+   "sha256": "65db5eb6a0bbc944647a23238ace79c884d45e18879d327f194fc4197bdc5890",
+   "sizeBytes": 836
+  },
+  "staged-manifest.json": {
+   "sha256": "4b7a824eec7a9901cd74e8279f04ac486d98915acbc2c4b49de6cae77f7de745",
+   "sizeBytes": 189
+  },
+  "timml_radial_curves.csv": {
+   "sha256": "0abfd997b64c39f05f4346a6d4ba60caac58fab47cb5a6fb16ae557588a360ab",
+   "sizeBytes": 5397
+  },
+  "validation_report.json": {
+   "sha256": "99dda9fa0ef12cc29307b53fec546a2b70cbffacc87636eaaaa73b65fb017b9b",
+   "sizeBytes": 888
+  },
+  "well_summary_44.csv": {
+   "sha256": "878b306916dd90988581a220d40f9f8ac8e865afa7711190d2c7f1adf813d922",
+   "sizeBytes": 6972
+  }
+ }
+}

@@ -1,0 +1,49 @@
+plan:
+  id: community-i806-pastas-plan-4slot-r1
+  workflowVersionId: community-i806-pastas-portable-r1-v1
+  executionScopeId: community-i806-pastas-parallel-scope
+  networkTopologyId: community-i806-pastas-parallel-topology
+  source: imported
+  algorithm: manual
+  algorithmVersion: "1"
+  objective: custom
+  predicted:
+    makespanSeconds: 300
+    cost: 0
+    feasible: true
+  assignments:
+    - id: community-i806-pastas-r1-4slot-stage-inputs
+      activityId: community-i806-pastas-portable-r1-stage-inputs
+      resourceId: community-i806-pastas-slot-0
+      orderOnResource: 0
+      metadata: {runtimeId: community-i806-pastas-local}
+    - id: community-i806-pastas-r1-4slot-calibrate-shard-0
+      activityId: community-i806-pastas-portable-r1-calibrate-shard-0
+      resourceId: community-i806-pastas-slot-0
+      orderOnResource: 1
+      metadata: {runtimeId: community-i806-pastas-local}
+    - id: community-i806-pastas-r1-4slot-calibrate-shard-1
+      activityId: community-i806-pastas-portable-r1-calibrate-shard-1
+      resourceId: community-i806-pastas-slot-1
+      orderOnResource: 0
+      metadata: {runtimeId: community-i806-pastas-local}
+    - id: community-i806-pastas-r1-4slot-calibrate-shard-2
+      activityId: community-i806-pastas-portable-r1-calibrate-shard-2
+      resourceId: community-i806-pastas-slot-2
+      orderOnResource: 0
+      metadata: {runtimeId: community-i806-pastas-local}
+    - id: community-i806-pastas-r1-4slot-calibrate-shard-3
+      activityId: community-i806-pastas-portable-r1-calibrate-shard-3
+      resourceId: community-i806-pastas-slot-3
+      orderOnResource: 0
+      metadata: {runtimeId: community-i806-pastas-local}
+    - id: community-i806-pastas-r1-4slot-compare
+      activityId: community-i806-pastas-portable-r1-compare
+      resourceId: community-i806-pastas-slot-0
+      orderOnResource: 2
+      metadata: {runtimeId: community-i806-pastas-local}
+    - id: community-i806-pastas-r1-4slot-gallery
+      activityId: community-i806-pastas-portable-r1-gallery
+      resourceId: community-i806-pastas-slot-0
+      orderOnResource: 3
+      metadata: {runtimeId: community-i806-pastas-local}

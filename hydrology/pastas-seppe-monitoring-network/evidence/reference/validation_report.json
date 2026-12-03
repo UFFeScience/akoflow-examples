@@ -1,0 +1,37 @@
+{
+ "checks": {
+  "all44Calibrated": true,
+  "refWellWellAnegative": true,
+  "refWellPumpingSignificant": true,
+  "refWellEVPAbove70": true,
+  "aquifer2Within1500mMeanBelowMinus1m": true,
+  "aquifer2StrongerThanAquifer1Within1500m": true,
+  "aquifer2SpearmanPositive": true,
+  "aquifer2MADvsTimMLL2Below1m": true
+ },
+ "allPassed": true,
+ "counts": {
+  "wells": 44,
+  "pumpingDropped": 7,
+  "aquifer1": 34,
+  "aquifer2": 8,
+  "deep": 2,
+  "aquifer2Retained": 8,
+  "aquifer1Retained": 27
+ },
+ "values": {
+  "spearmanAquifer2": 0.880952380952381,
+  "madVsTimMLL2": {
+   "live": 0.4713340932766218,
+   "shipped": 0.4713340932766218
+  },
+  "meanDrawdownAquifer2Within1500m": -7.039695757556423,
+  "meanDrawdownAquifer1Within1500m": -2.744726596783832,
+  "refWell": {
+   "wellA": -134.77798881228864,
+   "stderr": 6.577736601605151,
+   "evp": 80.25755181662757
+  }
+ },
+ "timmlLiveError": null
+}

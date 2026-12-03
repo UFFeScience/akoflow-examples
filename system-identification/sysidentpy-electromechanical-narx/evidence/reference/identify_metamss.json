@@ -1,0 +1,589 @@
+{
+  "branch": "metamss",
+  "models": [
+    {
+      "model": "MetaMSS (RLS lam=0.95, scaled)",
+      "branch": "metamss",
+      "scaled": true,
+      "maxLag": 5,
+      "evaluatedPoints": 495,
+      "freeRunFinite": true,
+      "freeRunRRSE": 0.03135366827521524,
+      "oneStepRRSE": 0.0225950060915572,
+      "nTerms": 32,
+      "terms": [
+        {
+          "regressor": "y(k-1)",
+          "parameter": "7.0968E-01",
+          "err": "0.00000000E+00"
+        },
+        {
+          "regressor": "y(k-3)",
+          "parameter": "-5.8259E-02",
+          "err": "0.00000000E+00"
+        },
+        {
+          "regressor": "y(k-4)",
+          "parameter": "-1.0981E-04",
+          "err": "0.00000000E+00"
+        },
+        {
+          "regressor": "x1(k-1)",
+          "parameter": "3.7458E-01",
+          "err": "0.00000000E+00"
+        },
+        {
+          "regressor": "x1(k-4)",
+          "parameter": "2.2133E-01",
+          "err": "0.00000000E+00"
+        },
+        {
+          "regressor": "y(k-1)^2",
+          "parameter": "-2.2259E-02",
+          "err": "0.00000000E+00"
+        },
+        {
+          "regressor": "y(k-2)y(k-1)",
+          "parameter": "1.3530E-02",
+          "err": "0.00000000E+00"
+        },
+        {
+          "regressor": "y(k-3)y(k-1)",
+          "parameter": "1.6170E-02",
+          "err": "0.00000000E+00"
+        },
+        {
+          "regressor": "y(k-4)y(k-1)",
+          "parameter": "-2.0950E-02",
+          "err": "0.00000000E+00"
+        },
+        {
+          "regressor": "y(k-5)y(k-1)",
+          "parameter": "-5.9322E-03",
+          "err": "0.00000000E+00"
+        },
+        {
+          "regressor": "x1(k-1)y(k-1)",
+          "parameter": "-4.1207E-01",
+          "err": "0.00000000E+00"
+        },
+        {
+          "regressor": "x1(k-2)y(k-1)",
+          "parameter": "-1.6460E-01",
+          "err": "0.00000000E+00"
+        },
+        {
+          "regressor": "y(k-4)y(k-2)",
+          "parameter": "1.0074E-02",
+          "err": "0.00000000E+00"
+        },
+        {
+          "regressor": "y(k-5)y(k-2)",
+          "parameter": "1.4187E-02",
+          "err": "0.00000000E+00"
+        },
+        {
+          "regressor": "x1(k-1)y(k-2)",
+          "parameter": "2.8701E-01",
+          "err": "0.00000000E+00"
+        },
+        {
+          "regressor": "x1(k-3)y(k-2)",
+          "parameter": "3.5765E-03",
+          "err": "0.00000000E+00"
+        },
+        {
+          "regressor": "y(k-3)^2",
+          "parameter": "-1.2085E-02",
+          "err": "0.00000000E+00"
+        },
+        {
+          "regressor": "y(k-4)y(k-3)",
+          "parameter": "8.3141E-03",
+          "err": "0.00000000E+00"
+        },
+        {
+          "regressor": "x1(k-1)y(k-3)",
+          "parameter": "-1.2719E-01",
+          "err": "0.00000000E+00"
+        },
+        {
+          "regressor": "x1(k-2)y(k-3)",
+          "parameter": "2.9013E-02",
+          "err": "0.00000000E+00"
+        },
+        {
+          "regressor": "x1(k-4)y(k-3)",
+          "parameter": "9.3360E-03",
+          "err": "0.00000000E+00"
+        },
+        {
+          "regressor": "x1(k-1)y(k-4)",
+          "parameter": "3.6354E-02",
+          "err": "0.00000000E+00"
+        },
+        {
+          "regressor": "y(k-5)^2",
+          "parameter": "-3.4384E-03",
+          "err": "0.00000000E+00"
+        },
+        {
+          "regressor": "x1(k-1)y(k-5)",
+          "parameter": "-1.3772E-03",
+          "err": "0.00000000E+00"
+        },
+        {
+          "regressor": "x1(k-5)y(k-5)",
+          "parameter": "-1.0137E-03",
+          "err": "0.00000000E+00"
+        },
+        {
+          "regressor": "x1(k-2)x1(k-1)",
+          "parameter": "-1.1732E-02",
+          "err": "0.00000000E+00"
+        },
+        {
+          "regressor": "x1(k-5)x1(k-1)",
+          "parameter": "6.8615E-03",
+          "err": "0.00000000E+00"
+        },
+        {
+          "regressor": "x1(k-2)^2",
+          "parameter": "1.8984E+00",
+          "err": "0.00000000E+00"
+        },
+        {
+          "regressor": "x1(k-3)x1(k-2)",
+          "parameter": "-8.0513E-03",
+          "err": "0.00000000E+00"
+        },
+        {
+          "regressor": "x1(k-5)x1(k-2)",
+          "parameter": "-2.0967E-03",
+          "err": "0.00000000E+00"
+        },
+        {
+          "regressor": "x1(k-4)^2",
+          "parameter": "-1.8366E+00",
+          "err": "0.00000000E+00"
+        },
+        {
+          "regressor": "x1(k-5)^2",
+          "parameter": "-8.7361E-03",
+          "err": "0.00000000E+00"
+        }
+      ],
+      "bestByIter": [
+        0.006313148026782268,
+        0.0019710527273236497,
+        0.0019710527273236497,
+        0.0019710527273236497,
+        0.0019710527273236497
+      ],
+      "residuals": {
+        "autocorrelationE": {
+          "lags": 495,
+          "ciBound": 0.062324374073391545,
+          "outsideBound": 104
+        },
+        "crossCorrelationX1E": {
+          "lags": 247,
+          "ciBound": 0.062324374073391545,
+          "outsideBound": 51
+        }
+      },
+      "slug": "metamss__rls_lam_0_95__scaled"
+    },
+    {
+      "model": "MetaMSS (RLS lam=0.98, scaled)",
+      "branch": "metamss",
+      "scaled": true,
+      "maxLag": 5,
+      "evaluatedPoints": 495,
+      "freeRunFinite": true,
+      "freeRunRRSE": 0.03594395132618399,
+      "oneStepRRSE": 0.021007618421461278,
+      "nTerms": 32,
+      "terms": [
+        {
+          "regressor": "y(k-1)",
+          "parameter": "7.1216E-01",
+          "err": "0.00000000E+00"
+        },
+        {
+          "regressor": "y(k-3)",
+          "parameter": "-3.5020E-02",
+          "err": "0.00000000E+00"
+        },
+        {
+          "regressor": "y(k-4)",
+          "parameter": "-1.4399E-02",
+          "err": "0.00000000E+00"
+        },
+        {
+          "regressor": "x1(k-1)",
+          "parameter": "3.7407E-01",
+          "err": "0.00000000E+00"
+        },
+        {
+          "regressor": "x1(k-4)",
+          "parameter": "2.0389E-01",
+          "err": "0.00000000E+00"
+        },
+        {
+          "regressor": "y(k-1)^2",
+          "parameter": "-3.3749E-02",
+          "err": "0.00000000E+00"
+        },
+        {
+          "regressor": "y(k-2)y(k-1)",
+          "parameter": "2.0148E-02",
+          "err": "0.00000000E+00"
+        },
+        {
+          "regressor": "y(k-3)y(k-1)",
+          "parameter": "3.5077E-02",
+          "err": "0.00000000E+00"
+        },
+        {
+          "regressor": "y(k-4)y(k-1)",
+          "parameter": "-5.4208E-03",
+          "err": "0.00000000E+00"
+        },
+        {
+          "regressor": "y(k-5)y(k-1)",
+          "parameter": "-1.0571E-02",
+          "err": "0.00000000E+00"
+        },
+        {
+          "regressor": "x1(k-1)y(k-1)",
+          "parameter": "-4.0224E-01",
+          "err": "0.00000000E+00"
+        },
+        {
+          "regressor": "x1(k-2)y(k-1)",
+          "parameter": "-1.4971E-01",
+          "err": "0.00000000E+00"
+        },
+        {
+          "regressor": "y(k-4)y(k-2)",
+          "parameter": "-1.8448E-02",
+          "err": "0.00000000E+00"
+        },
+        {
+          "regressor": "y(k-5)y(k-2)",
+          "parameter": "1.8676E-02",
+          "err": "0.00000000E+00"
+        },
+        {
+          "regressor": "x1(k-1)y(k-2)",
+          "parameter": "2.7496E-01",
+          "err": "0.00000000E+00"
+        },
+        {
+          "regressor": "x1(k-3)y(k-2)",
+          "parameter": "-5.5912E-04",
+          "err": "0.00000000E+00"
+        },
+        {
+          "regressor": "y(k-3)^2",
+          "parameter": "-2.0650E-03",
+          "err": "0.00000000E+00"
+        },
+        {
+          "regressor": "y(k-4)y(k-3)",
+          "parameter": "3.3082E-03",
+          "err": "0.00000000E+00"
+        },
+        {
+          "regressor": "x1(k-1)y(k-3)",
+          "parameter": "-1.1791E-01",
+          "err": "0.00000000E+00"
+        },
+        {
+          "regressor": "x1(k-2)y(k-3)",
+          "parameter": "1.5835E-02",
+          "err": "0.00000000E+00"
+        },
+        {
+          "regressor": "x1(k-4)y(k-3)",
+          "parameter": "1.2983E-02",
+          "err": "0.00000000E+00"
+        },
+        {
+          "regressor": "x1(k-1)y(k-4)",
+          "parameter": "3.5397E-02",
+          "err": "0.00000000E+00"
+        },
+        {
+          "regressor": "y(k-5)^2",
+          "parameter": "-3.1558E-03",
+          "err": "0.00000000E+00"
+        },
+        {
+          "regressor": "x1(k-1)y(k-5)",
+          "parameter": "-3.2986E-03",
+          "err": "0.00000000E+00"
+        },
+        {
+          "regressor": "x1(k-5)y(k-5)",
+          "parameter": "1.3909E-03",
+          "err": "0.00000000E+00"
+        },
+        {
+          "regressor": "x1(k-2)x1(k-1)",
+          "parameter": "-1.4520E-02",
+          "err": "0.00000000E+00"
+        },
+        {
+          "regressor": "x1(k-5)x1(k-1)",
+          "parameter": "6.6610E-03",
+          "err": "0.00000000E+00"
+        },
+        {
+          "regressor": "x1(k-2)^2",
+          "parameter": "1.8863E+00",
+          "err": "0.00000000E+00"
+        },
+        {
+          "regressor": "x1(k-3)x1(k-2)",
+          "parameter": "-1.0147E-02",
+          "err": "0.00000000E+00"
+        },
+        {
+          "regressor": "x1(k-5)x1(k-2)",
+          "parameter": "-3.2005E-03",
+          "err": "0.00000000E+00"
+        },
+        {
+          "regressor": "x1(k-4)^2",
+          "parameter": "-1.7823E+00",
+          "err": "0.00000000E+00"
+        },
+        {
+          "regressor": "x1(k-5)^2",
+          "parameter": "-5.3705E-02",
+          "err": "0.00000000E+00"
+        }
+      ],
+      "bestByIter": [
+        0.005365007190930598,
+        0.0018448667638078808,
+        0.0018448667638078808,
+        0.0018448667638078808,
+        0.0018448667638078808
+      ],
+      "residuals": {
+        "autocorrelationE": {
+          "lags": 495,
+          "ciBound": 0.062324374073391545,
+          "outsideBound": 135
+        },
+        "crossCorrelationX1E": {
+          "lags": 247,
+          "ciBound": 0.062324374073391545,
+          "outsideBound": 42
+        }
+      },
+      "slug": "metamss__rls_lam_0_98__scaled"
+    },
+    {
+      "model": "MetaMSS (RLS lam=0.98, unscaled)",
+      "branch": "metamss",
+      "scaled": false,
+      "maxLag": 5,
+      "evaluatedPoints": 495,
+      "freeRunFinite": true,
+      "freeRunRRSE": 0.04976194488319741,
+      "oneStepRRSE": 0.03602830740126552,
+      "nTerms": 33,
+      "terms": [
+        {
+          "regressor": "y(k-1)",
+          "parameter": "7.1975E-01",
+          "err": "0.00000000E+00"
+        },
+        {
+          "regressor": "y(k-4)",
+          "parameter": "-2.2515E-01",
+          "err": "0.00000000E+00"
+        },
+        {
+          "regressor": "y(k-5)",
+          "parameter": "1.1784E-01",
+          "err": "0.00000000E+00"
+        },
+        {
+          "regressor": "x1(k-2)",
+          "parameter": "6.0587E+02",
+          "err": "0.00000000E+00"
+        },
+        {
+          "regressor": "y(k-1)^2",
+          "parameter": "2.3513E-05",
+          "err": "0.00000000E+00"
+        },
+        {
+          "regressor": "y(k-2)y(k-1)",
+          "parameter": "5.3511E-05",
+          "err": "0.00000000E+00"
+        },
+        {
+          "regressor": "y(k-4)y(k-1)",
+          "parameter": "3.4878E-05",
+          "err": "0.00000000E+00"
+        },
+        {
+          "regressor": "x1(k-1)y(k-1)",
+          "parameter": "-1.5356E-01",
+          "err": "0.00000000E+00"
+        },
+        {
+          "regressor": "x1(k-2)y(k-1)",
+          "parameter": "-1.0488E-01",
+          "err": "0.00000000E+00"
+        },
+        {
+          "regressor": "x1(k-3)y(k-1)",
+          "parameter": "-5.0693E-02",
+          "err": "0.00000000E+00"
+        },
+        {
+          "regressor": "x1(k-5)y(k-1)",
+          "parameter": "-1.1134E-02",
+          "err": "0.00000000E+00"
+        },
+        {
+          "regressor": "y(k-2)^2",
+          "parameter": "-4.4470E-05",
+          "err": "0.00000000E+00"
+        },
+        {
+          "regressor": "y(k-5)y(k-2)",
+          "parameter": "-1.9574E-05",
+          "err": "0.00000000E+00"
+        },
+        {
+          "regressor": "x1(k-1)y(k-2)",
+          "parameter": "9.4164E-02",
+          "err": "0.00000000E+00"
+        },
+        {
+          "regressor": "x1(k-3)y(k-2)",
+          "parameter": "-3.6331E-03",
+          "err": "0.00000000E+00"
+        },
+        {
+          "regressor": "x1(k-4)y(k-2)",
+          "parameter": "-7.2941E-03",
+          "err": "0.00000000E+00"
+        },
+        {
+          "regressor": "x1(k-5)y(k-2)",
+          "parameter": "3.4275E-03",
+          "err": "0.00000000E+00"
+        },
+        {
+          "regressor": "y(k-4)y(k-3)",
+          "parameter": "4.3796E-05",
+          "err": "0.00000000E+00"
+        },
+        {
+          "regressor": "x1(k-1)y(k-3)",
+          "parameter": "-3.2397E-02",
+          "err": "0.00000000E+00"
+        },
+        {
+          "regressor": "y(k-4)^2",
+          "parameter": "-3.0784E-05",
+          "err": "0.00000000E+00"
+        },
+        {
+          "regressor": "x1(k-1)y(k-4)",
+          "parameter": "1.2480E-02",
+          "err": "0.00000000E+00"
+        },
+        {
+          "regressor": "x1(k-1)y(k-5)",
+          "parameter": "-2.8722E-03",
+          "err": "0.00000000E+00"
+        },
+        {
+          "regressor": "x1(k-5)y(k-5)",
+          "parameter": "2.0498E-03",
+          "err": "0.00000000E+00"
+        },
+        {
+          "regressor": "x1(k-1)^2",
+          "parameter": "1.1300E+02",
+          "err": "0.00000000E+00"
+        },
+        {
+          "regressor": "x1(k-2)x1(k-1)",
+          "parameter": "-3.9489E+00",
+          "err": "0.00000000E+00"
+        },
+        {
+          "regressor": "x1(k-3)x1(k-1)",
+          "parameter": "9.0300E-01",
+          "err": "0.00000000E+00"
+        },
+        {
+          "regressor": "x1(k-3)x1(k-2)",
+          "parameter": "7.3843E+00",
+          "err": "0.00000000E+00"
+        },
+        {
+          "regressor": "x1(k-4)x1(k-2)",
+          "parameter": "2.7273E+00",
+          "err": "0.00000000E+00"
+        },
+        {
+          "regressor": "x1(k-5)x1(k-2)",
+          "parameter": "2.2647E+00",
+          "err": "0.00000000E+00"
+        },
+        {
+          "regressor": "x1(k-3)^2",
+          "parameter": "5.1333E+01",
+          "err": "0.00000000E+00"
+        },
+        {
+          "regressor": "x1(k-4)x1(k-3)",
+          "parameter": "2.9588E+00",
+          "err": "0.00000000E+00"
+        },
+        {
+          "regressor": "x1(k-5)x1(k-3)",
+          "parameter": "2.2941E+00",
+          "err": "0.00000000E+00"
+        },
+        {
+          "regressor": "x1(k-5)x1(k-4)",
+          "parameter": "2.6051E+00",
+          "err": "0.00000000E+00"
+        }
+      ],
+      "bestByIter": [
+        0.004352921028695825,
+        0.004352921028695825,
+        0.004352921028695825,
+        0.004352921028695825,
+        0.004352921028695825
+      ],
+      "residuals": {
+        "autocorrelationE": {
+          "lags": 495,
+          "ciBound": 0.062324374073391545,
+          "outsideBound": 156
+        },
+        "crossCorrelationX1E": {
+          "lags": 247,
+          "ciBound": 0.062324374073391545,
+          "outsideBound": 52
+        }
+      },
+      "slug": "metamss__rls_lam_0_98__unscaled"
+    }
+  ]
+}

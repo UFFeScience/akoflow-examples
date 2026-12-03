@@ -1,0 +1,116 @@
+{
+  "branch": "er",
+  "models": [
+    {
+      "model": "Entropic Regression (ER)",
+      "branch": "er",
+      "scaled": true,
+      "maxLag": 5,
+      "evaluatedPoints": 495,
+      "freeRunFinite": true,
+      "freeRunRRSE": 0.031086648958890156,
+      "oneStepRRSE": 0.01930907558682441,
+      "nTerms": 17,
+      "terms": [
+        {
+          "regressor": "1",
+          "parameter": "-7.5392E-01",
+          "err": "0.00000000E+00"
+        },
+        {
+          "regressor": "y(k-1)",
+          "parameter": "1.0108E+00",
+          "err": "0.00000000E+00"
+        },
+        {
+          "regressor": "y(k-2)",
+          "parameter": "-2.5635E-01",
+          "err": "0.00000000E+00"
+        },
+        {
+          "regressor": "x1(k-1)",
+          "parameter": "3.7849E-01",
+          "err": "0.00000000E+00"
+        },
+        {
+          "regressor": "x1(k-4)",
+          "parameter": "-1.4618E-02",
+          "err": "0.00000000E+00"
+        },
+        {
+          "regressor": "y(k-3)y(k-1)",
+          "parameter": "3.8535E-02",
+          "err": "0.00000000E+00"
+        },
+        {
+          "regressor": "x1(k-1)y(k-1)",
+          "parameter": "-3.9643E-01",
+          "err": "0.00000000E+00"
+        },
+        {
+          "regressor": "x1(k-2)y(k-1)",
+          "parameter": "-1.0573E-01",
+          "err": "0.00000000E+00"
+        },
+        {
+          "regressor": "x1(k-4)y(k-1)",
+          "parameter": "1.7232E-02",
+          "err": "0.00000000E+00"
+        },
+        {
+          "regressor": "y(k-3)y(k-2)",
+          "parameter": "-1.9168E-02",
+          "err": "0.00000000E+00"
+        },
+        {
+          "regressor": "x1(k-1)y(k-2)",
+          "parameter": "2.6481E-01",
+          "err": "0.00000000E+00"
+        },
+        {
+          "regressor": "x1(k-1)y(k-3)",
+          "parameter": "-1.0362E-01",
+          "err": "0.00000000E+00"
+        },
+        {
+          "regressor": "x1(k-1)y(k-4)",
+          "parameter": "3.1679E-02",
+          "err": "0.00000000E+00"
+        },
+        {
+          "regressor": "x1(k-2)x1(k-1)",
+          "parameter": "-1.4305E-02",
+          "err": "0.00000000E+00"
+        },
+        {
+          "regressor": "x1(k-2)^2",
+          "parameter": "1.0785E+00",
+          "err": "0.00000000E+00"
+        },
+        {
+          "regressor": "x1(k-3)x1(k-2)",
+          "parameter": "7.9164E-03",
+          "err": "0.00000000E+00"
+        },
+        {
+          "regressor": "x1(k-3)^2",
+          "parameter": "-3.0166E-01",
+          "err": "0.00000000E+00"
+        }
+      ],
+      "residuals": {
+        "autocorrelationE": {
+          "lags": 495,
+          "ciBound": 0.062324374073391545,
+          "outsideBound": 210
+        },
+        "crossCorrelationX1E": {
+          "lags": 247,
+          "ciBound": 0.062324374073391545,
+          "outsideBound": 57
+        }
+      },
+      "slug": "entropic_regression__er"
+    }
+  ]
+}

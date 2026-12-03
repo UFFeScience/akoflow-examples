@@ -1,0 +1,51 @@
+{
+  "branch": "knn_dt",
+  "models": [
+    {
+      "model": "NARX-KNeighborsRegressor",
+      "branch": "knn_dt",
+      "scaled": true,
+      "maxLag": 5,
+      "evaluatedPoints": 495,
+      "freeRunFinite": true,
+      "freeRunRRSE": 0.16587519176849697,
+      "oneStepRRSE": 0.1748232849636022,
+      "residuals": {
+        "autocorrelationE": {
+          "lags": 495,
+          "ciBound": 0.062324374073391545,
+          "outsideBound": 150
+        },
+        "crossCorrelationX1E": {
+          "lags": 247,
+          "ciBound": 0.062324374073391545,
+          "outsideBound": 57
+        }
+      },
+      "slug": "narx_kneighborsregressor"
+    },
+    {
+      "model": "NARX-DecisionTreeRegressor",
+      "branch": "knn_dt",
+      "scaled": true,
+      "maxLag": 5,
+      "evaluatedPoints": 495,
+      "freeRunFinite": true,
+      "freeRunRRSE": 0.41321720203965523,
+      "oneStepRRSE": 0.23187029728337857,
+      "residuals": {
+        "autocorrelationE": {
+          "lags": 495,
+          "ciBound": 0.062324374073391545,
+          "outsideBound": 60
+        },
+        "crossCorrelationX1E": {
+          "lags": 247,
+          "ciBound": 0.062324374073391545,
+          "outsideBound": 67
+        }
+      },
+      "slug": "narx_decisiontreeregressor"
+    }
+  ]
+}

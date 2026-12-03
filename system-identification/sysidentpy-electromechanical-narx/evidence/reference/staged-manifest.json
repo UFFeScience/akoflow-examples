@@ -1,0 +1,18 @@
+{
+  "rawSamples": 500000,
+  "decimation": 500,
+  "decimatedSamples": 1000,
+  "trainSamples": 500,
+  "testSamples": 500,
+  "scalerFitOn": "train split only",
+  "files": {
+    "x_cc.csv": {
+      "sha256": "673e1550f82f83f73d7370fba29d2fdf117740dea27832567efa80bd86417fae",
+      "sizeBytes": 1000000
+    },
+    "y_cc.csv": {
+      "sha256": "45f87a54ccb1a478a5f813e9adf80240844ce5a23a9e5a983850fbbcdceaafb5",
+      "sizeBytes": 3406181
+    }
+  }
+}

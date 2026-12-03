@@ -1,0 +1,59 @@
+plan:
+  id: community-sysident-narx-plan-6slot-r2
+  workflowVersionId: community-sysident-narx-portable-r2-v1
+  executionScopeId: community-sysident-narx-parallel-scope
+  networkTopologyId: community-sysident-narx-parallel-topology
+  source: imported
+  algorithm: manual
+  algorithmVersion: "1"
+  objective: custom
+  predicted:
+    makespanSeconds: 120
+    cost: 0
+    feasible: true
+  assignments:
+    - id: community-sysident-narx-r2-6slot-stage-inputs
+      activityId: community-sysident-narx-portable-r2-stage-inputs
+      resourceId: community-sysident-narx-slot-0
+      orderOnResource: 0
+      metadata: {runtimeId: community-sysident-narx-local}
+    - id: community-sysident-narx-r2-6slot-identify-metamss
+      activityId: community-sysident-narx-portable-r2-identify-metamss
+      resourceId: community-sysident-narx-slot-0
+      orderOnResource: 1
+      metadata: {runtimeId: community-sysident-narx-local}
+    - id: community-sysident-narx-r2-6slot-identify-frols
+      activityId: community-sysident-narx-portable-r2-identify-frols
+      resourceId: community-sysident-narx-slot-1
+      orderOnResource: 0
+      metadata: {runtimeId: community-sysident-narx-local}
+    - id: community-sysident-narx-r2-6slot-identify-er
+      activityId: community-sysident-narx-portable-r2-identify-er
+      resourceId: community-sysident-narx-slot-2
+      orderOnResource: 0
+      metadata: {runtimeId: community-sysident-narx-local}
+    - id: community-sysident-narx-r2-6slot-identify-ard
+      activityId: community-sysident-narx-portable-r2-identify-ard
+      resourceId: community-sysident-narx-slot-3
+      orderOnResource: 0
+      metadata: {runtimeId: community-sysident-narx-local}
+    - id: community-sysident-narx-r2-6slot-identify-rf
+      activityId: community-sysident-narx-portable-r2-identify-rf
+      resourceId: community-sysident-narx-slot-4
+      orderOnResource: 0
+      metadata: {runtimeId: community-sysident-narx-local}
+    - id: community-sysident-narx-r2-6slot-identify-knn-dt
+      activityId: community-sysident-narx-portable-r2-identify-knn-dt
+      resourceId: community-sysident-narx-slot-5
+      orderOnResource: 0
+      metadata: {runtimeId: community-sysident-narx-local}
+    - id: community-sysident-narx-r2-6slot-audit
+      activityId: community-sysident-narx-portable-r2-audit
+      resourceId: community-sysident-narx-slot-0
+      orderOnResource: 2
+      metadata: {runtimeId: community-sysident-narx-local}
+    - id: community-sysident-narx-r2-6slot-gallery
+      activityId: community-sysident-narx-portable-r2-gallery
+      resourceId: community-sysident-narx-slot-0
+      orderOnResource: 3
+      metadata: {runtimeId: community-sysident-narx-local}

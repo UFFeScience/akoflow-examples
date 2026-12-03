@@ -1,0 +1,67 @@
+{
+  "checks": {
+    "splitIs500_500_and_495Evaluated": true,
+    "metamssFreeRunRRSE_below_0.045": true,
+    "metamssFreeRunRRSE_within_0.005_of_0.03135": true,
+    "metamssOneStepRRSE_below_0.030": true,
+    "frolsFreeRunRRSE_below_0.10": true,
+    "ardFreeRunRRSE_below_0.10": true,
+    "decisionTreeRRSE_above_0.25": true,
+    "frolsAndArdBeatDecisionTree": true,
+    "metamssLam098ScaledMatchesNotebook_0.035944": true
+  },
+  "allPassed": true,
+  "scalingAblation": {
+    "unscaledMetamssAbove_0.5_or_diverged": false,
+    "observedUnscaledFreeRunRRSE": 0.04976194488319741,
+    "notebookUnscaledFreeRunRRSE": 2.184406,
+    "note": "The notebook's unstable unscaled free-run was not reproduced in this environment; the issue flags platform floating-point sensitivity of MetaMSS."
+  },
+  "ranking": [
+    {
+      "model": "Entropic Regression (ER)",
+      "freeRunRRSE": 0.031086648958890156,
+      "oneStepRRSE": 0.01930907558682441
+    },
+    {
+      "model": "MetaMSS (RLS lam=0.95, scaled)",
+      "freeRunRRSE": 0.03135366827521524,
+      "oneStepRRSE": 0.0225950060915572
+    },
+    {
+      "model": "MetaMSS (RLS lam=0.98, scaled)",
+      "freeRunRRSE": 0.03594395132618399,
+      "oneStepRRSE": 0.021007618421461278
+    },
+    {
+      "model": "MetaMSS (RLS lam=0.98, unscaled)",
+      "freeRunRRSE": 0.04976194488319741,
+      "oneStepRRSE": 0.03602830740126552
+    },
+    {
+      "model": "NARX-ARD",
+      "freeRunRRSE": 0.0739274875307835,
+      "oneStepRRSE": 0.027896202116293976
+    },
+    {
+      "model": "FROLS-Polynomial_NARX (BIC)",
+      "freeRunRRSE": 0.0802556552219972,
+      "oneStepRRSE": 0.042190668055223986
+    },
+    {
+      "model": "NARX-KNeighborsRegressor",
+      "freeRunRRSE": 0.16587519176849697,
+      "oneStepRRSE": 0.1748232849636022
+    },
+    {
+      "model": "NARX-RandomForestRegressor",
+      "freeRunRRSE": 0.26472735408821857,
+      "oneStepRRSE": 0.14076793147901176
+    },
+    {
+      "model": "NARX-DecisionTreeRegressor",
+      "freeRunRRSE": 0.41321720203965523,
+      "oneStepRRSE": 0.23187029728337857
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "branch": "ard",
+  "models": [
+    {
+      "model": "NARX-ARD",
+      "branch": "ard",
+      "scaled": true,
+      "maxLag": 5,
+      "evaluatedPoints": 495,
+      "freeRunFinite": true,
+      "freeRunRRSE": 0.0739274875307835,
+      "oneStepRRSE": 0.027896202116293976,
+      "residuals": {
+        "autocorrelationE": {
+          "lags": 495,
+          "ciBound": 0.062324374073391545,
+          "outsideBound": 274
+        },
+        "crossCorrelationX1E": {
+          "lags": 247,
+          "ciBound": 0.062324374073391545,
+          "outsideBound": 56
+        }
+      },
+      "slug": "narx_ard"
+    }
+  ]
+}

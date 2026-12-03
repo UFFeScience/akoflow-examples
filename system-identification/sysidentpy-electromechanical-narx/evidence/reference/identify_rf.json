@@ -1,0 +1,28 @@
+{
+  "branch": "rf",
+  "models": [
+    {
+      "model": "NARX-RandomForestRegressor",
+      "branch": "rf",
+      "scaled": true,
+      "maxLag": 5,
+      "evaluatedPoints": 495,
+      "freeRunFinite": true,
+      "freeRunRRSE": 0.26472735408821857,
+      "oneStepRRSE": 0.14076793147901176,
+      "residuals": {
+        "autocorrelationE": {
+          "lags": 495,
+          "ciBound": 0.062324374073391545,
+          "outsideBound": 32
+        },
+        "crossCorrelationX1E": {
+          "lags": 247,
+          "ciBound": 0.062324374073391545,
+          "outsideBound": 68
+        }
+      },
+      "slug": "narx_randomforestregressor"
+    }
+  ]
+}

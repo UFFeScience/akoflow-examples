@@ -1,0 +1,115 @@
+{
+  "workflow": "sysidentpy-electromechanical-narx-audit",
+  "issue": "UFFeScience/akoflow-community-explorer#804",
+  "software": {
+    "python": "3.12.16",
+    "sysidentpy": "0.9.1",
+    "scikit-learn": "1.9.1",
+    "numpy": "2.3.5",
+    "scipy": "1.18.1",
+    "pandas": "3.1.2",
+    "matplotlib": "3.11.2"
+  },
+  "data": {
+    "repository": "wilsonrljr/sysidentpy-data",
+    "commit": "4085901293ba5ed5674bb2911ef4d1fa20f3438d",
+    "files": {
+      "x_cc.csv": "673e1550f82f83f73d7370fba29d2fdf117740dea27832567efa80bd86417fae",
+      "y_cc.csv": "45f87a54ccb1a478a5f813e9adf80240844ce5a23a9e5a983850fbbcdceaafb5"
+    }
+  },
+  "outputs": {
+    "benchmark_comparison.csv": {
+      "sha256": "e93f719d1d905c0094d5552ab12cf5639b5e799808b976deec60fe96454eb4b1",
+      "sizeBytes": 906
+    },
+    "freerun_horizon_rollout.gif": {
+      "sha256": "0a24ea3cf613bb8fdea23dc9271d57da8a36c634cb5e5bc78f09bd38b17ffcf0",
+      "sizeBytes": 524789
+    },
+    "freerun_trajectories.png": {
+      "sha256": "9b41c75a3bb48425f0cfdbd954aae1d7dfcb44724f0a6436702dcb45229b4335",
+      "sizeBytes": 461490
+    },
+    "identify_ard.json": {
+      "sha256": "71277563b3285af05a9faac737889b9cbcb0d7676c7204dcab507b7063cc92d3",
+      "sizeBytes": 617
+    },
+    "identify_er.json": {
+      "sha256": "d2493d64ccd187d1421b996f7cb6cc0689e6e1e49ba700e294edd1504fcec8c0",
+      "sizeBytes": 2899
+    },
+    "identify_frols.json": {
+      "sha256": "860d546929d86dbcf055039e7aa136ff3a1a283089a6bc5eb087f70b46da8c89",
+      "sizeBytes": 3312
+    },
+    "identify_knn_dt.json": {
+      "sha256": "be03e88b8b1b0c8e308565a033dfe79c73d3d81e7b6faa5e3915a7a7cfb54563",
+      "sizeBytes": 1269
+    },
+    "identify_metamss.json": {
+      "sha256": "6a2f8ffdfe88802882ddc1c58b35e84da243ff2e60aba59192d2bb0674940d9f",
+      "sizeBytes": 15284
+    },
+    "identify_rf.json": {
+      "sha256": "fb5cac9e356df3687d9d1e78e73ce78a84fefdda7ef769bd62ae8425f3d52350",
+      "sizeBytes": 650
+    },
+    "pred_entropic_regression__er.csv": {
+      "sha256": "2b173c14843510809510e3453cf4e8a3c5f4fe5d64136993a928f842ac52a168",
+      "sizeBytes": 16547
+    },
+    "pred_frols_polynomial_narx__bic.csv": {
+      "sha256": "d96876a2480c61776d5ca4e838d4088d291b3dae8485f51580e69b7b077345a8",
+      "sizeBytes": 16564
+    },
+    "pred_metamss__rls_lam_0_95__scaled.csv": {
+      "sha256": "4d90443cb11072a1a9f8cbe2a3f925583e417740c89cd4df9b443eceaa8a38c8",
+      "sizeBytes": 16554
+    },
+    "pred_metamss__rls_lam_0_98__scaled.csv": {
+      "sha256": "f0840ac187b6768f20ea3ead26f96657151c11d05af29479bb9ced7ec4007546",
+      "sizeBytes": 16541
+    },
+    "pred_metamss__rls_lam_0_98__unscaled.csv": {
+      "sha256": "101e8af21d6147261f3cf6e6b3b7e069d02f689cf2127419bf39f47a07dbf90e",
+      "sizeBytes": 16555
+    },
+    "pred_narx_ard.csv": {
+      "sha256": "b25ce0d078d36ef3ca796d6e0dc5cc50e0ed251cbbaee7b99936f52bf8d0f488",
+      "sizeBytes": 16550
+    },
+    "pred_narx_decisiontreeregressor.csv": {
+      "sha256": "819bace07dc3b7f29ebd8e8b534b40eb3baa007429620aef0ef8dc730b990849",
+      "sizeBytes": 13593
+    },
+    "pred_narx_kneighborsregressor.csv": {
+      "sha256": "0872803a53dbf215ce2d0d6b757d0f818693c4facd6998f1342871c2970ab9ff",
+      "sizeBytes": 14481
+    },
+    "pred_narx_randomforestregressor.csv": {
+      "sha256": "d7a7e6d6779c67e9ae6146304944652ab380b72842fed3ba12617ba96e5a087f",
+      "sizeBytes": 16100
+    },
+    "prepared_generator_split.npz": {
+      "sha256": "6f2045871e0fe42eae4bce6f947914a50e198b7b51e9f0a9df8d596a96fff05d",
+      "sizeBytes": 35010
+    },
+    "rrse_comparison.png": {
+      "sha256": "7115dd92b6f061035dd10626d707f0d9232d573cb8968aa6e5198aab89f223e0",
+      "sizeBytes": 58453
+    },
+    "staged-manifest.json": {
+      "sha256": "6ebfbfaa78b3e077fbda7853d8a1c3698b40cc7927de83eec791ac6fca250b85",
+      "sizeBytes": 447
+    },
+    "structure_and_residuals.png": {
+      "sha256": "a7f5f809c5d816a52b3e4b1c3eae4652c0f0b2887a791e32320a77e3929ec057",
+      "sizeBytes": 166256
+    },
+    "validation_report.json": {
+      "sha256": "a703e6868b261a7f42e94078b2ab3ff2a7bc65c4fe1c1a2e4ae5e54dfa495f64",
+      "sizeBytes": 2071
+    }
+  }
+}

@@ -1,0 +1,90 @@
+name: community-sysident-narx-portable-r2
+spec:
+  namespace: community-explorer
+  activities:
+    - name: stage-inputs
+      runtime: community-sysident-narx-local
+      command:
+        executable: &portable_image
+          source:
+            type: build
+            artifactBuildRef: recipe-build-cc20eac1fe8b2f08550754135f337567f4d1270ea05aa20c4feec256a69a2717
+          delivery:
+            strategy: auto
+            targetFormat: oci
+        entrypoint: python
+        arguments: ["/app/workflow.py", stage, "--input", "/opt/frozen-input", "--output", "."]
+      cpuLimit: "1"
+      memoryLimit: 2Gi
+    - name: identify-metamss
+      runtime: community-sysident-narx-local
+      command:
+        executable: *portable_image
+        entrypoint: python
+        arguments: ["/app/workflow.py", identify, "--branch", metamss, "--input", ".", "--output", "."]
+      cpuLimit: "1"
+      memoryLimit: 2Gi
+      dependsOn: [stage-inputs]
+    - name: identify-frols
+      runtime: community-sysident-narx-local
+      command:
+        executable: *portable_image
+        entrypoint: python
+        arguments: ["/app/workflow.py", identify, "--branch", frols, "--input", ".", "--output", "."]
+      cpuLimit: "1"
+      memoryLimit: 2Gi
+      dependsOn: [stage-inputs]
+    - name: identify-er
+      runtime: community-sysident-narx-local
+      command:
+        executable: *portable_image
+        entrypoint: python
+        arguments: ["/app/workflow.py", identify, "--branch", er, "--input", ".", "--output", "."]
+      cpuLimit: "1"
+      memoryLimit: 2Gi
+      dependsOn: [stage-inputs]
+    - name: identify-ard
+      runtime: community-sysident-narx-local
+      command:
+        executable: *portable_image
+        entrypoint: python
+        arguments: ["/app/workflow.py", identify, "--branch", ard, "--input", ".", "--output", "."]
+      cpuLimit: "1"
+      memoryLimit: 2Gi
+      dependsOn: [stage-inputs]
+    - name: identify-rf
+      runtime: community-sysident-narx-local
+      command:
+        executable: *portable_image
+        entrypoint: python
+        arguments: ["/app/workflow.py", identify, "--branch", rf, "--input", ".", "--output", "."]
+      cpuLimit: "1"
+      memoryLimit: 2Gi
+      dependsOn: [stage-inputs]
+    - name: identify-knn-dt
+      runtime: community-sysident-narx-local
+      command:
+        executable: *portable_image
+        entrypoint: python
+        arguments: ["/app/workflow.py", identify, "--branch", knn_dt, "--input", ".", "--output", "."]
+      cpuLimit: "1"
+      memoryLimit: 2Gi
+      dependsOn: [stage-inputs]
+    - name: audit
+      runtime: community-sysident-narx-local
+      command:
+        executable: *portable_image
+        entrypoint: python
+        arguments: ["/app/workflow.py", audit, "--input", ".", "--output", "."]
+      cpuLimit: "1"
+      memoryLimit: 2Gi
+      dependsOn: [identify-metamss, identify-frols, identify-er, identify-ard, identify-rf, identify-knn-dt]
+    - name: gallery
+      runtime: community-sysident-narx-local
+      command:
+        executable: *portable_image
+        entrypoint: python
+        arguments: ["/app/workflow.py", gallery, "--input", ".", "--output", "."]
+      cpuLimit: "1"
+      memoryLimit: 2Gi
+      dependsOn: [audit]

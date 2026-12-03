@@ -1,0 +1,130 @@
+environment:
+  id: community-sysident-narx-parallel
+  name: Community SysIdentPy parallel local Docker
+  status: ready
+version:
+  id: community-sysident-narx-parallel-v1
+  environmentId: community-sysident-narx-parallel
+  version: 1
+  status: published
+  networkModel: local
+  interferenceModel: observed
+  costModel: free
+  configurationHash: community-sysident-narx-parallel-v1
+runtimes:
+  - environmentVersionId: community-sysident-narx-parallel-v1
+    id: community-sysident-narx-local
+    name: Offline parallel local Docker
+    driver: local
+    mode: execution
+    role: compute
+    capabilities:
+      batch: true
+      container: true
+resources:
+  - id: community-sysident-narx-slot-0
+    environmentVersionId: community-sysident-narx-parallel-v1
+    type: machine
+    name: Local Docker slot 0
+    providerId: local-docker-slot-0
+    cpuCores: 1
+    cpuCapacity: 1
+    memoryBytes: 2147483648
+    storageBytes: 21474836480
+    computeSpeedup: 1
+    pricePerSecond: 0
+    bootOverheadSeconds: 0
+    containerOverheadSeconds: 0
+    schedulable: true
+  - id: community-sysident-narx-slot-1
+    environmentVersionId: community-sysident-narx-parallel-v1
+    type: machine
+    name: Local Docker slot 1
+    providerId: local-docker-slot-1
+    cpuCores: 1
+    cpuCapacity: 1
+    memoryBytes: 2147483648
+    storageBytes: 21474836480
+    computeSpeedup: 1
+    pricePerSecond: 0
+    bootOverheadSeconds: 0
+    containerOverheadSeconds: 0
+    schedulable: true
+  - id: community-sysident-narx-slot-2
+    environmentVersionId: community-sysident-narx-parallel-v1
+    type: machine
+    name: Local Docker slot 2
+    providerId: local-docker-slot-2
+    cpuCores: 1
+    cpuCapacity: 1
+    memoryBytes: 2147483648
+    storageBytes: 21474836480
+    computeSpeedup: 1
+    pricePerSecond: 0
+    bootOverheadSeconds: 0
+    containerOverheadSeconds: 0
+    schedulable: true
+  - id: community-sysident-narx-slot-3
+    environmentVersionId: community-sysident-narx-parallel-v1
+    type: machine
+    name: Local Docker slot 3
+    providerId: local-docker-slot-3
+    cpuCores: 1
+    cpuCapacity: 1
+    memoryBytes: 2147483648
+    storageBytes: 21474836480
+    computeSpeedup: 1
+    pricePerSecond: 0
+    bootOverheadSeconds: 0
+    containerOverheadSeconds: 0
+    schedulable: true
+  - id: community-sysident-narx-slot-4
+    environmentVersionId: community-sysident-narx-parallel-v1
+    type: machine
+    name: Local Docker slot 4
+    providerId: local-docker-slot-4
+    cpuCores: 1
+    cpuCapacity: 1
+    memoryBytes: 2147483648
+    storageBytes: 21474836480
+    computeSpeedup: 1
+    pricePerSecond: 0
+    bootOverheadSeconds: 0
+    containerOverheadSeconds: 0
+    schedulable: true
+  - id: community-sysident-narx-slot-5
+    environmentVersionId: community-sysident-narx-parallel-v1
+    type: machine
+    name: Local Docker slot 5
+    providerId: local-docker-slot-5
+    cpuCores: 1
+    cpuCapacity: 1
+    memoryBytes: 2147483648
+    storageBytes: 21474836480
+    computeSpeedup: 1
+    pricePerSecond: 0
+    bootOverheadSeconds: 0
+    containerOverheadSeconds: 0
+    schedulable: true
+storages: []
+connections: []
+activityResourceProfiles: []
+resourceRuntimeBindings:
+  - resourceId: community-sysident-narx-slot-0
+    runtimeId: community-sysident-narx-local
+    enabled: true
+  - resourceId: community-sysident-narx-slot-1
+    runtimeId: community-sysident-narx-local
+    enabled: true
+  - resourceId: community-sysident-narx-slot-2
+    runtimeId: community-sysident-narx-local
+    enabled: true
+  - resourceId: community-sysident-narx-slot-3
+    runtimeId: community-sysident-narx-local
+    enabled: true
+  - resourceId: community-sysident-narx-slot-4
+    runtimeId: community-sysident-narx-local
+    enabled: true
+  - resourceId: community-sysident-narx-slot-5
+    runtimeId: community-sysident-narx-local
+    enabled: true

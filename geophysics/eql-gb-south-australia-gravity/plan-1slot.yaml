@@ -1,6 +1,6 @@
 plan:
-  id: i802-eqlgb-plan-1slot-r1
-  workflowVersionId: i802-eqlgb-portable-r1-v1
+  id: i802-eqlgb-plan-1slot-r2
+  workflowVersionId: i802-eqlgb-portable-r2-v1
   executionScopeId: i802-eqlgb-parallel-scope
   networkTopologyId: i802-eqlgb-parallel-topology
   source: imported
@@ -12,53 +12,53 @@ plan:
     cost: 0
     feasible: true
   assignments:
-    - id: i802-eqlgb-r1-1slot-stage-inputs
-      activityId: i802-eqlgb-portable-r1-stage-inputs
+    - id: i802-eqlgb-r2-1slot-stage-inputs
+      activityId: i802-eqlgb-portable-r2-stage-inputs
       resourceId: i802-eqlgb-slot-0
       orderOnResource: 0
       metadata: {runtimeId: i802-eqlgb-local}
-    - id: i802-eqlgb-r1-1slot-cv-shard-0
-      activityId: i802-eqlgb-portable-r1-cv-shard-0
+    - id: i802-eqlgb-r2-1slot-cv-shard-0
+      activityId: i802-eqlgb-portable-r2-cv-shard-0
       resourceId: i802-eqlgb-slot-0
       orderOnResource: 1
       metadata: {runtimeId: i802-eqlgb-local}
-    - id: i802-eqlgb-r1-1slot-cv-shard-1
-      activityId: i802-eqlgb-portable-r1-cv-shard-1
+    - id: i802-eqlgb-r2-1slot-cv-shard-1
+      activityId: i802-eqlgb-portable-r2-cv-shard-1
       resourceId: i802-eqlgb-slot-0
       orderOnResource: 2
       metadata: {runtimeId: i802-eqlgb-local}
-    - id: i802-eqlgb-r1-1slot-cv-shard-2
-      activityId: i802-eqlgb-portable-r1-cv-shard-2
+    - id: i802-eqlgb-r2-1slot-cv-shard-2
+      activityId: i802-eqlgb-portable-r2-cv-shard-2
       resourceId: i802-eqlgb-slot-0
       orderOnResource: 3
       metadata: {runtimeId: i802-eqlgb-local}
-    - id: i802-eqlgb-r1-1slot-cv-shard-3
-      activityId: i802-eqlgb-portable-r1-cv-shard-3
+    - id: i802-eqlgb-r2-1slot-cv-shard-3
+      activityId: i802-eqlgb-portable-r2-cv-shard-3
       resourceId: i802-eqlgb-slot-0
       orderOnResource: 4
       metadata: {runtimeId: i802-eqlgb-local}
-    - id: i802-eqlgb-r1-1slot-cv-shard-4
-      activityId: i802-eqlgb-portable-r1-cv-shard-4
+    - id: i802-eqlgb-r2-1slot-cv-shard-4
+      activityId: i802-eqlgb-portable-r2-cv-shard-4
       resourceId: i802-eqlgb-slot-0
       orderOnResource: 5
       metadata: {runtimeId: i802-eqlgb-local}
-    - id: i802-eqlgb-r1-1slot-cv-shard-5
-      activityId: i802-eqlgb-portable-r1-cv-shard-5
+    - id: i802-eqlgb-r2-1slot-cv-shard-5
+      activityId: i802-eqlgb-portable-r2-cv-shard-5
       resourceId: i802-eqlgb-slot-0
       orderOnResource: 6
       metadata: {runtimeId: i802-eqlgb-local}
-    - id: i802-eqlgb-r1-1slot-cv-shard-6
-      activityId: i802-eqlgb-portable-r1-cv-shard-6
+    - id: i802-eqlgb-r2-1slot-cv-shard-6
+      activityId: i802-eqlgb-portable-r2-cv-shard-6
       resourceId: i802-eqlgb-slot-0
       orderOnResource: 7
       metadata: {runtimeId: i802-eqlgb-local}
-    - id: i802-eqlgb-r1-1slot-fit-grid
-      activityId: i802-eqlgb-portable-r1-fit-grid
+    - id: i802-eqlgb-r2-1slot-fit-grid
+      activityId: i802-eqlgb-portable-r2-fit-grid
       resourceId: i802-eqlgb-slot-0
       orderOnResource: 8
       metadata: {runtimeId: i802-eqlgb-local}
-    - id: i802-eqlgb-r1-1slot-gallery
-      activityId: i802-eqlgb-portable-r1-gallery
+    - id: i802-eqlgb-r2-1slot-gallery
+      activityId: i802-eqlgb-portable-r2-gallery
       resourceId: i802-eqlgb-slot-0
       orderOnResource: 9
       metadata: {runtimeId: i802-eqlgb-local}

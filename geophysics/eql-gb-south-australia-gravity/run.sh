@@ -4,8 +4,8 @@ set -eu
 root=$(CDPATH= cd -- "$(dirname -- "$0")" && pwd)
 api=${AKOFLOW_API_URL:-http://127.0.0.1:8080/akoflow-api}
 token=${AKOFLOW_API_TOKEN:-}
-run_id=${AKOFLOW_RUN_ID:-i802-eqlgb-7slot-r1}
-plan_id=${AKOFLOW_PLAN_ID:-i802-eqlgb-plan-7slot-r1}
+run_id=${AKOFLOW_RUN_ID:-i802-eqlgb-7slot-r2}
+plan_id=${AKOFLOW_PLAN_ID:-i802-eqlgb-plan-7slot-r2}
 temporary=$(mktemp -d)
 trap 'rm -rf "$temporary"' EXIT
 
@@ -39,7 +39,7 @@ create_yaml schedule-plans/import plan.yaml
 request GET environments/i802-eqlgb-parallel > "$temporary/environment.json"
 request GET execution-scopes/i802-eqlgb-parallel-scope > "$temporary/scope.json"
 request GET network-topologies/i802-eqlgb-parallel-topology > "$temporary/topology.json"
-request GET workflow-definitions/i802-eqlgb-portable-r1 > "$temporary/workflow.json"
+request GET workflow-definitions/i802-eqlgb-portable-r2 > "$temporary/workflow.json"
 request GET "schedule-plans/$plan_id" > "$temporary/plan.json"
 
 jq -n --arg run_id "$run_id" \

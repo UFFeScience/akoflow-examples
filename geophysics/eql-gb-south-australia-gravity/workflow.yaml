@@ -1,4 +1,4 @@
-name: i802-eqlgb-portable-r1
+name: i802-eqlgb-portable-r2
 spec:
   namespace: community-explorer
   activities:
@@ -8,7 +8,7 @@ spec:
         executable: &portable_image
           source:
             type: build
-            artifactBuildRef: recipe-build-8a1216b04ff74a6c77359c22317a4e623fd5fe7fe0b5a654b97c2d4bdac303bd
+            artifactBuildRef: recipe-build-9557ef28d2a6263bc3f2df60aa372e5d93cebfcd08864f0ea32437090a16c2d1
           delivery:
             strategy: auto
             targetFormat: oci

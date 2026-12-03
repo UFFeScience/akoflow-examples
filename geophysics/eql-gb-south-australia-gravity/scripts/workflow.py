@@ -105,8 +105,6 @@ def cmd_cv_shard(args):
     out.mkdir(parents=True, exist_ok=True)
     damping = DAMPINGS[args.damping_index]
     _, co, y = load_subset(Path(args.input) / "south_australia_subset.nc")
-    import shutil
-    shutil.copy(Path(args.input) / "south_australia_subset.nc", out / "south_australia_subset.nc")
     cv = KFold(n_splits=6, shuffle=True, random_state=0)
     rows = []
     for depth in DEPTHS_M:

@@ -1,0 +1,543 @@
+{
+  "activities": [
+    {
+      "activityId": "community-tsplib-exact-tour-v1-acquire-and-prepare",
+      "allocatedResourceId": "community-apls-slot-0",
+      "attempt": 1,
+      "cost": 0,
+      "dataReadyAt": 0,
+      "executionRunId": "community-tsplib-one-slot-v1",
+      "failureReason": "local Docker container exited with code 1",
+      "finishedAt": 1796656331.152845,
+      "id": "community-tsplib-one-slot-v1:community-tsplib-exact-tour-v1-acquire-and-prepare",
+      "interferenceSeconds": 0,
+      "metadata": {
+        "computePrice": {
+          "rate": null
+        },
+        "diskGiB": 2,
+        "diskPrice": {
+          "rate": null
+        },
+        "pricePerSecond": 0,
+        "runtimeId": "community-apls-local"
+      },
+      "overheadSeconds": 0,
+      "planAssignmentId": "tsplib-one-acquire",
+      "plannedResourceId": "community-apls-slot-0",
+      "queueSeconds": 0,
+      "queuedAt": 1796656183.0284348,
+      "readyAt": 1796656183.0284348,
+      "runtimeId": "community-apls-local",
+      "runtimeSeconds": 1.4030168056488037,
+      "startedAt": 1796656329.749828,
+      "status": "failed",
+      "transferBytes": 0,
+      "transferSeconds": 0
+    }
+  ],
+  "activityAttempts": [
+    {
+      "activityId": "community-tsplib-exact-tour-v1-acquire-and-prepare",
+      "allocatedResourceId": "community-apls-slot-0",
+      "attempt": 1,
+      "cost": 0,
+      "dataReadyAt": 0,
+      "executionRunId": "community-tsplib-one-slot-v1",
+      "failureReason": "local Docker container exited with code 1",
+      "finishedAt": 1796656331.152845,
+      "id": "community-tsplib-one-slot-v1:community-tsplib-exact-tour-v1-acquire-and-prepare",
+      "interferenceSeconds": 0,
+      "metadata": {
+        "computePrice": {
+          "rate": null
+        },
+        "diskGiB": 2,
+        "diskPrice": {
+          "rate": null
+        },
+        "pricePerSecond": 0,
+        "runtimeId": "community-apls-local"
+      },
+      "overheadSeconds": 0,
+      "planAssignmentId": "tsplib-one-acquire",
+      "plannedResourceId": "community-apls-slot-0",
+      "queueSeconds": 0,
+      "queuedAt": 1796656183.0284348,
+      "readyAt": 1796656183.0284348,
+      "runtimeId": "community-apls-local",
+      "runtimeSeconds": 1.4030168056488037,
+      "startedAt": 1796656329.749828,
+      "status": "failed",
+      "transferBytes": 0,
+      "transferSeconds": 0
+    }
+  ],
+  "artifactMaterializations": null,
+  "artifactTransferRuns": [],
+  "cloudBilling": {
+    "asOf": "2026-12-07T15:13:22.094561205Z",
+    "costBasis": "VM compute and boot-disk lifecycle at on-demand marginal rates; not a provider invoice",
+    "estimatedCost": 0,
+    "excludedCosts": [
+      "network-egress",
+      "public-ipv4",
+      "image-storage",
+      "discounts-and-tax"
+    ],
+    "instances": [],
+    "knownCost": 0,
+    "status": "estimated"
+  },
+  "dataLocations": null,
+  "dataObjects": null,
+  "dataTransfers": [],
+  "events": [
+    {
+      "aggregateId": "community-tsplib-one-slot-v1",
+      "aggregateType": "execution_run",
+      "eventType": "execution.run.started",
+      "id": "355985d310cb10687fc727040107b8cd",
+      "occurredAt": "2026-12-07T15:09:40.100050789Z",
+      "payload": {
+        "mode": "real",
+        "schedulePlanId": "community-tsplib-one-slot-v1"
+      }
+    },
+    {
+      "aggregateId": "community-tsplib-one-slot-v1",
+      "aggregateType": "execution_run",
+      "eventType": "execution.image-preparation.observed",
+      "id": "image-preparation:community-tsplib-one-slot-v1:6ee5dbb6-d0a8-415e-b995-121403e14fa0:community-tsplib-exact-tour-v1-acquire-and-prepare:1",
+      "occurredAt": "2026-12-07T15:09:43.256480519Z",
+      "payload": {
+        "activityId": "community-tsplib-exact-tour-v1-acquire-and-prepare",
+        "attempt": 1,
+        "finishedAt": "2026-12-07T15:11:56.129333239Z",
+        "kind": "image-build",
+        "operationId": "6ee5dbb6-d0a8-415e-b995-121403e14fa0",
+        "startedAt": "2026-12-07T15:09:43.256480519Z",
+        "status": "completed"
+      }
+    },
+    {
+      "aggregateId": "community-tsplib-one-slot-v1",
+      "aggregateType": "execution_run",
+      "eventType": "execution.image-preparation.observed",
+      "id": "image-preparation:community-tsplib-one-slot-v1:1e1b0107-a325-4439-8db9-c5f43c99da27:community-tsplib-exact-tour-v1-acquire-and-prepare:1",
+      "occurredAt": "2026-12-07T15:11:57.618365585Z",
+      "payload": {
+        "activityId": "community-tsplib-exact-tour-v1-acquire-and-prepare",
+        "attempt": 1,
+        "finishedAt": "2026-12-07T15:11:57.668385714Z",
+        "kind": "image-cache-hit",
+        "operationId": "1e1b0107-a325-4439-8db9-c5f43c99da27",
+        "startedAt": "2026-12-07T15:11:57.618365585Z",
+        "status": "completed"
+      }
+    },
+    {
+      "aggregateId": "community-tsplib-one-slot-v1:community-tsplib-exact-tour-v1-acquire-and-prepare",
+      "aggregateType": "activity_execution",
+      "eventType": "activity.started",
+      "id": "d9d8fc341ab8784f4ca89dd6838a2476",
+      "occurredAt": "2026-12-07T15:12:13.275429603Z",
+      "payload": {
+        "activityId": "community-tsplib-exact-tour-v1-acquire-and-prepare",
+        "attempt": 1,
+        "executionRunId": "community-tsplib-one-slot-v1",
+        "failureReason": "",
+        "runtimeId": "community-apls-local",
+        "runtimeSeconds": 0,
+        "status": "running"
+      }
+    },
+    {
+      "aggregateId": "community-tsplib-one-slot-v1:community-tsplib-exact-tour-v1-acquire-and-prepare",
+      "aggregateType": "activity_execution",
+      "eventType": "activity.failed",
+      "id": "895c6f5b52a975ae7ac613feb29e5bdb",
+      "occurredAt": "2026-12-07T15:12:14.151627673Z",
+      "payload": {
+        "activityId": "community-tsplib-exact-tour-v1-acquire-and-prepare",
+        "attempt": 1,
+        "executionRunId": "community-tsplib-one-slot-v1",
+        "failureReason": "local Docker container exited with code 1",
+        "runtimeId": "community-apls-local",
+        "runtimeSeconds": 1.4030168056488037,
+        "status": "failed"
+      }
+    },
+    {
+      "aggregateId": "community-tsplib-one-slot-v1",
+      "aggregateType": "execution_run",
+      "eventType": "execution.run.failed",
+      "id": "ba57a390fa32958597d2bd24a4a568f7",
+      "occurredAt": "2026-12-07T15:12:14.275613153Z",
+      "payload": {
+        "reason": "activity \"community-tsplib-exact-tour-v1-acquire-and-prepare\" failed: local Docker container exited with code 1"
+      }
+    }
+  ],
+  "handles": [
+    {
+      "activityId": "community-tsplib-exact-tour-v1-acquire-and-prepare",
+      "artifacts": {
+        "activityId": "community-tsplib-exact-tour-v1-acquire-and-prepare",
+        "attempt": 1,
+        "exitCode": 1,
+        "files": [],
+        "finishedAt": 1796656331.152845,
+        "phases": [
+          {
+            "durationSeconds": 1.4030168056488037,
+            "finishedAt": 1796656331.152845,
+            "phase": "execution",
+            "startedAt": 1796656329.749828,
+            "status": "failed"
+          }
+        ],
+        "root": "/akoflow/workspace/runs/community-tsplib-one-slot-v1/community-tsplib-exact-tour-v1-acquire-and-prepare",
+        "runId": "community-tsplib-one-slot-v1",
+        "runtime": "community-apls-local",
+        "schemaVersion": 1,
+        "startedAt": 1796656329.749828,
+        "summary": {
+          "createdFiles": 0,
+          "deletedFiles": 0,
+          "finalFiles": 0,
+          "initialFiles": 0,
+          "modifiedFiles": 0,
+          "outputBytes": 0
+        }
+      },
+      "exitCode": 1,
+      "externalId": "f3e92c9d997f2f620f025a0ad787ac971e9e76a826b0ca66a13bee4e06d5dcc9",
+      "failure": "local Docker container exited with code 1",
+      "finishedAt": 1796656331.152845,
+      "id": "community-tsplib-one-slot-v1:community-tsplib-exact-tour-v1-acquire-and-prepare",
+      "log": "invalid command\n[AKOFLOW INFO] Activity started on runtime community-apls-local.\n[AKOFLOW ERROR] local Docker container exited with code 1\n",
+      "metadata": {
+        "artifactObservationDriver": "filesystem-diff",
+        "artifactObservationRoot": "/akoflow/workspace/runs/community-tsplib-one-slot-v1/community-tsplib-exact-tour-v1-acquire-and-prepare",
+        "dockerEnvironment": {
+          "architecture": "x86_64",
+          "cpuCores": 4,
+          "executionStyle": "native",
+          "kernel": "6.8.0-149-generic",
+          "memoryBytes": 4018028544,
+          "os": "linux",
+          "version": "29.10.1"
+        },
+        "dockerMetricCPUSeconds": 0,
+        "dockerMetricObservedAt": 1796656330.835665,
+        "executionImageArtifact": {
+          "artifactId": "origin-e7116ad151d2c460dec6aab6afe52a6ebc92db4f1d7997efcfa783420b041efa",
+          "digest": "sha256:5b229e246f418c70ceea9089f48c1d6c2ca0686e39ecc3700b069dd7d9ef5fc8",
+          "variantId": "variant-origin-run-2ad8ad694799346fd4efef58",
+          "version": "sha256:5b229e246f418c70ceea9089f48c1d6c2ca0686e39ecc3700b069dd7d9ef5fc8"
+        },
+        "executionTarget": "local-docker",
+        "imageObservation": {
+          "platform": "linux/amd64",
+          "requestedReference": "recipe-build-e7116ad151d2c460dec6aab6afe52a6ebc92db4f1d7997efcfa783420b041efa",
+          "runtimeImageId": "sha256:5b229e246f418c70ceea9089f48c1d6c2ca0686e39ecc3700b069dd7d9ef5fc8",
+          "status": "observed"
+        },
+        "localContainerName": "akoflow-community-tsplib-one-slot-v1-community-tsplib-exact-tour-v1-acquire-and-prepare",
+        "submittedAt": 1796656329.749828
+      },
+      "resourceId": "community-apls-slot-0",
+      "runId": "community-tsplib-one-slot-v1",
+      "runtimeId": "community-apls-local",
+      "startedAt": 1796656329.749828,
+      "status": "failed"
+    }
+  ],
+  "infrastructureRuns": [],
+  "operationEvents": [],
+  "run": {
+    "activityCount": 1,
+    "breakdown": {
+      "computeSeconds": 1.4030168056488037,
+      "interferenceSeconds": 0,
+      "overheadSeconds": 0,
+      "queueSeconds": 0,
+      "transferSeconds": 0
+    },
+    "cost": 0,
+    "environmentNames": [
+      "Community SpaceNet APLS local CPU"
+    ],
+    "failureReason": "activity \"community-tsplib-exact-tour-v1-acquire-and-prepare\" failed: local Docker container exited with code 1",
+    "finishedAt": "2026-12-07T15:12:14Z",
+    "id": "community-tsplib-one-slot-v1",
+    "kind": "workflow",
+    "makespanSeconds": 0,
+    "mode": "real",
+    "schedulePlanId": "community-tsplib-one-slot-v1",
+    "seed": 0,
+    "startedAt": "2026-12-07T15:09:40Z",
+    "status": "failed",
+    "title": "community-tsplib-one-slot-v1",
+    "transferredBytes": 0,
+    "workflowId": "community-tsplib-exact-tour-v1",
+    "workflowName": "community-tsplib-exact-tour-v1",
+    "workflowVersionId": "community-tsplib-exact-tour-v1-v1"
+  },
+  "timeline": {
+    "computeMakespanSeconds": 0,
+    "coveredWallSeconds": 148.1244101524353,
+    "finishedAt": 1796656334,
+    "phases": [
+      {
+        "activityId": "community-tsplib-exact-tour-v1-acquire-and-prepare",
+        "category": "resource-queue",
+        "durationSeconds": 0.22804570198059082,
+        "finishedAt": 1796656183.2564805,
+        "id": "community-tsplib-one-slot-v1:community-tsplib-exact-tour-v1-acquire-and-prepare:queue:0",
+        "source": "derived-residual",
+        "startedAt": 1796656183.0284348,
+        "status": "completed"
+      },
+      {
+        "activityId": "community-tsplib-exact-tour-v1-acquire-and-prepare",
+        "attempt": 1,
+        "category": "image-build",
+        "durationSeconds": 132.8728528022766,
+        "finishedAt": 1796656316.1293333,
+        "id": "6ee5dbb6-d0a8-415e-b995-121403e14fa0",
+        "operationId": "6ee5dbb6-d0a8-415e-b995-121403e14fa0",
+        "source": "image-preparation",
+        "startedAt": 1796656183.2564805,
+        "status": "completed"
+      },
+      {
+        "activityId": "community-tsplib-exact-tour-v1-acquire-and-prepare",
+        "category": "resource-queue",
+        "durationSeconds": 1.489032506942749,
+        "finishedAt": 1796656317.6183658,
+        "id": "community-tsplib-one-slot-v1:community-tsplib-exact-tour-v1-acquire-and-prepare:queue:1",
+        "source": "derived-residual",
+        "startedAt": 1796656316.1293333,
+        "status": "completed"
+      },
+      {
+        "activityId": "community-tsplib-exact-tour-v1-acquire-and-prepare",
+        "attempt": 1,
+        "category": "image-cache-hit",
+        "durationSeconds": 0.05001997947692871,
+        "finishedAt": 1796656317.6683857,
+        "id": "1e1b0107-a325-4439-8db9-c5f43c99da27",
+        "operationId": "1e1b0107-a325-4439-8db9-c5f43c99da27",
+        "source": "image-preparation",
+        "startedAt": 1796656317.6183658,
+        "status": "completed"
+      },
+      {
+        "activityId": "community-tsplib-exact-tour-v1-acquire-and-prepare",
+        "category": "resource-queue",
+        "durationSeconds": 12.08144235610962,
+        "finishedAt": 1796656329.749828,
+        "id": "community-tsplib-one-slot-v1:community-tsplib-exact-tour-v1-acquire-and-prepare:queue:2",
+        "source": "derived-residual",
+        "startedAt": 1796656317.6683857,
+        "status": "completed"
+      },
+      {
+        "activityId": "community-tsplib-exact-tour-v1-acquire-and-prepare",
+        "category": "runtime",
+        "durationSeconds": 1.4030168056488037,
+        "finishedAt": 1796656331.152845,
+        "id": "community-tsplib-one-slot-v1:community-tsplib-exact-tour-v1-acquire-and-prepare:runtime",
+        "source": "activity-handle",
+        "startedAt": 1796656329.749828,
+        "status": "failed"
+      }
+    ],
+    "startedAt": 1796656180,
+    "totals": {
+      "destroySeconds": 0,
+      "executablePreparationSeconds": 0,
+      "imageBuildSeconds": 132.8728528022766,
+      "imagePullSeconds": 0,
+      "launchSeconds": 0,
+      "provisionSeconds": 0,
+      "resourceQueueSeconds": 13.798520565032959,
+      "runtimeSeconds": 1.4030168056488037,
+      "startSeconds": 0,
+      "stopSeconds": 0,
+      "validationSeconds": 0,
+      "workspaceTransferSeconds": 0
+    },
+    "unclassifiedWallSeconds": 5.875589847564697,
+    "wallSeconds": 154
+  },
+  "workspaceLeases": [
+    {
+      "consumerActivityId": "community-tsplib-exact-tour-v1-solve-att48",
+      "id": "workspace-lease-community-tsplib-one-slot-v1-community-tsplib-exact-tour-v1-acquire-and-prepare-community-tsplib-exact-tour-v1-solve-att48",
+      "producerActivityId": "community-tsplib-exact-tour-v1-acquire-and-prepare",
+      "released": false,
+      "runId": "community-tsplib-one-slot-v1",
+      "workspaceId": "workspace-community-tsplib-one-slot-v1-community-tsplib-exact-tour-v1-acquire-and-prepare"
+    },
+    {
+      "consumerActivityId": "community-tsplib-exact-tour-v1-solve-berlin52",
+      "id": "workspace-lease-community-tsplib-one-slot-v1-community-tsplib-exact-tour-v1-acquire-and-prepare-community-tsplib-exact-tour-v1-solve-berlin52",
+      "producerActivityId": "community-tsplib-exact-tour-v1-acquire-and-prepare",
+      "released": false,
+      "runId": "community-tsplib-one-slot-v1",
+      "workspaceId": "workspace-community-tsplib-one-slot-v1-community-tsplib-exact-tour-v1-acquire-and-prepare"
+    },
+    {
+      "consumerActivityId": "community-tsplib-exact-tour-v1-solve-gr48",
+      "id": "workspace-lease-community-tsplib-one-slot-v1-community-tsplib-exact-tour-v1-acquire-and-prepare-community-tsplib-exact-tour-v1-solve-gr48",
+      "producerActivityId": "community-tsplib-exact-tour-v1-acquire-and-prepare",
+      "released": false,
+      "runId": "community-tsplib-one-slot-v1",
+      "workspaceId": "workspace-community-tsplib-one-slot-v1-community-tsplib-exact-tour-v1-acquire-and-prepare"
+    },
+    {
+      "consumerActivityId": "community-tsplib-exact-tour-v1-aggregate-results",
+      "id": "workspace-lease-community-tsplib-one-slot-v1-community-tsplib-exact-tour-v1-solve-att48-community-tsplib-exact-tour-v1-aggregate-results",
+      "producerActivityId": "community-tsplib-exact-tour-v1-solve-att48",
+      "released": false,
+      "runId": "community-tsplib-one-slot-v1",
+      "workspaceId": "workspace-community-tsplib-one-slot-v1-community-tsplib-exact-tour-v1-solve-att48"
+    },
+    {
+      "consumerActivityId": "community-tsplib-exact-tour-v1-aggregate-results",
+      "id": "workspace-lease-community-tsplib-one-slot-v1-community-tsplib-exact-tour-v1-solve-berlin52-community-tsplib-exact-tour-v1-aggregate-results",
+      "producerActivityId": "community-tsplib-exact-tour-v1-solve-berlin52",
+      "released": false,
+      "runId": "community-tsplib-one-slot-v1",
+      "workspaceId": "workspace-community-tsplib-one-slot-v1-community-tsplib-exact-tour-v1-solve-berlin52"
+    },
+    {
+      "consumerActivityId": "community-tsplib-exact-tour-v1-aggregate-results",
+      "id": "workspace-lease-community-tsplib-one-slot-v1-community-tsplib-exact-tour-v1-solve-gr48-community-tsplib-exact-tour-v1-aggregate-results",
+      "producerActivityId": "community-tsplib-exact-tour-v1-solve-gr48",
+      "released": false,
+      "runId": "community-tsplib-one-slot-v1",
+      "workspaceId": "workspace-community-tsplib-one-slot-v1-community-tsplib-exact-tour-v1-solve-gr48"
+    }
+  ],
+  "workspaces": [
+    {
+      "activityId": "community-tsplib-exact-tour-v1-acquire-and-prepare",
+      "createdAt": "2026-12-07T15:09:40.652113021Z",
+      "driver": "local",
+      "environmentId": "community-apls-local-v1",
+      "executionPath": "/akoflow/workspace/runs/community-tsplib-one-slot-v1/community-tsplib-exact-tour-v1-acquire-and-prepare",
+      "fileCount": 0,
+      "id": "workspace-community-tsplib-one-slot-v1-community-tsplib-exact-tour-v1-acquire-and-prepare",
+      "inputBytes": 0,
+      "isFinal": false,
+      "manifest": {},
+      "observationPath": "/akoflow/workspace/runs/community-tsplib-one-slot-v1/community-tsplib-exact-tour-v1-acquire-and-prepare",
+      "outputBytes": 0,
+      "pinned": false,
+      "reclaimedBytes": 0,
+      "resourceId": "community-apls-slot-0",
+      "retention": "intermediate",
+      "runId": "community-tsplib-one-slot-v1",
+      "runtimeId": "community-apls-local",
+      "sizeBytes": 0,
+      "state": "active",
+      "uri": "file:///akoflow/workspace/runs/community-tsplib-one-slot-v1/community-tsplib-exact-tour-v1-acquire-and-prepare"
+    },
+    {
+      "activityId": "community-tsplib-exact-tour-v1-aggregate-results",
+      "createdAt": "2026-12-07T15:09:40.652113021Z",
+      "driver": "local",
+      "environmentId": "community-apls-local-v1",
+      "executionPath": "/akoflow/workspace/runs/community-tsplib-one-slot-v1/community-tsplib-exact-tour-v1-aggregate-results",
+      "fileCount": 0,
+      "id": "workspace-community-tsplib-one-slot-v1-community-tsplib-exact-tour-v1-aggregate-results",
+      "inputBytes": 0,
+      "isFinal": true,
+      "manifest": {},
+      "observationPath": "/akoflow/workspace/runs/community-tsplib-one-slot-v1/community-tsplib-exact-tour-v1-aggregate-results",
+      "outputBytes": 0,
+      "pinned": false,
+      "reclaimedBytes": 0,
+      "resourceId": "community-apls-slot-0",
+      "retention": "final",
+      "runId": "community-tsplib-one-slot-v1",
+      "runtimeId": "community-apls-local",
+      "sizeBytes": 0,
+      "state": "planned",
+      "uri": "file:///akoflow/workspace/runs/community-tsplib-one-slot-v1/community-tsplib-exact-tour-v1-aggregate-results"
+    },
+    {
+      "activityId": "community-tsplib-exact-tour-v1-solve-att48",
+      "createdAt": "2026-12-07T15:09:40.652113021Z",
+      "driver": "local",
+      "environmentId": "community-apls-local-v1",
+      "executionPath": "/akoflow/workspace/runs/community-tsplib-one-slot-v1/community-tsplib-exact-tour-v1-solve-att48",
+      "fileCount": 0,
+      "id": "workspace-community-tsplib-one-slot-v1-community-tsplib-exact-tour-v1-solve-att48",
+      "inputBytes": 0,
+      "isFinal": false,
+      "manifest": {},
+      "observationPath": "/akoflow/workspace/runs/community-tsplib-one-slot-v1/community-tsplib-exact-tour-v1-solve-att48",
+      "outputBytes": 0,
+      "pinned": false,
+      "reclaimedBytes": 0,
+      "resourceId": "community-apls-slot-0",
+      "retention": "intermediate",
+      "runId": "community-tsplib-one-slot-v1",
+      "runtimeId": "community-apls-local",
+      "sizeBytes": 0,
+      "state": "planned",
+      "uri": "file:///akoflow/workspace/runs/community-tsplib-one-slot-v1/community-tsplib-exact-tour-v1-solve-att48"
+    },
+    {
+      "activityId": "community-tsplib-exact-tour-v1-solve-berlin52",
+      "createdAt": "2026-12-07T15:09:40.652113021Z",
+      "driver": "local",
+      "environmentId": "community-apls-local-v1",
+      "executionPath": "/akoflow/workspace/runs/community-tsplib-one-slot-v1/community-tsplib-exact-tour-v1-solve-berlin52",
+      "fileCount": 0,
+      "id": "workspace-community-tsplib-one-slot-v1-community-tsplib-exact-tour-v1-solve-berlin52",
+      "inputBytes": 0,
+      "isFinal": false,
+      "manifest": {},
+      "observationPath": "/akoflow/workspace/runs/community-tsplib-one-slot-v1/community-tsplib-exact-tour-v1-solve-berlin52",
+      "outputBytes": 0,
+      "pinned": false,
+      "reclaimedBytes": 0,
+      "resourceId": "community-apls-slot-0",
+      "retention": "intermediate",
+      "runId": "community-tsplib-one-slot-v1",
+      "runtimeId": "community-apls-local",
+      "sizeBytes": 0,
+      "state": "planned",
+      "uri": "file:///akoflow/workspace/runs/community-tsplib-one-slot-v1/community-tsplib-exact-tour-v1-solve-berlin52"
+    },
+    {
+      "activityId": "community-tsplib-exact-tour-v1-solve-gr48",
+      "createdAt": "2026-12-07T15:09:40.652113021Z",
+      "driver": "local",
+      "environmentId": "community-apls-local-v1",
+      "executionPath": "/akoflow/workspace/runs/community-tsplib-one-slot-v1/community-tsplib-exact-tour-v1-solve-gr48",
+      "fileCount": 0,
+      "id": "workspace-community-tsplib-one-slot-v1-community-tsplib-exact-tour-v1-solve-gr48",
+      "inputBytes": 0,
+      "isFinal": false,
+      "manifest": {},
+      "observationPath": "/akoflow/workspace/runs/community-tsplib-one-slot-v1/community-tsplib-exact-tour-v1-solve-gr48",
+      "outputBytes": 0,
+      "pinned": false,
+      "reclaimedBytes": 0,
+      "resourceId": "community-apls-slot-0",
+      "retention": "intermediate",
+      "runId": "community-tsplib-one-slot-v1",
+      "runtimeId": "community-apls-local",
+      "sizeBytes": 0,
+      "state": "planned",
+      "uri": "file:///akoflow/workspace/runs/community-tsplib-one-slot-v1/community-tsplib-exact-tour-v1-solve-gr48"
+    }
+  ]
+}

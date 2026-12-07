@@ -1,0 +1,79 @@
+{
+  "items": [
+    {
+      "activityId": "community-tsplib-exact-tour-v2-acquire-and-prepare",
+      "attempt": 1,
+      "averageCpuCores": 0,
+      "cpuSeconds": 0,
+      "firstObservedAt": 1796656456.9404843,
+      "lastObservedAt": 1796656456.9404843,
+      "peakMemoryBytes": 12624855,
+      "readBytes": 0,
+      "runId": "community-tsplib-one-slot-v2",
+      "samples": 1,
+      "scope": "container",
+      "source": "docker-stats-estimated-cpu",
+      "writeBytes": 0
+    },
+    {
+      "activityId": "community-tsplib-exact-tour-v2-aggregate-results",
+      "attempt": 1,
+      "averageCpuCores": 0,
+      "cpuSeconds": 0,
+      "firstObservedAt": 1796656500.997833,
+      "lastObservedAt": 1796656500.997833,
+      "peakMemoryBytes": 40747663,
+      "readBytes": 0,
+      "runId": "community-tsplib-one-slot-v2",
+      "samples": 1,
+      "scope": "container",
+      "source": "docker-stats-estimated-cpu",
+      "writeBytes": 0
+    },
+    {
+      "activityId": "community-tsplib-exact-tour-v2-solve-att48",
+      "attempt": 1,
+      "averageCpuCores": 0,
+      "cpuSeconds": 0,
+      "firstObservedAt": 1796656467.6982205,
+      "lastObservedAt": 1796656467.6982205,
+      "peakMemoryBytes": 46179287,
+      "readBytes": 0,
+      "runId": "community-tsplib-one-slot-v2",
+      "samples": 1,
+      "scope": "container",
+      "source": "docker-stats-estimated-cpu",
+      "writeBytes": 0
+    },
+    {
+      "activityId": "community-tsplib-exact-tour-v2-solve-berlin52",
+      "attempt": 1,
+      "averageCpuCores": 0,
+      "cpuSeconds": 0,
+      "firstObservedAt": 1796656477.7985954,
+      "lastObservedAt": 1796656477.7985954,
+      "peakMemoryBytes": 52711915,
+      "readBytes": 0,
+      "runId": "community-tsplib-one-slot-v2",
+      "samples": 1,
+      "scope": "container",
+      "source": "docker-stats-estimated-cpu",
+      "writeBytes": 0
+    },
+    {
+      "activityId": "community-tsplib-exact-tour-v2-solve-gr48",
+      "attempt": 1,
+      "averageCpuCores": 0,
+      "cpuSeconds": 0,
+      "firstObservedAt": 1796656487.266749,
+      "lastObservedAt": 1796656487.266749,
+      "peakMemoryBytes": 53739520,
+      "readBytes": 0,
+      "runId": "community-tsplib-one-slot-v2",
+      "samples": 1,
+      "scope": "container",
+      "source": "docker-stats-estimated-cpu",
+      "writeBytes": 0
+    }
+  ]
+}

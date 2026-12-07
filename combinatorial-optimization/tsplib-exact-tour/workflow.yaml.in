@@ -1,0 +1,58 @@
+name: community-tsplib-exact-tour-v2
+spec:
+  namespace: community-explorer
+  activities:
+    - name: acquire-and-prepare
+      runtime: community-apls-local
+      cpuLimit: "1"
+      memoryLimit: 256Mi
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: RECIPE_BUILD_ID}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/workflow.py, acquire, .]
+    - name: solve-att48
+      runtime: community-apls-local
+      cpuLimit: "1"
+      memoryLimit: 512Mi
+      dependsOn: [acquire-and-prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: RECIPE_BUILD_ID}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/workflow.py, solve, ., att48]
+    - name: solve-berlin52
+      runtime: community-apls-local
+      cpuLimit: "1"
+      memoryLimit: 512Mi
+      dependsOn: [acquire-and-prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: RECIPE_BUILD_ID}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/workflow.py, solve, ., berlin52]
+    - name: solve-gr48
+      runtime: community-apls-local
+      cpuLimit: "1"
+      memoryLimit: 512Mi
+      dependsOn: [acquire-and-prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: RECIPE_BUILD_ID}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/workflow.py, solve, ., gr48]
+    - name: aggregate-results
+      runtime: community-apls-local
+      cpuLimit: "1"
+      memoryLimit: 256Mi
+      dependsOn: [solve-att48, solve-berlin52, solve-gr48]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: RECIPE_BUILD_ID}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/workflow.py, aggregate, .]

@@ -1,0 +1,16 @@
+plan:
+  id: community-tsplib-two-slot-v2
+  workflowVersionId: community-tsplib-exact-tour-v2-v1
+  executionScopeId: community-tsplib-exact-tour-scope
+  networkTopologyId: community-tsplib-exact-tour-topology
+  source: imported
+  algorithm: manual
+  algorithmVersion: "1"
+  objective: custom
+  predicted: {makespanSeconds: 120, cost: 0, feasible: true}
+  assignments:
+    - {id: tsplib-two-acquire-v2, activityId: community-tsplib-exact-tour-v2-acquire-and-prepare, resourceId: community-apls-slot-0, orderOnResource: 0, metadata: {runtimeId: community-apls-local}}
+    - {id: tsplib-two-att48-v2, activityId: community-tsplib-exact-tour-v2-solve-att48, resourceId: community-apls-slot-0, orderOnResource: 1, metadata: {runtimeId: community-apls-local}}
+    - {id: tsplib-two-berlin52-v2, activityId: community-tsplib-exact-tour-v2-solve-berlin52, resourceId: community-apls-slot-1, orderOnResource: 0, metadata: {runtimeId: community-apls-local}}
+    - {id: tsplib-two-gr48-v2, activityId: community-tsplib-exact-tour-v2-solve-gr48, resourceId: community-apls-slot-0, orderOnResource: 2, metadata: {runtimeId: community-apls-local}}
+    - {id: tsplib-two-aggregate-v2, activityId: community-tsplib-exact-tour-v2-aggregate-results, resourceId: community-apls-slot-0, orderOnResource: 3, metadata: {runtimeId: community-apls-local}}

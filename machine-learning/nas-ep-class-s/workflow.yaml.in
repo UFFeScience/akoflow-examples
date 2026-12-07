@@ -1,0 +1,9 @@
+name: community-nas-ep-class-s-v10
+spec:
+  namespace: community-explorer
+  activities:
+    - name: compile-run-verify-class-s
+      runtime: community-apls-local
+      cpuLimit: "1"
+      memoryLimit: 512Mi
+      command: {executable: {source: {type: build, artifactBuildRef: RECIPE_BUILD_ID}, delivery: {strategy: auto, targetFormat: oci}}, entrypoint: python, arguments: [/app/workflow.py, .]}

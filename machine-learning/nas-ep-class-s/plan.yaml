@@ -1,0 +1,12 @@
+plan:
+  id: community-nas-ep-class-s-v10-plan
+  workflowVersionId: community-nas-ep-class-s-v10-v1
+  executionScopeId: community-nas-ep-scope
+  networkTopologyId: community-nas-ep-topology
+  source: imported
+  algorithm: manual
+  algorithmVersion: "1"
+  objective: custom
+  predicted: {makespanSeconds: 30, cost: 0, feasible: true}
+  assignments:
+    - {id: nas-ep-s-v10-one, activityId: community-nas-ep-class-s-v10-compile-run-verify-class-s, resourceId: community-apls-slot-0, orderOnResource: 0, metadata: {runtimeId: community-apls-local}}

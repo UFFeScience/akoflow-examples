@@ -1,0 +1,15 @@
+{
+  "archive_sha256": "1ae219398e02a0a79ad51b7460fcffbf7b5df83a69d5d3d3a9dc2d8acf523549",
+  "source": "NASA NPB 3.4.4 NPB3.4-OMP EP, unmodified numerical sources",
+  "class": "S",
+  "m": 24,
+  "attempted_pairs": 16777216,
+  "expected_accepted_pairs": 13176389,
+  "expected_sx": 10512994.20395306,
+  "expected_sy": 10515171.31857535,
+  "tolerance_relative": 1e-08,
+  "compiled_with": "gfortran 12.2 -O2 -fopenmp; binary SHA-256 29f18e8f7cc3b0cfd6a0eae72391565fceb1fd0f19caf5d3b262bd57929812e9",
+  "verifier_passed": true,
+  "reported_pairs": true,
+  "reported_sums": true
+}

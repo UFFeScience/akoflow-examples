@@ -1,0 +1,1262 @@
+{
+  "activities": [
+    {
+      "id": "community-atari-spr-one-slot-v1:community-atari-spr-audit-prepare-table",
+      "executionRunId": "community-atari-spr-one-slot-v1",
+      "planAssignmentId": "atari-prepare",
+      "activityId": "community-atari-spr-audit-prepare-table",
+      "plannedResourceId": "community-apls-slot-0",
+      "allocatedResourceId": "community-apls-slot-0",
+      "runtimeId": "community-apls-local",
+      "attempt": 1,
+      "status": "completed",
+      "startedAt": 1796666250.75865,
+      "finishedAt": 1796666253.6895733,
+      "runtimeSeconds": 2.9309232234954834,
+      "queueSeconds": 0,
+      "transferSeconds": 0,
+      "transferBytes": 0,
+      "interferenceSeconds": 0,
+      "overheadSeconds": 0,
+      "cost": 0,
+      "metadata": {
+        "computePrice": {
+          "rate": null
+        },
+        "diskGiB": 2,
+        "diskPrice": {
+          "rate": null
+        },
+        "pricePerSecond": 0,
+        "runtimeId": "community-apls-local"
+      }
+    },
+    {
+      "id": "community-atari-spr-one-slot-v1:community-atari-spr-audit-score-drq",
+      "executionRunId": "community-atari-spr-one-slot-v1",
+      "planAssignmentId": "atari-drq",
+      "activityId": "community-atari-spr-audit-score-drq",
+      "plannedResourceId": "community-apls-slot-0",
+      "allocatedResourceId": "community-apls-slot-0",
+      "runtimeId": "community-apls-local",
+      "attempt": 1,
+      "status": "completed",
+      "startedAt": 1796666260.1330738,
+      "finishedAt": 1796666261.145551,
+      "runtimeSeconds": 1.012477159500122,
+      "queueSeconds": 0,
+      "transferSeconds": 0.2628347873687744,
+      "transferBytes": 1497,
+      "interferenceSeconds": 0,
+      "overheadSeconds": 0,
+      "cost": 0,
+      "metadata": {
+        "computePrice": {
+          "rate": null
+        },
+        "diskGiB": 2,
+        "diskPrice": {
+          "rate": null
+        },
+        "launchWaitSeconds": 2.404001235961914,
+        "preparationFinishedAt": 1796666257.7290726,
+        "preparationStartedAt": 1796666257.4662378,
+        "pricePerSecond": 0,
+        "readyWaitSeconds": 0.4585249423980713,
+        "runtimeId": "community-apls-local",
+        "transferElapsedSeconds": 0.2628347873687744,
+        "transferWorkSeconds": 0.2628347873687744
+      }
+    },
+    {
+      "id": "community-atari-spr-one-slot-v1:community-atari-spr-audit-score-spr-noaug",
+      "executionRunId": "community-atari-spr-one-slot-v1",
+      "planAssignmentId": "atari-noaug",
+      "activityId": "community-atari-spr-audit-score-spr-noaug",
+      "plannedResourceId": "community-apls-slot-0",
+      "allocatedResourceId": "community-apls-slot-0",
+      "runtimeId": "community-apls-local",
+      "attempt": 1,
+      "status": "completed",
+      "startedAt": 1796666268.6087573,
+      "finishedAt": 1796666269.577866,
+      "runtimeSeconds": 0.9691088199615479,
+      "queueSeconds": 0,
+      "transferSeconds": 0.21753454208374023,
+      "transferBytes": 1497,
+      "interferenceSeconds": 0,
+      "overheadSeconds": 0,
+      "cost": 0,
+      "metadata": {
+        "computePrice": {
+          "rate": null
+        },
+        "diskGiB": 2,
+        "diskPrice": {
+          "rate": null
+        },
+        "launchWaitSeconds": 2.3618593215942383,
+        "preparationFinishedAt": 1796666266.246898,
+        "preparationStartedAt": 1796666266.0293634,
+        "pricePerSecond": 0,
+        "readyWaitSeconds": 0.44513583183288574,
+        "runtimeId": "community-apls-local",
+        "transferElapsedSeconds": 0.21753454208374023,
+        "transferWorkSeconds": 0.21753454208374023
+      }
+    },
+    {
+      "id": "community-atari-spr-one-slot-v1:community-atari-spr-audit-score-spr",
+      "executionRunId": "community-atari-spr-one-slot-v1",
+      "planAssignmentId": "atari-spr",
+      "activityId": "community-atari-spr-audit-score-spr",
+      "plannedResourceId": "community-apls-slot-0",
+      "allocatedResourceId": "community-apls-slot-0",
+      "runtimeId": "community-apls-local",
+      "attempt": 1,
+      "status": "completed",
+      "startedAt": 1796666277.4399161,
+      "finishedAt": 1796666278.8504727,
+      "runtimeSeconds": 1.4105565547943115,
+      "queueSeconds": 0,
+      "transferSeconds": 0.21828675270080566,
+      "transferBytes": 1497,
+      "interferenceSeconds": 0,
+      "overheadSeconds": 0,
+      "cost": 0,
+      "metadata": {
+        "computePrice": {
+          "rate": null
+        },
+        "diskGiB": 2,
+        "diskPrice": {
+          "rate": null
+        },
+        "launchWaitSeconds": 2.893994092941284,
+        "preparationFinishedAt": 1796666274.545922,
+        "preparationStartedAt": 1796666274.3276353,
+        "pricePerSecond": 0,
+        "readyWaitSeconds": 0.41219568252563477,
+        "runtimeId": "community-apls-local",
+        "transferElapsedSeconds": 0.21828675270080566,
+        "transferWorkSeconds": 0.21828675270080566
+      }
+    },
+    {
+      "id": "community-atari-spr-one-slot-v1:community-atari-spr-audit-aggregate-validate-render",
+      "executionRunId": "community-atari-spr-one-slot-v1",
+      "planAssignmentId": "atari-aggregate",
+      "activityId": "community-atari-spr-audit-aggregate-validate-render",
+      "plannedResourceId": "community-apls-slot-0",
+      "allocatedResourceId": "community-apls-slot-0",
+      "runtimeId": "community-apls-local",
+      "attempt": 1,
+      "status": "completed",
+      "startedAt": 1796666288.911339,
+      "finishedAt": 1796666289.8694108,
+      "runtimeSeconds": 0.9580717086791992,
+      "queueSeconds": 0,
+      "transferSeconds": 1.4774580001831055,
+      "transferBytes": 16848,
+      "interferenceSeconds": 0,
+      "overheadSeconds": 0,
+      "cost": 0,
+      "metadata": {
+        "computePrice": {
+          "rate": null
+        },
+        "diskGiB": 2,
+        "diskPrice": {
+          "rate": null
+        },
+        "launchWaitSeconds": 4.986019134521484,
+        "preparationFinishedAt": 1796666283.92532,
+        "preparationStartedAt": 1796666283.272298,
+        "pricePerSecond": 0,
+        "readyWaitSeconds": 0.5007436275482178,
+        "runtimeId": "community-apls-local",
+        "transferElapsedSeconds": 0.6530218124389648,
+        "transferWorkSeconds": 1.4774580001831055
+      }
+    }
+  ],
+  "artifactMaterializations": null,
+  "artifactTransferRuns": [
+    {
+      "id": "transfer-workspace-community-atari-spr-one-slot-v1-community-atari-spr-audit-aggregate-validate-render-0",
+      "planId": "transfer-workspace-community-atari-spr-one-slot-v1-community-atari-spr-audit-aggregate-validate-render-0",
+      "executionRunId": "community-atari-spr-one-slot-v1",
+      "activityId": "community-atari-spr-audit-aggregate-validate-render",
+      "strategy": "gateway",
+      "status": "completed",
+      "startedAt": 1796666283.272298,
+      "finishedAt": 1796666283.6026766,
+      "durationSeconds": 0.33037853240966797,
+      "transferredBytes": 6636,
+      "route": {
+        "strategy": "gateway",
+        "producerActivityId": "community-atari-spr-audit-score-drq",
+        "consumerActivityId": "community-atari-spr-audit-aggregate-validate-render",
+        "sourceResourceId": "community-apls-slot-0",
+        "targetResourceId": "community-apls-slot-0",
+        "sourceEnvironmentId": "community-apls-local-v1",
+        "targetEnvironmentId": "community-apls-local-v1",
+        "filesTransferred": 3,
+        "sshChannelWaitSeconds": 2.125e-06,
+        "rsyncExecutionSeconds": 0.11012891999999999,
+        "reason": "incremental rsync of predecessor workspace through verified staging"
+      },
+      "logicalBytes": 6636,
+      "filesTransferred": 3
+    },
+    {
+      "id": "transfer-workspace-community-atari-spr-one-slot-v1-community-atari-spr-audit-aggregate-validate-render-1",
+      "planId": "transfer-workspace-community-atari-spr-one-slot-v1-community-atari-spr-audit-aggregate-validate-render-1",
+      "executionRunId": "community-atari-spr-one-slot-v1",
+      "activityId": "community-atari-spr-audit-aggregate-validate-render",
+      "strategy": "gateway",
+      "status": "completed",
+      "startedAt": 1796666283.272298,
+      "finishedAt": 1796666283.7663558,
+      "durationSeconds": 0.49405765533447266,
+      "transferredBytes": 5098,
+      "route": {
+        "strategy": "gateway",
+        "producerActivityId": "community-atari-spr-audit-score-spr",
+        "consumerActivityId": "community-atari-spr-audit-aggregate-validate-render",
+        "sourceResourceId": "community-apls-slot-0",
+        "targetResourceId": "community-apls-slot-0",
+        "sourceEnvironmentId": "community-apls-local-v1",
+        "targetEnvironmentId": "community-apls-local-v1",
+        "filesTransferred": 1,
+        "sshChannelWaitSeconds": 1.499e-06,
+        "rsyncExecutionSeconds": 0.108287612,
+        "reason": "incremental rsync of predecessor workspace through verified staging"
+      },
+      "logicalBytes": 6595,
+      "filesTransferred": 1
+    },
+    {
+      "id": "transfer-workspace-community-atari-spr-one-slot-v1-community-atari-spr-audit-aggregate-validate-render-2",
+      "planId": "transfer-workspace-community-atari-spr-one-slot-v1-community-atari-spr-audit-aggregate-validate-render-2",
+      "executionRunId": "community-atari-spr-one-slot-v1",
+      "activityId": "community-atari-spr-audit-aggregate-validate-render",
+      "strategy": "gateway",
+      "status": "completed",
+      "startedAt": 1796666283.272298,
+      "finishedAt": 1796666283.92532,
+      "durationSeconds": 0.6530218124389648,
+      "transferredBytes": 5114,
+      "route": {
+        "strategy": "gateway",
+        "producerActivityId": "community-atari-spr-audit-score-spr-noaug",
+        "consumerActivityId": "community-atari-spr-audit-aggregate-validate-render",
+        "sourceResourceId": "community-apls-slot-0",
+        "targetResourceId": "community-apls-slot-0",
+        "sourceEnvironmentId": "community-apls-local-v1",
+        "targetEnvironmentId": "community-apls-local-v1",
+        "filesTransferred": 1,
+        "sshChannelWaitSeconds": 1.4e-06,
+        "rsyncExecutionSeconds": 0.10987371300000001,
+        "reason": "incremental rsync of predecessor workspace through verified staging"
+      },
+      "logicalBytes": 6611,
+      "filesTransferred": 1
+    },
+    {
+      "id": "transfer-workspace-community-atari-spr-one-slot-v1-community-atari-spr-audit-score-drq-0",
+      "planId": "transfer-workspace-community-atari-spr-one-slot-v1-community-atari-spr-audit-score-drq-0",
+      "executionRunId": "community-atari-spr-one-slot-v1",
+      "activityId": "community-atari-spr-audit-score-drq",
+      "strategy": "gateway",
+      "status": "completed",
+      "startedAt": 1796666257.4662378,
+      "finishedAt": 1796666257.7290726,
+      "durationSeconds": 0.2628347873687744,
+      "transferredBytes": 1497,
+      "route": {
+        "strategy": "gateway",
+        "producerActivityId": "community-atari-spr-audit-prepare-table",
+        "consumerActivityId": "community-atari-spr-audit-score-drq",
+        "sourceResourceId": "community-apls-slot-0",
+        "targetResourceId": "community-apls-slot-0",
+        "sourceEnvironmentId": "community-apls-local-v1",
+        "targetEnvironmentId": "community-apls-local-v1",
+        "filesTransferred": 2,
+        "sshChannelWaitSeconds": 2.8369999999999997e-06,
+        "rsyncExecutionSeconds": 0.153044453,
+        "reason": "incremental rsync of predecessor workspace through verified staging"
+      },
+      "logicalBytes": 1497,
+      "filesTransferred": 2
+    },
+    {
+      "id": "transfer-workspace-community-atari-spr-one-slot-v1-community-atari-spr-audit-score-spr-0",
+      "planId": "transfer-workspace-community-atari-spr-one-slot-v1-community-atari-spr-audit-score-spr-0",
+      "executionRunId": "community-atari-spr-one-slot-v1",
+      "activityId": "community-atari-spr-audit-score-spr",
+      "strategy": "gateway",
+      "status": "completed",
+      "startedAt": 1796666274.3276353,
+      "finishedAt": 1796666274.545922,
+      "durationSeconds": 0.21828675270080566,
+      "transferredBytes": 1497,
+      "route": {
+        "strategy": "gateway",
+        "producerActivityId": "community-atari-spr-audit-prepare-table",
+        "consumerActivityId": "community-atari-spr-audit-score-spr",
+        "sourceResourceId": "community-apls-slot-0",
+        "targetResourceId": "community-apls-slot-0",
+        "sourceEnvironmentId": "community-apls-local-v1",
+        "targetEnvironmentId": "community-apls-local-v1",
+        "filesTransferred": 2,
+        "sshChannelWaitSeconds": 2.25e-06,
+        "rsyncExecutionSeconds": 0.11049690200000001,
+        "reason": "incremental rsync of predecessor workspace through verified staging"
+      },
+      "logicalBytes": 1497,
+      "filesTransferred": 2
+    },
+    {
+      "id": "transfer-workspace-community-atari-spr-one-slot-v1-community-atari-spr-audit-score-spr-noaug-0",
+      "planId": "transfer-workspace-community-atari-spr-one-slot-v1-community-atari-spr-audit-score-spr-noaug-0",
+      "executionRunId": "community-atari-spr-one-slot-v1",
+      "activityId": "community-atari-spr-audit-score-spr-noaug",
+      "strategy": "gateway",
+      "status": "completed",
+      "startedAt": 1796666266.0293634,
+      "finishedAt": 1796666266.246898,
+      "durationSeconds": 0.21753454208374023,
+      "transferredBytes": 1497,
+      "route": {
+        "strategy": "gateway",
+        "producerActivityId": "community-atari-spr-audit-prepare-table",
+        "consumerActivityId": "community-atari-spr-audit-score-spr-noaug",
+        "sourceResourceId": "community-apls-slot-0",
+        "targetResourceId": "community-apls-slot-0",
+        "sourceEnvironmentId": "community-apls-local-v1",
+        "targetEnvironmentId": "community-apls-local-v1",
+        "filesTransferred": 2,
+        "sshChannelWaitSeconds": 1.977e-06,
+        "rsyncExecutionSeconds": 0.1084679,
+        "reason": "incremental rsync of predecessor workspace through verified staging"
+      },
+      "logicalBytes": 1497,
+      "filesTransferred": 2
+    }
+  ],
+  "cloudBilling": {
+    "costBasis": "VM compute and boot-disk lifecycle at on-demand marginal rates; not a provider invoice",
+    "excludedCosts": [
+      "network-egress",
+      "public-ipv4",
+      "image-storage",
+      "discounts-and-tax"
+    ],
+    "status": "estimated",
+    "estimatedCost": 0,
+    "knownCost": 0,
+    "instances": [],
+    "asOf": "2026-12-07T17:59:42.449578941Z"
+  },
+  "dataObjects": [
+    {
+      "id": "19cefa75f6cfdf2b3232561823e69585",
+      "dataObjectId": "bdd514d382a13768c606a6b147cf0ec8",
+      "executionRunId": "community-atari-spr-one-slot-v1",
+      "producerActivityId": "community-atari-spr-audit-aggregate-validate-render",
+      "attempt": 1,
+      "relativePath": "summary.json",
+      "sizeBytes": 12044,
+      "checksum": "sha256:a131a424bb24809f6c793e491022ab5caa40cf4539007701ff70c43bf00a12d4",
+      "discovered": true,
+      "metadata": {
+        "change": "created"
+      }
+    },
+    {
+      "id": "4890a31b1356a3786045786c2c78e9b7",
+      "dataObjectId": "f6cbef372b5a757059d70ec0444a6b5f",
+      "executionRunId": "community-atari-spr-one-slot-v1",
+      "producerActivityId": "community-atari-spr-audit-prepare-table",
+      "attempt": 1,
+      "relativePath": "source-manifest.json",
+      "sizeBytes": 373,
+      "checksum": "sha256:e646ea85c8069b09ce4ab45e30cc4b21cf6f85ffc4713e2f3bab63a103d928ee",
+      "discovered": true,
+      "metadata": {
+        "change": "created"
+      }
+    },
+    {
+      "id": "fbef434783f6b04670456c229eef1d21",
+      "dataObjectId": "c7adf65be0bfe56475fc4e44c35ca8e1",
+      "executionRunId": "community-atari-spr-one-slot-v1",
+      "producerActivityId": "community-atari-spr-audit-prepare-table",
+      "attempt": 1,
+      "relativePath": "table4.csv",
+      "sizeBytes": 1124,
+      "checksum": "sha256:1b4dd3672575f760d53e7623f266ae3f7858004f61ab3a2ddce45630a768f725",
+      "discovered": true,
+      "metadata": {
+        "change": "created"
+      }
+    },
+    {
+      "id": "8e66a5b989163963c21e6f1b4398afbf",
+      "dataObjectId": "4ec37320ee6804923fac94d7bf789840",
+      "executionRunId": "community-atari-spr-one-slot-v1",
+      "producerActivityId": "community-atari-spr-audit-score-drq",
+      "attempt": 1,
+      "relativePath": "drq.json",
+      "sizeBytes": 5139,
+      "checksum": "sha256:0d7e75a4644209eec8cc9ae7a41333a39de559c2b0e539d13b82e5fc70991426",
+      "discovered": true,
+      "metadata": {
+        "change": "created"
+      }
+    },
+    {
+      "id": "17d11623eae573e8ace660be6adeba14",
+      "dataObjectId": "b201af96a9210f21d4c0a5a8c78af04f",
+      "executionRunId": "community-atari-spr-one-slot-v1",
+      "producerActivityId": "community-atari-spr-audit-score-spr",
+      "attempt": 1,
+      "relativePath": "spr.json",
+      "sizeBytes": 5098,
+      "checksum": "sha256:9ddfde4997dd57afbeda89c8a714690b99f6d197c7f8547cb9971000ec5ac386",
+      "discovered": true,
+      "metadata": {
+        "change": "created"
+      }
+    },
+    {
+      "id": "5fbc9399e66ee5f6990c4737e7b943c1",
+      "dataObjectId": "eeba924e92a402b72a6a7a67a492a30d",
+      "executionRunId": "community-atari-spr-one-slot-v1",
+      "producerActivityId": "community-atari-spr-audit-score-spr-noaug",
+      "attempt": 1,
+      "relativePath": "spr-noaug.json",
+      "sizeBytes": 5114,
+      "checksum": "sha256:0670527892d777e9c70bdade545021a9e613ebab618a1d95880ac9daed6c7efd",
+      "discovered": true,
+      "metadata": {
+        "change": "created"
+      }
+    }
+  ],
+  "dataTransfers": [
+    {
+      "id": "community-atari-spr-one-slot-v1:community-atari-spr-audit-score-drq:transfer-workspace-community-atari-spr-one-slot-v1-community-atari-spr-audit-score-drq-0",
+      "executionRunId": "community-atari-spr-one-slot-v1",
+      "producerActivityId": "community-atari-spr-audit-prepare-table",
+      "consumerActivityId": "community-atari-spr-audit-score-drq",
+      "sourceResourceId": "community-apls-slot-0",
+      "targetResourceId": "community-apls-slot-0",
+      "bytes": 1497,
+      "startedAt": 1796666257.4662378,
+      "finishedAt": 1796666257.7290726,
+      "durationSeconds": 0.2628347873687744,
+      "cost": 0,
+      "pricing": {
+        "rate": null
+      },
+      "strategy": "gateway",
+      "route": {
+        "strategy": "gateway",
+        "producerActivityId": "community-atari-spr-audit-prepare-table",
+        "consumerActivityId": "community-atari-spr-audit-score-drq",
+        "sourceResourceId": "community-apls-slot-0",
+        "targetResourceId": "community-apls-slot-0",
+        "sourceEnvironmentId": "community-apls-local-v1",
+        "targetEnvironmentId": "community-apls-local-v1",
+        "filesTransferred": 2,
+        "sshChannelWaitSeconds": 2.8369999999999997e-06,
+        "rsyncExecutionSeconds": 0.153044453,
+        "reason": "incremental rsync of predecessor workspace through verified staging"
+      },
+      "logicalBytes": 1497
+    },
+    {
+      "id": "community-atari-spr-one-slot-v1:community-atari-spr-audit-score-spr-noaug:transfer-workspace-community-atari-spr-one-slot-v1-community-atari-spr-audit-score-spr-noaug-0",
+      "executionRunId": "community-atari-spr-one-slot-v1",
+      "producerActivityId": "community-atari-spr-audit-prepare-table",
+      "consumerActivityId": "community-atari-spr-audit-score-spr-noaug",
+      "sourceResourceId": "community-apls-slot-0",
+      "targetResourceId": "community-apls-slot-0",
+      "bytes": 1497,
+      "startedAt": 1796666266.0293634,
+      "finishedAt": 1796666266.246898,
+      "durationSeconds": 0.21753454208374023,
+      "cost": 0,
+      "pricing": {
+        "rate": null
+      },
+      "strategy": "gateway",
+      "route": {
+        "strategy": "gateway",
+        "producerActivityId": "community-atari-spr-audit-prepare-table",
+        "consumerActivityId": "community-atari-spr-audit-score-spr-noaug",
+        "sourceResourceId": "community-apls-slot-0",
+        "targetResourceId": "community-apls-slot-0",
+        "sourceEnvironmentId": "community-apls-local-v1",
+        "targetEnvironmentId": "community-apls-local-v1",
+        "filesTransferred": 2,
+        "sshChannelWaitSeconds": 1.977e-06,
+        "rsyncExecutionSeconds": 0.1084679,
+        "reason": "incremental rsync of predecessor workspace through verified staging"
+      },
+      "logicalBytes": 1497
+    },
+    {
+      "id": "community-atari-spr-one-slot-v1:community-atari-spr-audit-score-spr:transfer-workspace-community-atari-spr-one-slot-v1-community-atari-spr-audit-score-spr-0",
+      "executionRunId": "community-atari-spr-one-slot-v1",
+      "producerActivityId": "community-atari-spr-audit-prepare-table",
+      "consumerActivityId": "community-atari-spr-audit-score-spr",
+      "sourceResourceId": "community-apls-slot-0",
+      "targetResourceId": "community-apls-slot-0",
+      "bytes": 1497,
+      "startedAt": 1796666274.3276353,
+      "finishedAt": 1796666274.545922,
+      "durationSeconds": 0.21828675270080566,
+      "cost": 0,
+      "pricing": {
+        "rate": null
+      },
+      "strategy": "gateway",
+      "route": {
+        "strategy": "gateway",
+        "producerActivityId": "community-atari-spr-audit-prepare-table",
+        "consumerActivityId": "community-atari-spr-audit-score-spr",
+        "sourceResourceId": "community-apls-slot-0",
+        "targetResourceId": "community-apls-slot-0",
+        "sourceEnvironmentId": "community-apls-local-v1",
+        "targetEnvironmentId": "community-apls-local-v1",
+        "filesTransferred": 2,
+        "sshChannelWaitSeconds": 2.25e-06,
+        "rsyncExecutionSeconds": 0.11049690200000001,
+        "reason": "incremental rsync of predecessor workspace through verified staging"
+      },
+      "logicalBytes": 1497
+    },
+    {
+      "id": "community-atari-spr-one-slot-v1:community-atari-spr-audit-aggregate-validate-render:transfer-workspace-community-atari-spr-one-slot-v1-community-atari-spr-audit-aggregate-validate-render-0",
+      "executionRunId": "community-atari-spr-one-slot-v1",
+      "producerActivityId": "community-atari-spr-audit-score-drq",
+      "consumerActivityId": "community-atari-spr-audit-aggregate-validate-render",
+      "sourceResourceId": "community-apls-slot-0",
+      "targetResourceId": "community-apls-slot-0",
+      "bytes": 6636,
+      "startedAt": 1796666283.272298,
+      "finishedAt": 1796666283.6026766,
+      "durationSeconds": 0.33037853240966797,
+      "cost": 0,
+      "pricing": {
+        "rate": null
+      },
+      "strategy": "gateway",
+      "route": {
+        "strategy": "gateway",
+        "producerActivityId": "community-atari-spr-audit-score-drq",
+        "consumerActivityId": "community-atari-spr-audit-aggregate-validate-render",
+        "sourceResourceId": "community-apls-slot-0",
+        "targetResourceId": "community-apls-slot-0",
+        "sourceEnvironmentId": "community-apls-local-v1",
+        "targetEnvironmentId": "community-apls-local-v1",
+        "filesTransferred": 3,
+        "sshChannelWaitSeconds": 2.125e-06,
+        "rsyncExecutionSeconds": 0.11012891999999999,
+        "reason": "incremental rsync of predecessor workspace through verified staging"
+      },
+      "logicalBytes": 6636
+    },
+    {
+      "id": "community-atari-spr-one-slot-v1:community-atari-spr-audit-aggregate-validate-render:transfer-workspace-community-atari-spr-one-slot-v1-community-atari-spr-audit-aggregate-validate-render-1",
+      "executionRunId": "community-atari-spr-one-slot-v1",
+      "producerActivityId": "community-atari-spr-audit-score-spr",
+      "consumerActivityId": "community-atari-spr-audit-aggregate-validate-render",
+      "sourceResourceId": "community-apls-slot-0",
+      "targetResourceId": "community-apls-slot-0",
+      "bytes": 5098,
+      "startedAt": 1796666283.272298,
+      "finishedAt": 1796666283.7663558,
+      "durationSeconds": 0.49405765533447266,
+      "cost": 0,
+      "pricing": {
+        "rate": null
+      },
+      "strategy": "gateway",
+      "route": {
+        "strategy": "gateway",
+        "producerActivityId": "community-atari-spr-audit-score-spr",
+        "consumerActivityId": "community-atari-spr-audit-aggregate-validate-render",
+        "sourceResourceId": "community-apls-slot-0",
+        "targetResourceId": "community-apls-slot-0",
+        "sourceEnvironmentId": "community-apls-local-v1",
+        "targetEnvironmentId": "community-apls-local-v1",
+        "filesTransferred": 1,
+        "sshChannelWaitSeconds": 1.499e-06,
+        "rsyncExecutionSeconds": 0.108287612,
+        "reason": "incremental rsync of predecessor workspace through verified staging"
+      },
+      "logicalBytes": 6595
+    },
+    {
+      "id": "community-atari-spr-one-slot-v1:community-atari-spr-audit-aggregate-validate-render:transfer-workspace-community-atari-spr-one-slot-v1-community-atari-spr-audit-aggregate-validate-render-2",
+      "executionRunId": "community-atari-spr-one-slot-v1",
+      "producerActivityId": "community-atari-spr-audit-score-spr-noaug",
+      "consumerActivityId": "community-atari-spr-audit-aggregate-validate-render",
+      "sourceResourceId": "community-apls-slot-0",
+      "targetResourceId": "community-apls-slot-0",
+      "bytes": 5114,
+      "startedAt": 1796666283.272298,
+      "finishedAt": 1796666283.92532,
+      "durationSeconds": 0.6530218124389648,
+      "cost": 0,
+      "pricing": {
+        "rate": null
+      },
+      "strategy": "gateway",
+      "route": {
+        "strategy": "gateway",
+        "producerActivityId": "community-atari-spr-audit-score-spr-noaug",
+        "consumerActivityId": "community-atari-spr-audit-aggregate-validate-render",
+        "sourceResourceId": "community-apls-slot-0",
+        "targetResourceId": "community-apls-slot-0",
+        "sourceEnvironmentId": "community-apls-local-v1",
+        "targetEnvironmentId": "community-apls-local-v1",
+        "filesTransferred": 1,
+        "sshChannelWaitSeconds": 1.4e-06,
+        "rsyncExecutionSeconds": 0.10987371300000001,
+        "reason": "incremental rsync of predecessor workspace through verified staging"
+      },
+      "logicalBytes": 6611
+    }
+  ],
+  "handles": [
+    {
+      "id": "community-atari-spr-one-slot-v1:community-atari-spr-audit-aggregate-validate-render",
+      "runId": "community-atari-spr-one-slot-v1",
+      "activityId": "community-atari-spr-audit-aggregate-validate-render",
+      "resourceId": "community-apls-slot-0",
+      "runtimeId": "community-apls-local",
+      "externalId": "322c72c04245b129cf91e635e2ec6006de77fda3d319721de93f1dbd14d4d0b5",
+      "status": "completed",
+      "startedAt": 1796666288.911339,
+      "finishedAt": 1796666289.8694108,
+      "exitCode": 0,
+      "log": "[AKOFLOW INFO] Activity started on runtime community-apls-local.\n[AKOFLOW SUCCESS] Activity completed successfully.\n",
+      "artifacts": {
+        "schemaVersion": 1,
+        "runId": "community-atari-spr-one-slot-v1",
+        "activityId": "community-atari-spr-audit-aggregate-validate-render",
+        "attempt": 1,
+        "runtime": "community-apls-local",
+        "root": "/akoflow/workspace/runs/community-atari-spr-one-slot-v1/community-atari-spr-audit-aggregate-validate-render",
+        "startedAt": 1796666288.911339,
+        "finishedAt": 1796666289.8694108,
+        "exitCode": 0,
+        "files": [
+          {
+            "path": "summary.json",
+            "change": "created",
+            "sizeBytes": 12044,
+            "checksum": "sha256:a131a424bb24809f6c793e491022ab5caa40cf4539007701ff70c43bf00a12d4",
+            "modifiedUnixNano": 1796666289851578173
+          }
+        ],
+        "initialSnapshot": [
+          {
+            "path": "drq.json",
+            "sizeBytes": 5139,
+            "checksum": "sha256:0d7e75a4644209eec8cc9ae7a41333a39de559c2b0e539d13b82e5fc70991426",
+            "modifiedUnixNano": 1796666283558614163
+          },
+          {
+            "path": "source-manifest.json",
+            "sizeBytes": 373,
+            "checksum": "sha256:e646ea85c8069b09ce4ab45e30cc4b21cf6f85ffc4713e2f3bab63a103d928ee",
+            "modifiedUnixNano": 1796666283558614163
+          },
+          {
+            "path": "spr-noaug.json",
+            "sizeBytes": 5114,
+            "checksum": "sha256:0670527892d777e9c70bdade545021a9e613ebab618a1d95880ac9daed6c7efd",
+            "modifiedUnixNano": 1796666283881612313
+          },
+          {
+            "path": "spr.json",
+            "sizeBytes": 5098,
+            "checksum": "sha256:9ddfde4997dd57afbeda89c8a714690b99f6d197c7f8547cb9971000ec5ac386",
+            "modifiedUnixNano": 1796666283723613218
+          },
+          {
+            "path": "table4.csv",
+            "sizeBytes": 1124,
+            "checksum": "sha256:1b4dd3672575f760d53e7623f266ae3f7858004f61ab3a2ddce45630a768f725",
+            "modifiedUnixNano": 1796666283558614163
+          }
+        ],
+        "finalSnapshot": [
+          {
+            "path": "drq.json",
+            "sizeBytes": 5139,
+            "checksum": "sha256:0d7e75a4644209eec8cc9ae7a41333a39de559c2b0e539d13b82e5fc70991426",
+            "modifiedUnixNano": 1796666283558614163
+          },
+          {
+            "path": "source-manifest.json",
+            "sizeBytes": 373,
+            "checksum": "sha256:e646ea85c8069b09ce4ab45e30cc4b21cf6f85ffc4713e2f3bab63a103d928ee",
+            "modifiedUnixNano": 1796666283558614163
+          },
+          {
+            "path": "spr-noaug.json",
+            "sizeBytes": 5114,
+            "checksum": "sha256:0670527892d777e9c70bdade545021a9e613ebab618a1d95880ac9daed6c7efd",
+            "modifiedUnixNano": 1796666283881612313
+          },
+          {
+            "path": "spr.json",
+            "sizeBytes": 5098,
+            "checksum": "sha256:9ddfde4997dd57afbeda89c8a714690b99f6d197c7f8547cb9971000ec5ac386",
+            "modifiedUnixNano": 1796666283723613218
+          },
+          {
+            "path": "summary.json",
+            "sizeBytes": 12044,
+            "checksum": "sha256:a131a424bb24809f6c793e491022ab5caa40cf4539007701ff70c43bf00a12d4",
+            "modifiedUnixNano": 1796666289851578173
+          },
+          {
+            "path": "table4.csv",
+            "sizeBytes": 1124,
+            "checksum": "sha256:1b4dd3672575f760d53e7623f266ae3f7858004f61ab3a2ddce45630a768f725",
+            "modifiedUnixNano": 1796666283558614163
+          }
+        ],
+        "phases": [
+          {
+            "phase": "execution",
+            "status": "completed",
+            "startedAt": 1796666288.911339,
+            "finishedAt": 1796666289.8694108,
+            "durationSeconds": 0.9580717086791992
+          }
+        ],
+        "summary": {
+          "initialFiles": 5,
+          "finalFiles": 6,
+          "createdFiles": 1,
+          "modifiedFiles": 0,
+          "deletedFiles": 0,
+          "outputBytes": 12044
+        }
+      },
+      "metadata": {
+        "artifactObservationDriver": "filesystem-diff",
+        "artifactObservationRoot": "/akoflow/workspace/runs/community-atari-spr-one-slot-v1/community-atari-spr-audit-aggregate-validate-render",
+        "dockerEnvironment": {
+          "architecture": "x86_64",
+          "cpuCores": 4,
+          "executionStyle": "native",
+          "kernel": "6.8.0-149-generic",
+          "memoryBytes": 4018028544,
+          "os": "linux",
+          "version": "29.10.1"
+        },
+        "dockerMetricCPUSeconds": 0,
+        "dockerMetricObservedAt": 1796666289.8071303,
+        "executionImageArtifact": {
+          "artifactId": "origin-b0848a73fa8e12906956989f12f0e93ed3608fd7121769150777e6bb930b659a",
+          "digest": "sha256:7748237d6c0c7dd5b8fc6579d060a242a3e7e026e96ba6d64d4e9195aad6bc3c",
+          "variantId": "variant-origin-run-cc99cf180f663db643faf5ed",
+          "version": "sha256:7748237d6c0c7dd5b8fc6579d060a242a3e7e026e96ba6d64d4e9195aad6bc3c"
+        },
+        "executionTarget": "local-docker",
+        "imageObservation": {
+          "platform": "linux/amd64",
+          "requestedReference": "recipe-build-b0848a73fa8e12906956989f12f0e93ed3608fd7121769150777e6bb930b659a",
+          "runtimeImageId": "sha256:7748237d6c0c7dd5b8fc6579d060a242a3e7e026e96ba6d64d4e9195aad6bc3c",
+          "status": "observed"
+        },
+        "localContainerName": "akoflow-community-atari-spr-one-slot-v1-community-atari-spr-audit-aggregate-validate-render",
+        "submittedAt": 1796666288.911339
+      }
+    },
+    {
+      "id": "community-atari-spr-one-slot-v1:community-atari-spr-audit-prepare-table",
+      "runId": "community-atari-spr-one-slot-v1",
+      "activityId": "community-atari-spr-audit-prepare-table",
+      "resourceId": "community-apls-slot-0",
+      "runtimeId": "community-apls-local",
+      "externalId": "d27e056ca305b39fb3a4afb0933b0525154ab8c18d83fab431b66177373662ec",
+      "status": "completed",
+      "startedAt": 1796666250.75865,
+      "finishedAt": 1796666253.6895733,
+      "exitCode": 0,
+      "log": "[AKOFLOW INFO] Activity started on runtime community-apls-local.\n[AKOFLOW SUCCESS] Activity completed successfully.\n",
+      "artifacts": {
+        "schemaVersion": 1,
+        "runId": "community-atari-spr-one-slot-v1",
+        "activityId": "community-atari-spr-audit-prepare-table",
+        "attempt": 1,
+        "runtime": "community-apls-local",
+        "root": "/akoflow/workspace/runs/community-atari-spr-one-slot-v1/community-atari-spr-audit-prepare-table",
+        "startedAt": 1796666250.75865,
+        "finishedAt": 1796666253.6895733,
+        "exitCode": 0,
+        "files": [
+          {
+            "path": "source-manifest.json",
+            "change": "created",
+            "sizeBytes": 373,
+            "checksum": "sha256:e646ea85c8069b09ce4ab45e30cc4b21cf6f85ffc4713e2f3bab63a103d928ee",
+            "modifiedUnixNano": 1796666253666786146
+          },
+          {
+            "path": "table4.csv",
+            "change": "created",
+            "sizeBytes": 1124,
+            "checksum": "sha256:1b4dd3672575f760d53e7623f266ae3f7858004f61ab3a2ddce45630a768f725",
+            "modifiedUnixNano": 1796666253666786146
+          }
+        ],
+        "finalSnapshot": [
+          {
+            "path": "source-manifest.json",
+            "sizeBytes": 373,
+            "checksum": "sha256:e646ea85c8069b09ce4ab45e30cc4b21cf6f85ffc4713e2f3bab63a103d928ee",
+            "modifiedUnixNano": 1796666253666786146
+          },
+          {
+            "path": "table4.csv",
+            "sizeBytes": 1124,
+            "checksum": "sha256:1b4dd3672575f760d53e7623f266ae3f7858004f61ab3a2ddce45630a768f725",
+            "modifiedUnixNano": 1796666253666786146
+          }
+        ],
+        "phases": [
+          {
+            "phase": "execution",
+            "status": "completed",
+            "startedAt": 1796666250.75865,
+            "finishedAt": 1796666253.6895733,
+            "durationSeconds": 2.9309232234954834
+          }
+        ],
+        "summary": {
+          "initialFiles": 0,
+          "finalFiles": 2,
+          "createdFiles": 2,
+          "modifiedFiles": 0,
+          "deletedFiles": 0,
+          "outputBytes": 1497
+        }
+      },
+      "metadata": {
+        "artifactObservationDriver": "filesystem-diff",
+        "artifactObservationRoot": "/akoflow/workspace/runs/community-atari-spr-one-slot-v1/community-atari-spr-audit-prepare-table",
+        "dockerEnvironment": {
+          "architecture": "x86_64",
+          "cpuCores": 4,
+          "executionStyle": "native",
+          "kernel": "6.8.0-149-generic",
+          "memoryBytes": 4018028544,
+          "os": "linux",
+          "version": "29.10.1"
+        },
+        "dockerMetricCPUSeconds": 0,
+        "dockerMetricObservedAt": 1796666252.9344432,
+        "executionImageArtifact": {
+          "artifactId": "origin-b0848a73fa8e12906956989f12f0e93ed3608fd7121769150777e6bb930b659a",
+          "digest": "sha256:7748237d6c0c7dd5b8fc6579d060a242a3e7e026e96ba6d64d4e9195aad6bc3c",
+          "variantId": "variant-origin-run-cc99cf180f663db643faf5ed",
+          "version": "sha256:7748237d6c0c7dd5b8fc6579d060a242a3e7e026e96ba6d64d4e9195aad6bc3c"
+        },
+        "executionTarget": "local-docker",
+        "imageObservation": {
+          "platform": "linux/amd64",
+          "requestedReference": "recipe-build-b0848a73fa8e12906956989f12f0e93ed3608fd7121769150777e6bb930b659a",
+          "runtimeImageId": "sha256:7748237d6c0c7dd5b8fc6579d060a242a3e7e026e96ba6d64d4e9195aad6bc3c",
+          "status": "observed"
+        },
+        "localContainerName": "akoflow-community-atari-spr-one-slot-v1-community-atari-spr-audit-prepare-table",
+        "submittedAt": 1796666250.75865
+      }
+    },
+    {
+      "id": "community-atari-spr-one-slot-v1:community-atari-spr-audit-score-drq",
+      "runId": "community-atari-spr-one-slot-v1",
+      "activityId": "community-atari-spr-audit-score-drq",
+      "resourceId": "community-apls-slot-0",
+      "runtimeId": "community-apls-local",
+      "externalId": "702e3581962ca56118aa9c8af97c7817a0790d2af6cfad78686846296807bef4",
+      "status": "completed",
+      "startedAt": 1796666260.1330738,
+      "finishedAt": 1796666261.145551,
+      "exitCode": 0,
+      "log": "[AKOFLOW INFO] Activity started on runtime community-apls-local.\n[AKOFLOW SUCCESS] Activity completed successfully.\n",
+      "artifacts": {
+        "schemaVersion": 1,
+        "runId": "community-atari-spr-one-slot-v1",
+        "activityId": "community-atari-spr-audit-score-drq",
+        "attempt": 1,
+        "runtime": "community-apls-local",
+        "root": "/akoflow/workspace/runs/community-atari-spr-one-slot-v1/community-atari-spr-audit-score-drq",
+        "startedAt": 1796666260.1330738,
+        "finishedAt": 1796666261.145551,
+        "exitCode": 0,
+        "files": [
+          {
+            "path": "drq.json",
+            "change": "created",
+            "sizeBytes": 5139,
+            "checksum": "sha256:0d7e75a4644209eec8cc9ae7a41333a39de559c2b0e539d13b82e5fc70991426",
+            "modifiedUnixNano": 1796666261129743044
+          }
+        ],
+        "initialSnapshot": [
+          {
+            "path": "source-manifest.json",
+            "sizeBytes": 373,
+            "checksum": "sha256:e646ea85c8069b09ce4ab45e30cc4b21cf6f85ffc4713e2f3bab63a103d928ee",
+            "modifiedUnixNano": 1796666257685762921
+          },
+          {
+            "path": "table4.csv",
+            "sizeBytes": 1124,
+            "checksum": "sha256:1b4dd3672575f760d53e7623f266ae3f7858004f61ab3a2ddce45630a768f725",
+            "modifiedUnixNano": 1796666257685762921
+          }
+        ],
+        "finalSnapshot": [
+          {
+            "path": "drq.json",
+            "sizeBytes": 5139,
+            "checksum": "sha256:0d7e75a4644209eec8cc9ae7a41333a39de559c2b0e539d13b82e5fc70991426",
+            "modifiedUnixNano": 1796666261129743044
+          },
+          {
+            "path": "source-manifest.json",
+            "sizeBytes": 373,
+            "checksum": "sha256:e646ea85c8069b09ce4ab45e30cc4b21cf6f85ffc4713e2f3bab63a103d928ee",
+            "modifiedUnixNano": 1796666257685762921
+          },
+          {
+            "path": "table4.csv",
+            "sizeBytes": 1124,
+            "checksum": "sha256:1b4dd3672575f760d53e7623f266ae3f7858004f61ab3a2ddce45630a768f725",
+            "modifiedUnixNano": 1796666257685762921
+          }
+        ],
+        "phases": [
+          {
+            "phase": "execution",
+            "status": "completed",
+            "startedAt": 1796666260.1330738,
+            "finishedAt": 1796666261.145551,
+            "durationSeconds": 1.012477159500122
+          }
+        ],
+        "summary": {
+          "initialFiles": 2,
+          "finalFiles": 3,
+          "createdFiles": 1,
+          "modifiedFiles": 0,
+          "deletedFiles": 0,
+          "outputBytes": 5139
+        }
+      },
+      "metadata": {
+        "artifactObservationDriver": "filesystem-diff",
+        "artifactObservationRoot": "/akoflow/workspace/runs/community-atari-spr-one-slot-v1/community-atari-spr-audit-score-drq",
+        "dockerEnvironment": {
+          "architecture": "x86_64",
+          "cpuCores": 4,
+          "executionStyle": "native",
+          "kernel": "6.8.0-149-generic",
+          "memoryBytes": 4018028544,
+          "os": "linux",
+          "version": "29.10.1"
+        },
+        "dockerMetricCPUSeconds": 0,
+        "dockerMetricObservedAt": 1796666261.0005229,
+        "executionImageArtifact": {
+          "artifactId": "origin-b0848a73fa8e12906956989f12f0e93ed3608fd7121769150777e6bb930b659a",
+          "digest": "sha256:7748237d6c0c7dd5b8fc6579d060a242a3e7e026e96ba6d64d4e9195aad6bc3c",
+          "variantId": "variant-origin-run-cc99cf180f663db643faf5ed",
+          "version": "sha256:7748237d6c0c7dd5b8fc6579d060a242a3e7e026e96ba6d64d4e9195aad6bc3c"
+        },
+        "executionTarget": "local-docker",
+        "imageObservation": {
+          "platform": "linux/amd64",
+          "requestedReference": "recipe-build-b0848a73fa8e12906956989f12f0e93ed3608fd7121769150777e6bb930b659a",
+          "runtimeImageId": "sha256:7748237d6c0c7dd5b8fc6579d060a242a3e7e026e96ba6d64d4e9195aad6bc3c",
+          "status": "observed"
+        },
+        "localContainerName": "akoflow-community-atari-spr-one-slot-v1-community-atari-spr-audit-score-drq",
+        "submittedAt": 1796666260.1330738
+      }
+    },
+    {
+      "id": "community-atari-spr-one-slot-v1:community-atari-spr-audit-score-spr",
+      "runId": "community-atari-spr-one-slot-v1",
+      "activityId": "community-atari-spr-audit-score-spr",
+      "resourceId": "community-apls-slot-0",
+      "runtimeId": "community-apls-local",
+      "externalId": "71bc95a4f7dd6f78cad7dd3c7019d7d130bcdf66fee9415c39cf657e96bd7fd6",
+      "status": "completed",
+      "startedAt": 1796666277.4399161,
+      "finishedAt": 1796666278.8504727,
+      "exitCode": 0,
+      "log": "[AKOFLOW INFO] Activity started on runtime community-apls-local.\n[AKOFLOW SUCCESS] Activity completed successfully.\n",
+      "artifacts": {
+        "schemaVersion": 1,
+        "runId": "community-atari-spr-one-slot-v1",
+        "activityId": "community-atari-spr-audit-score-spr",
+        "attempt": 1,
+        "runtime": "community-apls-local",
+        "root": "/akoflow/workspace/runs/community-atari-spr-one-slot-v1/community-atari-spr-audit-score-spr",
+        "startedAt": 1796666277.4399161,
+        "finishedAt": 1796666278.8504727,
+        "exitCode": 0,
+        "files": [
+          {
+            "path": "spr.json",
+            "change": "created",
+            "sizeBytes": 5098,
+            "checksum": "sha256:9ddfde4997dd57afbeda89c8a714690b99f6d197c7f8547cb9971000ec5ac386",
+            "modifiedUnixNano": 1796666278836641215
+          }
+        ],
+        "initialSnapshot": [
+          {
+            "path": "source-manifest.json",
+            "sizeBytes": 373,
+            "checksum": "sha256:e646ea85c8069b09ce4ab45e30cc4b21cf6f85ffc4713e2f3bab63a103d928ee",
+            "modifiedUnixNano": 1796666274502666083
+          },
+          {
+            "path": "table4.csv",
+            "sizeBytes": 1124,
+            "checksum": "sha256:1b4dd3672575f760d53e7623f266ae3f7858004f61ab3a2ddce45630a768f725",
+            "modifiedUnixNano": 1796666274503666078
+          }
+        ],
+        "finalSnapshot": [
+          {
+            "path": "source-manifest.json",
+            "sizeBytes": 373,
+            "checksum": "sha256:e646ea85c8069b09ce4ab45e30cc4b21cf6f85ffc4713e2f3bab63a103d928ee",
+            "modifiedUnixNano": 1796666274502666083
+          },
+          {
+            "path": "spr.json",
+            "sizeBytes": 5098,
+            "checksum": "sha256:9ddfde4997dd57afbeda89c8a714690b99f6d197c7f8547cb9971000ec5ac386",
+            "modifiedUnixNano": 1796666278836641215
+          },
+          {
+            "path": "table4.csv",
+            "sizeBytes": 1124,
+            "checksum": "sha256:1b4dd3672575f760d53e7623f266ae3f7858004f61ab3a2ddce45630a768f725",
+            "modifiedUnixNano": 1796666274503666078
+          }
+        ],
+        "phases": [
+          {
+            "phase": "execution",
+            "status": "completed",
+            "startedAt": 1796666277.4399161,
+            "finishedAt": 1796666278.8504727,
+            "durationSeconds": 1.4105565547943115
+          }
+        ],
+        "summary": {
+          "initialFiles": 2,
+          "finalFiles": 3,
+          "createdFiles": 1,
+          "modifiedFiles": 0,
+          "deletedFiles": 0,
+          "outputBytes": 5098
+        }
+      },
+      "metadata": {
+        "artifactObservationDriver": "filesystem-diff",
+        "artifactObservationRoot": "/akoflow/workspace/runs/community-atari-spr-one-slot-v1/community-atari-spr-audit-score-spr",
+        "dockerEnvironment": {
+          "architecture": "x86_64",
+          "cpuCores": 4,
+          "executionStyle": "native",
+          "kernel": "6.8.0-149-generic",
+          "memoryBytes": 4018028544,
+          "os": "linux",
+          "version": "29.10.1"
+        },
+        "dockerMetricCPUSeconds": 0,
+        "dockerMetricObservedAt": 1796666281.1457534,
+        "executionImageArtifact": {
+          "artifactId": "origin-b0848a73fa8e12906956989f12f0e93ed3608fd7121769150777e6bb930b659a",
+          "digest": "sha256:7748237d6c0c7dd5b8fc6579d060a242a3e7e026e96ba6d64d4e9195aad6bc3c",
+          "variantId": "variant-origin-run-cc99cf180f663db643faf5ed",
+          "version": "sha256:7748237d6c0c7dd5b8fc6579d060a242a3e7e026e96ba6d64d4e9195aad6bc3c"
+        },
+        "executionTarget": "local-docker",
+        "imageObservation": {
+          "platform": "linux/amd64",
+          "requestedReference": "recipe-build-b0848a73fa8e12906956989f12f0e93ed3608fd7121769150777e6bb930b659a",
+          "runtimeImageId": "sha256:7748237d6c0c7dd5b8fc6579d060a242a3e7e026e96ba6d64d4e9195aad6bc3c",
+          "status": "observed"
+        },
+        "localContainerName": "akoflow-community-atari-spr-one-slot-v1-community-atari-spr-audit-score-spr",
+        "submittedAt": 1796666277.4399161
+      }
+    },
+    {
+      "id": "community-atari-spr-one-slot-v1:community-atari-spr-audit-score-spr-noaug",
+      "runId": "community-atari-spr-one-slot-v1",
+      "activityId": "community-atari-spr-audit-score-spr-noaug",
+      "resourceId": "community-apls-slot-0",
+      "runtimeId": "community-apls-local",
+      "externalId": "1baa80c91b0848fd2c5edcf54ab46c5e90aef09c790248b25fdf5f3549dc90a2",
+      "status": "completed",
+      "startedAt": 1796666268.6087573,
+      "finishedAt": 1796666269.577866,
+      "exitCode": 0,
+      "log": "[AKOFLOW INFO] Activity started on runtime community-apls-local.\n[AKOFLOW SUCCESS] Activity completed successfully.\n",
+      "artifacts": {
+        "schemaVersion": 1,
+        "runId": "community-atari-spr-one-slot-v1",
+        "activityId": "community-atari-spr-audit-score-spr-noaug",
+        "attempt": 1,
+        "runtime": "community-apls-local",
+        "root": "/akoflow/workspace/runs/community-atari-spr-one-slot-v1/community-atari-spr-audit-score-spr-noaug",
+        "startedAt": 1796666268.6087573,
+        "finishedAt": 1796666269.577866,
+        "exitCode": 0,
+        "files": [
+          {
+            "path": "spr-noaug.json",
+            "change": "created",
+            "sizeBytes": 5114,
+            "checksum": "sha256:0670527892d777e9c70bdade545021a9e613ebab618a1d95880ac9daed6c7efd",
+            "modifiedUnixNano": 1796666269562694472
+          }
+        ],
+        "initialSnapshot": [
+          {
+            "path": "source-manifest.json",
+            "sizeBytes": 373,
+            "checksum": "sha256:e646ea85c8069b09ce4ab45e30cc4b21cf6f85ffc4713e2f3bab63a103d928ee",
+            "modifiedUnixNano": 1796666266203713803
+          },
+          {
+            "path": "table4.csv",
+            "sizeBytes": 1124,
+            "checksum": "sha256:1b4dd3672575f760d53e7623f266ae3f7858004f61ab3a2ddce45630a768f725",
+            "modifiedUnixNano": 1796666266203713803
+          }
+        ],
+        "finalSnapshot": [
+          {
+            "path": "source-manifest.json",
+            "sizeBytes": 373,
+            "checksum": "sha256:e646ea85c8069b09ce4ab45e30cc4b21cf6f85ffc4713e2f3bab63a103d928ee",
+            "modifiedUnixNano": 1796666266203713803
+          },
+          {
+            "path": "spr-noaug.json",
+            "sizeBytes": 5114,
+            "checksum": "sha256:0670527892d777e9c70bdade545021a9e613ebab618a1d95880ac9daed6c7efd",
+            "modifiedUnixNano": 1796666269562694472
+          },
+          {
+            "path": "table4.csv",
+            "sizeBytes": 1124,
+            "checksum": "sha256:1b4dd3672575f760d53e7623f266ae3f7858004f61ab3a2ddce45630a768f725",
+            "modifiedUnixNano": 1796666266203713803
+          }
+        ],
+        "phases": [
+          {
+            "phase": "execution",
+            "status": "completed",
+            "startedAt": 1796666268.6087573,
+            "finishedAt": 1796666269.577866,
+            "durationSeconds": 0.9691088199615479
+          }
+        ],
+        "summary": {
+          "initialFiles": 2,
+          "finalFiles": 3,
+          "createdFiles": 1,
+          "modifiedFiles": 0,
+          "deletedFiles": 0,
+          "outputBytes": 5114
+        }
+      },
+      "metadata": {
+        "artifactObservationDriver": "filesystem-diff",
+        "artifactObservationRoot": "/akoflow/workspace/runs/community-atari-spr-one-slot-v1/community-atari-spr-audit-score-spr-noaug",
+        "dockerEnvironment": {
+          "architecture": "x86_64",
+          "cpuCores": 4,
+          "executionStyle": "native",
+          "kernel": "6.8.0-149-generic",
+          "memoryBytes": 4018028544,
+          "os": "linux",
+          "version": "29.10.1"
+        },
+        "dockerMetricCPUSeconds": 0,
+        "dockerMetricObservedAt": 1796666269.4461925,
+        "executionImageArtifact": {
+          "artifactId": "origin-b0848a73fa8e12906956989f12f0e93ed3608fd7121769150777e6bb930b659a",
+          "digest": "sha256:7748237d6c0c7dd5b8fc6579d060a242a3e7e026e96ba6d64d4e9195aad6bc3c",
+          "variantId": "variant-origin-run-cc99cf180f663db643faf5ed",
+          "version": "sha256:7748237d6c0c7dd5b8fc6579d060a242a3e7e026e96ba6d64d4e9195aad6bc3c"
+        },
+        "executionTarget": "local-docker",
+        "imageObservation": {
+          "platform": "linux/amd64",
+          "requestedReference": "recipe-build-b0848a73fa8e12906956989f12f0e93ed3608fd7121769150777e6bb930b659a",
+          "runtimeImageId": "sha256:7748237d6c0c7dd5b8fc6579d060a242a3e7e026e96ba6d64d4e9195aad6bc3c",
+          "status": "observed"
+        },
+        "localContainerName": "akoflow-community-atari-spr-one-slot-v1-community-atari-spr-audit-score-spr-noaug",
+        "submittedAt": 1796666268.6087573
+      }
+    }
+  ],
+  "infrastructureRuns": [],
+  "operationEvents": [],
+  "run": {
+    "id": "community-atari-spr-one-slot-v1",
+    "schedulePlanId": "community-atari-spr-one-slot-v1",
+    "mode": "real",
+    "seed": 0,
+    "status": "completed",
+    "makespanSeconds": 39.11076068878174,
+    "cost": 0,
+    "activityCount": 5,
+    "completedActivityCount": 5,
+    "breakdown": {
+      "computeSeconds": 7.281137466430664,
+      "transferSeconds": 2.176114082336426,
+      "queueSeconds": 0,
+      "interferenceSeconds": 0,
+      "overheadSeconds": 0
+    },
+    "transferredBytes": 21339,
+    "kind": "workflow",
+    "title": "community-atari-spr-one-slot-v1",
+    "workflowId": "community-atari-spr-audit",
+    "workflowVersionId": "community-atari-spr-audit-v1",
+    "workflowName": "community-atari-spr-audit",
+    "environmentNames": [
+      "Community SpaceNet APLS local CPU"
+    ],
+    "startedAt": "2026-12-07T17:57:09Z",
+    "finishedAt": "2026-12-07T17:58:13Z"
+  }
+}

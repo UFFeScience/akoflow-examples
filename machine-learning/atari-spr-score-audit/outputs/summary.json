@@ -1,0 +1,437 @@
+{
+  "controls": {
+    "affine_invariant": true,
+    "human_maps_to_one": true,
+    "random_maps_to_zero": true
+  },
+  "interpretation": "Printed Table 4 means at one-decimal precision cannot exactly reconstruct seed-averaged Table 1; validated within the stated tolerance. No training or environment interaction was performed.",
+  "methods": {
+    "drq": {
+      "loo_sensitivity": [
+        {
+          "mean": 0.36845646509133345,
+          "median": 0.29788803218236676,
+          "omitted_game": "Alien"
+        },
+        {
+          "mean": 0.36934254877061373,
+          "median": 0.29788803218236676,
+          "omitted_game": "Amidar"
+        },
+        {
+          "mean": 0.3539007280371621,
+          "median": 0.2372264735927167,
+          "omitted_game": "Assault"
+        },
+        {
+          "mean": 0.36970873807767385,
+          "median": 0.29788803218236676,
+          "omitted_game": "Asterix"
+        },
+        {
+          "mean": 0.363232044765699,
+          "median": 0.29788803218236676,
+          "omitted_game": "Bank Heist"
+        },
+        {
+          "mean": 0.35943925921985403,
+          "median": 0.2372264735927167,
+          "omitted_game": "BattleZone"
+        },
+        {
+          "mean": 0.35193998900713896,
+          "median": 0.2372264735927167,
+          "omitted_game": "Boxing"
+        },
+        {
+          "mean": 0.35160665567380567,
+          "median": 0.2372264735927167,
+          "omitted_game": "Breakout"
+        },
+        {
+          "mean": 0.3717933726182163,
+          "median": 0.29788803218236676,
+          "omitted_game": "ChopperCommand"
+        },
+        {
+          "mean": 0.3560594659768529,
+          "median": 0.2372264735927167,
+          "omitted_game": "Crazy Climber"
+        },
+        {
+          "mean": 0.3504664060723982,
+          "median": 0.2372264735927167,
+          "omitted_game": "Demon Attack"
+        },
+        {
+          "mean": 0.3583634124305624,
+          "median": 0.2372264735927167,
+          "omitted_game": "Freeway"
+        },
+        {
+          "mean": 0.369115497458558,
+          "median": 0.29788803218236676,
+          "omitted_game": "Frostbite"
+        },
+        {
+          "mean": 0.36457709513735387,
+          "median": 0.29788803218236676,
+          "omitted_game": "Gopher"
+        },
+        {
+          "mean": 0.36796993815600326,
+          "median": 0.29788803218236676,
+          "omitted_game": "Hero"
+        },
+        {
+          "mean": 0.3413656038111322,
+          "median": 0.2372264735927167,
+          "omitted_game": "Jamesbond"
+        },
+        {
+          "mean": 0.35969113438651096,
+          "median": 0.2372264735927167,
+          "omitted_game": "Kangaroo"
+        },
+        {
+          "mean": 0.280923751692541,
+          "median": 0.2372264735927167,
+          "omitted_game": "Krull"
+        },
+        {
+          "mean": 0.35585333461925406,
+          "median": 0.2372264735927167,
+          "omitted_game": "Kung Fu Master"
+        },
+        {
+          "mean": 0.3676742624946897,
+          "median": 0.29788803218236676,
+          "omitted_game": "Ms Pacman"
+        },
+        {
+          "mean": 0.35778229306757336,
+          "median": 0.2372264735927167,
+          "omitted_game": "Pong"
+        },
+        {
+          "mean": 0.3716287991636196,
+          "median": 0.29788803218236676,
+          "omitted_game": "Private Eye"
+        },
+        {
+          "mean": 0.3695285733480388,
+          "median": 0.29788803218236676,
+          "omitted_game": "Qbert"
+        },
+        {
+          "mean": 0.3262445569950541,
+          "median": 0.2372264735927167,
+          "omitted_game": "Road Runner"
+        },
+        {
+          "mean": 0.3713848690434048,
+          "median": 0.29788803218236676,
+          "omitted_game": "Seaquest"
+        },
+        {
+          "mean": 0.36211759673009697,
+          "median": 0.29788803218236676,
+          "omitted_game": "Up N Down"
+        }
+      ],
+      "mean": 0.3573140919940439,
+      "mean_difference": 0.0003140919940439191,
+      "median": 0.26755725288754173,
+      "median_difference": -0.000442747112458286,
+      "published_mean": 0.357,
+      "published_median": 0.268,
+      "reference_match": true,
+      "rows": 26
+    },
+    "spr": {
+      "loo_sensitivity": [
+        {
+          "mean": 0.728247495016716,
+          "median": 0.4192634560906516,
+          "omitted_game": "Alien"
+        },
+        {
+          "mean": 0.7275936472570258,
+          "median": 0.4192634560906516,
+          "omitted_game": "Amidar"
+        },
+        {
+          "mean": 0.704737312605196,
+          "median": 0.4113596439864153,
+          "omitted_game": "Assault"
+        },
+        {
+          "mean": 0.727870110000372,
+          "median": 0.4192634560906516,
+          "omitted_game": "Asterix"
+        },
+        {
+          "mean": 0.7117222102606273,
+          "median": 0.4113596439864153,
+          "omitted_game": "Bank Heist"
+        },
+        {
+          "mean": 0.7151598739488556,
+          "median": 0.4192634560906516,
+          "omitted_game": "BattleZone"
+        },
+        {
+          "mean": 0.6125733403188219,
+          "median": 0.4113596439864153,
+          "omitted_game": "Boxing"
+        },
+        {
+          "mean": 0.710184451429933,
+          "median": 0.4113596439864153,
+          "omitted_game": "Breakout"
+        },
+        {
+          "mean": 0.7305771111496211,
+          "median": 0.4192634560906516,
+          "omitted_game": "ChopperCommand"
+        },
+        {
+          "mean": 0.6802447789847913,
+          "median": 0.4113596439864153,
+          "omitted_game": "Crazy Climber"
+        },
+        {
+          "mean": 0.7229285550090193,
+          "median": 0.4192634560906516,
+          "omitted_game": "Demon Attack"
+        },
+        {
+          "mean": 0.698600367345849,
+          "median": 0.4113596439864153,
+          "omitted_game": "Freeway"
+        },
+        {
+          "mean": 0.7151189545593654,
+          "median": 0.4192634560906516,
+          "omitted_game": "Frostbite"
+        },
+        {
+          "mean": 0.7230792106608331,
+          "median": 0.4192634560906516,
+          "omitted_game": "Gopher"
+        },
+        {
+          "mean": 0.7235299568949946,
+          "median": 0.4192634560906516,
+          "omitted_game": "Hero"
+        },
+        {
+          "mean": 0.6824279787410279,
+          "median": 0.4113596439864153,
+          "omitted_game": "Jamesbond"
+        },
+        {
+          "mean": 0.6883363305970653,
+          "median": 0.4113596439864153,
+          "omitted_game": "Kangaroo"
+        },
+        {
+          "mean": 0.6532257993352154,
+          "median": 0.4113596439864153,
+          "omitted_game": "Krull"
+        },
+        {
+          "mean": 0.708556497033447,
+          "median": 0.4113596439864153,
+          "omitted_game": "Kung Fu Master"
+        },
+        {
+          "mean": 0.7255176233885208,
+          "median": 0.4192634560906516,
+          "omitted_game": "Ms Pacman"
+        },
+        {
+          "mean": 0.7148028020751959,
+          "median": 0.4113596439864153,
+          "omitted_game": "Pong"
+        },
+        {
+          "mean": 0.7315163424008851,
+          "median": 0.4192634560906516,
+          "omitted_game": "Private Eye"
+        },
+        {
+          "mean": 0.7300529244014035,
+          "median": 0.4192634560906516,
+          "omitted_game": "Qbert"
+        },
+        {
+          "mean": 0.6590182882986522,
+          "median": 0.4113596439864153,
+          "omitted_game": "Road Runner"
+        },
+        {
+          "mean": 0.7310829898949932,
+          "median": 0.4192634560906516,
+          "omitted_game": "Seaquest"
+        },
+        {
+          "mean": 0.6326285563621202,
+          "median": 0.4113596439864153,
+          "omitted_game": "Up N Down"
+        }
+      ],
+      "mean": 0.7034359041527134,
+      "mean_difference": -0.0005640958472865609,
+      "median": 0.41531155003853343,
+      "median_difference": 0.000311550038533448,
+      "published_mean": 0.704,
+      "published_median": 0.415,
+      "reference_match": true,
+      "rows": 26
+    },
+    "spr-noaug": {
+      "loo_sensitivity": [
+        {
+          "mean": 0.4775602119735249,
+          "median": 0.3729242300035133,
+          "omitted_game": "Alien"
+        },
+        {
+          "mean": 0.47795556354787067,
+          "median": 0.3729242300035133,
+          "omitted_game": "Amidar"
+        },
+        {
+          "mean": 0.44707862529501974,
+          "median": 0.2405570310817601,
+          "omitted_game": "Assault"
+        },
+        {
+          "mean": 0.47820789000555286,
+          "median": 0.3729242300035133,
+          "omitted_game": "Asterix"
+        },
+        {
+          "mean": 0.45888004535736193,
+          "median": 0.2405570310817601,
+          "omitted_game": "Bank Heist"
+        },
+        {
+          "mean": 0.4715287074081773,
+          "median": 0.3729242300035133,
+          "omitted_game": "BattleZone"
+        },
+        {
+          "mean": 0.43915098865144775,
+          "median": 0.2405570310817601,
+          "omitted_game": "Boxing"
+        },
+        {
+          "mean": 0.4655954330958922,
+          "median": 0.2405570310817601,
+          "omitted_game": "Breakout"
+        },
+        {
+          "mean": 0.48202496991893345,
+          "median": 0.3729242300035133,
+          "omitted_game": "ChopperCommand"
+        },
+        {
+          "mean": 0.42907604723685466,
+          "median": 0.2405570310817601,
+          "omitted_game": "Crazy Climber"
+        },
+        {
+          "mean": 0.4763568823234473,
+          "median": 0.3729242300035133,
+          "omitted_game": "Demon Attack"
+        },
+        {
+          "mean": 0.459394231894691,
+          "median": 0.2405570310817601,
+          "omitted_game": "Freeway"
+        },
+        {
+          "mean": 0.4662340194513072,
+          "median": 0.2405570310817601,
+          "omitted_game": "Frostbite"
+        },
+        {
+          "mean": 0.4715561118590212,
+          "median": 0.3729242300035133,
+          "omitted_game": "Gopher"
+        },
+        {
+          "mean": 0.47486844604991885,
+          "median": 0.3729242300035133,
+          "omitted_game": "Hero"
+        },
+        {
+          "mean": 0.43174266140528267,
+          "median": 0.2405570310817601,
+          "omitted_game": "Jamesbond"
+        },
+        {
+          "mean": 0.4636183034352225,
+          "median": 0.2405570310817601,
+          "omitted_game": "Kangaroo"
+        },
+        {
+          "mean": 0.4240043844359911,
+          "median": 0.2405570310817601,
+          "omitted_game": "Krull"
+        },
+        {
+          "mean": 0.4540821473947411,
+          "median": 0.2405570310817601,
+          "omitted_game": "Kung Fu Master"
+        },
+        {
+          "mean": 0.4754895946746556,
+          "median": 0.3729242300035133,
+          "omitted_game": "Ms Pacman"
+        },
+        {
+          "mean": 0.47582520961462055,
+          "median": 0.3729242300035133,
+          "omitted_game": "Pong"
+        },
+        {
+          "mean": 0.4811350568418932,
+          "median": 0.3729242300035133,
+          "omitted_game": "Private Eye"
+        },
+        {
+          "mean": 0.479818668527455,
+          "median": 0.3729242300035133,
+          "omitted_game": "Qbert"
+        },
+        {
+          "mean": 0.42753766127543447,
+          "median": 0.2405570310817601,
+          "omitted_game": "Road Runner"
+        },
+        {
+          "mean": 0.4806628294185551,
+          "median": 0.3729242300035133,
+          "omitted_game": "Seaquest"
+        },
+        {
+          "mean": 0.4593900251933212,
+          "median": 0.2405570310817601,
+          "omitted_game": "Up N Down"
+        }
+      ],
+      "mean": 0.46264518139562283,
+      "mean_difference": -0.0003548186043771939,
+      "median": 0.3067406305426367,
+      "median_difference": -0.00025936945736326766,
+      "published_mean": 0.463,
+      "published_median": 0.307,
+      "reference_match": true,
+      "rows": 26
+    }
+  },
+  "passed": true
+}

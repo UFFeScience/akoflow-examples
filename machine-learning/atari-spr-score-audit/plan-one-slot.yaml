@@ -1,0 +1,16 @@
+plan:
+  id: community-atari-spr-one-slot-v1
+  workflowVersionId: community-atari-spr-audit-v1
+  executionScopeId: community-atari-spr-scope
+  networkTopologyId: community-atari-spr-topology
+  source: imported
+  algorithm: manual
+  algorithmVersion: "1"
+  objective: custom
+  predicted: {makespanSeconds: 30, cost: 0, feasible: true}
+  assignments:
+    - {id: atari-prepare, activityId: community-atari-spr-audit-prepare-table, resourceId: community-apls-slot-0, orderOnResource: 0, metadata: {runtimeId: community-apls-local}}
+    - {id: atari-drq, activityId: community-atari-spr-audit-score-drq, resourceId: community-apls-slot-0, orderOnResource: 1, metadata: {runtimeId: community-apls-local}}
+    - {id: atari-noaug, activityId: community-atari-spr-audit-score-spr-noaug, resourceId: community-apls-slot-0, orderOnResource: 2, metadata: {runtimeId: community-apls-local}}
+    - {id: atari-spr, activityId: community-atari-spr-audit-score-spr, resourceId: community-apls-slot-0, orderOnResource: 3, metadata: {runtimeId: community-apls-local}}
+    - {id: atari-aggregate, activityId: community-atari-spr-audit-aggregate-validate-render, resourceId: community-apls-slot-0, orderOnResource: 4, metadata: {runtimeId: community-apls-local}}

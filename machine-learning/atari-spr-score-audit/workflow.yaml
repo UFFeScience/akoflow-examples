@@ -1,0 +1,33 @@
+name: community-atari-spr-audit
+spec:
+  namespace: community-explorer
+  activities:
+    - name: prepare-table
+      runtime: community-apls-local
+      cpuLimit: "1"
+      memoryLimit: 128Mi
+      command: {executable: {source: {type: build, artifactBuildRef: recipe-build-b0848a73fa8e12906956989f12f0e93ed3608fd7121769150777e6bb930b659a}, delivery: {strategy: auto, targetFormat: oci}}, entrypoint: python, arguments: [/app/workflow.py, prepare, .]}
+    - name: score-drq
+      runtime: community-apls-local
+      cpuLimit: "1"
+      memoryLimit: 128Mi
+      dependsOn: [prepare-table]
+      command: {executable: {source: {type: build, artifactBuildRef: recipe-build-b0848a73fa8e12906956989f12f0e93ed3608fd7121769150777e6bb930b659a}, delivery: {strategy: auto, targetFormat: oci}}, entrypoint: python, arguments: [/app/workflow.py, score, ., drq]}
+    - name: score-spr-noaug
+      runtime: community-apls-local
+      cpuLimit: "1"
+      memoryLimit: 128Mi
+      dependsOn: [prepare-table]
+      command: {executable: {source: {type: build, artifactBuildRef: recipe-build-b0848a73fa8e12906956989f12f0e93ed3608fd7121769150777e6bb930b659a}, delivery: {strategy: auto, targetFormat: oci}}, entrypoint: python, arguments: [/app/workflow.py, score, ., spr-noaug]}
+    - name: score-spr
+      runtime: community-apls-local
+      cpuLimit: "1"
+      memoryLimit: 128Mi
+      dependsOn: [prepare-table]
+      command: {executable: {source: {type: build, artifactBuildRef: recipe-build-b0848a73fa8e12906956989f12f0e93ed3608fd7121769150777e6bb930b659a}, delivery: {strategy: auto, targetFormat: oci}}, entrypoint: python, arguments: [/app/workflow.py, score, ., spr]}
+    - name: aggregate-validate-render
+      runtime: community-apls-local
+      cpuLimit: "1"
+      memoryLimit: 128Mi
+      dependsOn: [score-drq, score-spr-noaug, score-spr]
+      command: {executable: {source: {type: build, artifactBuildRef: recipe-build-b0848a73fa8e12906956989f12f0e93ed3608fd7121769150777e6bb930b659a}, delivery: {strategy: auto, targetFormat: oci}}, entrypoint: python, arguments: [/app/workflow.py, aggregate, .]}

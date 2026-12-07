@@ -1,0 +1,336 @@
+{
+  "source": "MacKenzie et al. 2002, Table 1; Figshare v1 supplement",
+  "passed": true,
+  "species": {
+    "american-toad": {
+      "species": "american-toad",
+      "nSites": 29,
+      "occasions": 82,
+      "meanVisits": 8.896551724137931,
+      "minVisits": 2,
+      "maxVisits": 58,
+      "detections": 31,
+      "detectedSites": 10,
+      "naiveOccupancy": 0.3448275862068966,
+      "temperatureMeanC": 14.151162790697674,
+      "temperatureSampleSdC": 6.433468136342467,
+      "temperatureStandardization": "mean and sample SD over surveyed site-days only",
+      "bootstrapMethod": "nonparametric site resampling; fixed seed; 200 replicates",
+      "unmarkedVersion": "1.5.2",
+      "RVersion": "4.4.2",
+      "models": {
+        "psi_habitat_p_temperature": {
+          "model": "psi_habitat_p_temperature",
+          "formula": "~temp ~ pond",
+          "parameters": {
+            "psi1": -0.5661260659828082,
+            "psi2": 1.894809017461241,
+            "p1": -1.512550771432305,
+            "p2": 0.3267250092477506
+          },
+          "logLikelihood": -87.58004865489157,
+          "independentLogLikelihood": -87.580048654891314,
+          "likelihoodAbsoluteDifference": 2.557953848736361e-13,
+          "parameterCount": 4,
+          "AIC": 183.16009730978314,
+          "psi": 0.4951113157225203,
+          "bootstrapSE": 0.1238039655783603,
+          "bootstrapReplicates": 200,
+          "successfulBootstraps": 200,
+          "checks": {
+            "unmarkedConverged": true,
+            "independentConverged": true,
+            "likelihoodAgreement": true,
+            "occupancyPredictionAgreement": true
+          },
+          "deltaAIC": 0,
+          "AICWeight": 0.3032940380788872
+        },
+        "psi_constant_p_temperature": {
+          "model": "psi_constant_p_temperature",
+          "formula": "~temp ~ 1",
+          "parameters": {
+            "psi1": -0.02800402500344659,
+            "p1": -1.501957084114683,
+            "p2": 0.3126573887543114
+          },
+          "logLikelihood": -88.79089943497506,
+          "independentLogLikelihood": -88.790899434957964,
+          "likelihoodAbsoluteDifference": 1.709565822238801e-11,
+          "parameterCount": 3,
+          "AIC": 183.58179886995012,
+          "psi": 0.4929994512438474,
+          "bootstrapSE": 0.1282601929190438,
+          "bootstrapReplicates": 200,
+          "successfulBootstraps": 199,
+          "checks": {
+            "unmarkedConverged": true,
+            "independentConverged": true,
+            "likelihoodAgreement": true,
+            "occupancyPredictionAgreement": true
+          },
+          "deltaAIC": 0.42170156016698,
+          "AICWeight": 0.2456362977692255
+        },
+        "psi_habitat_p_constant": {
+          "model": "psi_habitat_p_constant",
+          "formula": "~1 ~ pond",
+          "parameters": {
+            "psi1": -0.5575663350931364,
+            "psi2": 1.727648329243358,
+            "p1": -1.462196389324409
+          },
+          "logLikelihood": -88.825545489374349,
+          "independentLogLikelihood": -88.825545489374264,
+          "likelihoodAbsoluteDifference": 8.526512829121202e-14,
+          "parameterCount": 3,
+          "AIC": 183.6510909787487,
+          "psi": 0.4879535695885961,
+          "bootstrapSE": 0.1213384911591306,
+          "bootstrapReplicates": 200,
+          "successfulBootstraps": 200,
+          "checks": {
+            "unmarkedConverged": true,
+            "independentConverged": true,
+            "likelihoodAgreement": true,
+            "occupancyPredictionAgreement": true
+          },
+          "deltaAIC": 0.4909936689655581,
+          "AICWeight": 0.237271705971274
+        },
+        "psi_constant_p_constant": {
+          "model": "psi_constant_p_constant",
+          "formula": "~1 ~ 1",
+          "parameters": {
+            "psi1": -0.03287910562362428,
+            "p1": -1.458646128708658
+          },
+          "logLikelihood": -89.929719964139935,
+          "independentLogLikelihood": -89.929719964118277,
+          "likelihoodAbsoluteDifference": 2.165734258596785e-11,
+          "parameterCount": 2,
+          "AIC": 183.85943992827987,
+          "psi": 0.4917809640032872,
+          "bootstrapSE": 0.1253854049065639,
+          "bootstrapReplicates": 200,
+          "successfulBootstraps": 199,
+          "checks": {
+            "unmarkedConverged": true,
+            "independentConverged": true,
+            "likelihoodAgreement": true,
+            "occupancyPredictionAgreement": true
+          },
+          "deltaAIC": 0.6993426184967291,
+          "AICWeight": 0.2137979581806133
+        }
+      },
+      "passed": true
+    },
+    "spring-peeper": {
+      "species": "spring-peeper",
+      "nSites": 29,
+      "occasions": 92,
+      "meanVisits": 9.551724137931034,
+      "minVisits": 2,
+      "maxVisits": 66,
+      "detections": 163,
+      "detectedSites": 24,
+      "naiveOccupancy": 0.8275862068965517,
+      "temperatureMeanC": 14.086642599277978,
+      "temperatureSampleSdC": 6.352541593843527,
+      "temperatureStandardization": "mean and sample SD over surveyed site-days only",
+      "bootstrapMethod": "nonparametric site resampling; fixed seed; 200 replicates",
+      "unmarkedVersion": "1.5.2",
+      "RVersion": "4.4.2",
+      "models": {
+        "psi_habitat_p_temperature": {
+          "model": "psi_habitat_p_temperature",
+          "formula": "~temp ~ pond",
+          "parameters": {
+            "psi1": 1.203067846757024,
+            "psi2": 11.485092278612898,
+            "p1": 0.6514915718716532,
+            "p2": -0.9557346377798588
+          },
+          "logLikelihood": -155.25846922087499,
+          "independentLogLikelihood": -155.25846922080922,
+          "likelihoodAbsoluteDifference": 6.576783562195487e-11,
+          "parameterCount": 4,
+          "AIC": 318.51693844174997,
+          "psi": 0.8407370326773668,
+          "bootstrapSE": 0.07971843906714067,
+          "bootstrapReplicates": 200,
+          "successfulBootstraps": 200,
+          "checks": {
+            "unmarkedConverged": true,
+            "independentConverged": true,
+            "likelihoodAgreement": true,
+            "occupancyPredictionAgreement": true
+          },
+          "deltaAIC": 0,
+          "AICWeight": 0.7028905269291653
+        },
+        "psi_constant_p_temperature": {
+          "model": "psi_constant_p_temperature",
+          "formula": "~temp ~ 1",
+          "parameters": {
+            "psi1": 1.719888194147227,
+            "p1": 0.6429249364924524,
+            "p2": -0.9550670574136959
+          },
+          "logLikelihood": -157.119569716211,
+          "independentLogLikelihood": -157.11956971621066,
+          "likelihoodAbsoluteDifference": 3.410605131648481e-13,
+          "parameterCount": 3,
+          "AIC": 320.23913943242201,
+          "psi": 0.8481144344830926,
+          "bootstrapSE": 0.07923067710891171,
+          "bootstrapReplicates": 200,
+          "successfulBootstraps": 200,
+          "checks": {
+            "unmarkedConverged": true,
+            "independentConverged": true,
+            "likelihoodAgreement": true,
+            "occupancyPredictionAgreement": true
+          },
+          "deltaAIC": 1.722200990672036,
+          "AICWeight": 0.2971094714499792
+        },
+        "psi_habitat_p_constant": {
+          "model": "psi_habitat_p_constant",
+          "formula": "~1 ~ pond",
+          "parameters": {
+            "psi1": 1.215023123767804,
+            "psi2": 11.285496846099351,
+            "p1": 0.570797807766293
+          },
+          "logLikelihood": -176.50362063063221,
+          "independentLogLikelihood": -176.50361337904684,
+          "likelihoodAbsoluteDifference": 7.251585373069247e-06,
+          "parameterCount": 3,
+          "AIC": 359.00724126126443,
+          "psi": 0.8421964481629307,
+          "bootstrapSE": 0.07390352153653386,
+          "bootstrapReplicates": 200,
+          "successfulBootstraps": 200,
+          "checks": {
+            "unmarkedConverged": true,
+            "independentConverged": true,
+            "likelihoodAgreement": true,
+            "occupancyPredictionAgreement": true
+          },
+          "deltaAIC": 40.490302819514454,
+          "AICWeight": 1.133783539912094e-09
+        },
+        "psi_constant_p_constant": {
+          "model": "psi_constant_p_constant",
+          "formula": "~1 ~ 1",
+          "parameters": {
+            "psi1": 1.726143794002135,
+            "p1": 0.5647686500917992
+          },
+          "logLikelihood": -178.34852419836224,
+          "independentLogLikelihood": -178.34852419836216,
+          "likelihoodAbsoluteDifference": 8.526512829121202e-14,
+          "parameterCount": 2,
+          "AIC": 360.69704839672448,
+          "psi": 0.8489185043474727,
+          "bootstrapSE": 0.07413435206872047,
+          "bootstrapReplicates": 200,
+          "successfulBootstraps": 200,
+          "checks": {
+            "unmarkedConverged": true,
+            "independentConverged": true,
+            "likelihoodAgreement": true,
+            "occupancyPredictionAgreement": true
+          },
+          "deltaAIC": 42.180109954974512,
+          "AICWeight": 4.87072029384279e-10
+        }
+      },
+      "passed": true
+    }
+  },
+  "table": [
+    {
+      "species": "american-toad",
+      "model": "psi_habitat_p_temperature",
+      "deltaAIC": 0,
+      "AICWeight": 0.3032940380788872,
+      "psi": 0.4951113157225203,
+      "bootstrapSE": 0.1238039655783603,
+      "nSites": 29,
+      "detectedSites": 10
+    },
+    {
+      "species": "american-toad",
+      "model": "psi_constant_p_temperature",
+      "deltaAIC": 0.42170156016698,
+      "AICWeight": 0.2456362977692255,
+      "psi": 0.4929994512438474,
+      "bootstrapSE": 0.1282601929190438,
+      "nSites": 29,
+      "detectedSites": 10
+    },
+    {
+      "species": "american-toad",
+      "model": "psi_habitat_p_constant",
+      "deltaAIC": 0.4909936689655581,
+      "AICWeight": 0.237271705971274,
+      "psi": 0.4879535695885961,
+      "bootstrapSE": 0.1213384911591306,
+      "nSites": 29,
+      "detectedSites": 10
+    },
+    {
+      "species": "american-toad",
+      "model": "psi_constant_p_constant",
+      "deltaAIC": 0.6993426184967291,
+      "AICWeight": 0.2137979581806133,
+      "psi": 0.4917809640032872,
+      "bootstrapSE": 0.1253854049065639,
+      "nSites": 29,
+      "detectedSites": 10
+    },
+    {
+      "species": "spring-peeper",
+      "model": "psi_habitat_p_temperature",
+      "deltaAIC": 0,
+      "AICWeight": 0.7028905269291653,
+      "psi": 0.8407370326773668,
+      "bootstrapSE": 0.07971843906714067,
+      "nSites": 29,
+      "detectedSites": 24
+    },
+    {
+      "species": "spring-peeper",
+      "model": "psi_constant_p_temperature",
+      "deltaAIC": 1.722200990672036,
+      "AICWeight": 0.2971094714499792,
+      "psi": 0.8481144344830926,
+      "bootstrapSE": 0.07923067710891171,
+      "nSites": 29,
+      "detectedSites": 24
+    },
+    {
+      "species": "spring-peeper",
+      "model": "psi_habitat_p_constant",
+      "deltaAIC": 40.490302819514454,
+      "AICWeight": 1.133783539912094e-09,
+      "psi": 0.8421964481629307,
+      "bootstrapSE": 0.07390352153653386,
+      "nSites": 29,
+      "detectedSites": 24
+    },
+    {
+      "species": "spring-peeper",
+      "model": "psi_constant_p_constant",
+      "deltaAIC": 42.180109954974512,
+      "AICWeight": 4.87072029384279e-10,
+      "psi": 0.8489185043474727,
+      "bootstrapSE": 0.07413435206872047,
+      "nSites": 29,
+      "detectedSites": 24
+    }
+  ]
+}

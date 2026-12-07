@@ -1,0 +1,66 @@
+{
+  "activityCount": 3,
+  "executionCount": 1,
+  "experimentDigest": "8e0bfb44f8d6b0a16b6bbcd8c16884ca81a96815d2c8577a0a91899c3d1c30f5",
+  "fileCount": 5,
+  "files": [
+    {
+      "checksum": "sha256:17d111cb1550b20be2d6b0ca73e20bf00adb002f2567fc6086408505bbce2312",
+      "path": "occupancy-models.png",
+      "sizeBytes": 66290
+    },
+    {
+      "checksum": "sha256:97e5315ad61a76864f7829f3618994995738f2fe0487ff4023c84783ce579ed0",
+      "path": "summary.json",
+      "sizeBytes": 11478
+    },
+    {
+      "checksum": "sha256:fb0b7e20a1f7c184bb46fd75b811caee0fc777835dc4c17c2571efc94333b036",
+      "path": "table1-results.csv",
+      "sizeBytes": 1026
+    },
+    {
+      "checksum": "sha256:552637ccaa5db2aee529f1cc51d987f51218230532952fc640b31bc1ded8d019",
+      "path": "american-toad.json",
+      "sizeBytes": 4025
+    },
+    {
+      "checksum": "sha256:72aed95477f551d7274d462251c636961e1347dde3ae9ce41f1a4e4d9c1e8d97",
+      "path": "spring-peeper.json",
+      "sizeBytes": 4031
+    }
+  ],
+  "logCount": 3,
+  "previewId": "c23c66401c3ad53f97d343d8bf9c62a2e87c35a15cc9194dff911fa5352656df",
+  "requestedSections": {
+    "events": true,
+    "files": true,
+    "logs": true,
+    "metrics": true
+  },
+  "resultSummaries": [
+    {
+      "durationSeconds": 461.1879138946533,
+      "metrics": {
+        "activity_count": 3,
+        "completed_activity_count": 3,
+        "computeSeconds": 444.78968620300293,
+        "interferenceSeconds": 0,
+        "observed_makespan_seconds": 461.1879138946533,
+        "overheadSeconds": 0,
+        "planned_cost_usd": 0,
+        "planned_makespan_seconds": 180,
+        "queueSeconds": 0,
+        "recorded_cost_usd": 0,
+        "transferSeconds": 1.3031694889068604,
+        "transferred_bytes": 8056
+      },
+      "status": "completed"
+    }
+  ],
+  "runId": "community-frogwatch-occupancy-one-slot-v3",
+  "schemaVersion": "1.0",
+  "visibility": "public",
+  "workflowVersionId": "community-frogwatch-occupancy-2002-v3-v1",
+  "yamlBytes": 1721548
+}

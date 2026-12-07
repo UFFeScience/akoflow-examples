@@ -1,0 +1,37 @@
+name: community-frogwatch-occupancy-2002-v3
+spec:
+  namespace: community-explorer
+  activities:
+    - name: fit-american-toad
+      runtime: community-apls-local
+      cpuLimit: "1"
+      memoryLimit: 512Mi
+      command:
+        executable:
+          source:
+            type: build
+            artifactBuildRef: RECIPE_BUILD_ID
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: Rscript
+        arguments: [/app/workflow.R, fit, american-toad, .]
+    - name: fit-spring-peeper
+      runtime: community-apls-local
+      cpuLimit: "1"
+      memoryLimit: 512Mi
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: RECIPE_BUILD_ID}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: Rscript
+        arguments: [/app/workflow.R, fit, spring-peeper, .]
+    - name: aggregate
+      runtime: community-apls-local
+      cpuLimit: "1"
+      memoryLimit: 512Mi
+      dependsOn: [fit-american-toad, fit-spring-peeper]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: RECIPE_BUILD_ID}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: Rscript
+        arguments: [/app/workflow.R, aggregate, .]

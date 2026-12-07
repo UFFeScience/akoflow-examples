@@ -1,0 +1,49 @@
+{
+  "items": [
+    {
+      "activityId": "community-frogwatch-occupancy-2002-v3-aggregate",
+      "attempt": 1,
+      "averageCpuCores": 0,
+      "cpuSeconds": 0,
+      "firstObservedAt": 1796654798.9289265,
+      "lastObservedAt": 1796654798.9289265,
+      "peakMemoryBytes": 124675686,
+      "readBytes": 0,
+      "runId": "community-frogwatch-occupancy-one-slot-v3",
+      "samples": 1,
+      "scope": "container",
+      "source": "docker-stats-estimated-cpu",
+      "writeBytes": 0
+    },
+    {
+      "activityId": "community-frogwatch-occupancy-2002-v3-fit-american-toad",
+      "attempt": 1,
+      "averageCpuCores": 1.0019790685434329,
+      "cpuSeconds": 290.01561022448544,
+      "firstObservedAt": 1796654339.9255648,
+      "lastObservedAt": 1796654629.368348,
+      "peakMemoryBytes": 270952038,
+      "readBytes": 0,
+      "runId": "community-frogwatch-occupancy-one-slot-v3",
+      "samples": 28,
+      "scope": "container",
+      "source": "docker-stats-estimated-cpu",
+      "writeBytes": 0
+    },
+    {
+      "activityId": "community-frogwatch-occupancy-2002-v3-fit-spring-peeper",
+      "attempt": 1,
+      "averageCpuCores": 1.0026748101400813,
+      "cpuSeconds": 128.88487644696235,
+      "firstObservedAt": 1796654650.091919,
+      "lastObservedAt": 1796654778.6329725,
+      "peakMemoryBytes": 276928921,
+      "readBytes": 0,
+      "runId": "community-frogwatch-occupancy-one-slot-v3",
+      "samples": 13,
+      "scope": "container",
+      "source": "docker-stats-estimated-cpu",
+      "writeBytes": 0
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+plan:
+  id: community-frogwatch-occupancy-one-slot-v3
+  workflowVersionId: community-frogwatch-occupancy-2002-v3-v1
+  executionScopeId: community-frogwatch-occupancy-scope
+  networkTopologyId: community-frogwatch-occupancy-topology
+  source: imported
+  algorithm: manual
+  algorithmVersion: "1"
+  objective: custom
+  predicted: {makespanSeconds: 180, cost: 0, feasible: true}
+  assignments:
+    - {id: frogwatch-toad-serial-v3, activityId: community-frogwatch-occupancy-2002-v3-fit-american-toad, resourceId: community-apls-slot-0, orderOnResource: 0, metadata: {runtimeId: community-apls-local}}
+    - {id: frogwatch-peeper-serial-v3, activityId: community-frogwatch-occupancy-2002-v3-fit-spring-peeper, resourceId: community-apls-slot-0, orderOnResource: 1, metadata: {runtimeId: community-apls-local}}
+    - {id: frogwatch-aggregate-serial-v3, activityId: community-frogwatch-occupancy-2002-v3-aggregate, resourceId: community-apls-slot-0, orderOnResource: 2, metadata: {runtimeId: community-apls-local}}

@@ -1,0 +1,433 @@
+{
+  "activities": [
+    {
+      "id": "community-frogwatch-occupancy-one-slot-v1:community-frogwatch-occupancy-2002-v1-fit-american-toad",
+      "executionRunId": "community-frogwatch-occupancy-one-slot-v1",
+      "planAssignmentId": "frogwatch-toad-serial",
+      "activityId": "community-frogwatch-occupancy-2002-v1-fit-american-toad",
+      "plannedResourceId": "community-apls-slot-0",
+      "allocatedResourceId": "community-apls-slot-0",
+      "runtimeId": "community-apls-local",
+      "attempt": 1,
+      "status": "cancelled",
+      "readyAt": 1796651988.579862,
+      "dataReadyAt": 0,
+      "queuedAt": 1796651988.579862,
+      "startedAt": 1796653117.7003853,
+      "finishedAt": 1796653676.3095248,
+      "runtimeSeconds": 0,
+      "queueSeconds": 1129.1205232143402,
+      "transferSeconds": 0,
+      "transferBytes": 0,
+      "interferenceSeconds": 0,
+      "overheadSeconds": 0,
+      "cost": 0,
+      "failureReason": "Interrupted by user before changing the machine lifecycle",
+      "metadata": {
+        "computePrice": {
+          "rate": null
+        },
+        "diskGiB": 2,
+        "diskPrice": {
+          "rate": null
+        },
+        "pricePerSecond": 0,
+        "runtimeId": "community-apls-local"
+      }
+    }
+  ],
+  "activityAttempts": [
+    {
+      "id": "community-frogwatch-occupancy-one-slot-v1:community-frogwatch-occupancy-2002-v1-fit-american-toad",
+      "executionRunId": "community-frogwatch-occupancy-one-slot-v1",
+      "planAssignmentId": "frogwatch-toad-serial",
+      "activityId": "community-frogwatch-occupancy-2002-v1-fit-american-toad",
+      "plannedResourceId": "community-apls-slot-0",
+      "allocatedResourceId": "community-apls-slot-0",
+      "runtimeId": "community-apls-local",
+      "attempt": 1,
+      "status": "cancelled",
+      "readyAt": 1796651988.579862,
+      "dataReadyAt": 0,
+      "queuedAt": 1796651988.579862,
+      "startedAt": 1796653117.7003853,
+      "finishedAt": 1796653676.3095248,
+      "runtimeSeconds": 0,
+      "queueSeconds": 1129.1205232143402,
+      "transferSeconds": 0,
+      "transferBytes": 0,
+      "interferenceSeconds": 0,
+      "overheadSeconds": 0,
+      "cost": 0,
+      "failureReason": "Interrupted by user before changing the machine lifecycle",
+      "metadata": {
+        "computePrice": {
+          "rate": null
+        },
+        "diskGiB": 2,
+        "diskPrice": {
+          "rate": null
+        },
+        "pricePerSecond": 0,
+        "runtimeId": "community-apls-local"
+      }
+    }
+  ],
+  "artifactMaterializations": null,
+  "artifactTransferRuns": [],
+  "cloudBilling": {
+    "costBasis": "VM compute and boot-disk lifecycle at on-demand marginal rates; not a provider invoice",
+    "excludedCosts": [
+      "network-egress",
+      "public-ipv4",
+      "image-storage",
+      "discounts-and-tax"
+    ],
+    "status": "estimated",
+    "estimatedCost": 0,
+    "knownCost": 0,
+    "instances": [],
+    "asOf": "2026-12-07T14:30:19.163763415Z"
+  },
+  "dataLocations": null,
+  "dataObjects": null,
+  "dataTransfers": [],
+  "events": [
+    {
+      "id": "2bd63069e8131b2516ce421bd63fda77",
+      "eventType": "execution.run.started",
+      "aggregateType": "execution_run",
+      "aggregateId": "community-frogwatch-occupancy-one-slot-v1",
+      "payload": {
+        "mode": "real",
+        "schedulePlanId": "community-frogwatch-occupancy-one-slot"
+      },
+      "occurredAt": "2026-12-07T13:59:46.971124103Z"
+    },
+    {
+      "id": "image-preparation:community-frogwatch-occupancy-one-slot-v1:1e4a6199-0656-4b1d-900c-25d4f9aa8054:community-frogwatch-occupancy-2002-v1-fit-american-toad:1",
+      "eventType": "execution.image-preparation.observed",
+      "aggregateType": "execution_run",
+      "aggregateId": "community-frogwatch-occupancy-one-slot-v1",
+      "payload": {
+        "activityId": "community-frogwatch-occupancy-2002-v1-fit-american-toad",
+        "attempt": 1,
+        "finishedAt": "2026-12-07T14:18:23.709734631Z",
+        "kind": "image-build",
+        "operationId": "1e4a6199-0656-4b1d-900c-25d4f9aa8054",
+        "startedAt": "2026-12-07T13:59:48.819548951Z",
+        "status": "completed"
+      },
+      "occurredAt": "2026-12-07T13:59:48.819548951Z"
+    },
+    {
+      "id": "image-preparation:community-frogwatch-occupancy-one-slot-v1:47397d3c-eddf-4952-89b9-bb48076c58b2:community-frogwatch-occupancy-2002-v1-fit-american-toad:1",
+      "eventType": "execution.image-preparation.observed",
+      "aggregateType": "execution_run",
+      "aggregateId": "community-frogwatch-occupancy-one-slot-v1",
+      "payload": {
+        "activityId": "community-frogwatch-occupancy-2002-v1-fit-american-toad",
+        "attempt": 1,
+        "finishedAt": "2026-12-07T14:18:28.682775806Z",
+        "kind": "image-cache-hit",
+        "operationId": "47397d3c-eddf-4952-89b9-bb48076c58b2",
+        "startedAt": "2026-12-07T14:18:28.568695116Z",
+        "status": "completed"
+      },
+      "occurredAt": "2026-12-07T14:18:28.568695116Z"
+    },
+    {
+      "id": "21345e67c8c3ef853f41f966aff4b359",
+      "eventType": "activity.started",
+      "aggregateType": "activity_execution",
+      "aggregateId": "community-frogwatch-occupancy-one-slot-v1:community-frogwatch-occupancy-2002-v1-fit-american-toad",
+      "payload": {
+        "activityId": "community-frogwatch-occupancy-2002-v1-fit-american-toad",
+        "attempt": 1,
+        "executionRunId": "community-frogwatch-occupancy-one-slot-v1",
+        "failureReason": "",
+        "runtimeId": "community-apls-local",
+        "runtimeSeconds": 0,
+        "status": "running"
+      },
+      "occurredAt": "2026-12-07T14:18:43.668801808Z"
+    },
+    {
+      "id": "a57541d027266a2389d3a70163d4965a",
+      "eventType": "activity.failed",
+      "aggregateType": "activity_execution",
+      "aggregateId": "community-frogwatch-occupancy-one-slot-v1:community-frogwatch-occupancy-2002-v1-fit-american-toad",
+      "payload": {
+        "activityId": "community-frogwatch-occupancy-2002-v1-fit-american-toad",
+        "attempt": 1,
+        "executionRunId": "community-frogwatch-occupancy-one-slot-v1",
+        "failureReason": "Interrupted by user before changing the machine lifecycle",
+        "runtimeId": "community-apls-local",
+        "runtimeSeconds": 0,
+        "status": "cancelled"
+      },
+      "occurredAt": "2026-12-07T14:27:56.311574041Z"
+    },
+    {
+      "id": "d388dc0f738fb699a1a0f8d9c8398f87",
+      "eventType": "execution.run.cancelled",
+      "aggregateType": "execution_run",
+      "aggregateId": "community-frogwatch-occupancy-one-slot-v1",
+      "payload": {
+        "reason": "Cancelled by user"
+      },
+      "occurredAt": "2026-12-07T14:27:56.587422003Z"
+    }
+  ],
+  "handles": [
+    {
+      "id": "community-frogwatch-occupancy-one-slot-v1:community-frogwatch-occupancy-2002-v1-fit-american-toad",
+      "runId": "community-frogwatch-occupancy-one-slot-v1",
+      "activityId": "community-frogwatch-occupancy-2002-v1-fit-american-toad",
+      "resourceId": "community-apls-slot-0",
+      "runtimeId": "community-apls-local",
+      "externalId": "aee7c6dfc15469cbfa0a1e094b725158d5593bd45d90830dc615a9abc5aaaee9",
+      "status": "stopped",
+      "startedAt": 1796653117.7003853,
+      "log": "[AKOFLOW INFO] Activity started on runtime community-apls-local.\n",
+      "metadata": {
+        "artifactObservationDriver": "filesystem-diff",
+        "artifactObservationRoot": "/akoflow/workspace/runs/community-frogwatch-occupancy-one-slot-v1/community-frogwatch-occupancy-2002-v1-fit-american-toad",
+        "dockerEnvironment": {
+          "architecture": "x86_64",
+          "cpuCores": 4,
+          "executionStyle": "native",
+          "kernel": "6.8.0-149-generic",
+          "memoryBytes": 4018028544,
+          "os": "linux",
+          "version": "29.10.1"
+        },
+        "dockerMetricCPUSeconds": 551.608342644763,
+        "dockerMetricObservedAt": 1796653671.7858381,
+        "executionImageArtifact": {
+          "artifactId": "origin-24f05b83873b06ad015c6967921a4cdb0c74c8acbddfd749567aadf7a1cfbc0c",
+          "digest": "sha256:a46876a5e748598d60c6a6e7c6487e2f5df5743d2e50cf49ba5b90cadfeb5fac",
+          "variantId": "variant-origin-run-fdf22366919345932335e583",
+          "version": "sha256:a46876a5e748598d60c6a6e7c6487e2f5df5743d2e50cf49ba5b90cadfeb5fac"
+        },
+        "executionTarget": "local-docker",
+        "imageObservation": {
+          "platform": "linux/amd64",
+          "requestedReference": "recipe-build-24f05b83873b06ad015c6967921a4cdb0c74c8acbddfd749567aadf7a1cfbc0c",
+          "runtimeImageId": "sha256:a46876a5e748598d60c6a6e7c6487e2f5df5743d2e50cf49ba5b90cadfeb5fac",
+          "status": "observed"
+        },
+        "localContainerName": "akoflow-community-frogwatch-occupancy-one-slot-v1-community-frogwatch-occupancy-2002-v1-fit-american-toad",
+        "submittedAt": 1796653117.7003853
+      }
+    }
+  ],
+  "infrastructureRuns": [],
+  "operationEvents": [],
+  "run": {
+    "id": "community-frogwatch-occupancy-one-slot-v1",
+    "schedulePlanId": "community-frogwatch-occupancy-one-slot",
+    "mode": "real",
+    "seed": 0,
+    "status": "cancelled",
+    "makespanSeconds": 0,
+    "cost": 0,
+    "failureReason": "Cancelled by user",
+    "activityCount": 1,
+    "breakdown": {
+      "computeSeconds": 0,
+      "transferSeconds": 0,
+      "queueSeconds": 1129.1205232143402,
+      "interferenceSeconds": 0,
+      "overheadSeconds": 0
+    },
+    "transferredBytes": 0,
+    "kind": "workflow",
+    "title": "community-frogwatch-occupancy-one-slot-v1",
+    "workflowId": "community-frogwatch-occupancy-2002-v1",
+    "workflowVersionId": "community-frogwatch-occupancy-2002-v1-v1",
+    "workflowName": "community-frogwatch-occupancy-2002-v1",
+    "environmentNames": [
+      "Community SpaceNet APLS local CPU"
+    ],
+    "startedAt": "2026-12-07T13:59:46Z",
+    "finishedAt": "2026-12-07T14:27:56Z"
+  },
+  "timeline": {
+    "startedAt": 1796651986,
+    "finishedAt": 1796653676,
+    "wallSeconds": 1690,
+    "computeMakespanSeconds": 0,
+    "coveredWallSeconds": 1687.4201378822327,
+    "unclassifiedWallSeconds": 2.579862117767334,
+    "totals": {
+      "imagePullSeconds": 0,
+      "imageBuildSeconds": 1114.8901858329773,
+      "resourceQueueSeconds": 14.116256713867188,
+      "provisionSeconds": 0,
+      "startSeconds": 0,
+      "validationSeconds": 0,
+      "executablePreparationSeconds": 0,
+      "workspaceTransferSeconds": 0,
+      "launchSeconds": 0,
+      "runtimeSeconds": 558.6091394424438,
+      "stopSeconds": 0,
+      "destroySeconds": 0
+    },
+    "phases": [
+      {
+        "id": "community-frogwatch-occupancy-one-slot-v1:community-frogwatch-occupancy-2002-v1-fit-american-toad:queue:0",
+        "category": "resource-queue",
+        "activityId": "community-frogwatch-occupancy-2002-v1-fit-american-toad",
+        "status": "completed",
+        "source": "derived-residual",
+        "startedAt": 1796651988.579862,
+        "finishedAt": 1796651988.8195488,
+        "durationSeconds": 0.2396867275238037
+      },
+      {
+        "attempt": 1,
+        "id": "1e4a6199-0656-4b1d-900c-25d4f9aa8054",
+        "category": "image-build",
+        "activityId": "community-frogwatch-occupancy-2002-v1-fit-american-toad",
+        "operationId": "1e4a6199-0656-4b1d-900c-25d4f9aa8054",
+        "status": "completed",
+        "source": "image-preparation",
+        "startedAt": 1796651988.8195488,
+        "finishedAt": 1796653103.7097347,
+        "durationSeconds": 1114.8901858329773
+      },
+      {
+        "id": "community-frogwatch-occupancy-one-slot-v1:community-frogwatch-occupancy-2002-v1-fit-american-toad:queue:1",
+        "category": "resource-queue",
+        "activityId": "community-frogwatch-occupancy-2002-v1-fit-american-toad",
+        "status": "completed",
+        "source": "derived-residual",
+        "startedAt": 1796653103.7097347,
+        "finishedAt": 1796653108.568695,
+        "durationSeconds": 4.858960390090942
+      },
+      {
+        "attempt": 1,
+        "id": "47397d3c-eddf-4952-89b9-bb48076c58b2",
+        "category": "image-cache-hit",
+        "activityId": "community-frogwatch-occupancy-2002-v1-fit-american-toad",
+        "operationId": "47397d3c-eddf-4952-89b9-bb48076c58b2",
+        "status": "completed",
+        "source": "image-preparation",
+        "startedAt": 1796653108.568695,
+        "finishedAt": 1796653108.6827757,
+        "durationSeconds": 0.11408066749572754
+      },
+      {
+        "id": "community-frogwatch-occupancy-one-slot-v1:community-frogwatch-occupancy-2002-v1-fit-american-toad:queue:2",
+        "category": "resource-queue",
+        "activityId": "community-frogwatch-occupancy-2002-v1-fit-american-toad",
+        "status": "completed",
+        "source": "derived-residual",
+        "startedAt": 1796653108.6827757,
+        "finishedAt": 1796653117.7003853,
+        "durationSeconds": 9.017609596252441
+      },
+      {
+        "id": "community-frogwatch-occupancy-one-slot-v1:community-frogwatch-occupancy-2002-v1-fit-american-toad:runtime",
+        "category": "runtime",
+        "activityId": "community-frogwatch-occupancy-2002-v1-fit-american-toad",
+        "status": "cancelled",
+        "source": "activity-handle",
+        "startedAt": 1796653117.7003853,
+        "finishedAt": 1796653676.3095248,
+        "durationSeconds": 558.6091394424438
+      }
+    ]
+  },
+  "workspaceLeases": [
+    {
+      "id": "workspace-lease-community-frogwatch-occupancy-one-slot-v1-community-frogwatch-occupancy-2002-v1-fit-american-toad-community-frogwatch-occupancy-2002-v1-aggregate",
+      "workspaceId": "workspace-community-frogwatch-occupancy-one-slot-v1-community-frogwatch-occupancy-2002-v1-fit-american-toad",
+      "runId": "community-frogwatch-occupancy-one-slot-v1",
+      "producerActivityId": "community-frogwatch-occupancy-2002-v1-fit-american-toad",
+      "consumerActivityId": "community-frogwatch-occupancy-2002-v1-aggregate",
+      "released": false
+    },
+    {
+      "id": "workspace-lease-community-frogwatch-occupancy-one-slot-v1-community-frogwatch-occupancy-2002-v1-fit-spring-peeper-community-frogwatch-occupancy-2002-v1-aggregate",
+      "workspaceId": "workspace-community-frogwatch-occupancy-one-slot-v1-community-frogwatch-occupancy-2002-v1-fit-spring-peeper",
+      "runId": "community-frogwatch-occupancy-one-slot-v1",
+      "producerActivityId": "community-frogwatch-occupancy-2002-v1-fit-spring-peeper",
+      "consumerActivityId": "community-frogwatch-occupancy-2002-v1-aggregate",
+      "released": false
+    }
+  ],
+  "workspaces": [
+    {
+      "id": "workspace-community-frogwatch-occupancy-one-slot-v1-community-frogwatch-occupancy-2002-v1-aggregate",
+      "runId": "community-frogwatch-occupancy-one-slot-v1",
+      "activityId": "community-frogwatch-occupancy-2002-v1-aggregate",
+      "environmentId": "community-apls-local-v1",
+      "resourceId": "community-apls-slot-0",
+      "runtimeId": "community-apls-local",
+      "uri": "file:///akoflow/workspace/runs/community-frogwatch-occupancy-one-slot-v1/community-frogwatch-occupancy-2002-v1-aggregate",
+      "executionPath": "/akoflow/workspace/runs/community-frogwatch-occupancy-one-slot-v1/community-frogwatch-occupancy-2002-v1-aggregate",
+      "observationPath": "/akoflow/workspace/runs/community-frogwatch-occupancy-one-slot-v1/community-frogwatch-occupancy-2002-v1-aggregate",
+      "driver": "local",
+      "state": "planned",
+      "retention": "final",
+      "isFinal": true,
+      "pinned": false,
+      "manifest": {},
+      "fileCount": 0,
+      "sizeBytes": 0,
+      "inputBytes": 0,
+      "outputBytes": 0,
+      "reclaimedBytes": 0,
+      "createdAt": "2026-12-07T13:59:48.101438619Z"
+    },
+    {
+      "id": "workspace-community-frogwatch-occupancy-one-slot-v1-community-frogwatch-occupancy-2002-v1-fit-american-toad",
+      "runId": "community-frogwatch-occupancy-one-slot-v1",
+      "activityId": "community-frogwatch-occupancy-2002-v1-fit-american-toad",
+      "environmentId": "community-apls-local-v1",
+      "resourceId": "community-apls-slot-0",
+      "runtimeId": "community-apls-local",
+      "uri": "file:///akoflow/workspace/runs/community-frogwatch-occupancy-one-slot-v1/community-frogwatch-occupancy-2002-v1-fit-american-toad",
+      "executionPath": "/akoflow/workspace/runs/community-frogwatch-occupancy-one-slot-v1/community-frogwatch-occupancy-2002-v1-fit-american-toad",
+      "observationPath": "/akoflow/workspace/runs/community-frogwatch-occupancy-one-slot-v1/community-frogwatch-occupancy-2002-v1-fit-american-toad",
+      "driver": "local",
+      "state": "active",
+      "retention": "intermediate",
+      "isFinal": false,
+      "pinned": false,
+      "manifest": {},
+      "fileCount": 0,
+      "sizeBytes": 0,
+      "inputBytes": 0,
+      "outputBytes": 0,
+      "reclaimedBytes": 0,
+      "createdAt": "2026-12-07T13:59:48.101438619Z"
+    },
+    {
+      "id": "workspace-community-frogwatch-occupancy-one-slot-v1-community-frogwatch-occupancy-2002-v1-fit-spring-peeper",
+      "runId": "community-frogwatch-occupancy-one-slot-v1",
+      "activityId": "community-frogwatch-occupancy-2002-v1-fit-spring-peeper",
+      "environmentId": "community-apls-local-v1",
+      "resourceId": "community-apls-slot-0",
+      "runtimeId": "community-apls-local",
+      "uri": "file:///akoflow/workspace/runs/community-frogwatch-occupancy-one-slot-v1/community-frogwatch-occupancy-2002-v1-fit-spring-peeper",
+      "executionPath": "/akoflow/workspace/runs/community-frogwatch-occupancy-one-slot-v1/community-frogwatch-occupancy-2002-v1-fit-spring-peeper",
+      "observationPath": "/akoflow/workspace/runs/community-frogwatch-occupancy-one-slot-v1/community-frogwatch-occupancy-2002-v1-fit-spring-peeper",
+      "driver": "local",
+      "state": "planned",
+      "retention": "intermediate",
+      "isFinal": false,
+      "pinned": false,
+      "manifest": {},
+      "fileCount": 0,
+      "sizeBytes": 0,
+      "inputBytes": 0,
+      "outputBytes": 0,
+      "reclaimedBytes": 0,
+      "createdAt": "2026-12-07T13:59:48.101438619Z"
+    }
+  ]
+}

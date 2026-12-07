@@ -1,0 +1,23 @@
+{
+  "runId": "nqueens-clean-main-ca7cc4e-n14",
+  "workflowUri": "akoflow://hub/publications/fe3b1172-d045-4b5d-8ea3-cf46f63758ea/versions/1",
+  "runtimeMainSha": "ca7cc4e6b71036257cd0d5534cc980227a0da7fe",
+  "status": "completed",
+  "activityStatus": "completed",
+  "activityRuntimeSeconds": 1.196260690689087,
+  "result": {
+    "n": 14,
+    "solutions": 365596,
+    "visitedNodes": 27358552,
+    "n4ControlSolutions": 2,
+    "validated": true,
+    "solverElapsedSeconds": 0.498176972
+  },
+  "stdoutSha256": "07f8db6e775bae2edaa5ac667220f165b70cae5852d6a62b14b41c221e0d4f15",
+  "imageDigest": "sha256:80f24e9bb007041b28b43776b8cd46ec4ffa9ff647a6f81d18f1a9a3b19f0676",
+  "buildRecipeDigest": "sha256:9d051c3f1c8c6006fb70b65b1f1e048b2ba23861f8435da5b86d7c94746ef0e5",
+  "buildContextDigest": "sha256:2f4ae3fa3543efedbb873a65e52982f8a51407823229a602c881460de7f2fafc",
+  "preflightBuildRequired": true,
+  "prebuildWorkflowImagePresent": false,
+  "registeredOutputFiles": 0
+}

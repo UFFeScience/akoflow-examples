@@ -1,0 +1,31 @@
+{
+  "supersededRuns": [
+    {
+      "runId": "community-matbench-steels-one-slot-v1",
+      "status": "failed",
+      "reason": "The workflow assumed zero-based Matbench task IDs; the official loader uses one-based IDs. The offset correction was verified by all five archived MAEs."
+    },
+    {
+      "runId": "community-matbench-steels-one-slot-v2",
+      "status": "completed",
+      "completedActivities": "7/7",
+      "reason": "Scientific scores passed, but compact row-level targets and prediction values were retained as intermediate files. Superseded to keep the published execution aggregate-only."
+    },
+    {
+      "runId": "community-matbench-steels-one-slot-v3",
+      "status": "completed",
+      "completedActivities": "7/7",
+      "reason": "Scientific scores and labeled figure passed, but compact row-level targets and prediction values were retained as intermediate files. Superseded to keep the published execution aggregate-only."
+    },
+    {
+      "runId": "community-matbench-steels-one-slot-v4",
+      "status": "failed",
+      "reason": "The scorer did not descend into the archived results[fold][data] object. Corrected before the final run."
+    }
+  ],
+  "referenceRunId": "community-matbench-steels-one-slot-v5",
+  "referenceRunStatus": "completed",
+  "referenceRunActivities": "7/7",
+  "referenceRunMakespanSeconds": 72.2680459022522,
+  "referenceRunAggregateOnly": true
+}

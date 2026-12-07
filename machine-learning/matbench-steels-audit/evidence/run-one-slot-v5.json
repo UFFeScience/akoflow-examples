@@ -1,0 +1,742 @@
+{
+  "activities": [
+    {
+      "activityId": "community-matbench-steels-v5-acquire-and-validate",
+      "attempt": 1,
+      "queueSeconds": 0,
+      "runtimeSeconds": 17.340237617492676,
+      "status": "completed",
+      "transferBytes": 0,
+      "transferSeconds": 0
+    },
+    {
+      "activityId": "community-matbench-steels-v5-score-fold-0",
+      "attempt": 1,
+      "queueSeconds": 0,
+      "runtimeSeconds": 3.3749043941497803,
+      "status": "completed",
+      "transferBytes": 25112,
+      "transferSeconds": 0.22048377990722656
+    },
+    {
+      "activityId": "community-matbench-steels-v5-score-fold-1",
+      "attempt": 1,
+      "queueSeconds": 0,
+      "runtimeSeconds": 3.2341017723083496,
+      "status": "completed",
+      "transferBytes": 25112,
+      "transferSeconds": 0.21969127655029297
+    },
+    {
+      "activityId": "community-matbench-steels-v5-score-fold-2",
+      "attempt": 1,
+      "queueSeconds": 0,
+      "runtimeSeconds": 3.347447633743286,
+      "status": "completed",
+      "transferBytes": 25112,
+      "transferSeconds": 0.2180159091949463
+    },
+    {
+      "activityId": "community-matbench-steels-v5-score-fold-3",
+      "attempt": 1,
+      "queueSeconds": 0,
+      "runtimeSeconds": 3.218195915222168,
+      "status": "completed",
+      "transferBytes": 25112,
+      "transferSeconds": 0.2181999683380127
+    },
+    {
+      "activityId": "community-matbench-steels-v5-score-fold-4",
+      "attempt": 1,
+      "queueSeconds": 0,
+      "runtimeSeconds": 3.3906455039978027,
+      "status": "completed",
+      "transferBytes": 25112,
+      "transferSeconds": 0.22019624710083008
+    },
+    {
+      "activityId": "community-matbench-steels-v5-aggregate-results",
+      "attempt": 1,
+      "queueSeconds": 0,
+      "runtimeSeconds": 1.475820541381836,
+      "status": "completed",
+      "transferBytes": 27449,
+      "transferSeconds": 3.8431620597839355
+    }
+  ],
+  "metrics": {
+    "activityCount": 7,
+    "sampleCount": 8
+  },
+  "run": {
+    "activityCount": 7,
+    "breakdown": {
+      "computeSeconds": 35.3813533782959,
+      "interferenceSeconds": 0,
+      "overheadSeconds": 0,
+      "queueSeconds": 0,
+      "transferSeconds": 4.939749240875244
+    },
+    "completedActivityCount": 7,
+    "cost": 0,
+    "environmentNames": [
+      "Community SpaceNet APLS local CPU"
+    ],
+    "finishedAt": "2026-12-07T17:25:00Z",
+    "id": "community-matbench-steels-one-slot-v5",
+    "kind": "workflow",
+    "makespanSeconds": 72.2680459022522,
+    "mode": "real",
+    "schedulePlanId": "community-matbench-steels-one-slot-v5",
+    "seed": 0,
+    "startedAt": "2026-12-07T17:23:26Z",
+    "status": "completed",
+    "title": "community-matbench-steels-one-slot-v5",
+    "transferredBytes": 153009,
+    "workflowId": "community-matbench-steels-v5",
+    "workflowName": "community-matbench-steels-v5",
+    "workflowVersionId": "community-matbench-steels-v5-v1"
+  },
+  "timeline": {
+    "computeMakespanSeconds": 72.2680459022522,
+    "coveredWallSeconds": 75.41054153442383,
+    "finishedAt": 1796664300,
+    "phases": [
+      {
+        "activityId": "community-matbench-steels-v5-acquire-and-validate",
+        "category": "resource-queue",
+        "durationSeconds": 0.8901472091674805,
+        "finishedAt": 1796664209.984235,
+        "id": "community-matbench-steels-one-slot-v5:community-matbench-steels-v5-acquire-and-validate:queue:0",
+        "source": "derived-residual",
+        "startedAt": 1796664209.0940878,
+        "status": "completed"
+      },
+      {
+        "activityId": "community-matbench-steels-v5-acquire-and-validate",
+        "attempt": 1,
+        "category": "image-build",
+        "durationSeconds": 12.740534782409668,
+        "finishedAt": 1796664222.7247698,
+        "id": "cf9d8433-4727-404e-ad9d-69e6a937d84b",
+        "operationId": "cf9d8433-4727-404e-ad9d-69e6a937d84b",
+        "source": "image-preparation",
+        "startedAt": 1796664209.984235,
+        "status": "completed"
+      },
+      {
+        "activityId": "community-matbench-steels-v5-acquire-and-validate",
+        "category": "resource-queue",
+        "durationSeconds": 0.48273396492004395,
+        "finishedAt": 1796664223.2075038,
+        "id": "community-matbench-steels-one-slot-v5:community-matbench-steels-v5-acquire-and-validate:queue:1",
+        "source": "derived-residual",
+        "startedAt": 1796664222.7247698,
+        "status": "completed"
+      },
+      {
+        "activityId": "community-matbench-steels-v5-acquire-and-validate",
+        "attempt": 1,
+        "category": "image-cache-hit",
+        "durationSeconds": 0.04861736297607422,
+        "finishedAt": 1796664223.2561212,
+        "id": "c8efb8bc-d416-454a-8675-1b59d3ee2399",
+        "operationId": "c8efb8bc-d416-454a-8675-1b59d3ee2399",
+        "source": "image-preparation",
+        "startedAt": 1796664223.2075038,
+        "status": "completed"
+      },
+      {
+        "activityId": "community-matbench-steels-v5-acquire-and-validate",
+        "category": "resource-queue",
+        "durationSeconds": 2.0504846572875977,
+        "finishedAt": 1796664225.3066058,
+        "id": "community-matbench-steels-one-slot-v5:community-matbench-steels-v5-acquire-and-validate:queue:2",
+        "source": "derived-residual",
+        "startedAt": 1796664223.2561212,
+        "status": "completed"
+      },
+      {
+        "activityId": "community-matbench-steels-v5-acquire-and-validate",
+        "category": "runtime",
+        "durationSeconds": 17.340237617492676,
+        "finishedAt": 1796664242.6468434,
+        "id": "community-matbench-steels-one-slot-v5:community-matbench-steels-v5-acquire-and-validate:runtime",
+        "source": "activity-handle",
+        "startedAt": 1796664225.3066058,
+        "status": "completed"
+      },
+      {
+        "activityId": "community-matbench-steels-v5-score-fold-0",
+        "category": "resource-queue",
+        "durationSeconds": 0.20914483070373535,
+        "finishedAt": 1796664244.8322406,
+        "id": "community-matbench-steels-one-slot-v5:community-matbench-steels-v5-score-fold-0:queue:0",
+        "source": "derived-residual",
+        "startedAt": 1796664244.6230958,
+        "status": "completed"
+      },
+      {
+        "activityId": "community-matbench-steels-v5-score-fold-0",
+        "attempt": 1,
+        "category": "image-cache-hit",
+        "durationSeconds": 1.430511474609375e-06,
+        "finishedAt": 1796664244.832242,
+        "id": "99d3abd8-f7ee-4ae3-a60e-3561fab69431",
+        "operationId": "99d3abd8-f7ee-4ae3-a60e-3561fab69431",
+        "source": "image-preparation",
+        "startedAt": 1796664244.8322406,
+        "status": "completed"
+      },
+      {
+        "activityId": "community-matbench-steels-v5-score-fold-0",
+        "category": "resource-queue",
+        "durationSeconds": 0.25906801223754883,
+        "finishedAt": 1796664245.09131,
+        "id": "community-matbench-steels-one-slot-v5:community-matbench-steels-v5-score-fold-0:queue:1",
+        "source": "derived-residual",
+        "startedAt": 1796664244.832242,
+        "status": "completed"
+      },
+      {
+        "activityId": "community-matbench-steels-v5-score-fold-0",
+        "category": "workspace-transfer",
+        "durationSeconds": 0.22048377990722656,
+        "finishedAt": 1796664245.3117938,
+        "id": "community-matbench-steels-one-slot-v5:community-matbench-steels-v5-score-fold-0:transfer-workspace-community-matbench-steels-one-slot-v5-community-matbench-steels-v5-score-fold-0-0",
+        "source": "transfer-observation",
+        "startedAt": 1796664245.09131,
+        "status": "completed",
+        "transferId": "community-matbench-steels-one-slot-v5:community-matbench-steels-v5-score-fold-0:transfer-workspace-community-matbench-steels-one-slot-v5-community-matbench-steels-v5-score-fold-0-0"
+      },
+      {
+        "activityId": "community-matbench-steels-v5-score-fold-0",
+        "category": "launch",
+        "durationSeconds": 1.4302825927734375,
+        "finishedAt": 1796664246.7420764,
+        "id": "community-matbench-steels-one-slot-v5:community-matbench-steels-v5-score-fold-0:launch",
+        "source": "task-metadata",
+        "startedAt": 1796664245.3117938,
+        "status": "completed"
+      },
+      {
+        "activityId": "community-matbench-steels-v5-score-fold-0",
+        "attempt": 1,
+        "category": "image-cache-hit",
+        "durationSeconds": 0.04624509811401367,
+        "finishedAt": 1796664246.7883215,
+        "id": "fbb890ae-864f-4432-a042-ced1dbfb1f81",
+        "operationId": "fbb890ae-864f-4432-a042-ced1dbfb1f81",
+        "source": "image-preparation",
+        "startedAt": 1796664246.7420764,
+        "status": "completed"
+      },
+      {
+        "activityId": "community-matbench-steels-v5-score-fold-0",
+        "category": "launch",
+        "durationSeconds": 1.7938868999481201,
+        "finishedAt": 1796664248.5822084,
+        "id": "community-matbench-steels-one-slot-v5:community-matbench-steels-v5-score-fold-0:launch:1",
+        "source": "task-metadata",
+        "startedAt": 1796664246.7883215,
+        "status": "completed"
+      },
+      {
+        "activityId": "community-matbench-steels-v5-score-fold-0",
+        "category": "runtime",
+        "durationSeconds": 3.3749043941497803,
+        "finishedAt": 1796664251.9571128,
+        "id": "community-matbench-steels-one-slot-v5:community-matbench-steels-v5-score-fold-0:runtime",
+        "source": "activity-handle",
+        "startedAt": 1796664248.5822084,
+        "status": "completed"
+      },
+      {
+        "activityId": "community-matbench-steels-v5-score-fold-1",
+        "category": "resource-queue",
+        "durationSeconds": 0.20830702781677246,
+        "finishedAt": 1796664254.2614791,
+        "id": "community-matbench-steels-one-slot-v5:community-matbench-steels-v5-score-fold-1:queue:0",
+        "source": "derived-residual",
+        "startedAt": 1796664254.053172,
+        "status": "completed"
+      },
+      {
+        "activityId": "community-matbench-steels-v5-score-fold-1",
+        "attempt": 1,
+        "category": "image-cache-hit",
+        "durationSeconds": 1.1920928955078125e-06,
+        "finishedAt": 1796664254.2614803,
+        "id": "ae4d291e-7588-44d5-b224-b2e1538172f0",
+        "operationId": "ae4d291e-7588-44d5-b224-b2e1538172f0",
+        "source": "image-preparation",
+        "startedAt": 1796664254.2614791,
+        "status": "completed"
+      },
+      {
+        "activityId": "community-matbench-steels-v5-score-fold-1",
+        "category": "resource-queue",
+        "durationSeconds": 0.304046630859375,
+        "finishedAt": 1796664254.565527,
+        "id": "community-matbench-steels-one-slot-v5:community-matbench-steels-v5-score-fold-1:queue:1",
+        "source": "derived-residual",
+        "startedAt": 1796664254.2614803,
+        "status": "completed"
+      },
+      {
+        "activityId": "community-matbench-steels-v5-score-fold-1",
+        "category": "workspace-transfer",
+        "durationSeconds": 0.21969127655029297,
+        "finishedAt": 1796664254.7852182,
+        "id": "community-matbench-steels-one-slot-v5:community-matbench-steels-v5-score-fold-1:transfer-workspace-community-matbench-steels-one-slot-v5-community-matbench-steels-v5-score-fold-1-0",
+        "source": "transfer-observation",
+        "startedAt": 1796664254.565527,
+        "status": "completed",
+        "transferId": "community-matbench-steels-one-slot-v5:community-matbench-steels-v5-score-fold-1:transfer-workspace-community-matbench-steels-one-slot-v5-community-matbench-steels-v5-score-fold-1-0"
+      },
+      {
+        "activityId": "community-matbench-steels-v5-score-fold-1",
+        "category": "launch",
+        "durationSeconds": 1.2779769897460938,
+        "finishedAt": 1796664256.0631952,
+        "id": "community-matbench-steels-one-slot-v5:community-matbench-steels-v5-score-fold-1:launch",
+        "source": "task-metadata",
+        "startedAt": 1796664254.7852182,
+        "status": "completed"
+      },
+      {
+        "activityId": "community-matbench-steels-v5-score-fold-1",
+        "attempt": 1,
+        "category": "image-cache-hit",
+        "durationSeconds": 0.05290818214416504,
+        "finishedAt": 1796664256.1161034,
+        "id": "ed04b096-ccab-4906-97d8-802f14832e6a",
+        "operationId": "ed04b096-ccab-4906-97d8-802f14832e6a",
+        "source": "image-preparation",
+        "startedAt": 1796664256.0631952,
+        "status": "completed"
+      },
+      {
+        "activityId": "community-matbench-steels-v5-score-fold-1",
+        "category": "launch",
+        "durationSeconds": 2.173515796661377,
+        "finishedAt": 1796664258.2896192,
+        "id": "community-matbench-steels-one-slot-v5:community-matbench-steels-v5-score-fold-1:launch:1",
+        "source": "task-metadata",
+        "startedAt": 1796664256.1161034,
+        "status": "completed"
+      },
+      {
+        "activityId": "community-matbench-steels-v5-score-fold-1",
+        "category": "runtime",
+        "durationSeconds": 3.2341017723083496,
+        "finishedAt": 1796664261.523721,
+        "id": "community-matbench-steels-one-slot-v5:community-matbench-steels-v5-score-fold-1:runtime",
+        "source": "activity-handle",
+        "startedAt": 1796664258.2896192,
+        "status": "completed"
+      },
+      {
+        "activityId": "community-matbench-steels-v5-score-fold-2",
+        "category": "resource-queue",
+        "durationSeconds": 0.3291945457458496,
+        "finishedAt": 1796664263.7214613,
+        "id": "community-matbench-steels-one-slot-v5:community-matbench-steels-v5-score-fold-2:queue:0",
+        "source": "derived-residual",
+        "startedAt": 1796664263.3922668,
+        "status": "completed"
+      },
+      {
+        "activityId": "community-matbench-steels-v5-score-fold-2",
+        "attempt": 1,
+        "category": "image-cache-hit",
+        "durationSeconds": 9.5367431640625e-07,
+        "finishedAt": 1796664263.7214622,
+        "id": "83398237-a4c5-4925-9ffc-e3987acc67be",
+        "operationId": "83398237-a4c5-4925-9ffc-e3987acc67be",
+        "source": "image-preparation",
+        "startedAt": 1796664263.7214613,
+        "status": "completed"
+      },
+      {
+        "activityId": "community-matbench-steels-v5-score-fold-2",
+        "category": "resource-queue",
+        "durationSeconds": 0.2052452564239502,
+        "finishedAt": 1796664263.9267075,
+        "id": "community-matbench-steels-one-slot-v5:community-matbench-steels-v5-score-fold-2:queue:1",
+        "source": "derived-residual",
+        "startedAt": 1796664263.7214622,
+        "status": "completed"
+      },
+      {
+        "activityId": "community-matbench-steels-v5-score-fold-2",
+        "category": "workspace-transfer",
+        "durationSeconds": 0.2180159091949463,
+        "finishedAt": 1796664264.1447234,
+        "id": "community-matbench-steels-one-slot-v5:community-matbench-steels-v5-score-fold-2:transfer-workspace-community-matbench-steels-one-slot-v5-community-matbench-steels-v5-score-fold-2-0",
+        "source": "transfer-observation",
+        "startedAt": 1796664263.9267075,
+        "status": "completed",
+        "transferId": "community-matbench-steels-one-slot-v5:community-matbench-steels-v5-score-fold-2:transfer-workspace-community-matbench-steels-one-slot-v5-community-matbench-steels-v5-score-fold-2-0"
+      },
+      {
+        "activityId": "community-matbench-steels-v5-score-fold-2",
+        "category": "launch",
+        "durationSeconds": 0.22920513153076172,
+        "finishedAt": 1796664264.3739285,
+        "id": "community-matbench-steels-one-slot-v5:community-matbench-steels-v5-score-fold-2:launch",
+        "source": "task-metadata",
+        "startedAt": 1796664264.1447234,
+        "status": "completed"
+      },
+      {
+        "activityId": "community-matbench-steels-v5-score-fold-2",
+        "attempt": 1,
+        "category": "image-cache-hit",
+        "durationSeconds": 0.04767894744873047,
+        "finishedAt": 1796664264.4216075,
+        "id": "ce27d435-78b5-47c2-8870-bcc9c8dd5711",
+        "operationId": "ce27d435-78b5-47c2-8870-bcc9c8dd5711",
+        "source": "image-preparation",
+        "startedAt": 1796664264.3739285,
+        "status": "completed"
+      },
+      {
+        "activityId": "community-matbench-steels-v5-score-fold-2",
+        "category": "launch",
+        "durationSeconds": 1.744924545288086,
+        "finishedAt": 1796664266.166532,
+        "id": "community-matbench-steels-one-slot-v5:community-matbench-steels-v5-score-fold-2:launch:1",
+        "source": "task-metadata",
+        "startedAt": 1796664264.4216075,
+        "status": "completed"
+      },
+      {
+        "activityId": "community-matbench-steels-v5-score-fold-2",
+        "category": "runtime",
+        "durationSeconds": 3.347447633743286,
+        "finishedAt": 1796664269.5139797,
+        "id": "community-matbench-steels-one-slot-v5:community-matbench-steels-v5-score-fold-2:runtime",
+        "source": "activity-handle",
+        "startedAt": 1796664266.166532,
+        "status": "completed"
+      },
+      {
+        "activityId": "community-matbench-steels-v5-score-fold-3",
+        "category": "resource-queue",
+        "durationSeconds": 0.27892398834228516,
+        "finishedAt": 1796664271.6238315,
+        "id": "community-matbench-steels-one-slot-v5:community-matbench-steels-v5-score-fold-3:queue:0",
+        "source": "derived-residual",
+        "startedAt": 1796664271.3449075,
+        "status": "completed"
+      },
+      {
+        "activityId": "community-matbench-steels-v5-score-fold-3",
+        "attempt": 1,
+        "category": "image-cache-hit",
+        "durationSeconds": 7.152557373046875e-07,
+        "finishedAt": 1796664271.6238322,
+        "id": "af22f0b9-db4c-40cb-971c-4338b1cbcd58",
+        "operationId": "af22f0b9-db4c-40cb-971c-4338b1cbcd58",
+        "source": "image-preparation",
+        "startedAt": 1796664271.6238315,
+        "status": "completed"
+      },
+      {
+        "activityId": "community-matbench-steels-v5-score-fold-3",
+        "category": "resource-queue",
+        "durationSeconds": 0.21136808395385742,
+        "finishedAt": 1796664271.8352003,
+        "id": "community-matbench-steels-one-slot-v5:community-matbench-steels-v5-score-fold-3:queue:1",
+        "source": "derived-residual",
+        "startedAt": 1796664271.6238322,
+        "status": "completed"
+      },
+      {
+        "activityId": "community-matbench-steels-v5-score-fold-3",
+        "category": "workspace-transfer",
+        "durationSeconds": 0.2181999683380127,
+        "finishedAt": 1796664272.0534003,
+        "id": "community-matbench-steels-one-slot-v5:community-matbench-steels-v5-score-fold-3:transfer-workspace-community-matbench-steels-one-slot-v5-community-matbench-steels-v5-score-fold-3-0",
+        "source": "transfer-observation",
+        "startedAt": 1796664271.8352003,
+        "status": "completed",
+        "transferId": "community-matbench-steels-one-slot-v5:community-matbench-steels-v5-score-fold-3:transfer-workspace-community-matbench-steels-one-slot-v5-community-matbench-steels-v5-score-fold-3-0"
+      },
+      {
+        "activityId": "community-matbench-steels-v5-score-fold-3",
+        "category": "launch",
+        "durationSeconds": 0.24498486518859863,
+        "finishedAt": 1796664272.2983851,
+        "id": "community-matbench-steels-one-slot-v5:community-matbench-steels-v5-score-fold-3:launch",
+        "source": "task-metadata",
+        "startedAt": 1796664272.0534003,
+        "status": "completed"
+      },
+      {
+        "activityId": "community-matbench-steels-v5-score-fold-3",
+        "attempt": 1,
+        "category": "image-cache-hit",
+        "durationSeconds": 0.05121326446533203,
+        "finishedAt": 1796664272.3495984,
+        "id": "c976efa2-8d48-4375-af43-4cfbd7f1e943",
+        "operationId": "c976efa2-8d48-4375-af43-4cfbd7f1e943",
+        "source": "image-preparation",
+        "startedAt": 1796664272.2983851,
+        "status": "completed"
+      },
+      {
+        "activityId": "community-matbench-steels-v5-score-fold-3",
+        "category": "launch",
+        "durationSeconds": 1.727201223373413,
+        "finishedAt": 1796664274.0767996,
+        "id": "community-matbench-steels-one-slot-v5:community-matbench-steels-v5-score-fold-3:launch:1",
+        "source": "task-metadata",
+        "startedAt": 1796664272.3495984,
+        "status": "completed"
+      },
+      {
+        "activityId": "community-matbench-steels-v5-score-fold-3",
+        "category": "runtime",
+        "durationSeconds": 3.218195915222168,
+        "finishedAt": 1796664277.2949955,
+        "id": "community-matbench-steels-one-slot-v5:community-matbench-steels-v5-score-fold-3:runtime",
+        "source": "activity-handle",
+        "startedAt": 1796664274.0767996,
+        "status": "completed"
+      },
+      {
+        "activityId": "community-matbench-steels-v5-score-fold-4",
+        "category": "resource-queue",
+        "durationSeconds": 0.22028040885925293,
+        "finishedAt": 1796664280.3616478,
+        "id": "community-matbench-steels-one-slot-v5:community-matbench-steels-v5-score-fold-4:queue:0",
+        "source": "derived-residual",
+        "startedAt": 1796664280.1413674,
+        "status": "completed"
+      },
+      {
+        "activityId": "community-matbench-steels-v5-score-fold-4",
+        "attempt": 1,
+        "category": "image-cache-hit",
+        "durationSeconds": 7.152557373046875e-07,
+        "finishedAt": 1796664280.3616486,
+        "id": "d2f313d0-b55f-40d6-9867-65096505ba6c",
+        "operationId": "d2f313d0-b55f-40d6-9867-65096505ba6c",
+        "source": "image-preparation",
+        "startedAt": 1796664280.3616478,
+        "status": "completed"
+      },
+      {
+        "activityId": "community-matbench-steels-v5-score-fold-4",
+        "category": "resource-queue",
+        "durationSeconds": 0.2938041687011719,
+        "finishedAt": 1796664280.6554527,
+        "id": "community-matbench-steels-one-slot-v5:community-matbench-steels-v5-score-fold-4:queue:1",
+        "source": "derived-residual",
+        "startedAt": 1796664280.3616486,
+        "status": "completed"
+      },
+      {
+        "activityId": "community-matbench-steels-v5-score-fold-4",
+        "category": "workspace-transfer",
+        "durationSeconds": 0.22019624710083008,
+        "finishedAt": 1796664280.875649,
+        "id": "community-matbench-steels-one-slot-v5:community-matbench-steels-v5-score-fold-4:transfer-workspace-community-matbench-steels-one-slot-v5-community-matbench-steels-v5-score-fold-4-0",
+        "source": "transfer-observation",
+        "startedAt": 1796664280.6554527,
+        "status": "completed",
+        "transferId": "community-matbench-steels-one-slot-v5:community-matbench-steels-v5-score-fold-4:transfer-workspace-community-matbench-steels-one-slot-v5-community-matbench-steels-v5-score-fold-4-0"
+      },
+      {
+        "activityId": "community-matbench-steels-v5-score-fold-4",
+        "category": "launch",
+        "durationSeconds": 0.3990318775177002,
+        "finishedAt": 1796664281.2746809,
+        "id": "community-matbench-steels-one-slot-v5:community-matbench-steels-v5-score-fold-4:launch",
+        "source": "task-metadata",
+        "startedAt": 1796664280.875649,
+        "status": "completed"
+      },
+      {
+        "activityId": "community-matbench-steels-v5-score-fold-4",
+        "attempt": 1,
+        "category": "image-cache-hit",
+        "durationSeconds": 0.05198359489440918,
+        "finishedAt": 1796664281.3266644,
+        "id": "5413420f-688c-427e-89cc-5630d94ce14b",
+        "operationId": "5413420f-688c-427e-89cc-5630d94ce14b",
+        "source": "image-preparation",
+        "startedAt": 1796664281.2746809,
+        "status": "completed"
+      },
+      {
+        "activityId": "community-matbench-steels-v5-score-fold-4",
+        "category": "launch",
+        "durationSeconds": 1.9251174926757812,
+        "finishedAt": 1796664283.251782,
+        "id": "community-matbench-steels-one-slot-v5:community-matbench-steels-v5-score-fold-4:launch:1",
+        "source": "task-metadata",
+        "startedAt": 1796664281.3266644,
+        "status": "completed"
+      },
+      {
+        "activityId": "community-matbench-steels-v5-score-fold-4",
+        "category": "runtime",
+        "durationSeconds": 3.3906455039978027,
+        "finishedAt": 1796664286.6424274,
+        "id": "community-matbench-steels-one-slot-v5:community-matbench-steels-v5-score-fold-4:runtime",
+        "source": "activity-handle",
+        "startedAt": 1796664283.251782,
+        "status": "completed"
+      },
+      {
+        "activityId": "community-matbench-steels-v5-aggregate-results",
+        "category": "resource-queue",
+        "durationSeconds": 0.21940851211547852,
+        "finishedAt": 1796664289.3137012,
+        "id": "community-matbench-steels-one-slot-v5:community-matbench-steels-v5-aggregate-results:queue:0",
+        "source": "derived-residual",
+        "startedAt": 1796664289.0942926,
+        "status": "completed"
+      },
+      {
+        "activityId": "community-matbench-steels-v5-aggregate-results",
+        "attempt": 1,
+        "category": "image-cache-hit",
+        "durationSeconds": 9.5367431640625e-07,
+        "finishedAt": 1796664289.313702,
+        "id": "80940430-b271-4b29-ba14-cae9bec424e9",
+        "operationId": "80940430-b271-4b29-ba14-cae9bec424e9",
+        "source": "image-preparation",
+        "startedAt": 1796664289.3137012,
+        "status": "completed"
+      },
+      {
+        "activityId": "community-matbench-steels-v5-aggregate-results",
+        "category": "resource-queue",
+        "durationSeconds": 0.5493924617767334,
+        "finishedAt": 1796664289.8630946,
+        "id": "community-matbench-steels-one-slot-v5:community-matbench-steels-v5-aggregate-results:queue:1",
+        "source": "derived-residual",
+        "startedAt": 1796664289.313702,
+        "status": "completed"
+      },
+      {
+        "activityId": "community-matbench-steels-v5-aggregate-results",
+        "category": "workspace-transfer",
+        "durationSeconds": 0.4414653778076172,
+        "finishedAt": 1796664290.30456,
+        "id": "community-matbench-steels-one-slot-v5:community-matbench-steels-v5-aggregate-results:transfer-workspace-community-matbench-steels-one-slot-v5-community-matbench-steels-v5-aggregate-results-0",
+        "source": "transfer-observation",
+        "startedAt": 1796664289.8630946,
+        "status": "completed",
+        "transferId": "community-matbench-steels-one-slot-v5:community-matbench-steels-v5-aggregate-results:transfer-workspace-community-matbench-steels-one-slot-v5-community-matbench-steels-v5-aggregate-results-0"
+      },
+      {
+        "activityId": "community-matbench-steels-v5-aggregate-results",
+        "category": "workspace-transfer",
+        "durationSeconds": 0.6060836315155029,
+        "finishedAt": 1796664290.4691782,
+        "id": "community-matbench-steels-one-slot-v5:community-matbench-steels-v5-aggregate-results:transfer-workspace-community-matbench-steels-one-slot-v5-community-matbench-steels-v5-aggregate-results-1",
+        "source": "transfer-observation",
+        "startedAt": 1796664289.8630946,
+        "status": "completed",
+        "transferId": "community-matbench-steels-one-slot-v5:community-matbench-steels-v5-aggregate-results:transfer-workspace-community-matbench-steels-one-slot-v5-community-matbench-steels-v5-aggregate-results-1"
+      },
+      {
+        "activityId": "community-matbench-steels-v5-aggregate-results",
+        "category": "workspace-transfer",
+        "durationSeconds": 0.7695484161376953,
+        "finishedAt": 1796664290.632643,
+        "id": "community-matbench-steels-one-slot-v5:community-matbench-steels-v5-aggregate-results:transfer-workspace-community-matbench-steels-one-slot-v5-community-matbench-steels-v5-aggregate-results-2",
+        "source": "transfer-observation",
+        "startedAt": 1796664289.8630946,
+        "status": "completed",
+        "transferId": "community-matbench-steels-one-slot-v5:community-matbench-steels-v5-aggregate-results:transfer-workspace-community-matbench-steels-one-slot-v5-community-matbench-steels-v5-aggregate-results-2"
+      },
+      {
+        "activityId": "community-matbench-steels-v5-aggregate-results",
+        "category": "workspace-transfer",
+        "durationSeconds": 0.9312682151794434,
+        "finishedAt": 1796664290.7943628,
+        "id": "community-matbench-steels-one-slot-v5:community-matbench-steels-v5-aggregate-results:transfer-workspace-community-matbench-steels-one-slot-v5-community-matbench-steels-v5-aggregate-results-3",
+        "source": "transfer-observation",
+        "startedAt": 1796664289.8630946,
+        "status": "completed",
+        "transferId": "community-matbench-steels-one-slot-v5:community-matbench-steels-v5-aggregate-results:transfer-workspace-community-matbench-steels-one-slot-v5-community-matbench-steels-v5-aggregate-results-3"
+      },
+      {
+        "activityId": "community-matbench-steels-v5-aggregate-results",
+        "category": "workspace-transfer",
+        "durationSeconds": 1.0947964191436768,
+        "finishedAt": 1796664290.957891,
+        "id": "community-matbench-steels-one-slot-v5:community-matbench-steels-v5-aggregate-results:transfer-workspace-community-matbench-steels-one-slot-v5-community-matbench-steels-v5-aggregate-results-4",
+        "source": "transfer-observation",
+        "startedAt": 1796664289.8630946,
+        "status": "completed",
+        "transferId": "community-matbench-steels-one-slot-v5:community-matbench-steels-v5-aggregate-results:transfer-workspace-community-matbench-steels-one-slot-v5-community-matbench-steels-v5-aggregate-results-4"
+      },
+      {
+        "activityId": "community-matbench-steels-v5-aggregate-results",
+        "category": "launch",
+        "durationSeconds": 3.2286107540130615,
+        "finishedAt": 1796664294.1865017,
+        "id": "community-matbench-steels-one-slot-v5:community-matbench-steels-v5-aggregate-results:launch",
+        "source": "task-metadata",
+        "startedAt": 1796664290.957891,
+        "status": "completed"
+      },
+      {
+        "activityId": "community-matbench-steels-v5-aggregate-results",
+        "attempt": 1,
+        "category": "image-cache-hit",
+        "durationSeconds": 0.05871701240539551,
+        "finishedAt": 1796664294.2452188,
+        "id": "8914b7db-b778-455d-9fc8-3ad6378781a8",
+        "operationId": "8914b7db-b778-455d-9fc8-3ad6378781a8",
+        "source": "image-preparation",
+        "startedAt": 1796664294.1865017,
+        "status": "completed"
+      },
+      {
+        "activityId": "community-matbench-steels-v5-aggregate-results",
+        "category": "launch",
+        "durationSeconds": 1.8536124229431152,
+        "finishedAt": 1796664296.0988312,
+        "id": "community-matbench-steels-one-slot-v5:community-matbench-steels-v5-aggregate-results:launch:1",
+        "source": "task-metadata",
+        "startedAt": 1796664294.2452188,
+        "status": "completed"
+      },
+      {
+        "activityId": "community-matbench-steels-v5-aggregate-results",
+        "category": "runtime",
+        "durationSeconds": 1.475820541381836,
+        "finishedAt": 1796664297.5746517,
+        "id": "community-matbench-steels-one-slot-v5:community-matbench-steels-v5-aggregate-results:runtime",
+        "source": "activity-handle",
+        "startedAt": 1796664296.0988312,
+        "status": "completed"
+      }
+    ],
+    "startedAt": 1796664206,
+    "totals": {
+      "destroySeconds": 0,
+      "executablePreparationSeconds": 0,
+      "imageBuildSeconds": 12.740534782409668,
+      "imagePullSeconds": 0,
+      "launchSeconds": 18.028350591659546,
+      "provisionSeconds": 0,
+      "resourceQueueSeconds": 6.711549758911133,
+      "runtimeSeconds": 35.3813533782959,
+      "startSeconds": 0,
+      "stopSeconds": 0,
+      "validationSeconds": 0,
+      "workspaceTransferSeconds": 4.939749240875244
+    },
+    "unclassifiedWallSeconds": 18.589458465576172,
+    "wallSeconds": 94
+  }
+}

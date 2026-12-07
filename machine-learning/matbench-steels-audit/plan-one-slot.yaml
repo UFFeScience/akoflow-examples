@@ -1,0 +1,18 @@
+plan:
+  id: community-matbench-steels-one-slot-v5
+  workflowVersionId: community-matbench-steels-v5-v1
+  executionScopeId: community-matbench-steels-scope
+  networkTopologyId: community-matbench-steels-topology
+  source: imported
+  algorithm: manual
+  algorithmVersion: "1"
+  objective: custom
+  predicted: {makespanSeconds: 180, cost: 0, feasible: true}
+  assignments:
+    - {id: matbench-stage-v5, activityId: community-matbench-steels-v5-acquire-and-validate, resourceId: community-apls-slot-0, orderOnResource: 0, metadata: {runtimeId: community-apls-local}}
+    - {id: matbench-fold-0-v5, activityId: community-matbench-steels-v5-score-fold-0, resourceId: community-apls-slot-0, orderOnResource: 1, metadata: {runtimeId: community-apls-local}}
+    - {id: matbench-fold-1-v5, activityId: community-matbench-steels-v5-score-fold-1, resourceId: community-apls-slot-0, orderOnResource: 2, metadata: {runtimeId: community-apls-local}}
+    - {id: matbench-fold-2-v5, activityId: community-matbench-steels-v5-score-fold-2, resourceId: community-apls-slot-0, orderOnResource: 3, metadata: {runtimeId: community-apls-local}}
+    - {id: matbench-fold-3-v5, activityId: community-matbench-steels-v5-score-fold-3, resourceId: community-apls-slot-0, orderOnResource: 4, metadata: {runtimeId: community-apls-local}}
+    - {id: matbench-fold-4-v5, activityId: community-matbench-steels-v5-score-fold-4, resourceId: community-apls-slot-0, orderOnResource: 5, metadata: {runtimeId: community-apls-local}}
+    - {id: matbench-aggregate-v5, activityId: community-matbench-steels-v5-aggregate-results, resourceId: community-apls-slot-0, orderOnResource: 6, metadata: {runtimeId: community-apls-local}}

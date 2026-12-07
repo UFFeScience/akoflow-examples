@@ -1,0 +1,249 @@
+{
+  "activities": {
+    "acquire-and-validate": {
+      "activity": "acquire-and-validate",
+      "runId": "community-matbench-steels-one-slot-v5",
+      "samples": [
+        {
+          "activityId": "community-matbench-steels-v5-acquire-and-validate",
+          "attempt": 1,
+          "cpuSeconds": 0,
+          "memoryBytes": 17228103,
+          "observedAt": 1796664226.2865312,
+          "readBytes": 0,
+          "runId": "community-matbench-steels-one-slot-v5",
+          "scope": "container",
+          "source": "docker-stats-estimated-cpu",
+          "writeBytes": 0
+        },
+        {
+          "activityId": "community-matbench-steels-v5-acquire-and-validate",
+          "attempt": 1,
+          "cpuSeconds": 1.5690110563993453,
+          "memoryBytes": 101827215,
+          "observedAt": 1796664236.4551058,
+          "readBytes": 0,
+          "runId": "community-matbench-steels-one-slot-v5",
+          "scope": "container",
+          "source": "docker-stats-estimated-cpu",
+          "writeBytes": 0
+        }
+      ],
+      "summary": {
+        "activityId": "community-matbench-steels-v5-acquire-and-validate",
+        "attempt": 1,
+        "averageCpuCores": 0.1543,
+        "cpuSeconds": 1.5690110563993453,
+        "firstObservedAt": 1796664226.2865312,
+        "lastObservedAt": 1796664236.4551058,
+        "peakMemoryBytes": 101827215,
+        "readBytes": 0,
+        "runId": "community-matbench-steels-one-slot-v5",
+        "samples": 2,
+        "scope": "container",
+        "source": "docker-stats-estimated-cpu",
+        "writeBytes": 0
+      }
+    },
+    "aggregate-results": {
+      "activity": "aggregate-results",
+      "runId": "community-matbench-steels-one-slot-v5",
+      "samples": [
+        {
+          "activityId": "community-matbench-steels-v5-aggregate-results",
+          "attempt": 1,
+          "cpuSeconds": 0,
+          "memoryBytes": 0,
+          "observedAt": 1796664296.9434674,
+          "readBytes": 0,
+          "runId": "community-matbench-steels-one-slot-v5",
+          "scope": "container",
+          "source": "docker-stats-estimated-cpu",
+          "writeBytes": 0
+        }
+      ],
+      "summary": {
+        "activityId": "community-matbench-steels-v5-aggregate-results",
+        "attempt": 1,
+        "averageCpuCores": 0,
+        "cpuSeconds": 0,
+        "firstObservedAt": 1796664296.9434674,
+        "lastObservedAt": 1796664296.9434674,
+        "peakMemoryBytes": 0,
+        "readBytes": 0,
+        "runId": "community-matbench-steels-one-slot-v5",
+        "samples": 1,
+        "scope": "container",
+        "source": "docker-stats-estimated-cpu",
+        "writeBytes": 0
+      }
+    },
+    "score-fold-0": {
+      "activity": "score-fold-0",
+      "runId": "community-matbench-steels-one-slot-v5",
+      "samples": [
+        {
+          "activityId": "community-matbench-steels-v5-score-fold-0",
+          "attempt": 1,
+          "cpuSeconds": 0,
+          "memoryBytes": 16630415,
+          "observedAt": 1796664249.5596852,
+          "readBytes": 0,
+          "runId": "community-matbench-steels-one-slot-v5",
+          "scope": "container",
+          "source": "docker-stats-estimated-cpu",
+          "writeBytes": 0
+        }
+      ],
+      "summary": {
+        "activityId": "community-matbench-steels-v5-score-fold-0",
+        "attempt": 1,
+        "averageCpuCores": 0,
+        "cpuSeconds": 0,
+        "firstObservedAt": 1796664249.5596852,
+        "lastObservedAt": 1796664249.5596852,
+        "peakMemoryBytes": 16630415,
+        "readBytes": 0,
+        "runId": "community-matbench-steels-one-slot-v5",
+        "samples": 1,
+        "scope": "container",
+        "source": "docker-stats-estimated-cpu",
+        "writeBytes": 0
+      }
+    },
+    "score-fold-1": {
+      "activity": "score-fold-1",
+      "runId": "community-matbench-steels-one-slot-v5",
+      "samples": [
+        {
+          "activityId": "community-matbench-steels-v5-score-fold-1",
+          "attempt": 1,
+          "cpuSeconds": 0,
+          "memoryBytes": 15948840,
+          "observedAt": 1796664259.1318514,
+          "readBytes": 0,
+          "runId": "community-matbench-steels-one-slot-v5",
+          "scope": "container",
+          "source": "docker-stats-estimated-cpu",
+          "writeBytes": 0
+        }
+      ],
+      "summary": {
+        "activityId": "community-matbench-steels-v5-score-fold-1",
+        "attempt": 1,
+        "averageCpuCores": 0,
+        "cpuSeconds": 0,
+        "firstObservedAt": 1796664259.1318514,
+        "lastObservedAt": 1796664259.1318514,
+        "peakMemoryBytes": 15948840,
+        "readBytes": 0,
+        "runId": "community-matbench-steels-one-slot-v5",
+        "samples": 1,
+        "scope": "container",
+        "source": "docker-stats-estimated-cpu",
+        "writeBytes": 0
+      }
+    },
+    "score-fold-2": {
+      "activity": "score-fold-2",
+      "runId": "community-matbench-steels-one-slot-v5",
+      "samples": [
+        {
+          "activityId": "community-matbench-steels-v5-score-fold-2",
+          "attempt": 1,
+          "cpuSeconds": 0,
+          "memoryBytes": 15298723,
+          "observedAt": 1796664266.9427195,
+          "readBytes": 0,
+          "runId": "community-matbench-steels-one-slot-v5",
+          "scope": "container",
+          "source": "docker-stats-estimated-cpu",
+          "writeBytes": 0
+        }
+      ],
+      "summary": {
+        "activityId": "community-matbench-steels-v5-score-fold-2",
+        "attempt": 1,
+        "averageCpuCores": 0,
+        "cpuSeconds": 0,
+        "firstObservedAt": 1796664266.9427195,
+        "lastObservedAt": 1796664266.9427195,
+        "peakMemoryBytes": 15298723,
+        "readBytes": 0,
+        "runId": "community-matbench-steels-one-slot-v5",
+        "samples": 1,
+        "scope": "container",
+        "source": "docker-stats-estimated-cpu",
+        "writeBytes": 0
+      }
+    },
+    "score-fold-3": {
+      "activity": "score-fold-3",
+      "runId": "community-matbench-steels-one-slot-v5",
+      "samples": [
+        {
+          "activityId": "community-matbench-steels-v5-score-fold-3",
+          "attempt": 1,
+          "cpuSeconds": 0,
+          "memoryBytes": 15655239,
+          "observedAt": 1796664274.8856993,
+          "readBytes": 0,
+          "runId": "community-matbench-steels-one-slot-v5",
+          "scope": "container",
+          "source": "docker-stats-estimated-cpu",
+          "writeBytes": 0
+        }
+      ],
+      "summary": {
+        "activityId": "community-matbench-steels-v5-score-fold-3",
+        "attempt": 1,
+        "averageCpuCores": 0,
+        "cpuSeconds": 0,
+        "firstObservedAt": 1796664274.8856993,
+        "lastObservedAt": 1796664274.8856993,
+        "peakMemoryBytes": 15655239,
+        "readBytes": 0,
+        "runId": "community-matbench-steels-one-slot-v5",
+        "samples": 1,
+        "scope": "container",
+        "source": "docker-stats-estimated-cpu",
+        "writeBytes": 0
+      }
+    },
+    "score-fold-4": {
+      "activity": "score-fold-4",
+      "runId": "community-matbench-steels-one-slot-v5",
+      "samples": [
+        {
+          "activityId": "community-matbench-steels-v5-score-fold-4",
+          "attempt": 1,
+          "cpuSeconds": 0,
+          "memoryBytes": 15739125,
+          "observedAt": 1796664284.1891448,
+          "readBytes": 0,
+          "runId": "community-matbench-steels-one-slot-v5",
+          "scope": "container",
+          "source": "docker-stats-estimated-cpu",
+          "writeBytes": 0
+        }
+      ],
+      "summary": {
+        "activityId": "community-matbench-steels-v5-score-fold-4",
+        "attempt": 1,
+        "averageCpuCores": 0,
+        "cpuSeconds": 0,
+        "firstObservedAt": 1796664284.1891448,
+        "lastObservedAt": 1796664284.1891448,
+        "peakMemoryBytes": 15739125,
+        "readBytes": 0,
+        "runId": "community-matbench-steels-one-slot-v5",
+        "samples": 1,
+        "scope": "container",
+        "source": "docker-stats-estimated-cpu",
+        "writeBytes": 0
+      }
+    }
+  },
+  "runId": "community-matbench-steels-one-slot-v5",
+  "source": "Ak\u00f4Flow execution activity-metrics API"
+}

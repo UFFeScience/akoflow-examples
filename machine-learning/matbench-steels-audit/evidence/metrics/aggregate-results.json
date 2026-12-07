@@ -1,0 +1,33 @@
+{
+  "activity": "aggregate-results",
+  "runId": "community-matbench-steels-one-slot-v5",
+  "samples": [
+    {
+      "activityId": "community-matbench-steels-v5-aggregate-results",
+      "attempt": 1,
+      "cpuSeconds": 0,
+      "memoryBytes": 0,
+      "observedAt": 1796664296.9434674,
+      "readBytes": 0,
+      "runId": "community-matbench-steels-one-slot-v5",
+      "scope": "container",
+      "source": "docker-stats-estimated-cpu",
+      "writeBytes": 0
+    }
+  ],
+  "summary": {
+    "activityId": "community-matbench-steels-v5-aggregate-results",
+    "attempt": 1,
+    "averageCpuCores": 0,
+    "cpuSeconds": 0,
+    "firstObservedAt": 1796664296.9434674,
+    "lastObservedAt": 1796664296.9434674,
+    "peakMemoryBytes": 0,
+    "readBytes": 0,
+    "runId": "community-matbench-steels-one-slot-v5",
+    "samples": 1,
+    "scope": "container",
+    "source": "docker-stats-estimated-cpu",
+    "writeBytes": 0
+  }
+}

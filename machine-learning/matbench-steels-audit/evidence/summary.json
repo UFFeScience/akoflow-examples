@@ -1,0 +1,98 @@
+{
+  "equalWeightMeanMaeMPa": 97.49287253856669,
+  "foldCount": 5,
+  "folds": [
+    {
+      "absoluteDifferenceFromArchiveMPa": 1.9895196601282805e-11,
+      "absoluteErrorSumMPa": 6886.266890288947,
+      "archivedMaeMPa": 109.3058236554,
+      "count": 63,
+      "fold": 0,
+      "maeMPa": 109.30582365538011,
+      "perturbationControl": {
+        "deltaTargetMPa": 1.0,
+        "maeChangeMPa": -0.015873015873012264,
+        "targetId": "mb-steels-003",
+        "trainingMedianUnchanged": true
+      },
+      "trainingMedianBaselineMPa": 1341.7,
+      "trainingMedianBaselineMaeMPa": 235.8095238095238
+    },
+    {
+      "absoluteDifferenceFromArchiveMPa": 1.475086719437968e-11,
+      "absoluteErrorSumMPa": 5066.385333333329,
+      "archivedMaeMPa": 80.4188148148,
+      "count": 63,
+      "fold": 1,
+      "maeMPa": 80.41881481481475,
+      "perturbationControl": {
+        "deltaTargetMPa": -1.0,
+        "maeChangeMPa": -0.015873015873026475,
+        "targetId": "mb-steels-004",
+        "trainingMedianUnchanged": true
+      },
+      "trainingMedianBaselineMPa": 1340.1,
+      "trainingMedianBaselineMaeMPa": 208.85396825396828
+    },
+    {
+      "absoluteDifferenceFromArchiveMPa": 3.866773568006465e-11,
+      "absoluteErrorSumMPa": 5179.232836704797,
+      "archivedMaeMPa": 83.5360134952,
+      "count": 62,
+      "fold": 2,
+      "maeMPa": 83.53601349523866,
+      "perturbationControl": {
+        "deltaTargetMPa": -1.0,
+        "maeChangeMPa": -0.01612903225807827,
+        "targetId": "mb-steels-017",
+        "trainingMedianUnchanged": true
+      },
+      "trainingMedianBaselineMPa": 1350.35,
+      "trainingMedianBaselineMaeMPa": 210.1209677419355
+    },
+    {
+      "absoluteDifferenceFromArchiveMPa": 2.2026824808563106e-12,
+      "absoluteErrorSumMPa": 6120.554166666663,
+      "archivedMaeMPa": 98.7186155914,
+      "count": 62,
+      "fold": 3,
+      "maeMPa": 98.71861559139779,
+      "perturbationControl": {
+        "deltaTargetMPa": 1.0,
+        "maeChangeMPa": -0.016129032258064058,
+        "targetId": "mb-steels-002",
+        "trainingMedianUnchanged": true
+      },
+      "trainingMedianBaselineMPa": 1339.05,
+      "trainingMedianBaselineMaeMPa": 238.83387096774194
+    },
+    {
+      "absoluteDifferenceFromArchiveMPa": 2.1032064978498966e-12,
+      "absoluteErrorSumMPa": 7160.07589843213,
+      "archivedMaeMPa": 115.485095136,
+      "count": 62,
+      "fold": 4,
+      "maeMPa": 115.4850951360021,
+      "perturbationControl": {
+        "deltaTargetMPa": -1.0,
+        "maeChangeMPa": -0.016129032258064058,
+        "targetId": "mb-steels-001",
+        "trainingMedianUnchanged": true
+      },
+      "trainingMedianBaselineMPa": 1350.35,
+      "trainingMedianBaselineMaeMPa": 201.49193548387095
+    }
+  ],
+  "heldOutTargetPerturbationControl": {
+    "deltaTargetMPa": 1.0,
+    "maeChangeMPa": -0.015873015873012264,
+    "passed": true,
+    "targetId": "mb-steels-003",
+    "trainingMedianUnchanged": true
+  },
+  "maxFoldAbsoluteDifferenceFromArchiveMPa": 3.866773568006465e-11,
+  "passed": true,
+  "pooledRecordMaeMPa": 97.4760100173906,
+  "publishedEqualWeightMeanMaeMPa": 97.4928725386,
+  "recordCount": 312
+}

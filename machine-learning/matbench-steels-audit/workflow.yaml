@@ -1,0 +1,80 @@
+name: community-matbench-steels-v5
+spec:
+  namespace: community-explorer
+  activities:
+    - name: acquire-and-validate
+      runtime: community-apls-local
+      cpuLimit: "1"
+      memoryLimit: 256Mi
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-73d121e5bba3340032e5ba7c88efc132b36643d1b4cc97e856b829adf6172375}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/workflow.py, acquire, .]
+    - name: score-fold-0
+      runtime: community-apls-local
+      cpuLimit: "1"
+      memoryLimit: 128Mi
+      dependsOn: [acquire-and-validate]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-73d121e5bba3340032e5ba7c88efc132b36643d1b4cc97e856b829adf6172375}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/workflow.py, score, ., "0"]
+    - name: score-fold-1
+      runtime: community-apls-local
+      cpuLimit: "1"
+      memoryLimit: 128Mi
+      dependsOn: [acquire-and-validate]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-73d121e5bba3340032e5ba7c88efc132b36643d1b4cc97e856b829adf6172375}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/workflow.py, score, ., "1"]
+    - name: score-fold-2
+      runtime: community-apls-local
+      cpuLimit: "1"
+      memoryLimit: 128Mi
+      dependsOn: [acquire-and-validate]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-73d121e5bba3340032e5ba7c88efc132b36643d1b4cc97e856b829adf6172375}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/workflow.py, score, ., "2"]
+    - name: score-fold-3
+      runtime: community-apls-local
+      cpuLimit: "1"
+      memoryLimit: 128Mi
+      dependsOn: [acquire-and-validate]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-73d121e5bba3340032e5ba7c88efc132b36643d1b4cc97e856b829adf6172375}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/workflow.py, score, ., "3"]
+    - name: score-fold-4
+      runtime: community-apls-local
+      cpuLimit: "1"
+      memoryLimit: 128Mi
+      dependsOn: [acquire-and-validate]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-73d121e5bba3340032e5ba7c88efc132b36643d1b4cc97e856b829adf6172375}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/workflow.py, score, ., "4"]
+    - name: aggregate-results
+      runtime: community-apls-local
+      cpuLimit: "1"
+      memoryLimit: 128Mi
+      dependsOn: [score-fold-0, score-fold-1, score-fold-2, score-fold-3, score-fold-4]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-73d121e5bba3340032e5ba7c88efc132b36643d1b4cc97e856b829adf6172375}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/workflow.py, aggregate, .]

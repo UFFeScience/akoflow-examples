@@ -1,0 +1,10 @@
+{
+  "community-matbench-steels-one-slot-v1": {
+    "reason": "Canonical row IDs are 1-based in the pinned Matbench loader; corrected after independent score check.",
+    "status": "failed"
+  },
+  "community-matbench-steels-one-slot-v4": {
+    "reason": "Scorer did not descend into results[fold][data]; fixed in v5.",
+    "status": "failed"
+  }
+}

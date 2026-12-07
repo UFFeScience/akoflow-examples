@@ -20,11 +20,15 @@ The starting public workflow is [`akoflow://hub/publications/fe3b1172-d045-4b5d-
 - Clean run: `nqueens-clean-main-ca7cc4e-n14`, one completed activity.
 - The result was written to stdout by the imported v1; the daemon recorded zero output files. The full execution record, imported definition with embedded build context, and preflight are preserved under `evidence/`.
 
-The workflow source recovered from the public URI and its Dockerfile are retained in `source/`. The clean import verification does not use these checkout files as inputs.
+The exact N=14 source and Dockerfile recovered from the public v1 URI are retained under `source/published-v1/`. The current portable build recipe and grouped solver are in `source/`. The clean import verification does not use these checkout files as inputs.
 
 ## Acceptance still in progress
 
-The issue's primary N=17 result is 95,815,104 solutions. N=14 and N=16 are correctness and sizing controls. The full workflow will freeze a legal three-row frontier, split all prefixes across two 128-group policies (lexical and bounded-lookahead-balanced), compare exact per-prefix counts and visited nodes, and measure 1- and 2-slot runs supported by this host. Higher slot counts will be reported only if the machine can support them. A result-bearing image and measured run timeline will accompany the completed publication.
+The issue's primary N=17 result is 95,815,104 solutions. N=14 and N=16 are correctness and sizing controls. The implementation now freezes a legal three-row frontier of 2,786 unique prefixes. `scripts/generate_manifests.py` assigns every prefix exactly once to each of two 128-group policies: consecutive lexical groups and a deterministic greedy balance using the count of legal placements in the next two rows as a cost proxy. Both policy manifests and their group-load summary are retained under `manifests/`.
+
+The C worker uses the same bitboard backtracking kernel for both policies. It emits each prefix's exact solution count and node count, where nodes count legal placements below the fixed three-row frontier. No symmetry pruning is used, so rotations and reflections remain distinct solutions. The frontier and lookahead generator use only board constraints; the workload has no downloaded or private input data.
+
+The portable C image reads one policy manifest per activity and writes an exact solution/node row for each assigned prefix. It emits per-group timing JSON to stdout. The daemon run is planned for 1 and 2 slots, the capacities available in the registered local environment. The installed-profile campaign and its measured outputs are still in progress; per-prefix agreement, exact global controls, activity metrics, scaling results and the final publication remain open gates. `scripts/validate_results.py` audits both complete result sets and the N=4/14/16/17 controls.
 
 ## Evidence files
 

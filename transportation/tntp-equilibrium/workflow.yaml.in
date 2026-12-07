@@ -1,0 +1,47 @@
+name: community-tntp-equilibrium-v2
+spec:
+  namespace: community-explorer
+  activities:
+    - name: acquire-and-validate
+      runtime: community-apls-local
+      cpuLimit: "1"
+      memoryLimit: 256Mi
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: RECIPE_BUILD_ID}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/workflow.py, acquire, .]
+    - name: solve-siouxfalls
+      runtime: community-apls-local
+      cpuLimit: "1"
+      memoryLimit: 512Mi
+      dependsOn: [acquire-and-validate]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: RECIPE_BUILD_ID}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/workflow.py, solve, ., siouxfalls]
+    - name: solve-anaheim
+      runtime: community-apls-local
+      cpuLimit: "1"
+      memoryLimit: 512Mi
+      dependsOn: [acquire-and-validate]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: RECIPE_BUILD_ID}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/workflow.py, solve, ., anaheim]
+    - name: aggregate-results
+      runtime: community-apls-local
+      cpuLimit: "1"
+      memoryLimit: 256Mi
+      dependsOn: [solve-siouxfalls, solve-anaheim]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: RECIPE_BUILD_ID}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/workflow.py, aggregate, .]

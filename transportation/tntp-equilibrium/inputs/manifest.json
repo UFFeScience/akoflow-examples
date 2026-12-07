@@ -1,0 +1,40 @@
+{
+  "source": "https://github.com/bstabler/TransportationNetworks/tree/d1639b4ef218c17928ba573e806ddf8ba5e7ae6d",
+  "commit": "d1639b4ef218c17928ba573e806ddf8ba5e7ae6d",
+  "cases": {
+    "siouxfalls": {
+      "net": {
+        "url": "https://raw.githubusercontent.com/bstabler/TransportationNetworks/d1639b4ef218c17928ba573e806ddf8ba5e7ae6d/SiouxFalls/SiouxFalls_net.tntp",
+        "sha256": "ace99b24cec69c273ff0cf3d6d074110177f0cc0ae24b0c7a9f4f4cb5e27635c",
+        "sizeBytes": 3136
+      },
+      "trips": {
+        "url": "https://raw.githubusercontent.com/bstabler/TransportationNetworks/d1639b4ef218c17928ba573e806ddf8ba5e7ae6d/SiouxFalls/SiouxFalls_trips.tntp",
+        "sha256": "56f9566857f3f66730fd5c4232258d7ee3ac2931a476526331afd062f4958de7",
+        "sizeBytes": 10859
+      },
+      "flow": {
+        "url": "https://raw.githubusercontent.com/bstabler/TransportationNetworks/d1639b4ef218c17928ba573e806ddf8ba5e7ae6d/SiouxFalls/SiouxFalls_flow.tntp",
+        "sha256": "5d0b83a22ecc3ce79dabb2b2972162b78c5eda571dcb5b3687429d8397654fee",
+        "sizeBytes": 3523
+      }
+    },
+    "anaheim": {
+      "net": {
+        "url": "https://raw.githubusercontent.com/bstabler/TransportationNetworks/d1639b4ef218c17928ba573e806ddf8ba5e7ae6d/Anaheim/Anaheim_net.tntp",
+        "sha256": "99933b415e9500b13907829c37a43cfa9141714fad5af279081e28e5f9356f9a",
+        "sizeBytes": 41043
+      },
+      "trips": {
+        "url": "https://raw.githubusercontent.com/bstabler/TransportationNetworks/d1639b4ef218c17928ba573e806ddf8ba5e7ae6d/Anaheim/Anaheim_trips.tntp",
+        "sha256": "906893854cd0db4479c0b5f07678ce5616fa8e42e2b997f918c378309c66a94e",
+        "sizeBytes": 27533
+      },
+      "flow": {
+        "url": "https://raw.githubusercontent.com/bstabler/TransportationNetworks/d1639b4ef218c17928ba573e806ddf8ba5e7ae6d/Anaheim/Anaheim_flow.tntp",
+        "sha256": "eecd21c2a908b6a1c6729045ea260e96df1de026f05281d341fc281f2552cebe",
+        "sizeBytes": 43487
+      }
+    }
+  }
+}

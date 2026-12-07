@@ -1,0 +1,15 @@
+plan:
+  id: community-tntp-two-slot-v3
+  workflowVersionId: community-tntp-equilibrium-v2-v1
+  executionScopeId: community-tntp-equilibrium-scope
+  networkTopologyId: community-tntp-equilibrium-topology
+  source: imported
+  algorithm: manual
+  algorithmVersion: "1"
+  objective: custom
+  predicted: {makespanSeconds: 900, cost: 0, feasible: true}
+  assignments:
+    - {id: tntp-two-v3-acquire, activityId: community-tntp-equilibrium-v2-acquire-and-validate, resourceId: community-apls-slot-0, orderOnResource: 0, metadata: {runtimeId: community-apls-local}}
+    - {id: tntp-two-v3-sioux, activityId: community-tntp-equilibrium-v2-solve-siouxfalls, resourceId: community-apls-slot-0, orderOnResource: 1, metadata: {runtimeId: community-apls-local}}
+    - {id: tntp-two-v3-anaheim, activityId: community-tntp-equilibrium-v2-solve-anaheim, resourceId: community-apls-slot-1, orderOnResource: 0, metadata: {runtimeId: community-apls-local}}
+    - {id: tntp-two-v3-aggregate, activityId: community-tntp-equilibrium-v2-aggregate-results, resourceId: community-apls-slot-0, orderOnResource: 2, metadata: {runtimeId: community-apls-local}}

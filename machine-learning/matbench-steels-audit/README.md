@@ -1,6 +1,6 @@
 # Matbench Steels five-fold prediction audit
 
-**Hub:** initial public v1 publication is being prepared.
+**Hub v1:** [`akoflow://hub/publications/e56c4410-167b-4525-9dc9-15b7435493f1/versions/1`](https://hub.akoflow.com/o/akoflow/community-explorer-issue-64-matbench-steels-audit?version=1) · [publication record](./evidence/hub-publication.json).
 **Run:** `community-matbench-steels-one-slot-v5` on the installed AkôFlow v1.0.45 daemon; all seven activities completed in 72.27 s.
 
 ![Archived and replayed MAE by fold](./evidence/fold-mae.png)
@@ -44,7 +44,7 @@ The equal-weight mean reproduces the published value to much better than the iss
 
 ## Import and run
 
-Import the versioned Hub URI in AkôFlow Desktop or use the Hub workflow import. The image is rebuilt from the portable recipe included in the publication; no local checkout or private image is required. The public URI and anonymous clean-import execution receipt will be added here after those checks finish.
+Import the versioned Hub URI in AkôFlow Desktop or use the Hub workflow import. The publication preview contained one completed execution, all seven activities, and only fold assignments, aggregate JSON results, and the figure; it contained no target or prediction table. The publication itself is complete. An anonymous clean-import execution receipt is still pending.
 
 To register and run locally with a configured AkôFlow daemon:
 

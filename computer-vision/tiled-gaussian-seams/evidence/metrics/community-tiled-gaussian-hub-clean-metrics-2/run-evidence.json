@@ -1,0 +1,34 @@
+{
+  "runId": "community-tiled-gaussian-hub-clean-metrics-2",
+  "workflowId": "community-tiled-gaussian-ensemble-v1",
+  "workflowVersionId": "community-tiled-gaussian-ensemble-v1-v1",
+  "status": "completed",
+  "activityCount": 513,
+  "completedActivities": 513,
+  "failedActivities": 0,
+  "attempts": 517,
+  "registeredArtifactObjects": 514,
+  "registeredTileArtifactObjects": 510,
+  "registeredAggregateArtifactObjects": 4,
+  "dataObjectsMissingAgainstThePreviouslyValidatedRun": 2,
+  "activityMetricSummaryGroups": 421,
+  "distinctActivitiesWithMetrics": 421,
+  "metricsBySource": {
+    "cgroup-v2": 390,
+    "docker-stats-estimated-cpu": 31
+  },
+  "rawResourceUsageSamples": 1517,
+  "cgroupRawSampleRows": 1435,
+  "cgroupActivitiesObserved": 390,
+  "hubContribution": {
+    "publicationId": "cbc0ec70-28a4-4c4d-9226-3bfddbd926b4",
+    "targetVersion": 1,
+    "experimentId": "73a94d18-f5db-404e-ab8b-e335f3a89e77",
+    "status": "pending",
+    "url": "https://hub.akoflow.com/o/akoflow/community-explorer-issue-780-tiled-gaussian-seams/results/1/executions/73a94d18-f5db-404e-ab8b-e335f3a89e77/runs/community-tiled-gaussian-hub-clean-metrics-2/workflow",
+    "resourceUsageObservedSamples": 1517,
+    "resourceUsageIncludedSamples": 254,
+    "resourceUsageOmittedAttempts": 357,
+    "fileObjectsIncluded": 0
+  }
+}

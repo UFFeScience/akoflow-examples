@@ -66,3 +66,30 @@ All 516 artifact checksums matched the pinned offline image.
 [Input and output pixel counts](evidence/reference/halo-io.csv) ·
 [Measured run and checksums](evidence/reference/reference-run.json) ·
 [Independent direct 2D convolution check](evidence/reference/direct-2d-check.json)
+
+## Imported v1 execution and resource metrics
+
+The workflow was imported from
+`akoflow://hub/publications/cbc0ec70-28a4-4c4d-9226-3bfddbd926b4/versions/1`
+and rerun with two local slots as
+`community-tiled-gaussian-hub-clean-metrics-2`. The AkôFlow run completed all
+513 activities (512 tiles and one aggregation). The Hub contribution targets
+the existing v1 and is awaiting review.
+
+The installed daemon recorded 421 per-activity metric groups and 1,517 CPU and
+memory samples. Host cgroup v2 monitoring supplied 1,435 samples across 390
+activities; the daemon's Docker sampler supplied 82 additional samples. The
+Hub export contains the 421 metric summaries and 254 detailed samples across
+64 activity attempts; its installed exporter omitted detailed series for 357
+attempt groups. The complete metric export is available with this example:
+
+- [Per-activity summaries](evidence/metrics/community-tiled-gaussian-hub-clean-metrics-2/per-activity-metrics.csv)
+- [CPU and memory sample series](evidence/metrics/community-tiled-gaussian-hub-clean-metrics-2/resource-usage-series.csv)
+- [Raw cgroup v2 samples](evidence/metrics/community-tiled-gaussian-hub-clean-metrics-2/cgroup-v2-container-samples.csv)
+- [Run and Hub export details](evidence/metrics/community-tiled-gaussian-hub-clean-metrics-2/run-evidence.json)
+
+The separately validated one-slot imported-URI run completed 513 activities and
+recorded all 516 reference outputs. Deterministic non-numeric artifacts matched
+exactly. Floating-point CSVs differed in serialization by at most
+`4.440892098500626e-16`, within the `2e-15` numerical tolerance. See the
+[clean URI validation](evidence/imported-uri-validation.json).

@@ -12,14 +12,16 @@ tmp=$(mktemp -d); trap 'rm -rf "$tmp"' EXIT
 request(){ method=$1; endpoint=$2; shift 2; curl --fail-with-body -sS -X "$method" -H "Authorization: Bearer $token" "$@" "$api/$endpoint/"; }
 create(){ endpoint=$1; file=$2; request POST "$endpoint" -H 'Content-Type: application/yaml' --data-binary "@$configuration/$file" > "$tmp/r.json" || true; }
 if [ "${AKOFLOW_USE_IMPORTED_WORKFLOW:-0}" = 1 ]; then
-    request GET workflow-definitions/"$workflow" > "$tmp/workflow.json"
+    request GET workflow-definitions > "$tmp/workflows.json"
+    python3 -c 'import json,sys; x=json.load(open(sys.argv[1])); y=next(w for w in x if w["id"]==sys.argv[2]); json.dump(y,open(sys.argv[3],"w"))' "$tmp/workflows.json" "$workflow" "$tmp/workflow.json"
 fi
 create environments environment.yaml
 create execution-scopes scope.yaml
 create network-topologies topology.yaml
 if [ "${AKOFLOW_USE_IMPORTED_WORKFLOW:-0}" != 1 ]; then
     create workflow-definitions workflow.yaml
-    request GET workflow-definitions/"$workflow" > "$tmp/workflow.json"
+    request GET workflow-definitions > "$tmp/workflows.json"
+    python3 -c 'import json,sys; x=json.load(open(sys.argv[1])); y=next(w for w in x if w["id"]==sys.argv[2]); json.dump(y,open(sys.argv[3],"w"))' "$tmp/workflows.json" "$workflow" "$tmp/workflow.json"
 fi
 create schedule-plans/import "$plan_file"
 request GET environments/community-tiled-gaussian-cpu > "$tmp/env.json"

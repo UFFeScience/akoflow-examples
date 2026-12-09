@@ -1,0 +1,7 @@
+runId,activityId,attempt,samples,firstObservedAt,lastObservedAt,cpuSeconds,averageCpuCores,peakMemoryBytes,readBytes,writeBytes,source,scope,status,runtimeSeconds,queueSeconds,transferSeconds,transferBytes,overheadSeconds,interferenceSeconds
+spatialize1155-four-slot-v1,community-spatialize1155-v1-prepare,1,1,1796849724.20192,1796849724.20192,0,0,20856176,0,0,docker-stats-estimated-cpu,container,completed,10.776709794998169,0,0,0,0,0
+spatialize1155-four-slot-v1,community-spatialize1155-v1-sweep,1,4,1796849752.2711458,1796849784.5581863,31.743015426898005,0.9831503588690977,155923251,0,1650000,docker-stats-estimated-cpu,container,completed,43.069780111312866,0,0.21478271484375,90560,0,0
+spatialize1155-four-slot-v1,community-spatialize1155-v1-null,1,1,1796849753.0492556,1796849753.0492556,0,0,52428800,0,0,docker-stats-estimated-cpu,container,completed,17.50281548500061,0,0.21306896209716797,90560,0,0
+spatialize1155-four-slot-v1,community-spatialize1155-v1-baseline,1,1,1796849754.208076,1796849754.208076,0,0,52072284,0,0,docker-stats-estimated-cpu,container,completed,14.58633303642273,0,0.2273881435394287,90560,0,0
+spatialize1155-four-slot-v1,community-spatialize1155-v1-report,1,1,1796849801.43385,1796849801.43385,0,0,37643878,0,0,docker-stats-estimated-cpu,container,completed,8.679810762405396,0,1.4729716777801514,310282,0,0
+spatialize1155-four-slot-v1,community-spatialize1155-v1-render,1,1,1796849822.7050014,1796849822.7050014,0,0,55448698,0,0,docker-stats-estimated-cpu,container,completed,8.119355916976929,0,4.379807949066162,311190,0,0

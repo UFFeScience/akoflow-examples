@@ -31,3 +31,18 @@ Generate a workflow JSON with `python3 scripts/create_workflow.py` and import it
 All six AkôFlow activities completed. 3 of 4 scientific checks passed. Baseline R² was 0.918, empirical interval coverage was 66.2%, and the white-noise R² was -0.217. With 250 partitions, moving from 100 to 500 observations changed RMSE by a reduction of 34.0%. Criteria not met: calibration.
 
 [Validation details](results/validation.json) · [Sweep results](results/sweep.csv)
+
+## Execution measurements
+
+[Per-activity metrics](results/activity-metrics.csv) · [CPU and memory time series](results/cpu-memory-series.csv)
+
+The Docker daemon captured the samples listed for each activity. A CPU-time estimate of zero for a single-sample activity does not imply zero CPU use. Memory is the observed peak, not necessarily the true peak. A dash indicates that no memory sample was recorded for that activity.
+
+| Activity | Runtime (s) | Observed memory (MiB) | Samples |
+|---|---:|---:|---:|
+| prepare | 10.78 | 19.9 | 1 |
+| sweep | 43.07 | 148.7 | 4 |
+| null | 17.50 | 50.0 | 1 |
+| baseline | 14.59 | 49.7 | 1 |
+| report | 8.68 | 35.9 | 1 |
+| render | 8.12 | 52.9 | 1 |

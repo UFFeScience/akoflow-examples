@@ -2,6 +2,10 @@
 
 This workflow measures how much image detail JPEG and WebP preserve for a given encoded file size. It uses the 24 Kodak Lossless True Color images at their native dimensions. Each codec processes 19 quality settings per image, from 5 to 95 in steps of 5.
 
+![Six sample input photographs from the Kodak Lossless True Color Image Suite](assets/kodak-inputs.jpg)
+
+These six thumbnails illustrate the 24-photo test set. The benchmark uses the original images at native resolution. Photo credit: Kodak Lossless True Color Image Suite, distributed by Rich Franzen.
+
 ## Authors, references, and licenses
 
 - Jean Bégaint, Fabien Racapé, Simon Feltman, and Akshay Pushparaja, “CompressAI: a PyTorch Library and Evaluation Platform for End-to-End Compression Research,” arXiv (2020). The archived JPEG and WebP curves provide comparison data. [arXiv:2011.03029](https://arxiv.org/abs/2011.03029)

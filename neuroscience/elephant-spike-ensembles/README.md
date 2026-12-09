@@ -39,3 +39,18 @@ Elephant is distributed under BSD-3-Clause. The synthetic inputs are offered und
 ## Measured results
 
 10 of 10 scientific checks passed. Poisson and Gamma ISI CV were 0.995 and 0.492. Mean pairwise count correlation was 0.001 for independent Poisson and 0.284 for the shared-event ensemble.
+
+## Execution measurements
+
+[Per-activity metrics](results/activity-metrics.csv) · [CPU and memory time series](results/cpu-memory-series.csv)
+
+The Docker daemon captured the samples listed for each activity. A CPU-time estimate of zero for a single-sample activity does not imply zero CPU use. Memory is the observed peak, not necessarily the true peak.
+
+| Activity | Runtime (s) | Observed memory (MiB) | Samples |
+|---|---:|---:|---:|
+| rates | 7.52 | 52.9 | 1 |
+| regularity | 8.44 | 64.6 | 1 |
+| render | 7.94 | 54.8 | 1 |
+| report | 4.47 | 47.1 | 1 |
+| stage | 6.00 | 47.3 | 1 |
+| synchrony | 4.66 | 66.3 | 1 |

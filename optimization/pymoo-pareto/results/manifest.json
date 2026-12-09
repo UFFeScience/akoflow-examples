@@ -1,0 +1,30 @@
+{
+  "seed": 42,
+  "pymoo": "0.6.2",
+  "generations": {
+    "zdt1": 200,
+    "zdt3": 200,
+    "dtlz2": 200,
+    "bnh": 150
+  },
+  "reference_direction_partitions": 12,
+  "hv_reference": {
+    "zdt1": [
+      1.1,
+      1.1
+    ],
+    "zdt3": [
+      1.1,
+      1.1
+    ],
+    "dtlz2": [
+      1.1,
+      1.1,
+      1.1
+    ],
+    "bnh": [
+      150,
+      70
+    ]
+  }
+}

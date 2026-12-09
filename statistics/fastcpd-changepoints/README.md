@@ -29,3 +29,18 @@ fastcpd 1.0.0 forces exact fitting for its dedicated mean-change family. To comp
 All six AkôFlow activities completed. 3 of 4 scientific checks passed. The simulated series has breaks after samples 250 and 600. The detector returned [250, 600] and reported 0 breaks in the white-noise series. Checks not met include well numeric penalty monotonic.
 
 [Validation details](results/validation.json) · [Baseline breakpoints](results/baseline.csv) · [Penalty sweep](results/sweep.csv)
+
+## Execution measurements
+
+[Per-activity metrics](results/activity-metrics.csv) · [CPU and memory time series](results/cpu-memory-series.csv)
+
+The Docker daemon captured the samples listed for each activity. A CPU-time estimate of zero for a single-sample activity does not imply zero CPU use. Memory is the observed peak, not necessarily the true peak. A dash indicates that no memory sample was recorded for that activity.
+
+| Activity | Runtime (s) | Observed memory (MiB) | Samples |
+|---|---:|---:|---:|
+| community-fastcpd1150-v5-prepare | 8.49 | 32.8 | 1 |
+| community-fastcpd1150-v5-null | 3.36 | 131.4 | 1 |
+| community-fastcpd1150-v5-baseline | 18.80 | 205.8 | 2 |
+| community-fastcpd1150-v5-sweep | 7.51 | 131.5 | 1 |
+| community-fastcpd1150-v5-render | 11.33 | 131.0 | 1 |
+| community-fastcpd1150-v5-report | 3.46 | — | 0 |

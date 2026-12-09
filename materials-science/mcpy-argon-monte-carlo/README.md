@@ -33,3 +33,20 @@ Run `python3 scripts/create_workflow.py > workflow.json` to generate the definit
 Riccardo Farris, Emanuele Telari, Konstantin M. Neyman, and Albert Bruix, “mcpy: Canonical & Grand Canonical Monte Carlo for atomistic systems with machine-learning potentials,” *Journal of Open Source Software* 11(128), 11110 (2026), [doi:10.21105/joss.11110](https://doi.org/10.21105/joss.11110). The upstream code is MIT-licensed. This Community Explorer adaptation uses a classical ASE Lennard-Jones calculator, not a machine-learned potential. Synthetic structures and tables are CC0-1.0 and generated figures are CC BY 4.0.
 
 [Upstream source](https://github.com/farrisric/mcpy/tree/v1.5.1) · [PyPI release](https://pypi.org/project/mcpy-gcmc/1.5.1/)
+
+## Execution measurements
+
+[Per-activity metrics](results/activity-metrics.csv) · [CPU and memory time series](results/cpu-memory-series.csv)
+
+The Docker daemon captured the samples listed for each activity. A CPU-time estimate of zero for a single-sample activity does not imply zero CPU use. Memory is the observed peak, not necessarily the true peak. A dash indicates that no memory sample was recorded for that activity.
+
+| Activity | Runtime (s) | Observed memory (MiB) | Samples |
+|---|---:|---:|---:|
+| stage | 6.85 | 51.2 | 1 |
+| gcmc300 | 32.35 | 69.7 | 3 |
+| gcmc400 | 55.62 | 69.6 | 5 |
+| gcmc200 | 29.21 | 69.6 | 2 |
+| baseline | 60.15 | 70.0 | 5 |
+| null | 3.54 | 47.3 | 1 |
+| report | 2.95 | 56.7 | 1 |
+| render | 9.43 | 56.8 | 1 |

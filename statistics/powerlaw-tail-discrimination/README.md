@@ -31,3 +31,18 @@ The fits use [powerlaw](https://github.com/jeffalstott/powerlaw), released under
 ## Measured results
 
 7 of 7 scientific checks passed. The selected cutoff was 10.197, the exponent was 2.477, and KS distance was 0.0107. Tenfold scaling changed the exponent by 0.00e+00.
+
+## Execution measurements
+
+[Per-activity metrics](results/activity-metrics.csv) · [CPU and memory time series](results/cpu-memory-series.csv)
+
+The Docker daemon captured the samples listed for each activity. A CPU-time estimate of zero for a single-sample activity does not imply zero CPU use. Memory is the observed peak, not necessarily the true peak.
+
+| Activity | Runtime (s) | Observed memory (MiB) | Samples |
+|---|---:|---:|---:|
+| comparisons | 17.30 | 82.3 | 2 |
+| invariance | 16.21 | 64.2 | 2 |
+| recovery | 10.47 | 31.7 | 1 |
+| render | 7.00 | 38.8 | 1 |
+| report | 2.87 | 37.5 | 1 |
+| stage | 4.70 | 33.4 | 1 |

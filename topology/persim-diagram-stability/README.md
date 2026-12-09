@@ -25,3 +25,18 @@ Run `python3 scripts/create_workflow.py > workflow.json` and import it with the 
 ## Measured results
 
 5 of 6 scientific checks passed. Exact and sliced Wasserstein rank correlation was 0.991. Persistence image held-out accuracy was 100.0%, with noise image norm 13.2% of the signal mean. Checks outside target: axioms.
+
+## Execution measurements
+
+[Per-activity metrics](results/activity-metrics.csv) · [CPU and memory time series](results/cpu-memory-series.csv)
+
+The Docker daemon captured the samples listed for each activity. A CPU-time estimate of zero for a single-sample activity does not imply zero CPU use. Memory is the observed peak, not necessarily the true peak.
+
+| Activity | Runtime (s) | Observed memory (MiB) | Samples |
+|---|---:|---:|---:|
+| approx | 11.02 | 34.0 | 1 |
+| exact | 7.91 | 36.5 | 1 |
+| images | 7.26 | 32.0 | 1 |
+| render | 6.29 | 40.0 | 1 |
+| report | 4.93 | 34.8 | 1 |
+| stage | 6.32 | 30.7 | 1 |

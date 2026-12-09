@@ -1,0 +1,7 @@
+runId,activityId,attempt,samples,firstObservedAt,lastObservedAt,cpuSeconds,averageCpuCores,peakMemoryBytes,readBytes,writeBytes,source,scope,status,runtimeSeconds,queueSeconds,transferSeconds,transferBytes,overheadSeconds,interferenceSeconds
+watlas-four-slot-v2,community-watlas-v2-stage,1,1,1796839103.309623,1796839103.309623,0,0,69520588,0,0,docker-stats-estimated-cpu,container,completed,2.632504463195801,0,0,0,0,0
+watlas-four-slot-v2,community-watlas-v2-sweep,1,1,1796839124.1014433,1796839124.1014433,0,0,68472012,0,0,docker-stats-estimated-cpu,container,completed,6.317081451416016,0,0.2266528606414795,374907,0,0
+,community-watlas-v2-null,,0,,,,,,,,,,completed,4.227161407470703,0,0.22886157035827637,374907,0,0
+,community-watlas-v2-baseline,,0,,,,,,,,,,completed,4.806004524230957,0,0.22979044914245605,374907,0,0
+,community-watlas-v2-report,,0,,,,,,,,,,completed,1.372833251953125,0,1.552692174911499,857768,0,0
+watlas-four-slot-v2,community-watlas-v2-render,1,1,1796839160.038014,1796839160.038014,0,0,66962063,0,0,docker-stats-estimated-cpu,container,completed,2.066598653793335,0,4.628785610198975,858369,0,0

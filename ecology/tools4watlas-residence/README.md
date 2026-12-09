@@ -33,3 +33,18 @@ To generate the workflow definition, run `python3 scripts/create_workflow.py > w
 Johannes Krietsch and Allert I. Bijleveld (NIOZ Royal Netherlands Institute for Sea Research), “tools4watlas: An R package for processing and visualizing high-throughput tracking data,” *Journal of Open Source Software* 11(127), 11010 (2026), [doi:10.21105/joss.11010](https://doi.org/10.21105/joss.11010). Some upstream functions are derived from atlastools by Pratik R. Gupte and colleagues, as documented in the source headers. The pinned tools4watlas source and calling script here are distributed under GPL-3.0-or-later. Synthetic data and result tables are CC0-1.0, and generated figures are CC BY 4.0.
 
 [Pinned upstream revision](https://github.com/allertbijleveld/tools4watlas/tree/609ffc8ccbc35390fdbe750aee76c59f1bb04cbd) · [Upstream license](source/UPSTREAM-LICENSE.md) · [GPL v3 text](source/COPYING)
+
+## Execution measurements
+
+[Per-activity metrics](results/activity-metrics.csv) · [CPU and memory time series](results/cpu-memory-series.csv)
+
+The Docker daemon captured the samples listed for each activity. A CPU-time estimate of zero for a single-sample activity does not imply zero CPU use. Memory is the observed peak, not necessarily the true peak. A dash indicates that no memory sample was recorded for that activity.
+
+| Activity | Runtime (s) | Observed memory (MiB) | Samples |
+|---|---:|---:|---:|
+| stage | 2.63 | 66.3 | 1 |
+| sweep | 6.32 | 65.3 | 1 |
+| null | 4.23 | — | 0 |
+| baseline | 4.81 | — | 0 |
+| report | 1.37 | — | 0 |
+| render | 2.07 | 63.9 | 1 |

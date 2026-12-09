@@ -1,0 +1,7 @@
+runId,activityId,attempt,samples,firstObservedAt,lastObservedAt,cpuSeconds,averageCpuCores,peakMemoryBytes,readBytes,writeBytes,source,scope,status,runtimeSeconds,queueSeconds,transferSeconds,transferBytes,overheadSeconds,interferenceSeconds
+torchtt-four-slot-v1,community-torchtt-v1-stage,1,2,1796840588.247685,1796840599.0425718,1.635425354361534,0.1515,49325015,21290000,0,docker-stats-estimated-cpu,container,completed,25.369699001312256,0,0,0,0,0
+torchtt-four-slot-v1,community-torchtt-v1-sweep,1,1,1796840630.4358165,1796840630.4358165,0,0,46787461,0,0,docker-stats-estimated-cpu,container,completed,13.6010901927948,0,0.2187047004699707,47745,0,0
+torchtt-four-slot-v1,community-torchtt-v1-null,1,1,1796840631.304605,1796840631.304605,0,0,39520829,0,0,docker-stats-estimated-cpu,container,completed,13.004020690917969,0,0.7240989208221436,47745,0,0
+torchtt-four-slot-v1,community-torchtt-v1-baseline,1,1,1796840631.7312746,1796840631.7312746,0,0,36249272,0,0,docker-stats-estimated-cpu,container,completed,12.40355896949768,0,0.21479535102844238,47745,0,0
+torchtt-four-slot-v1,community-torchtt-v1-report,1,1,1796840660.814737,1796840660.814737,0,0,18025021,0,0,docker-stats-estimated-cpu,container,completed,8.688647747039795,0,1.486340045928955,49765,0,0
+torchtt-four-slot-v1,community-torchtt-v1-render,1,1,1796840683.3420012,1796840683.3420012,0,0,44616908,0,0,docker-stats-estimated-cpu,container,completed,7.823779344558716,0,4.153469085693359,50814,0,0

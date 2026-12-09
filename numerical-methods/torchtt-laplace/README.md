@@ -31,3 +31,18 @@ Generate the workflow definition with `python3 scripts/create_workflow.py > work
 Ion Gabriel Ion, “torchTT: A PyTorch-based Tensor-Train Toolbox,” *Journal of Open Source Software* 11(128), 11204 (2026), [doi:10.21105/joss.11204](https://doi.org/10.21105/joss.11204). The upstream toolbox is MIT-licensed. The manufactured benchmark is a Community Explorer adaptation, not a result from the paper. The synthetic inputs and output tables are CC0-1.0 and generated figures are CC BY 4.0.
 
 [Upstream source](https://github.com/ion-g-ion/torchTT/tree/v0.6.0) · [PyPI release](https://pypi.org/project/torchTT/0.6.0/)
+
+## Execution measurements
+
+[Per-activity metrics](results/activity-metrics.csv) · [CPU and memory time series](results/cpu-memory-series.csv)
+
+The Docker daemon captured the samples listed for each activity. A CPU-time estimate of zero for a single-sample activity does not imply zero CPU use. Memory is the observed peak, not necessarily the true peak. A dash indicates that no memory sample was recorded for that activity.
+
+| Activity | Runtime (s) | Observed memory (MiB) | Samples |
+|---|---:|---:|---:|
+| stage | 25.37 | 47.0 | 2 |
+| sweep | 13.60 | 44.6 | 1 |
+| null | 13.00 | 37.7 | 1 |
+| baseline | 12.40 | 34.6 | 1 |
+| report | 8.69 | 17.2 | 1 |
+| render | 7.82 | 42.5 | 1 |

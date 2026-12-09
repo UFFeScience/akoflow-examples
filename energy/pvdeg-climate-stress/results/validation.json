@@ -1,0 +1,19 @@
+{
+  "checks": {
+    "temperature_monotone": true,
+    "both_hot_climates_above_temperate": true,
+    "zero_dark_dry_exposure": true,
+    "positive_finite_scores": true
+  },
+  "baseline": {
+    "hot-arid": 2.2408957091453145e-05,
+    "hot-humid": 4.089576455644832e-05,
+    "temperate": 1.307724316743682e-05
+  },
+  "null": {
+    "exposure": 0.0,
+    "mean_module_c": 25.0,
+    "peak_module_c": 25.0,
+    "mean_surface_rh_pct": 0.0
+  }
+}

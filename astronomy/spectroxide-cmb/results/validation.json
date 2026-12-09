@@ -1,0 +1,25 @@
+{
+  "checks": {
+    "blackbody_full_floor": false,
+    "benchmark_pde_green_agreement": true,
+    "mu_era_peak": true,
+    "low_redshift_y_dominates": true,
+    "complete_sweep": true
+  },
+  "passed": 4,
+  "total": 5,
+  "baseline": {
+    "relative_l2": 0.04332043253717354,
+    "pde_mu": 1.4257731130332e-05,
+    "pde_y": 1.987072576571399e-09,
+    "greens_mu": 1.3639293686536867e-05,
+    "greens_y": 3.8703311424569775e-08,
+    "frequency_points": 4000
+  },
+  "null": {
+    "energy": 0.0,
+    "max_abs_full": 3.247129519198711,
+    "max_abs_window": 8.159386061943609e-08
+  },
+  "mu_peak_redshift": 100000.0
+}

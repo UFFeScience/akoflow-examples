@@ -35,3 +35,18 @@ The symmetry algorithms are provided by the [Spglib contributors](https://github
 ## Measured results
 
 6 of 6 scientific checks passed. Detected canonical group numbers were 225, 227, 136, 194, 221. Groups detected at 0.1 Å on the displaced inputs were 225, 227, 136, 194, 221.
+
+## Execution measurements
+
+[Per-activity metrics](results/activity-metrics.csv) · [CPU and memory time series](results/cpu-memory-series.csv)
+
+The Docker daemon captured the samples listed for each activity. A CPU-time estimate of zero for a single-sample activity does not imply zero CPU use. Memory is the observed peak, not necessarily the true peak.
+
+| Activity | Runtime (s) | Observed memory (MiB) | Samples |
+|---|---:|---:|---:|
+| canonical | 4.64 | 32.1 | 1 |
+| invariance | 4.41 | 48.6 | 1 |
+| render | 4.54 | 39.9 | 1 |
+| report | 2.68 | 38.3 | 1 |
+| stage | 3.84 | 32.5 | 1 |
+| sweep | 4.60 | 47.6 | 1 |

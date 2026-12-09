@@ -37,3 +37,18 @@ The algorithms come from the [MovingPandas contributors](https://github.com/movi
 ## Measured results
 
 6 of 6 scientific checks passed. Detected 3 planted stops, 0 stops in the transit control, and 3 gap-delimited segments. Held-segment speed estimates were 2.00 and 10.00 m/s.
+
+## Execution measurements
+
+[Per-activity metrics](results/activity-metrics.csv) · [CPU and memory time series](results/cpu-memory-series.csv)
+
+The Docker daemon captured the samples listed for each activity. A CPU-time estimate of zero for a single-sample activity does not imply zero CPU use. Memory is the observed peak, not necessarily the true peak.
+
+| Activity | Runtime (s) | Observed memory (MiB) | Samples |
+|---|---:|---:|---:|
+| generalization | 7.87 | 63.8 | 1 |
+| kinematics | 6.37 | 69.5 | 1 |
+| render | 5.94 | 63.6 | 1 |
+| report | 3.78 | 66.4 | 1 |
+| stage | 5.71 | 56.4 | 1 |
+| stops | 6.39 | 63.5 | 1 |

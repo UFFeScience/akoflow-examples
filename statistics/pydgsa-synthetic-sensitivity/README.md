@@ -31,3 +31,18 @@ Generate the definition with `python3 scripts/create_workflow.py` and import it 
 All six AkôFlow activities completed. 4 of 5 scientific checks passed. The minimum sweep rank correlation was 0.371. The highest score under the permuted control was 0.729. The conditional effects table contains 15 finite rows out of 15. Criteria not met: rank_stable.
 
 [Validation details](results/validation.json) · [Sweep results](results/sweep.csv)
+
+## Execution measurements
+
+[Per-activity metrics](results/activity-metrics.csv) · [CPU and memory time series](results/cpu-memory-series.csv)
+
+The Docker daemon captured the samples listed for each activity. A CPU-time estimate of zero for a single-sample activity does not imply zero CPU use. Memory is the observed peak, not necessarily the true peak. A dash indicates that no memory sample was recorded for that activity.
+
+| Activity | Runtime (s) | Observed memory (MiB) | Samples |
+|---|---:|---:|---:|
+| prepare | 5.54 | 48.4 | 1 |
+| null | 16.95 | 84.9 | 2 |
+| sweep | 60.21 | 85.2 | 6 |
+| baseline | 24.71 | 84.8 | 2 |
+| report | 3.14 | 55.5 | 1 |
+| render | 6.10 | 60.4 | 1 |

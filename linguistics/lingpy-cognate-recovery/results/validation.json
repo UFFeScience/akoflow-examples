@@ -1,0 +1,33 @@
+{
+  "checks": {
+    "cognate_recovery": true,
+    "distance_separation": true,
+    "null_calibration": false
+  },
+  "cognates": {
+    "SCA": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f": 1.0,
+      "clustered_fraction": 0.8875
+    },
+    "LexStat": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f": 1.0,
+      "clustered_fraction": 0.8875
+    }
+  },
+  "null": {
+    "SCA": {
+      "precision": 0.925,
+      "recall": 1.0,
+      "f": 0.961038961038961,
+      "clustered_fraction": 0.05
+    }
+  },
+  "distance_gap": 0.6282593335750252,
+  "cognate_mean": 0.03926693621406522,
+  "noncognate_mean": 0.6675262697890904,
+  "null_mean": 0.6580928761355687
+}

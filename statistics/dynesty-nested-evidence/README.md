@@ -31,3 +31,18 @@ The sampler is provided by the [dynesty contributors](https://github.com/joshspe
 ## Measured results
 
 6 of 6 scientific checks passed. Static and dynamic Gaussian log-evidence estimates were -6.893 and -6.903, against -6.908. The positive mixture mode had posterior weight 0.491. The shift test changed log evidence by 10.00000.
+
+## Execution measurements
+
+[Per-activity metrics](results/activity-metrics.csv) · [CPU and memory time series](results/cpu-memory-series.csv)
+
+The Docker daemon captured the samples listed for each activity. A CPU-time estimate of zero for a single-sample activity does not imply zero CPU use. Memory is the observed peak, not necessarily the true peak.
+
+| Activity | Runtime (s) | Observed memory (MiB) | Samples |
+|---|---:|---:|---:|
+| controls | 28.33 | 63.5 | 3 |
+| dynamic | 37.67 | 71.6 | 3 |
+| render | 4.51 | 48.5 | 1 |
+| report | 2.89 | 48.4 | 1 |
+| stage | 3.29 | 44.8 | 1 |
+| static | 19.40 | 61.0 | 2 |

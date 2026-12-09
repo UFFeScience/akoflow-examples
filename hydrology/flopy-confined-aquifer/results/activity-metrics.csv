@@ -1,0 +1,7 @@
+runId,activityId,attempt,samples,firstObservedAt,lastObservedAt,cpuSeconds,averageCpuCores,peakMemoryBytes,readBytes,writeBytes,source,scope,status,runtimeSeconds,queueSeconds,transferSeconds,transferBytes,overheadSeconds,interferenceSeconds
+flopy-four-slot-v2,community-flopy-aquifer-v2-heterogeneous,1,1,1796816191.166665,1796816191.166665,0,0,62956503,0,0,docker-stats-estimated-cpu,container,completed,6.519933462142944,0,0.21400737762451172,293,0,0
+flopy-four-slot-v2,community-flopy-aquifer-v2-render,1,1,1796816235.3559258,1796816235.3559258,0,0,63134760,0,0,docker-stats-estimated-cpu,container,completed,7.096146821975708,0,0.2331855297088623,181310,0,0
+flopy-four-slot-v2,community-flopy-aquifer-v2-stage,1,1,1796816168.562459,1796816168.562459,0,0,15959326,0,0,docker-stats-estimated-cpu,container,completed,7.6997504234313965,0,0,0,0,0
+flopy-four-slot-v2,community-flopy-aquifer-v2-steady,1,1,1796816192.188702,1796816192.188702,0,0,64980254,0,0,docker-stats-estimated-cpu,container,completed,8.10274887084961,0,0.21757745742797852,293,0,0
+flopy-four-slot-v2,community-flopy-aquifer-v2-theis,1,2,1796816191.9093525,1796816201.9399042,10.221132153749467,1.0190000000000001,137678028,356000,7000000,docker-stats-estimated-cpu,container,completed,21.268829584121704,0,0.2077338695526123,293,0,0
+flopy-four-slot-v2,community-flopy-aquifer-v2-validate,1,1,1796816221.7799904,1796816221.7799904,0,0,51547996,0,0,docker-stats-estimated-cpu,container,completed,4.817222595214844,0,1.4972131252288818,180059,0,0

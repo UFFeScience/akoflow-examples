@@ -25,3 +25,18 @@ Run `python3 scripts/create_workflow.py > workflow.json` and import the definiti
 ## Measured results
 
 6 of 6 scientific checks passed. Maximum steady head error was 4.67e-10 m.  Theis relative RMSE: 100 m 0.56%, 250 m 0.28%, 500 m 0.42%. Maximum budget discrepancy was 0%.
+
+## Execution measurements
+
+[Per-activity metrics](results/activity-metrics.csv) · [CPU and memory time series](results/cpu-memory-series.csv)
+
+The Docker daemon captured the samples listed for each activity. A CPU-time estimate of zero for a single-sample activity does not imply zero CPU use. Memory is the observed peak, not necessarily the true peak.
+
+| Activity | Runtime (s) | Observed memory (MiB) | Samples |
+|---|---:|---:|---:|
+| heterogeneous | 6.52 | 60.0 | 1 |
+| render | 7.10 | 60.2 | 1 |
+| stage | 7.70 | 15.2 | 1 |
+| steady | 8.10 | 62.0 | 1 |
+| theis | 21.27 | 131.3 | 2 |
+| validate | 4.82 | 49.2 | 1 |

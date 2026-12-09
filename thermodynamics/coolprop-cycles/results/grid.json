@@ -1,0 +1,58 @@
+{
+  "saturation": [
+    "Water",
+    "R134a",
+    "CO2"
+  ],
+  "rankine": {
+    "Water": {
+      "pressures_bar": [
+        10,
+        20,
+        40,
+        80,
+        120
+      ],
+      "superheat_K": [
+        25,
+        75,
+        125,
+        175
+      ]
+    },
+    "R245fa": {
+      "pressures_bar": [
+        4,
+        7,
+        10,
+        15,
+        20
+      ],
+      "superheat_K": [
+        5,
+        15,
+        25,
+        35
+      ]
+    }
+  },
+  "evaporating_C": [
+    -15,
+    -10,
+    -5,
+    0,
+    5,
+    10
+  ],
+  "condensing_C": [
+    25,
+    30,
+    35,
+    40,
+    45
+  ],
+  "condenser_K": 303.15,
+  "turbine_efficiency": 0.85,
+  "pump_efficiency": 0.8,
+  "compressor_efficiency": 0.8
+}

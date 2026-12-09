@@ -1,0 +1,56 @@
+{
+  "eos": {
+    "Water": {
+      "max_roundtrip_K": 5.209761866353801e-07,
+      "max_clapeyron_relative_error": 5.942395109315157e-08,
+      "pressure_monotonic": true,
+      "latent_positive": true,
+      "latent_decreasing": true
+    },
+    "R134a": {
+      "max_roundtrip_K": 1.565726961416658e-07,
+      "max_clapeyron_relative_error": 1.3483178329387613e-07,
+      "pressure_monotonic": true,
+      "latent_positive": true,
+      "latent_decreasing": true
+    },
+    "CO2": {
+      "max_roundtrip_K": 1.7942278418559e-07,
+      "max_clapeyron_relative_error": 2.5238627854307083e-08,
+      "pressure_monotonic": true,
+      "latent_positive": true,
+      "latent_decreasing": true
+    },
+    "normal_water_boiling_K": 373.12429584766636
+  },
+  "rankine": {
+    "bounds": true,
+    "fluids": {
+      "Water": {
+        "max_nonideal_efficiency": 0.36320278497382175
+      },
+      "R245fa": {
+        "max_nonideal_efficiency": 0.1483726936258518
+      }
+    },
+    "points": 80
+  },
+  "refrigeration": {
+    "bounds": true,
+    "decreasing": true,
+    "fluids": {
+      "R134a": {
+        "min_cop": 2.4606752489406873,
+        "max_cop": 13.893488482036751,
+        "above_critical_skipped": 0,
+        "computed": 30
+      },
+      "CO2": {
+        "min_cop": 2.1500078074193687,
+        "max_cop": 9.57518632020185,
+        "above_critical_skipped": 18,
+        "computed": 12
+      }
+    }
+  }
+}

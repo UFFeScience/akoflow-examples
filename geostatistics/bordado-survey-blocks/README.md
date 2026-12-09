@@ -37,3 +37,18 @@ This workflow adapts Bordado's coordinate generation and splitting routines, rel
 ## Measured results
 
 7 of 8 scientific checks passed. Median nearest-training distances in km (random, 0.5°, 1°, 2°) were 10.38, 24.50, 38.68, 78.06. The great-circle arc was 2738.45 km, and the maximum rotation round-trip error was 3.41e-13 km. Checks outside target: triple_median.
+
+## Execution measurements
+
+[Per-activity metrics](results/activity-metrics.csv) · [CPU and memory time series](results/cpu-memory-series.csv)
+
+The Docker daemon captured the samples listed for each activity. A CPU-time estimate of zero for a single-sample activity does not imply zero CPU use. Memory is the observed peak, not necessarily the true peak.
+
+| Activity | Runtime (s) | Observed memory (MiB) | Samples |
+|---|---:|---:|---:|
+| blocks | 9.02 | 47.3 | 1 |
+| geometry | 4.93 | 47.3 | 1 |
+| render | 7.35 | 48.0 | 1 |
+| report | 3.72 | 25.4 | 1 |
+| stage | 3.99 | 27.4 | 1 |
+| windows | 8.09 | 40.5 | 1 |

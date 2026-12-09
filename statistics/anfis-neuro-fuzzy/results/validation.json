@@ -1,0 +1,20 @@
+{
+  "checks": {
+    "regression_accuracy": true,
+    "classification_accuracy": false,
+    "finite_sweep": true,
+    "hybrid_competitive": true,
+    "permuted_null": true
+  },
+  "passed": 4,
+  "total": 5,
+  "baseline": {
+    "rmse": 0.029414642431181116,
+    "r2": 0.9997337382628319,
+    "class_accuracy": 0.975
+  },
+  "permuted_null": {
+    "rmse": 1.7245453902390517,
+    "r2": -0.13160208021472752
+  }
+}

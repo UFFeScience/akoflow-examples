@@ -1,0 +1,19 @@
+{
+  "n_per_task": 400,
+  "train": 320,
+  "test": 80,
+  "data_seed": 20260303,
+  "model_seed": 42,
+  "null_seed": 999,
+  "epochs": 50,
+  "trainers": [
+    "hybrid",
+    "hybrid_adam",
+    "adam"
+  ],
+  "membership_families": [
+    "gaussian",
+    "bell",
+    "triangular"
+  ]
+}

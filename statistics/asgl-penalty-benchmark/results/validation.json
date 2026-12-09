@@ -1,0 +1,116 @@
+{
+  "checks": {
+    "canonical_finite": true,
+    "asgl_sparse": false,
+    "comparable_error": true,
+    "monotonic_l1": true,
+    "noise_shrunken": true,
+    "upstream_tests": false
+  },
+  "losses": {
+    "lm": {
+      "lasso": 113.4659854991739,
+      "gl": 114.0874393764531,
+      "sgl": 113.77246662870809,
+      "asgl": 113.5626406431052
+    },
+    "qr": {
+      "lasso": 16.376671521959125,
+      "gl": 15.62612970214406,
+      "sgl": 14.754197485281868,
+      "asgl": 4.408392661423303
+    },
+    "logit": {
+      "lasso": 0.20908743040572036,
+      "gl": 0.2730730368600007,
+      "sgl": 0.24837408099313554,
+      "asgl": 0.03458570608875587
+    }
+  },
+  "active": {
+    "lm": {
+      "lasso": 10.0,
+      "gl": 10.0,
+      "sgl": 10.0,
+      "asgl": 10.0
+    },
+    "qr": {
+      "lasso": 8.0,
+      "gl": 9.2,
+      "sgl": 8.8,
+      "asgl": 10.0
+    },
+    "logit": {
+      "lasso": 1.4,
+      "gl": 3.6,
+      "sgl": 2.6,
+      "asgl": 4.0
+    }
+  },
+  "noise": [
+    {
+      "penalty": "lasso",
+      "active_features": 0,
+      "active_groups": 0,
+      "l1": 0.0,
+      "zero_fraction": 1.0
+    },
+    {
+      "penalty": "gl",
+      "active_features": 0,
+      "active_groups": 0,
+      "l1": 0.0,
+      "zero_fraction": 1.0
+    },
+    {
+      "penalty": "sgl",
+      "active_features": 0,
+      "active_groups": 0,
+      "l1": 0.0,
+      "zero_fraction": 1.0
+    },
+    {
+      "penalty": "asgl",
+      "active_features": 0,
+      "active_groups": 0,
+      "l1": 0.0,
+      "zero_fraction": 1.0
+    }
+  ],
+  "upstream_tests": {
+    "tests": 38,
+    "failures": 1,
+    "errors": 0,
+    "skipped": 0
+  },
+  "median_l1": {
+    "lasso": [
+      409.1964241387867,
+      409.1858249149283,
+      269.06079716831385,
+      0.0,
+      0.0
+    ],
+    "gl": [
+      409.1964187830897,
+      409.1923051722917,
+      281.47621624009145,
+      0.0,
+      0.0
+    ],
+    "sgl": [
+      409.1964186257652,
+      409.1923098926191,
+      285.9585279156953,
+      0.0,
+      0.0
+    ],
+    "asgl": [
+      409.1964193245662,
+      409.19641844537745,
+      409.1938601386846,
+      409.18580692428964,
+      404.5261985955198
+    ]
+  }
+}

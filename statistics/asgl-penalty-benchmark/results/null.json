@@ -1,0 +1,39 @@
+{
+  "noise": [
+    {
+      "penalty": "lasso",
+      "active_features": 0,
+      "active_groups": 0,
+      "l1": 0.0,
+      "zero_fraction": 1.0
+    },
+    {
+      "penalty": "gl",
+      "active_features": 0,
+      "active_groups": 0,
+      "l1": 0.0,
+      "zero_fraction": 1.0
+    },
+    {
+      "penalty": "sgl",
+      "active_features": 0,
+      "active_groups": 0,
+      "l1": 0.0,
+      "zero_fraction": 1.0
+    },
+    {
+      "penalty": "asgl",
+      "active_features": 0,
+      "active_groups": 0,
+      "l1": 0.0,
+      "zero_fraction": 1.0
+    }
+  ],
+  "tests": {
+    "tests": 38,
+    "failures": 1,
+    "errors": 0,
+    "skipped": 0
+  },
+  "pytest_exit": 1
+}

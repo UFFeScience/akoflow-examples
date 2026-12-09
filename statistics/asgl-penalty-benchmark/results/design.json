@@ -1,0 +1,26 @@
+{
+  "seed": 42,
+  "fixture_rows": [
+    50,
+    50
+  ],
+  "quantiles": [
+    0.25,
+    0.5,
+    0.75
+  ],
+  "lambdas": [
+    0.001,
+    0.01,
+    0.1,
+    0.5,
+    1.0
+  ],
+  "penalties": [
+    "lasso",
+    "gl",
+    "sgl",
+    "asgl"
+  ],
+  "folds": 5
+}

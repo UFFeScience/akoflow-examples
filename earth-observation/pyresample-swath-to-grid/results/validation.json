@@ -1,0 +1,41 @@
+{
+  "checks": {
+    "nearest_acc": true,
+    "gaussian_acc": true,
+    "constant": true,
+    "scanline_order": true,
+    "footprint_coverage": true
+  },
+  "nearest": {
+    "coverage": 1.0,
+    "pixels": 25600,
+    "rmse": 0.08919539114736347,
+    "mae": 0.06745445878392803,
+    "bias": 0.00012242661180418722,
+    "correlation": 0.9998775315306253
+  },
+  "gaussian": {
+    "coverage": 1.0,
+    "pixels": 25600,
+    "rmse": 0.011241399831780966,
+    "mae": 0.00950316945093596,
+    "bias": -6.523642874290526e-05,
+    "correlation": 0.9999993692135671
+  },
+  "invariance": {
+    "nearest": {
+      "constant_max_abs": 0.0,
+      "permutation_max_abs": 0.0,
+      "same_mask": true
+    },
+    "gaussian": {
+      "constant_max_abs": 6.821210263296962e-13,
+      "permutation_max_abs": 0.0,
+      "same_mask": true
+    }
+  },
+  "common_rmse": {
+    "nearest": 0.08919539114736347,
+    "gaussian": 0.011241399831780966
+  }
+}

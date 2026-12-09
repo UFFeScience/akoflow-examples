@@ -33,3 +33,18 @@ Generate a portable workflow definition with `python3 scripts/create_workflow.py
 Nischal Dhungana, Guillaume Freychet, and Matthew Bryan, “cdsaxs: A model fitting package for CD-SAXS data analysis,” *Journal of Open Source Software* 11(121), 7559 (2026), [doi:10.21105/joss.07559](https://doi.org/10.21105/joss.07559). The package is MIT-licensed. The synthetic input and derived tables of this Community Explorer adaptation are CC0-1.0 and generated figures are CC BY 4.0.
 
 [Upstream repository](https://github.com/CEA-MetroCarac/cdsaxs) · [PyPI release](https://pypi.org/project/cdsaxs/0.0.2/)
+
+## Execution measurements
+
+[Per-activity metrics](results/activity-metrics.csv) · [CPU and memory time series](results/cpu-memory-series.csv)
+
+The Docker daemon captured the samples listed for each activity. A CPU-time estimate of zero for a single-sample activity does not imply zero CPU use. Memory is the observed peak, not necessarily the true peak. A dash indicates that no memory sample was recorded for that activity.
+
+| Activity | Runtime (s) | Observed memory (MiB) | Samples |
+|---|---:|---:|---:|
+| stage | 5.00 | 34.6 | 1 |
+| null | 6.42 | 68.6 | 1 |
+| baseline | 46.00 | 98.9 | 4 |
+| sweep | 108.41 | 99.0 | 10 |
+| report | 5.06 | 36.4 | 1 |
+| render | 6.39 | 40.2 | 1 |

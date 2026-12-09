@@ -25,3 +25,18 @@ Run `python3 scripts/create_workflow.py > workflow.json` and import the definiti
 ## Measured results
 
 5 of 5 scientific checks passed. At 20 km the vertical acceleration's prism-to-point error was 0.1621%. The biggest exterior tensor trace was 3.34e-23 s⁻². The maximum Poisson residual relative to the peak magnetic field was 1.23e-14.
+
+## Execution measurements
+
+[Per-activity metrics](results/activity-metrics.csv) · [CPU and memory time series](results/cpu-memory-series.csv)
+
+The Docker daemon captured the samples listed for each activity. A CPU-time estimate of zero for a single-sample activity does not imply zero CPU use. Memory is the observed peak, not necessarily the true peak.
+
+| Activity | Runtime (s) | Observed memory (MiB) | Samples |
+|---|---:|---:|---:|
+| gradients | 19.33 | 105.4 | 2 |
+| gravity | 12.24 | 38.8 | 1 |
+| magnetic | 17.65 | 42.1 | 1 |
+| render | 8.25 | 40.6 | 1 |
+| stage | 4.41 | 34.3 | 1 |
+| validate | 3.02 | 33.6 | 1 |

@@ -30,7 +30,9 @@ The code credits and [MIT license notice](source/DCTMD-LICENSE) accompany the bu
 
 ## Measured results
 
-1 of 4 scientific checks passed. Baseline MAE: nan kBT, barrier-bias reduction: 82.6%, interior friction relative MAE: 9.7%. Maximum reversible-limit free-energy error: 4.99e-15 kBT. Checks outside target: free_energy, friction, scaling.
+1 of 4 scientific checks passed. The reversible limit had a maximum free-energy error of 4.99 × 10⁻¹⁵ kBT. At the barrier, the correction reduced absolute bias by 82.6%, and the interior friction relative MAE was 9.7%.
+
+The first coordinate is analytically zero integrated drag. Floating-point evaluation of sin(−π) left a tiny negative residue there, which made the square root non-finite. As a result, full-grid free-energy MAE, minimum friction, and sweep RMSE are unavailable for this run. The raw result files preserve the recorded NaN values, and the right-hand bootstrap panel should not be read as an RMSE substitute. No replacement execution was used for this publication.
 
 ## Execution measurements
 

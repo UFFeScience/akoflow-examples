@@ -1,0 +1,7 @@
+runId,activityId,attempt,samples,firstObservedAt,lastObservedAt,cpuSeconds,averageCpuCores,peakMemoryBytes,readBytes,writeBytes,source,scope,status,runtimeSeconds,queueSeconds,transferSeconds,transferBytes,overheadSeconds,interferenceSeconds
+rasterio-four-slot-v2,community-rasterio-ndvi-v2-controls,1,1,1796825746.432295,1796825746.432295,0,0,33449574,0,0,docker-stats-estimated-cpu,container,completed,8.672930240631104,0,0.25788021087646484,3148545,0,0
+rasterio-four-slot-v2,community-rasterio-ndvi-v2-ndvi,1,1,1796825747.8452787,1796825747.8452787,0,0,33785118,0,0,docker-stats-estimated-cpu,container,completed,4.8831627368927,0,0.27900218963623047,3148545,0,0
+rasterio-four-slot-v2,community-rasterio-ndvi-v2-render,1,1,1796825785.0891304,1796825785.0891304,0,0,35368468,0,0,docker-stats-estimated-cpu,container,completed,7.447932004928589,0,0.3534579277038574,6135240,0,0
+rasterio-four-slot-v2,community-rasterio-ndvi-v2-report,1,1,1796825770.1959345,1796825770.1959345,0,0,36060528,0,0,docker-stats-estimated-cpu,container,completed,3.2740020751953125,0,2.0765769481658936,6133662,0,0
+rasterio-four-slot-v2,community-rasterio-ndvi-v2-stage,1,1,1796825722.0497782,1796825722.0497782,0,0,29150412,0,0,docker-stats-estimated-cpu,container,completed,7.487164497375488,0,0,0,0,0
+rasterio-four-slot-v2,community-rasterio-ndvi-v2-warp,1,1,1796825746.944514,1796825746.944514,0,0,33806090,0,0,docker-stats-estimated-cpu,container,completed,8.848709106445312,0,0.255418062210083,3148545,0,0

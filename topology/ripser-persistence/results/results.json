@@ -1,0 +1,127 @@
+{
+  "circle": {
+    "dimensions": {
+      "H0": {
+        "count": 200,
+        "infinite": 1,
+        "first": 0.1440805047750473,
+        "second": 0.12678205966949463,
+        "third": 0.12467051297426224,
+        "above_one": 0
+      },
+      "H1": {
+        "count": 13,
+        "infinite": 0,
+        "first": 1.4298277795314789,
+        "second": 0.041637592017650604,
+        "third": 0.02215065062046051,
+        "above_one": 1
+      },
+      "H2": {
+        "count": 4,
+        "infinite": 0,
+        "first": 0.09361982345581055,
+        "second": 0.03233158588409424,
+        "third": 0.013098478317260742,
+        "above_one": 0
+      }
+    },
+    "seconds": 3.8046604470000602,
+    "edges": 16656
+  },
+  "torus": {
+    "dimensions": {
+      "H0": {
+        "count": 400,
+        "infinite": 1,
+        "first": 0.40730544924736023,
+        "second": 0.4057219624519348,
+        "third": 0.40416544675827026,
+        "above_one": 0
+      },
+      "H1": {
+        "count": 164,
+        "infinite": 0,
+        "first": 1.6496171355247498,
+        "second": 0.9917187690734863,
+        "third": 0.6172287464141846,
+        "above_one": 1
+      },
+      "H2": {
+        "count": 60,
+        "infinite": 0,
+        "first": 0.5245442986488342,
+        "second": 0.1456071138381958,
+        "third": 0.1297626495361328,
+        "above_one": 0
+      }
+    },
+    "seconds": 22.161602773005143,
+    "edges": 64657
+  },
+  "takens": {
+    "quasi": {
+      "H0": {
+        "count": 300,
+        "infinite": 1,
+        "first": 0.34374624490737915,
+        "second": 0.33748841285705566,
+        "third": 0.33593738079071045,
+        "above_one": 0
+      },
+      "H1": {
+        "count": 159,
+        "infinite": 0,
+        "first": 0.8545454442501068,
+        "second": 0.5088962912559509,
+        "third": 0.4941493272781372,
+        "above_one": 0
+      }
+    },
+    "noise": {
+      "H0": {
+        "count": 300,
+        "infinite": 1,
+        "first": 1.3964505195617676,
+        "second": 1.3643901348114014,
+        "third": 1.3578532934188843,
+        "above_one": 18
+      },
+      "H1": {
+        "count": 191,
+        "infinite": 0,
+        "first": 0.6086341142654419,
+        "second": 0.3705255389213562,
+        "third": 0.31731271743774414,
+        "above_one": 0
+      }
+    },
+    "lifetime_ratio": 1.404038032408772
+  },
+  "sparse": {
+    "dense": {
+      "lifetime": 1.470159761607647,
+      "edges": 79800,
+      "seconds": 1.8397216880111955,
+      "preprocessing_seconds": 0.0024457250256091356,
+      "edge_reduction": 0.0,
+      "lifetime_relative_error": 0.0
+    },
+    "eps_0.10": {
+      "lifetime": 1.470159761607647,
+      "edges": 22425,
+      "seconds": 0.19635906699113548,
+      "preprocessing_seconds": 0.010612303973175585,
+      "edge_reduction": 0.7189849624060151,
+      "lifetime_relative_error": 0.0
+    },
+    "eps_0.25": {
+      "lifetime": 1.507219783961773,
+      "edges": 10311,
+      "seconds": 0.04656109999632463,
+      "preprocessing_seconds": 0.011123722011689097,
+      "edge_reduction": 0.8707894736842106,
+      "lifetime_relative_error": 0.025208159903383764
+    }
+  }
+}

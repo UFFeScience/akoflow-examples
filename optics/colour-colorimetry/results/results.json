@@ -1,0 +1,45 @@
+{
+  "conversion": {
+    "white_xy": [
+      0.3127205251723142,
+      0.3290306850048411
+    ],
+    "lab_roundtrip": 2.7755575615628914e-16,
+    "srgb_roundtrip": 2.6956084927531876e-05,
+    "out_of_gamut": 0
+  },
+  "adaptation": {
+    "Von Kries": {
+      "roundtrip": 3.3306690738754696e-16,
+      "white_error": 5.551115123125783e-17,
+      "max_xy_shift": 0.18211234161059997
+    },
+    "Bradford": {
+      "roundtrip": 2.7755575615628914e-16,
+      "white_error": 0.0,
+      "max_xy_shift": 0.18315362226253684
+    },
+    "CAT02": {
+      "roundtrip": 3.3306690738754696e-16,
+      "white_error": 5.551115123125783e-17,
+      "max_xy_shift": 0.17244701809214694
+    }
+  },
+  "difference": {
+    "CIE 1976": {
+      "identity": 0.0,
+      "symmetry_error": 0.0,
+      "monotonic": true
+    },
+    "CIE 1994": {
+      "identity": 0.0,
+      "symmetry_error": 2.3491379734203823,
+      "monotonic": true
+    },
+    "CIE 2000": {
+      "identity": 0.0,
+      "symmetry_error": 0.0,
+      "monotonic": true
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "checks": {
+    "known_events": true,
+    "percentile_monotone": true,
+    "duration_monotone": true,
+    "null": true
+  },
+  "recovered_cells": 100,
+  "null": {
+    "days": 0,
+    "events": 0
+  },
+  "mean_days": [
+    [
+      22.0,
+      22.0,
+      17.0
+    ],
+    [
+      20.36,
+      20.26,
+      16.26
+    ],
+    [
+      11.76,
+      11.26,
+      9.39
+    ]
+  ]
+}

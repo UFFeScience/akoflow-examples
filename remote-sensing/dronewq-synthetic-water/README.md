@@ -22,3 +22,18 @@ Prepare creates a known reflectance gradient and imposes three strengths of sun 
 All six AkôFlow activities completed. 6 of 6 scientific checks passed. Moderate-glint mean visible relative RMSE was 0.00%. Under high glint, visible RMSE fell by 100.00% with Hedley and 96.72% with Blackpixel. The clear-water maximum absolute bias was 0 sr⁻¹.
 
 [Validation](results/validation.json) · [Glint sweep](results/sweep.csv) · [Clear-water control](results/null.json)
+
+## Execution measurements
+
+[Per-activity metrics](results/activity-metrics.csv) · [CPU and memory time series](results/cpu-memory-series.csv)
+
+The Docker daemon captured the samples listed for each activity. A CPU-time estimate of zero for a single-sample activity does not imply zero CPU use. Memory is the observed peak, not necessarily the true peak. A dash indicates that no memory sample was recorded for that activity.
+
+| Activity | Runtime (s) | Observed memory (MiB) | Samples |
+|---|---:|---:|---:|
+| community-drone1167-v4-prepare | 16.18 | 118.4 | 2 |
+| community-drone1167-v4-sweep | 8.64 | 57.5 | 1 |
+| community-drone1167-v4-null | 7.95 | 54.6 | 1 |
+| community-drone1167-v4-baseline | 7.48 | 55.1 | 1 |
+| community-drone1167-v4-render | 10.37 | 59.6 | 1 |
+| community-drone1167-v4-report | 6.39 | 74.2 | 1 |

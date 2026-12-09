@@ -1,0 +1,7 @@
+runId,activityId,attempt,samples,firstObservedAt,lastObservedAt,cpuSeconds,averageCpuCores,peakMemoryBytes,readBytes,writeBytes,source,scope,status,runtimeSeconds,queueSeconds,transferSeconds,transferBytes,overheadSeconds,interferenceSeconds
+drone1167-balanced-v4,community-drone1167-v4-prepare,1,2,1796859146.611156,1796859157.1490664,4.239401378631592,0.4023,124151398,19720000,0,docker-stats-estimated-cpu,container,completed,16.180743932724,0,0,0,0,0
+drone1167-balanced-v4,community-drone1167-v4-sweep,1,1,1796859175.9438987,1796859175.9438987,0,0,60335063,0,0,docker-stats-estimated-cpu,container,completed,8.639083862304688,0,0.25841760635375977,2258338,0,0
+drone1167-balanced-v4,community-drone1167-v4-null,1,1,1796859176.7591217,1796859176.7591217,0,0,57220792,0,0,docker-stats-estimated-cpu,container,completed,7.954035520553589,0,0.25637078285217285,2258338,0,0
+drone1167-balanced-v4,community-drone1167-v4-baseline,1,1,1796859176.9287128,1796859176.9287128,0,0,57755566,0,0,docker-stats-estimated-cpu,container,completed,7.479215383529663,0,0.25725340843200684,2258338,0,0
+drone1167-balanced-v4,community-drone1167-v4-render,1,1,1796859202.3129416,1796859202.3129416,0,0,62505615,0,0,docker-stats-estimated-cpu,container,completed,10.370049953460693,0,2.9454994201660156,2357304,0,0
+drone1167-balanced-v4,community-drone1167-v4-report,1,1,1796859202.5450902,1796859202.5450902,0,0,77856768,0,0,docker-stats-estimated-cpu,container,completed,6.393883943557739,0,1.678816795349121,2357304,0,0

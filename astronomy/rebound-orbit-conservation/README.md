@@ -43,3 +43,18 @@ Credit for the integrators goes to the [REBOUND contributors](https://github.com
 ## Measured results
 
 3 of 5 scientific checks passed. Peak relative energy errors (IAS15, WHFast, Leapfrog) were 1.78e-15, 8.06e-14, 6.42e-05. The circular radius and period errors were 4.44e-16 AU and 8.53e-14 simulation time units. Checks outside target: whfast_bound, outer_stability.
+
+## Execution measurements
+
+[Per-activity metrics](results/activity-metrics.csv) · [CPU and memory time series](results/cpu-memory-series.csv)
+
+The Docker daemon captured the samples listed for each activity. A CPU-time estimate of zero for a single-sample activity does not imply zero CPU use. Memory is the observed peak, not necessarily the true peak.
+
+| Activity | Runtime (s) | Observed memory (MiB) | Samples |
+|---|---:|---:|---:|
+| conservation | 4.79 | 33.7 | 1 |
+| controls | 4.26 | 47.2 | 1 |
+| render | 18.21 | 95.2 | 2 |
+| report | 2.51 | 36.2 | 1 |
+| secular | 4.68 | 46.5 | 1 |
+| stage | 4.54 | 28.5 | 1 |

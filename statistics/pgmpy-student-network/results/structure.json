@@ -1,0 +1,55 @@
+{
+  "BIC hill climb": {
+    "directed": [
+      [
+        "D",
+        "I"
+      ],
+      [
+        "G",
+        "D"
+      ],
+      [
+        "G",
+        "I"
+      ],
+      [
+        "I",
+        "S"
+      ],
+      [
+        "L",
+        "G"
+      ]
+    ],
+    "undirected": [],
+    "skeleton_f1": 0.8888888888888888,
+    "skeleton_shd": 1,
+    "shd_counting_reversals": 4
+  },
+  "PC": {
+    "directed": [
+      [
+        "D",
+        "G"
+      ],
+      [
+        "G",
+        "L"
+      ],
+      [
+        "I",
+        "G"
+      ]
+    ],
+    "undirected": [
+      [
+        "I",
+        "S"
+      ]
+    ],
+    "skeleton_f1": 1.0,
+    "skeleton_shd": 0,
+    "shd_counting_reversals": 0
+  }
+}

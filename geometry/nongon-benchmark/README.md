@@ -31,3 +31,18 @@ Generate the definition with `python3 scripts/create_workflow.py` and import it 
 All six AkôFlow activities completed. 1 of 5 scientific checks passed. The random benchmark evaluated 12,000 rows. The edge benchmark evaluated 246 rows. The measured family-by-family agreements, signed-reference RMSEs, and separated-only errors are in the validation table. These are reproduction diagnostics for the pinned adapter, not proof of package-wide defects. The separation control reported 500 ellipse and 156 ellipsoid collision positives and is not a validated collision oracle. Criteria not met: pq_target, sd_target, edge_pq_target, null_positive.
 
 [Validation details](results/validation.json) · [Sweep results](results/edges.json)
+
+## Execution measurements
+
+[Per-activity metrics](results/activity-metrics.csv) · [CPU and memory time series](results/cpu-memory-series.csv)
+
+The Docker daemon captured the samples listed for each activity. A CPU-time estimate of zero for a single-sample activity does not imply zero CPU use. Memory is the observed peak, not necessarily the true peak. A dash indicates that no memory sample was recorded for that activity.
+
+| Activity | Runtime (s) | Observed memory (MiB) | Samples |
+|---|---:|---:|---:|
+| prepare | 2.01 | — | 0 |
+| edges | 7.84 | — | 0 |
+| null | 3.53 | — | 0 |
+| baseline | 6.91 | — | 0 |
+| report | 0.86 | 0.0 | 1 |
+| render | 6.03 | 21.3 | 1 |

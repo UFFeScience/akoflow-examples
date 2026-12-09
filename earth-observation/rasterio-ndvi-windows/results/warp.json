@@ -1,0 +1,26 @@
+[
+  {
+    "method": "nearest",
+    "bounds_error_m": 6.984919309616089e-10,
+    "interior_rmse": 0.0002565293398220092,
+    "scene_rmse": 0.007712220307439566,
+    "valid_coverage": 0.999905419871285,
+    "mask_changes": 41
+  },
+  {
+    "method": "bilinear",
+    "bounds_error_m": 6.984919309616089e-10,
+    "interior_rmse": 1.1767720934585668e-05,
+    "scene_rmse": 0.015052839182317257,
+    "valid_coverage": 0.999905419871285,
+    "mask_changes": 41
+  },
+  {
+    "method": "cubic",
+    "bounds_error_m": 6.984919309616089e-10,
+    "interior_rmse": 8.447702271041635e-07,
+    "scene_rmse": 0.009687371551990509,
+    "valid_coverage": 0.999905419871285,
+    "mask_changes": 41
+  }
+]

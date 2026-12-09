@@ -1,0 +1,7 @@
+runId,activityId,attempt,samples,firstObservedAt,lastObservedAt,cpuSeconds,averageCpuCores,peakMemoryBytes,readBytes,writeBytes,source,scope,status,runtimeSeconds,queueSeconds,transferSeconds,transferBytes,overheadSeconds,interferenceSeconds
+amescap-four-slot-v1,community-amescap-v1-stage,1,1,1796838574.2635038,1796838574.2635038,0,0,35295068,0,0,docker-stats-estimated-cpu,container,completed,6.64057469367981,0,0,0,0,0
+amescap-four-slot-v1,community-amescap-v1-sweep,1,1,1796838596.0818598,1796838596.0818598,0,0,12478054,0,0,docker-stats-estimated-cpu,container,completed,10.834239482879639,0,0.28108978271484375,3048612,0,0
+amescap-four-slot-v1,community-amescap-v1-baseline,1,1,1796838601.1453328,1796838601.1453328,0,0,35452354,0,0,docker-stats-estimated-cpu,container,completed,6.897897958755493,0,0.28077006340026855,3048612,0,0
+amescap-four-slot-v1,community-amescap-v1-null,1,1,1796838601.522124,1796838601.522124,0,0,40223375,0,0,docker-stats-estimated-cpu,container,completed,6.749168395996094,0,0.2798783779144287,3048612,0,0
+amescap-four-slot-v1,community-amescap-v1-report,1,1,1796838623.7180982,1796838623.7180982,0,0,42635100,0,0,docker-stats-estimated-cpu,container,completed,2.8249056339263916,0,1.826427936553955,3058444,0,0
+amescap-four-slot-v1,community-amescap-v1-render,1,1,1796838640.5486689,1796838640.5486689,0,0,42928701,0,0,docker-stats-estimated-cpu,container,completed,7.301014423370361,0,3.25584077835083,3059094,0,0

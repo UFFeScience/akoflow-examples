@@ -33,3 +33,18 @@ To generate the workflow definition locally, run `python3 scripts/create_workflo
 Courtney M. L. Batterson, Richard A. Urata, Alexandre M. Kling, Victoria L. Hartwick, and Melinda A. Kahre, “Community Analysis Pipeline: A Python package for processing Mars climate model data,” *Journal of Open Source Software* 11(127), 11057 (2026), [doi:10.21105/joss.11057](https://doi.org/10.21105/joss.11057). The upstream authors are credited for AmesCAP, not for the synthetic inputs or benchmark results. The pinned upstream source is MIT-licensed. This adaptation's synthetic inputs and derived tables are CC0-1.0 and generated figures are CC BY 4.0.
 
 [Upstream code at the pinned revision](https://github.com/NASA-Planetary-Science/AmesCAP/tree/50580cb886e3f162caacdde21d2a0d039a172ebc)
+
+## Execution measurements
+
+[Per-activity metrics](results/activity-metrics.csv) · [CPU and memory time series](results/cpu-memory-series.csv)
+
+The Docker daemon captured the samples listed for each activity. A CPU-time estimate of zero for a single-sample activity does not imply zero CPU use. Memory is the observed peak, not necessarily the true peak. A dash indicates that no memory sample was recorded for that activity.
+
+| Activity | Runtime (s) | Observed memory (MiB) | Samples |
+|---|---:|---:|---:|
+| stage | 6.64 | 33.7 | 1 |
+| sweep | 10.83 | 11.9 | 1 |
+| baseline | 6.90 | 33.8 | 1 |
+| null | 6.75 | 38.4 | 1 |
+| report | 2.82 | 40.7 | 1 |
+| render | 7.30 | 40.9 | 1 |

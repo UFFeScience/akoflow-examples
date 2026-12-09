@@ -25,3 +25,18 @@ Run `python3 scripts/create_workflow.py > workflow.json` and import the definiti
 ## Measured results
 
 7 of 7 scientific checks passed. Slope R-hat was 1.0007 for the reference and 1.5288 for the shifted control. The linear model gained 89.03 ELPD (difference SE 8.01). Predictive coverage was 96.7%.
+
+## Execution measurements
+
+[Per-activity metrics](results/activity-metrics.csv) · [CPU and memory time series](results/cpu-memory-series.csv)
+
+The Docker daemon captured the samples listed for each activity. A CPU-time estimate of zero for a single-sample activity does not imply zero CPU use. Memory is the observed peak, not necessarily the true peak.
+
+| Activity | Runtime (s) | Observed memory (MiB) | Samples |
+|---|---:|---:|---:|
+| compare | 13.07 | 89.9 | 1 |
+| convergence | 12.11 | 60.8 | 1 |
+| predict | 5.68 | 77.2 | 1 |
+| render | 8.84 | 60.3 | 1 |
+| report | 7.04 | 44.4 | 1 |
+| stage | 11.53 | 17.9 | 1 |

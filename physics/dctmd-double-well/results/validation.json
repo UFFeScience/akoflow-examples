@@ -1,0 +1,23 @@
+{
+  "checks": {
+    "free_energy": false,
+    "friction": false,
+    "scaling": false,
+    "reversible": true
+  },
+  "baseline": {
+    "mae_kbt": NaN,
+    "barrier_bias_reduced": 0.8257794122770766,
+    "friction_relative_mae": 0.0974502083986658,
+    "friction_min": NaN
+  },
+  "null": {
+    "max_error_kbt": 4.98508781098817e-15,
+    "max_dissipation_kbt": 1.2425550241631414e-29
+  },
+  "rmse_speed_one": [
+    NaN,
+    NaN,
+    NaN
+  ]
+}

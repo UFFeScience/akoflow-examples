@@ -1,0 +1,48 @@
+{
+  "checks": {
+    "height_width_within_3_percent_and_angle_within_1p5_deg": true,
+    "truth_inside_all_three_marginal_95_percent_intervals": true,
+    "posterior_sd_increases_with_noise": true,
+    "fit_residual_nonincreasing_with_budget": true,
+    "all_nine_sweep_cells_finite": true,
+    "zero_contrast_vanishes": true
+  },
+  "baseline": {
+    "optimum": [
+      22.997528108786188,
+      38.94959535316735,
+      79.07263092593772
+    ],
+    "posterior_interval_95": [
+      [
+        22.97160743327125,
+        38.87357969435115,
+        78.91496779471765
+      ],
+      [
+        22.993763825150324,
+        38.9477833937642,
+        79.08299930207285
+      ],
+      [
+        23.019333975519938,
+        39.03164011106595,
+        79.2521981034676
+      ]
+    ],
+    "reduced_chi_squared": 1.0951063604900548,
+    "acceptance_fraction": 0.631534090909091,
+    "truth": [
+      23.0,
+      39.0,
+      79.0
+    ],
+    "truth_in_marginal_interval": true
+  },
+  "null": {
+    "max_absolute_intensity": 0.0,
+    "grid_points": 204,
+    "contrast": 0.0,
+    "background": 0.0
+  }
+}

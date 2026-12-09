@@ -27,3 +27,9 @@ Run `kodak-one-slot-v2` completed all four activities on the local Docker daemon
 ![Measured JPEG and WebP rate–distortion curves on the Kodak suite](assets/rate-distortion.png)
 
 Each point averages the 24 image bitrates and RGB PSNR values at one encoder quality setting. Compare the curves within their shared bitrate range.
+
+## Two-slot execution
+
+Run `kodak-two-slot-v2` completed all four activities. The JPEG and WebP intervals overlapped by 10.69 seconds. The aggregate waited for both codecs.
+
+![Observed two-slot JPEG and WebP activity timeline](assets/activity-timeline.png)

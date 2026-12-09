@@ -31,3 +31,18 @@ The [Apache 2.0 license](source/PARADIGMA-LICENSE) for ParaDigMa accompanies the
 ## Measured results
 
 4 of 4 scientific checks passed. Recovered median tremor peak: 5.00 Hz. Swing peak: 1.00 Hz. Power increased 143.57× from 5 to 60 °/s. Rest power was 0.0046% of baseline, with 0 flagged windows.
+
+## Execution measurements
+
+[Per-activity metrics](results/activity-metrics.csv) · [CPU and memory time series](results/cpu-memory-series.csv)
+
+The Docker daemon captured the samples listed for each activity. A CPU-time estimate of zero for a single-sample activity does not imply zero CPU use. Memory is the observed peak, not necessarily the true peak.
+
+| Activity | Runtime (s) | Observed memory (MiB) | Samples |
+|---|---:|---:|---:|
+| baseline | 9.67 | 65.6 | 1 |
+| null | 8.74 | 56.4 | 1 |
+| render | 7.08 | 61.3 | 1 |
+| report | 3.31 | 45.6 | 1 |
+| stage | 9.39 | 33.6 | 1 |
+| sweep | 9.12 | 45.8 | 2 |

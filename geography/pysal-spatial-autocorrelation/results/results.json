@@ -1,0 +1,39 @@
+{
+  "global": {
+    "clustered": {
+      "moran": 0.7364458859657307,
+      "p_sim": 0.001,
+      "geary": 0.2826326443640049
+    },
+    "checker": {
+      "moran": -0.048958333333333326,
+      "p_sim": 0.075,
+      "geary": 1.0448608398437498
+    },
+    "noise": {
+      "moran": -0.03458938325749438,
+      "p_sim": 0.18,
+      "geary": 1.0236842411735179
+    },
+    "checker_rook": {
+      "moran": -1.0,
+      "geary": 1.9921875
+    }
+  },
+  "lisa": {
+    "hh_precision": 0.8780487804878049,
+    "ll_precision": 0.782608695652174,
+    "hh_count": 41,
+    "ll_count": 46,
+    "mean_local_I": 0.733569144223677,
+    "global_I": 0.7364458859657307,
+    "mean_global_difference": 0.0028767417420536567
+  },
+  "hotspots": {
+    "hot_mean_z": 1.4472634366881656,
+    "cold_mean_z": -1.477881992643975,
+    "spearman_vs_lag": 0.987753204394598,
+    "hot_permutation_mean_z": 4.098982371654567,
+    "cold_permutation_mean_z": -4.27306512998052
+  }
+}

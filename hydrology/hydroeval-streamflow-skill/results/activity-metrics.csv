@@ -1,0 +1,7 @@
+runId,activityId,attempt,samples,firstObservedAt,lastObservedAt,cpuSeconds,averageCpuCores,peakMemoryBytes,readBytes,writeBytes,source,scope,status,runtimeSeconds,queueSeconds,transferSeconds,transferBytes,overheadSeconds,interferenceSeconds
+hydroeval-four-slot-v1,community-hydroeval-skill-v1-baseline,1,1,1796822723.5211084,1796822723.5211084,0,0,43306188,0,0,docker-stats-estimated-cpu,container,completed,4.5163350105285645,0,0.22727680206298828,16816,0,0
+hydroeval-four-slot-v1,community-hydroeval-skill-v1-bias,1,1,1796822723.0913293,1796822723.0913293,0,0,41513123,0,0,docker-stats-estimated-cpu,container,completed,3.751110315322876,0,0.2928957939147949,16816,0,0
+hydroeval-four-slot-v1,community-hydroeval-skill-v1-lag,1,1,1796822723.6833336,1796822723.6833336,0,0,42939187,0,0,docker-stats-estimated-cpu,container,completed,4.534559488296509,0,0.21659064292907715,16816,0,0
+hydroeval-four-slot-v1,community-hydroeval-skill-v1-render,1,1,1796822756.1793559,1796822756.1793559,0,0,41943040,0,0,docker-stats-estimated-cpu,container,completed,4.296327829360962,0,0.21126389503479004,39772,0,0
+hydroeval-four-slot-v1,community-hydroeval-skill-v1-report,1,1,1796822744.4355052,1796822744.4355052,0,0,40999321,0,0,docker-stats-estimated-cpu,container,completed,2.381159782409668,0,1.4694514274597168,25714,0,0
+hydroeval-four-slot-v1,community-hydroeval-skill-v1-stage,1,1,1796822704.7935443,1796822704.7935443,0,0,33072087,0,0,docker-stats-estimated-cpu,container,completed,2.972707509994507,0,0,0,0,0

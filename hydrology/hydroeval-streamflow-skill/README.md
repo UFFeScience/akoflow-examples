@@ -31,3 +31,18 @@ The workflow credits Hallouin and the [HydroEval contributors](https://github.co
 ## Measured results
 
 5 of 5 scientific checks passed. At seven days of delay, raw NSE was 0.092 and raw KGE was 0.547. The constant-mean baseline returned NSE 0.000; converting m³/s to L/s multiplied RMSE by 1000.0.
+
+## Execution measurements
+
+[Per-activity metrics](results/activity-metrics.csv) · [CPU and memory time series](results/cpu-memory-series.csv)
+
+The Docker daemon captured the samples listed for each activity. A CPU-time estimate of zero for a single-sample activity does not imply zero CPU use. Memory is the observed peak, not necessarily the true peak.
+
+| Activity | Runtime (s) | Observed memory (MiB) | Samples |
+|---|---:|---:|---:|
+| baseline | 4.52 | 41.3 | 1 |
+| bias | 3.75 | 39.6 | 1 |
+| lag | 4.53 | 40.9 | 1 |
+| render | 4.30 | 40.0 | 1 |
+| report | 2.38 | 39.1 | 1 |
+| stage | 2.97 | 31.5 | 1 |

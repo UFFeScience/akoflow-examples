@@ -1,0 +1,76 @@
+{
+  "checks": {
+    "elastic_recovery": false,
+    "dtw_gain": true,
+    "dba_fidelity": true,
+    "soft_peak": true,
+    "null": true,
+    "metrics": true
+  },
+  "clustering": {
+    "euclidean": {
+      "ari": 0.11585071304055615,
+      "nmi": 0.32260788947677216,
+      "silhouette": 0.16842091723939398,
+      "counts": [
+        8,
+        14,
+        68
+      ]
+    },
+    "dtw": {
+      "ari": 1.0,
+      "nmi": 1.0,
+      "silhouette": 0.7239812276820851,
+      "counts": [
+        30,
+        30,
+        30
+      ]
+    },
+    "softdtw": {
+      "ari": 0.7665338243454572,
+      "nmi": 0.8110633701406713,
+      "silhouette": 0.6388704418839344,
+      "counts": [
+        22,
+        30,
+        38
+      ]
+    }
+  },
+  "prototypes": {
+    "mean": {
+      "amplitude": 0.39936112154499526,
+      "peak_error": 0.6006388784550047,
+      "dtw_distance": 1.2086563835431117
+    },
+    "dba": {
+      "amplitude": 0.8974101595335712,
+      "peak_error": 0.10258984046642883,
+      "dtw_distance": 0.21251753318951594
+    },
+    "soft-0.1": {
+      "amplitude": 0.933660040082209,
+      "peak_error": 0.06633995991779096,
+      "dtw_distance": 0.21310683898927082
+    },
+    "soft-1.0": {
+      "amplitude": 0.8426612670379128,
+      "peak_error": 0.15733873296208722,
+      "dtw_distance": 0.28014761965917107
+    },
+    "soft-10.0": {
+      "amplitude": 0.34426134485902915,
+      "peak_error": 0.6557386551409708,
+      "dtw_distance": 1.3284533030950962
+    }
+  },
+  "controls": {
+    "null_ari": 0.00482686041569691,
+    "identity": 0.0,
+    "symmetry": 0.0,
+    "scale": 2.220446049250313e-16,
+    "offset": 5.551115123125783e-16
+  }
+}

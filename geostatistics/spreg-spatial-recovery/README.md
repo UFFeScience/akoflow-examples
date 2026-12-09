@@ -31,3 +31,18 @@ Credit for the regression implementation goes to the PySAL spreg contributors. S
 ## Measured results
 
 6 of 7 scientific checks passed. ML recovered spatial lag ρ = 0.551 and spatial error λ = 0.596 (true values 0.600). Checks outside target: null_specificity.
+
+## Execution measurements
+
+[Per-activity metrics](results/activity-metrics.csv) · [CPU and memory time series](results/cpu-memory-series.csv)
+
+The Docker daemon captured the samples listed for each activity. A CPU-time estimate of zero for a single-sample activity does not imply zero CPU use. Memory is the observed peak, not necessarily the true peak.
+
+| Activity | Runtime (s) | Observed memory (MiB) | Samples |
+|---|---:|---:|---:|
+| error | 21.16 | 92.4 | 2 |
+| lag | 13.18 | 138.2 | 2 |
+| null | 14.41 | 33.5 | 1 |
+| render | 7.76 | 38.4 | 1 |
+| report | 10.27 | 17.8 | 1 |
+| stage | 25.90 | 140.0 | 3 |

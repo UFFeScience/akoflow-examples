@@ -1,0 +1,61 @@
+{
+  "checks": {
+    "voronoi_and_polyhedral_exact_hops": true,
+    "spherical_hops_within_two_percent": true,
+    "voronoi_complete_occupancy": true,
+    "sweep_monotone_with_radius_and_at_small_radius_with_noise": true,
+    "zero_hop_null": true
+  },
+  "baseline": {
+    "truth": {
+      "method": "truth",
+      "hops": 36,
+      "counted_fraction": 1.0,
+      "assignment_accuracy": 1.0,
+      "transition_matrix_l1_error": 0
+    },
+    "sphere": {
+      "method": "sphere",
+      "hops": 36,
+      "counted_fraction": 1.0,
+      "assignment_accuracy": 1.0,
+      "transition_matrix_l1_error": 0
+    },
+    "voronoi": {
+      "method": "voronoi",
+      "hops": 36,
+      "counted_fraction": 1.0,
+      "assignment_accuracy": 1.0,
+      "transition_matrix_l1_error": 0
+    },
+    "polyhedron": {
+      "method": "polyhedron",
+      "hops": 36,
+      "counted_fraction": 1.0,
+      "assignment_accuracy": 1.0,
+      "transition_matrix_l1_error": 0
+    }
+  },
+  "null": {
+    "hops": 0,
+    "truth_hops": 0,
+    "assigned_fraction": 1.0
+  },
+  "unassigned_fraction": [
+    [
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.00046875,
+      0.0,
+      0.0
+    ],
+    [
+      0.1259375,
+      0.00046875,
+      0.0
+    ]
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "checks": {
+    "corrected_rmse": true,
+    "canonical_ari": false,
+    "separation_monotonic": true,
+    "fiml_finite_and_recovered": true,
+    "null_bic": true
+  },
+  "rmse": {
+    "one": 0.04381081782719365,
+    "two": 0.06420521374142914,
+    "naive": 0.18781485297820835,
+    "bch": 0.10196937575869869,
+    "ml": 0.060893009761898
+  },
+  "ari": {
+    "one": 0.6203480060960732,
+    "two": 0.6141813666456847,
+    "naive": 0.6141813666456847,
+    "bch": 0.6141813666456847,
+    "ml": 0.6141813666456847
+  },
+  "complete_data_ari": [
+    0.29507063489401325,
+    0.620300508621691,
+    0.8985064032905454
+  ],
+  "high_missing_ari": 0.7004887932159618,
+  "null_selected_classes": 1
+}

@@ -1,0 +1,33 @@
+{
+  "rows": [
+    {
+      "method": "FluxConservingResampler",
+      "spacing_A": 2.0,
+      "total": 3182.379162709157,
+      "reference": 3182.379162709157,
+      "relative_error": 0.0
+    },
+    {
+      "method": "LinearInterpolatedResampler",
+      "spacing_A": 2.0,
+      "total": 3183.567235725409,
+      "reference": 3182.379162709157,
+      "relative_error": 0.00037332855562088874
+    },
+    {
+      "method": "FluxConservingResampler",
+      "spacing_A": 0.5,
+      "total": 3182.379162709157,
+      "reference": 3182.379162709157,
+      "relative_error": 0.0
+    },
+    {
+      "method": "LinearInterpolatedResampler",
+      "spacing_A": 0.5,
+      "total": 3182.379162709157,
+      "reference": 3182.379162709157,
+      "relative_error": 0.0
+    }
+  ],
+  "smooth_interior_relative_error": 4.523710116721702e-06
+}

@@ -1,0 +1,23 @@
+{
+  "stations": 2458,
+  "components": {
+    "east": {
+      "damping": 1e-10,
+      "random_mean_r2": 0.9797559807405429,
+      "balanced_mean_r2": 0.9286731816971022,
+      "unbalanced_mean_r2": 0.942140747996792
+    },
+    "north": {
+      "damping": 1e-10,
+      "random_mean_r2": 0.978712163755253,
+      "balanced_mean_r2": 0.9246983217573199,
+      "unbalanced_mean_r2": 0.9337501347477717
+    },
+    "up": {
+      "damping": 1e-08,
+      "random_mean_r2": 0.46111099025587593,
+      "balanced_mean_r2": 0.04362244333235745,
+      "unbalanced_mean_r2": 0.004711174460862377
+    }
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "checks": {
+    "finite": true,
+    "mass_conserved": true,
+    "shear_recovered": true,
+    "smoothing_monotonic": false,
+    "static_null": true
+  },
+  "baseline": {
+    "width": 2.0,
+    "spacing": 1.0,
+    "mass_error": 6.920576432090098e-05,
+    "shear_rate": 19.96937340804105,
+    "shear_error": 0.0015313295979474395,
+    "r_squared": 0.9999991764415357,
+    "density_high_frequency_variance": 476.56403868691876,
+    "rate_rmse": 0.13581958589088372,
+    "max_velocity": 0.9900212427259579,
+    "max_strain": 247.50531068148948,
+    "max_kinetic_stress": 7.785950358947673,
+    "finite": true
+  },
+  "null": {
+    "width": 2.0,
+    "spacing": 1.0,
+    "mass_error": 6.920576432090098e-05,
+    "shear_rate": 0.0,
+    "shear_error": 1.0,
+    "r_squared": null,
+    "density_high_frequency_variance": 476.56403868691876,
+    "rate_rmse": 20.0,
+    "max_velocity": 0.0,
+    "max_strain": 0.0,
+    "max_kinetic_stress": 0.0,
+    "finite": true
+  },
+  "max_mass_error": 0.002956520162616605,
+  "variance_at_unit_spacing": [
+    465.2885227547202,
+    476.56403868691876,
+    537.922905610226
+  ]
+}

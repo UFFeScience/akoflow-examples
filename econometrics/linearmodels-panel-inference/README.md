@@ -37,3 +37,18 @@ The estimators are provided by Kevin Sheppard and the [linearmodels contributors
 ## Measured results
 
 8 of 8 scientific checks passed. The correlated-panel x₁ slope was 2.481 (fixed effects) and 3.255 (random effects), versus 2.500. Naive OLS and IV2SLS estimated 2.382 and 1.782 versus 1.800, with first-stage F 3611.3.
+
+## Execution measurements
+
+[Per-activity metrics](results/activity-metrics.csv) · [CPU and memory time series](results/cpu-memory-series.csv)
+
+The Docker daemon captured the samples listed for each activity. A CPU-time estimate of zero for a single-sample activity does not imply zero CPU use. Memory is the observed peak, not necessarily the true peak.
+
+| Activity | Runtime (s) | Observed memory (MiB) | Samples |
+|---|---:|---:|---:|
+| correlated | 11.16 | 29.0 | 1 |
+| iv | 12.29 | 42.5 | 1 |
+| orthogonal | 11.31 | 23.2 | 1 |
+| render | 6.25 | 53.1 | 1 |
+| report | 5.75 | 27.0 | 1 |
+| stage | 11.70 | 13.5 | 1 |

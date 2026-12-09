@@ -1,0 +1,63 @@
+{
+  "constants": {
+    "4": {
+      "pH_min": 6.833019167929365,
+      "pH_max": 8.740842408243726,
+      "max_delta_pH": 0.002006617331970162,
+      "saturation_order": true
+    },
+    "10": {
+      "pH_min": 6.832932115753981,
+      "pH_max": 8.739124932855674,
+      "max_delta_pH": 0.0,
+      "saturation_order": true
+    },
+    "14": {
+      "pH_min": 6.834247455398507,
+      "pH_max": 8.732764900588062,
+      "max_delta_pH": 0.010613854592628869,
+      "saturation_order": true
+    },
+    "16": {
+      "pH_min": 6.841532404037355,
+      "pH_max": 8.76618973938726,
+      "max_delta_pH": 0.037811446401063264,
+      "saturation_order": true
+    }
+  },
+  "pairs": {
+    "TA,pH": {
+      "pH": 0.0,
+      "pCO2": 2.7284841053187847e-12,
+      "alkalinity": 4.547473508864641e-13,
+      "dic": 2.2737367544323206e-12
+    },
+    "DIC,pCO2": {
+      "pH": 0.0,
+      "pCO2": 9.094947017729282e-13,
+      "alkalinity": 2.2737367544323206e-12,
+      "dic": 4.547473508864641e-13
+    },
+    "pH,pCO2": {
+      "pH": 0.0,
+      "pCO2": 9.094947017729282e-13,
+      "alkalinity": 2.2737367544323206e-12,
+      "dic": 9.094947017729282e-13
+    }
+  },
+  "uncertainty": {
+    "ph_unc_min": 0.009217418044505998,
+    "ph_unc_max": 0.012184349194406113,
+    "combined_gt_ta": true,
+    "ph_first": 8.18026548645873,
+    "ph_last": 7.793998688290927,
+    "ar_first": 3.719850563908046,
+    "ar_last": 1.79441897408787,
+    "revelle_first": 9.116306692468811,
+    "revelle_last": 13.923665198655112,
+    "ph_decreases": true,
+    "ar_decreases": true,
+    "dic_increases": true,
+    "revelle_increases": true
+  }
+}

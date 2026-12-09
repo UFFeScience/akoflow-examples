@@ -37,3 +37,18 @@ The [Photutils contributors](https://github.com/astropy/photutils) provide the l
 ## Measured results
 
 8 of 8 scientific checks passed. Aperture and PSF matched 24 and 24 of 25 injected sources. Relative flux RMSE was 1.68% and 1.38%, respectively. The null returned 0 DAO and 0 segmentation detections.
+
+## Execution measurements
+
+[Per-activity metrics](results/activity-metrics.csv) · [CPU and memory time series](results/cpu-memory-series.csv)
+
+The Docker daemon captured the samples listed for each activity. A CPU-time estimate of zero for a single-sample activity does not imply zero CPU use. Memory is the observed peak, not necessarily the true peak.
+
+| Activity | Runtime (s) | Observed memory (MiB) | Samples |
+|---|---:|---:|---:|
+| aperture | 20.43 | 77.2 | 2 |
+| controls | 20.51 | 101.7 | 2 |
+| psf | 20.71 | 78.0 | 2 |
+| render | 8.61 | 32.1 | 1 |
+| report | 5.92 | 31.0 | 1 |
+| stage | 11.06 | 21.0 | 1 |

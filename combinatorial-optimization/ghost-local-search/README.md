@@ -33,3 +33,18 @@ Run `python3 scripts/create_workflow.py > workflow.json` and import the workflow
 Florian Richoux (Artificial Intelligence Research Center, AIST), “GHOST: A C++ framework to model and solve combinatorial optimization problems,” *Journal of Open Source Software* 11(128), 11351 (2026), [doi:10.21105/joss.11351](https://doi.org/10.21105/joss.11351). The pinned GHOST source and linked example are under GPL-3.0-or-later. The synthetic instance specifications and output tables are CC0-1.0 and generated figures are CC BY 4.0. The benchmark was developed for Community Explorer and is not an upstream result from the paper.
 
 [Pinned GHOST source](https://github.com/richoux/GHOST/tree/fecc77a1e7496103b5f5cbd024bcba4e3f1994c1) · [GHOST license](source/GHOST-LICENSE)
+
+## Execution measurements
+
+[Per-activity metrics](results/activity-metrics.csv) · [CPU and memory time series](results/cpu-memory-series.csv)
+
+The Docker daemon captured the samples listed for each activity. A CPU-time estimate of zero for a single-sample activity does not imply zero CPU use. Memory is the observed peak, not necessarily the true peak. A dash indicates that no memory sample was recorded for that activity.
+
+| Activity | Runtime (s) | Observed memory (MiB) | Samples |
+|---|---:|---:|---:|
+| stage | 2.84 | 38.1 | 1 |
+| sweep | 4.75 | 31.3 | 1 |
+| null | 4.35 | 39.8 | 1 |
+| baseline | 4.19 | 39.4 | 1 |
+| report | 2.39 | 40.6 | 1 |
+| render | 3.30 | 41.5 | 1 |

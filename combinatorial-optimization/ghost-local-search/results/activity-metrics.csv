@@ -1,0 +1,7 @@
+runId,activityId,attempt,samples,firstObservedAt,lastObservedAt,cpuSeconds,averageCpuCores,peakMemoryBytes,readBytes,writeBytes,source,scope,status,runtimeSeconds,queueSeconds,transferSeconds,transferBytes,overheadSeconds,interferenceSeconds
+ghost-four-slot-v4,community-ghost-v4-stage,1,1,1796839962.9725935,1796839962.9725935,0,0,39961231,0,0,docker-stats-estimated-cpu,container,completed,2.844186305999756,0,0,0,0,0
+ghost-four-slot-v4,community-ghost-v4-sweep,1,1,1796839981.9943922,1796839981.9943922,0,0,32851886,0,0,docker-stats-estimated-cpu,container,completed,4.745340824127197,0,0.22298812866210938,32144,0,0
+ghost-four-slot-v4,community-ghost-v4-null,1,1,1796839982.667041,1796839982.667041,0,0,41722839,0,0,docker-stats-estimated-cpu,container,completed,4.348879814147949,0,0.21054363250732422,32144,0,0
+ghost-four-slot-v4,community-ghost-v4-baseline,1,1,1796839982.8599215,1796839982.8599215,0,0,41355837,0,0,docker-stats-estimated-cpu,container,completed,4.188751935958862,0,0.22498130798339844,32144,0,0
+ghost-four-slot-v4,community-ghost-v4-report,1,1,1796840002.8403218,1796840002.8403218,0,0,42572185,0,0,docker-stats-estimated-cpu,container,completed,2.392470121383667,0,1.5082240104675293,56481,0,0
+ghost-four-slot-v4,community-ghost-v4-render,1,1,1796840016.5375013,1796840016.5375013,0,0,43547361,0,0,docker-stats-estimated-cpu,container,completed,3.3026463985443115,0,2.5248732566833496,59659,0,0

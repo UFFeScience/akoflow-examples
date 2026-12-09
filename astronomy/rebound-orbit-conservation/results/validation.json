@@ -1,0 +1,60 @@
+{
+  "checks": {
+    "ias15": true,
+    "whfast_bound": false,
+    "whfast_vs_leapfrog": true,
+    "outer_stability": false,
+    "circular": true
+  },
+  "conservation": {
+    "ias15": {
+      "energy_max": 1.7763568394002505e-15,
+      "angular_max": 6.262773201420996e-16,
+      "final_energy": 1.3322676295501878e-15,
+      "first_half_energy": 1.3322676295501878e-15,
+      "second_half_energy": 1.7763568394002505e-15
+    },
+    "whfast": {
+      "energy_max": 8.060219158778636e-14,
+      "angular_max": 3.106335507904814e-14,
+      "final_energy": 8.01581023779363e-14,
+      "first_half_energy": 3.708144902248023e-14,
+      "second_half_energy": 8.060219158778636e-14
+    },
+    "leapfrog": {
+      "energy_max": 6.424225217893653e-05,
+      "angular_max": 4.8599120043026925e-14,
+      "final_energy": 1.0827882630515262e-06,
+      "first_half_energy": 6.424225217893653e-05,
+      "second_half_energy": 6.424180773911825e-05
+    }
+  },
+  "secular": {
+    "ias15": {
+      "max_angular": 4.920308753960157e-16,
+      "max_energy": 1.3322676295501878e-15,
+      "max_semimajor_change": 0.01076352190894947,
+      "max_eccentricity": 0.057652036554227425
+    },
+    "whfast": {
+      "max_angular": 8.120047296178485e-15,
+      "max_energy": 1.951137640343603e-08,
+      "max_semimajor_change": 0.010757276387953763,
+      "max_eccentricity": 0.0576515290870356
+    }
+  },
+  "controls": {
+    "circular_max_radial": 4.440892098500626e-16,
+    "period": 6.280046068758622,
+    "period_reference": 6.280046068758708,
+    "period_error": 8.526512829121202e-14,
+    "near_resonance_initial_e": [
+      0.024999999999999845,
+      0.025000000000000105
+    ],
+    "near_resonance_max_e": [
+      0.06409110714661088,
+      0.08779713841041709
+    ]
+  }
+}

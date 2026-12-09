@@ -31,3 +31,7 @@ The preview was rendered by Montage from the coadd in run `m17-dag-one-slot-v1`,
 ## Local parallel run
 
 The one-slot run completed four activities and registered ten outputs in about 129 seconds, including cold image preparation. The two-slot run (`m17-dag-two-slot-v1`) also completed four activities and registered ten outputs, in about 41 seconds with the image already available. The two initial reprojections overlapped for 2.54 seconds. The mosaic began after all three reprojections finished. The different image preparation conditions prevent using these wall times as a speedup measurement.
+
+![Timeline of the three reprojections and mosaic activity](assets/m17-timeline.png)
+
+The timeline uses activity start and finish times from the two-slot run. The two upper reprojection bars overlap, and the mosaic starts once all reprojections finish. Gaps include work outside the measured activity intervals.

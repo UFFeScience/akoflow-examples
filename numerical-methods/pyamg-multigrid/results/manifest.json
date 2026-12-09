@@ -1,0 +1,14 @@
+{
+  "seed": 42,
+  "pyamg": "5.4.1",
+  "poisson": [
+    64,
+    128,
+    256
+  ],
+  "diffusion_grid": 128,
+  "elasticity_grid": 64,
+  "epsilon": 0.001,
+  "theta": 0.5235987755982988,
+  "rtol": 1e-10
+}

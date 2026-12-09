@@ -1,0 +1,263 @@
+{
+  "poisson64": {
+    "SA-CG": {
+      "residual": 6.55775034243079e-11,
+      "iterations": 9,
+      "info": 0,
+      "setup_seconds": 0.13927307398989797,
+      "solve_seconds": 0.051958263968117535,
+      "solution_norm": 357.9622779589753,
+      "operator_complexity": 1.3386570411392404,
+      "levels": [
+        {
+          "unknowns": 4096,
+          "nonzeros": 20224
+        },
+        {
+          "unknowns": 704,
+          "nonzeros": 6096
+        },
+        {
+          "unknowns": 80,
+          "nonzeros": 690
+        },
+        {
+          "unknowns": 9,
+          "nonzeros": 63
+        }
+      ]
+    },
+    "CG": {
+      "residual": 8.493252073707321e-11,
+      "iterations": 226,
+      "info": 0,
+      "setup_seconds": 1.3789976947009563e-06,
+      "solve_seconds": 0.10866531200008467,
+      "solution_norm": 357.96227795780464,
+      "operator_complexity": null,
+      "levels": []
+    }
+  },
+  "poisson128": {
+    "SA-CG": {
+      "residual": 6.811456702183337e-11,
+      "iterations": 9,
+      "info": 0,
+      "setup_seconds": 0.29484710696851835,
+      "solve_seconds": 0.18350636202376336,
+      "solution_norm": 925.5219509239439,
+      "operator_complexity": 1.3341809158805031,
+      "levels": [
+        {
+          "unknowns": 16384,
+          "nonzeros": 81408
+        },
+        {
+          "unknowns": 2752,
+          "nonzeros": 24170
+        },
+        {
+          "unknowns": 319,
+          "nonzeros": 2707
+        },
+        {
+          "unknowns": 38,
+          "nonzeros": 296
+        },
+        {
+          "unknowns": 6,
+          "nonzeros": 32
+        }
+      ]
+    },
+    "CG": {
+      "residual": 9.484129818420177e-11,
+      "iterations": 446,
+      "info": 0,
+      "setup_seconds": 1.1669471859931946e-06,
+      "solve_seconds": 0.6834720770129934,
+      "solution_norm": 925.5219509117965,
+      "operator_complexity": null,
+      "levels": []
+    }
+  },
+  "poisson256": {
+    "SA-CG": {
+      "residual": 3.9032778632809894e-11,
+      "iterations": 11,
+      "info": 0,
+      "setup_seconds": 0.8283936699735932,
+      "solve_seconds": 0.44397698499960825,
+      "solution_norm": 5311.750800171405,
+      "operator_complexity": 1.3415182944749215,
+      "levels": [
+        {
+          "unknowns": 65536,
+          "nonzeros": 326656
+        },
+        {
+          "unknowns": 11008,
+          "nonzeros": 98128
+        },
+        {
+          "unknowns": 1237,
+          "nonzeros": 11981
+        },
+        {
+          "unknowns": 131,
+          "nonzeros": 1351
+        },
+        {
+          "unknowns": 13,
+          "nonzeros": 95
+        },
+        {
+          "unknowns": 2,
+          "nonzeros": 4
+        }
+      ]
+    },
+    "CG": {
+      "residual": 7.436796375444318e-05,
+      "iterations": 500,
+      "info": 500,
+      "setup_seconds": 1.5799887478351593e-06,
+      "solve_seconds": 1.636109724000562,
+      "solution_norm": 5311.745624182931,
+      "operator_complexity": null,
+      "levels": []
+    }
+  },
+  "diffusion": {
+    "RS-CG": {
+      "residual": 3.2449829039520887e-11,
+      "iterations": 17,
+      "info": 0,
+      "setup_seconds": 0.12571166799170896,
+      "solve_seconds": 0.39287563698599115,
+      "solution_norm": 4975.223104686915,
+      "operator_complexity": 2.25386502562978,
+      "levels": [
+        {
+          "unknowns": 16384,
+          "nonzeros": 145924
+        },
+        {
+          "unknowns": 8192,
+          "nonzeros": 120334
+        },
+        {
+          "unknowns": 2137,
+          "nonzeros": 31331
+        },
+        {
+          "unknowns": 1037,
+          "nonzeros": 25803
+        },
+        {
+          "unknowns": 246,
+          "nonzeros": 4252
+        },
+        {
+          "unknowns": 73,
+          "nonzeros": 1039
+        },
+        {
+          "unknowns": 20,
+          "nonzeros": 186
+        },
+        {
+          "unknowns": 6,
+          "nonzeros": 24
+        }
+      ]
+    },
+    "Evolution-SA-CG": {
+      "residual": 5.66252919622903e-11,
+      "iterations": 33,
+      "info": 0,
+      "setup_seconds": 0.55431821703678,
+      "solve_seconds": 0.6557838199660182,
+      "solution_norm": 4975.22310467095,
+      "operator_complexity": 1.5493613113675613,
+      "levels": [
+        {
+          "unknowns": 16384,
+          "nonzeros": 145924
+        },
+        {
+          "unknowns": 2752,
+          "nonzeros": 40042
+        },
+        {
+          "unknowns": 878,
+          "nonzeros": 37920
+        },
+        {
+          "unknowns": 67,
+          "nonzeros": 2103
+        },
+        {
+          "unknowns": 10,
+          "nonzeros": 100
+        }
+      ]
+    }
+  },
+  "elasticity": {
+    "Rigid-mode SA-CG": {
+      "residual": 5.0975182217474926e-11,
+      "iterations": 11,
+      "info": 0,
+      "setup_seconds": 0.11829932901309803,
+      "solve_seconds": 0.09393288299906999,
+      "solution_norm": 0.006116627330825829,
+      "operator_complexity": 1.28851108033241,
+      "levels": [
+        {
+          "unknowns": 8192,
+          "nonzeros": 144400
+        },
+        {
+          "unknowns": 1452,
+          "nonzeros": 36864
+        },
+        {
+          "unknowns": 192,
+          "nonzeros": 4356
+        },
+        {
+          "unknowns": 27,
+          "nonzeros": 441
+        }
+      ]
+    },
+    "Constant SA-CG": {
+      "residual": 7.295277730470084e-11,
+      "iterations": 62,
+      "info": 0,
+      "setup_seconds": 0.055666094995103776,
+      "solve_seconds": 0.48051078902790323,
+      "solution_norm": 0.006116627330771298,
+      "operator_complexity": 1.032056786703601,
+      "levels": [
+        {
+          "unknowns": 8192,
+          "nonzeros": 144400
+        },
+        {
+          "unknowns": 484,
+          "nonzeros": 4096
+        },
+        {
+          "unknowns": 64,
+          "nonzeros": 484
+        },
+        {
+          "unknowns": 9,
+          "nonzeros": 49
+        }
+      ]
+    }
+  }
+}

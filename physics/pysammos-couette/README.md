@@ -31,3 +31,18 @@ Generate a workflow JSON with `python3 scripts/create_workflow.py` and import it
 All six AkôFlow activities completed. 4 of 5 scientific checks passed. The fitted shear rate was 19.969 s⁻¹ versus 20 s⁻¹ prescribed, with R²=1.00000. Worst full-grid mass error was 0.296%. Static maximum kinetic stress was 0 Pa. Criteria not met: smoothing_monotonic.
 
 [Validation details](results/validation.json) · [Sweep results](results/sweep.csv)
+
+## Execution measurements
+
+[Per-activity metrics](results/activity-metrics.csv) · [CPU and memory time series](results/cpu-memory-series.csv)
+
+The Docker daemon captured the samples listed for each activity. A CPU-time estimate of zero for a single-sample activity does not imply zero CPU use. Memory is the observed peak, not necessarily the true peak. A dash indicates that no memory sample was recorded for that activity.
+
+| Activity | Runtime (s) | Observed memory (MiB) | Samples |
+|---|---:|---:|---:|
+| prepare | 13.98 | 98.4 | 2 |
+| null | 23.50 | 94.0 | 2 |
+| sweep | 116.86 | 392.2 | 11 |
+| baseline | 23.44 | 93.0 | 2 |
+| report | 13.54 | 102.8 | 2 |
+| render | 18.73 | 97.6 | 2 |

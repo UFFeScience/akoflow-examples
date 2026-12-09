@@ -27,3 +27,18 @@ Run `python3 scripts/create_workflow.py > workflow.json` and import the definiti
 ## Measured results
 
 3 of 4 scientific checks passed. Maximum posterior error versus exact inference was 0.0171. Learned skeleton F1: BIC hill climb 0.889, PC 1.000. Checks outside target: structure.
+
+## Execution measurements
+
+[Per-activity metrics](results/activity-metrics.csv) · [CPU and memory time series](results/cpu-memory-series.csv)
+
+The Docker daemon captured the samples listed for each activity. A CPU-time estimate of zero for a single-sample activity does not imply zero CPU use. Memory is the observed peak, not necessarily the true peak.
+
+| Activity | Runtime (s) | Observed memory (MiB) | Samples |
+|---|---:|---:|---:|
+| inference | 9.22 | 76.1 | 1 |
+| parameters | 6.96 | 40.7 | 1 |
+| render | 7.90 | 38.2 | 1 |
+| report | 5.84 | 40.5 | 1 |
+| stage | 13.54 | 158.6 | 2 |
+| structure | 9.93 | 42.0 | 1 |

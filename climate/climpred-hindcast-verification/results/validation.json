@@ -1,0 +1,23 @@
+{
+  "checks": {
+    "bounds": true,
+    "decay": true,
+    "short_lead_probabilistic_skill": true,
+    "perfect_model_advantage": true
+  },
+  "deterministic": {
+    "bounds": true,
+    "acc_first": 0.9943593858112517,
+    "acc_last": 0.5977811852756065,
+    "rmse_first": 0.12779865738650373,
+    "rmse_last": 0.8059058941297051
+  },
+  "probabilistic": {
+    "bounds": true,
+    "crpss_first": 0.8248913654754637
+  },
+  "perfect": {
+    "advantage": true,
+    "min_rmse_gap": 0.10358611995462785
+  }
+}

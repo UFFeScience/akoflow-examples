@@ -31,3 +31,18 @@ The resampling code is provided by the [PyTroll pyresample contributors](https:/
 ## Measured results
 
 5 of 5 scientific checks passed. Nearest and Gaussian RMSE on the common pixel mask were 0.0892 K and 0.0112 K. In-footprint coverage was 100.00% and 100.00%, respectively.
+
+## Execution measurements
+
+[Per-activity metrics](results/activity-metrics.csv) · [CPU and memory time series](results/cpu-memory-series.csv)
+
+The Docker daemon captured the samples listed for each activity. A CPU-time estimate of zero for a single-sample activity does not imply zero CPU use. Memory is the observed peak, not necessarily the true peak.
+
+| Activity | Runtime (s) | Observed memory (MiB) | Samples |
+|---|---:|---:|---:|
+| gaussian | 12.71 | 34.5 | 1 |
+| invariance | 15.18 | 32.2 | 1 |
+| nearest | 17.53 | 41.5 | 2 |
+| render | 6.08 | 39.0 | 1 |
+| report | 4.01 | 18.7 | 1 |
+| stage | 15.49 | 70.9 | 2 |

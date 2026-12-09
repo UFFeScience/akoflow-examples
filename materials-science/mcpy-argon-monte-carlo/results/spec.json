@@ -1,0 +1,37 @@
+{
+  "fcc_atoms": 32,
+  "lattice_A": 5.26,
+  "sigma_A": 3.4,
+  "epsilon_eV": 0.0103,
+  "nvt_temperature_K": 300,
+  "nvt_steps": 2000,
+  "step_size_A": 0.65,
+  "gcmc_box_A": 12,
+  "gcmc_steps": 1200,
+  "gcmc_temperature_K": [
+    200,
+    300,
+    400
+  ],
+  "mu_reference_eV": -0.76,
+  "mu_offsets_eV": [
+    -0.4,
+    0.0,
+    0.4
+  ],
+  "seeds": {
+    "nvt": 42,
+    "gcmc": [
+      100,
+      101,
+      102,
+      103,
+      104,
+      105,
+      106,
+      107,
+      108
+    ],
+    "null": 999
+  }
+}

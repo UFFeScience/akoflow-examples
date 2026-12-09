@@ -1,0 +1,7 @@
+runId,activityId,attempt,samples,firstObservedAt,lastObservedAt,cpuSeconds,averageCpuCores,peakMemoryBytes,readBytes,writeBytes,source,scope,status,runtimeSeconds,queueSeconds,transferSeconds,transferBytes,overheadSeconds,interferenceSeconds
+utdf-four-slot-v1,community-utdf-anchor-v1-stage,1,1,1796837512.4000947,1796837512.4000947,0,0,14732492,0,0,docker-stats-estimated-cpu,container,completed,3.736114740371704,0,0,0,0,0
+utdf-four-slot-v1,community-utdf-anchor-v1-sweep,1,3,1796837531.6607273,1796837554.9381022,23.34826787624359,1.003045570794044,69373788,910000,1460000,docker-stats-estimated-cpu,container,completed,28.954158306121826,0,0.21447515487670898,36266,0,0
+utdf-four-slot-v1,community-utdf-anchor-v1-null,1,1,1796837531.662606,1796837531.662606,0,0,58846085,0,0,docker-stats-estimated-cpu,container,completed,5.63474702835083,0,0.21967649459838867,36266,0,0
+utdf-four-slot-v1,community-utdf-anchor-v1-baseline,1,1,1796837532.4286683,1796837532.4286683,0,0,59255029,0,0,docker-stats-estimated-cpu,container,completed,7.760067462921143,0,0.21934199333190918,36266,0,0
+utdf-four-slot-v1,community-utdf-anchor-v1-report,1,1,1796837568.3440976,1796837568.3440976,0,0,0,0,0,docker-stats-estimated-cpu,container,completed,1.655958890914917,0,1.4998152256011963,61420,0,0
+utdf-four-slot-v1,community-utdf-anchor-v1-render,1,1,1796837582.3769028,1796837582.3769028,0,0,44323307,0,0,docker-stats-estimated-cpu,container,completed,6.527446031570435,0,2.560791492462158,61946,0,0

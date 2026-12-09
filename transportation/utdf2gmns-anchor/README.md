@@ -27,3 +27,18 @@ The corridor is the upstream Bullhead City example at commit 35312e64d20688626e4
 ## Measured results
 
 4 of 4 scientific checks passed. Baseline export: 22 nodes and 42 directed links. Reference recovery error: 1.42e-14 degrees. Maximum median displacement residual: 4.21e-09 degrees across nine offsets.
+
+## Execution measurements
+
+[Per-activity metrics](results/activity-metrics.csv) · [CPU and memory time series](results/cpu-memory-series.csv)
+
+The Docker daemon captured the samples listed for each activity. A CPU-time estimate of zero for a single-sample activity does not imply zero CPU use. Memory is the observed peak, not necessarily the true peak. A dash indicates that no memory sample was recorded for that activity.
+
+| Activity | Runtime (s) | Observed memory (MiB) | Samples |
+|---|---:|---:|---:|
+| stage | 3.74 | 14.0 | 1 |
+| sweep | 28.95 | 66.2 | 3 |
+| null | 5.63 | 56.1 | 1 |
+| baseline | 7.76 | 56.5 | 1 |
+| report | 1.66 | 0.0 | 1 |
+| render | 6.53 | 42.3 | 1 |

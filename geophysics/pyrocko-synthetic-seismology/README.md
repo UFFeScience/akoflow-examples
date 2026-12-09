@@ -25,3 +25,18 @@ Run `python3 scripts/create_workflow.py > workflow.json` and import the definiti
 ## Measured results
 
 4 of 5 scientific checks passed. Median absolute P-picking errors (20 and 10 dB): 0.05500000000000149, 0.046212121212121815 seconds. The relative instrument-response round-trip error was 6.41e-13. Checks outside target: arrivals.
+
+## Execution measurements
+
+[Per-activity metrics](results/activity-metrics.csv) · [CPU and memory time series](results/cpu-memory-series.csv)
+
+The Docker daemon captured the samples listed for each activity. A CPU-time estimate of zero for a single-sample activity does not imply zero CPU use. Memory is the observed peak, not necessarily the true peak.
+
+| Activity | Runtime (s) | Observed memory (MiB) | Samples |
+|---|---:|---:|---:|
+| moments | 7.67 | 41.3 | 1 |
+| picks | 6.51 | 40.4 | 1 |
+| render | 7.73 | 40.6 | 1 |
+| report | 4.23 | 31.5 | 1 |
+| spectral | 8.81 | 44.9 | 1 |
+| stage | 7.56 | 38.2 | 1 |

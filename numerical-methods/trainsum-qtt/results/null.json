@@ -1,0 +1,21 @@
+{
+  "noise": {
+    "r": 12,
+    "eps": 1e-06,
+    "relative_l2": 4.490017743893797e-15,
+    "max_rank": 64,
+    "parameters": 10920,
+    "compression": 0.3750915750915751,
+    "decomposition_seconds": 0.03012225596467033
+  },
+  "smooth": {
+    "r": 12,
+    "eps": 1e-06,
+    "relative_l2": 8.44909938481022e-09,
+    "max_rank": 12,
+    "parameters": 1026,
+    "compression": 3.992202729044834,
+    "decomposition_seconds": 0.018313987005967647
+  },
+  "theoretical_max_rank": 64
+}

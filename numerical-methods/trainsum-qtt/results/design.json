@@ -1,0 +1,16 @@
+{
+  "grid_depths": [
+    10,
+    12,
+    14
+  ],
+  "cutoffs": [
+    0.0001,
+    1e-06,
+    1e-08,
+    1e-10
+  ],
+  "seed_noise": 1337,
+  "grid": "midpoints of [0,1]",
+  "signal": "analytic Gaussian-envelope mixture"
+}

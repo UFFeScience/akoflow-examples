@@ -1,0 +1,52 @@
+{
+  "checks": {
+    "baseline_accuracy": true,
+    "monotonic_sweep": true,
+    "smooth_compression": true,
+    "null_separation": true
+  },
+  "passed": 4,
+  "total": 4,
+  "baseline": {
+    "r": 12,
+    "eps": 1e-10,
+    "relative_l2": 6.402208420383436e-13,
+    "max_rank": 14,
+    "parameters": 1572,
+    "compression": 2.6055979643765905,
+    "decomposition_seconds": 0.01514924899674952,
+    "energy_qtt": 4867.406127839773,
+    "energy_dense": 4867.406127839775,
+    "relative_contraction_error": 3.7370816319228125e-16
+  },
+  "null": {
+    "noise": {
+      "r": 12,
+      "eps": 1e-06,
+      "relative_l2": 4.490017743893797e-15,
+      "max_rank": 64,
+      "parameters": 10920,
+      "compression": 0.3750915750915751,
+      "decomposition_seconds": 0.03012225596467033
+    },
+    "smooth": {
+      "r": 12,
+      "eps": 1e-06,
+      "relative_l2": 8.44909938481022e-09,
+      "max_rank": 12,
+      "parameters": 1026,
+      "compression": 3.992202729044834,
+      "decomposition_seconds": 0.018313987005967647
+    },
+    "theoretical_max_rank": 64
+  },
+  "smooth_r14_eps_1e8": {
+    "r": "14",
+    "eps": "1e-08",
+    "relative_l2": "4.842016460062015e-11",
+    "max_rank": "13",
+    "parameters": "1446",
+    "compression": "11.330567081604427",
+    "decomposition_seconds": "0.018339250003919005"
+  }
+}

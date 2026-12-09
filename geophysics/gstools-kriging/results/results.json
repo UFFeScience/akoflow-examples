@@ -1,0 +1,24 @@
+{
+  "variogram": {
+    "variance": 1.4450825436206787,
+    "major_length": 29.806172988691294,
+    "minor_length": 10.931969604781203,
+    "ratio": 2.7265144403306127,
+    "nugget": 0.1834180376136107
+  },
+  "ordinary": {
+    "rmse": 0.44391995850283994,
+    "r2": 0.9425078532565474
+  },
+  "universal": {
+    "rmse": 0.44314038081664153,
+    "r2": 0.9427096024211563
+  },
+  "ensemble": {
+    "realizations": 32,
+    "conditioning_max_residual": 6.644817706069617e-07,
+    "near_station_variance": 0.156710229434603,
+    "farther_variance": 0.34322713307190716,
+    "mean_vs_kriging_rmse": 0.07795403073843522
+  }
+}

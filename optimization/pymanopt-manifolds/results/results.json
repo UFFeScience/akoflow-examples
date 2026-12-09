@@ -1,0 +1,47 @@
+{
+  "sphere": {
+    "TrustRegions": {
+      "iterations": 9,
+      "seconds": 0.0198824405670166,
+      "gradient_norm": 5.192366994306847e-15,
+      "cost": -5.0,
+      "stopping_criterion": "Terminated - min grad norm reached after 9 iterations, 0.02 seconds.",
+      "eigenvalue_error": 7.105427357601007e-16,
+      "norm_error": 0.0,
+      "alignment_error": 0.0
+    },
+    "SteepestDescent": {
+      "iterations": 75,
+      "seconds": 0.013242483139038086,
+      "gradient_norm": 2.9585506111974455e-07,
+      "cost": -4.999999999999994,
+      "stopping_criterion": "Terminated - min step_size reached after 75 iterations, 0.01 seconds.",
+      "eigenvalue_error": 5.329070518200755e-16,
+      "norm_error": 0.0,
+      "alignment_error": 2.220446049250313e-15
+    }
+  },
+  "stiefel": {
+    "TrustRegions": {
+      "iterations": 8,
+      "seconds": 0.022498130798339844,
+      "gradient_norm": 2.5893311790562795e-10,
+      "cost": -41.65091525108792,
+      "stopping_criterion": "Terminated - min grad norm reached after 8 iterations, 0.02 seconds.",
+      "objective_gap": 7.105427357601002e-15,
+      "orthogonality_error": 5.709704139707258e-16
+    }
+  },
+  "spd": {
+    "ConjugateGradient": {
+      "iterations": 22,
+      "seconds": 0.43190836906433105,
+      "gradient_norm": 7.634148620153624e-09,
+      "cost": 3.1590461290709606,
+      "stopping_criterion": "Terminated - min step_size reached after 22 iterations, 0.43 seconds.",
+      "minimum_eigenvalue": 2.765454492782285,
+      "symmetry_error": 0.0,
+      "relative_error": 1.980585122767497e-09
+    }
+  }
+}

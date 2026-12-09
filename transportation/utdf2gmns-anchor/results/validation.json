@@ -1,0 +1,23 @@
+{
+  "checks": {
+    "baseline_integrity": true,
+    "anchor_recovered": true,
+    "translation": true,
+    "isolated_nodes": true
+  },
+  "baseline": {
+    "nodes": 22,
+    "links": 42,
+    "coordinates_in_range": true,
+    "referential_integrity": true,
+    "anchor_error": 1.4210854715202004e-14
+  },
+  "null": {
+    "nodes": 2,
+    "links": 0,
+    "preserved": true
+  },
+  "maximum_median_error": 4.211451965809021e-09,
+  "maximum_node_error": 1.4865264574837056e-08,
+  "maximum_link_length_change": 1.000000000139778e-06
+}

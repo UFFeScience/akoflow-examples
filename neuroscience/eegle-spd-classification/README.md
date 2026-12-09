@@ -31,3 +31,18 @@ Generate the portable workflow definition with `python3 scripts/create_workflow.
 Marco Congedo and Fahim Doumi, “Eegle: An open-source Julia integrative package for EEG data analysis and machine learning,” *Journal of Open Source Software* 11(124), 10388 (2026), [doi:10.21105/joss.10388](https://doi.org/10.21105/joss.10388). Eegle.jl is MIT-licensed. This Community Explorer adaptation's synthetic epochs and derived tables are CC0-1.0 and generated figures are CC BY 4.0.
 
 [Pinned upstream source](https://github.com/Marco-Congedo/Eegle.jl/tree/fb6cab54ad3e940852a846d1ff419799c190200b) · [Software archive](https://doi.org/10.5281/zenodo.21718881)
+
+## Execution measurements
+
+[Per-activity metrics](results/activity-metrics.csv) · [CPU and memory time series](results/cpu-memory-series.csv)
+
+The Docker daemon captured the samples listed for each activity. A CPU-time estimate of zero for a single-sample activity does not imply zero CPU use. Memory is the observed peak, not necessarily the true peak. A dash indicates that no memory sample was recorded for that activity.
+
+| Activity | Runtime (s) | Observed memory (MiB) | Samples |
+|---|---:|---:|---:|
+| community-eegle-v3-stage | 57.45 | 823.3 | 6 |
+| community-eegle-v3-sweep | 92.99 | 793.5 | 5 |
+| community-eegle-v3-baseline | 92.85 | 896.5 | 5 |
+| community-eegle-v3-null | 90.63 | 1015.0 | 9 |
+| community-eegle-v3-report | 22.58 | 525.4 | 2 |
+| community-eegle-v3-render | 22.82 | 38.3 | 2 |

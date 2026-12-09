@@ -1,0 +1,29 @@
+{
+  "checks": {
+    "active_significant": true,
+    "inert_below_threshold": true,
+    "nine_finite": true,
+    "rank_stable": false,
+    "null_below_threshold": true
+  },
+  "main": {
+    "a": 7.131529108047478,
+    "b": 2.37484220538273,
+    "c": 3.019732647131867,
+    "dummy_d": 0.6599148606067629,
+    "dummy_e": 0.5713039847719737,
+    "dummy_f": 0.4228857545535152
+  },
+  "null": {
+    "a": 0.7290026398543472,
+    "b": 0.5279249142806177,
+    "c": 0.37924362159919,
+    "dummy_d": 0.7268489588263144,
+    "dummy_e": 0.4539611201339037,
+    "dummy_f": 0.4588594998727254
+  },
+  "min_spearman": 0.3714285714285715,
+  "max_null": 0.7290026398543472,
+  "interaction_rows": 15,
+  "finite_interactions": 15
+}

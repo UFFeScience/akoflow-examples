@@ -1,0 +1,21 @@
+{
+  "seed": 20260601,
+  "dimensions": [
+    64,
+    64
+  ],
+  "ensemble_sizes": [
+    25,
+    100,
+    250
+  ],
+  "sample_sizes": [
+    100,
+    250,
+    500
+  ],
+  "local_interpolator": "idw",
+  "process": "mondrian",
+  "alpha": 0.84,
+  "exponent": 2
+}

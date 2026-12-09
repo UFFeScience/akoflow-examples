@@ -1,0 +1,36 @@
+{
+  "checks": {
+    "reconstruction": true,
+    "calibration": false,
+    "sweep": true,
+    "white_noise": true
+  },
+  "baseline": {
+    "samples": 250,
+    "partitions": 250,
+    "valid": 4096,
+    "points": 4096,
+    "rmse": 0.13645753160716723,
+    "mae": 0.09087952191761124,
+    "r2": 0.9184852972655805,
+    "truth_std": 0.477946776060039,
+    "coverage": 0.661865234375,
+    "distance_spread": 0.5077840362774938,
+    "mean_spread": 0.07807704775900781
+  },
+  "null": {
+    "samples": 250,
+    "partitions": 250,
+    "valid": 4096,
+    "points": 4096,
+    "rmse": 1.1031471578816126,
+    "mae": 0.8774952753400143,
+    "r2": -0.21662237146324892,
+    "truth_std": 1.0001279199602569,
+    "coverage": 0.213134765625,
+    "distance_spread": 0.3493527736863619,
+    "mean_spread": 0.2096472610831981
+  },
+  "sweep_rmse_reduction": 0.34047116918089915,
+  "max_partition_rmse_ratio": 1.0006948062976218
+}

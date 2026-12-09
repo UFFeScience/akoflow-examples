@@ -1,0 +1,40 @@
+{
+  "checks": {
+    "axioms": false,
+    "stability": true,
+    "sliced_fidelity": true,
+    "heat_axioms": true,
+    "image_classification": true,
+    "low_null_norm": true
+  },
+  "rank_correlation": 0.991085580515153,
+  "images": {
+    "accuracy": 1.0,
+    "silhouette": 0.42110736556947226,
+    "null_ratio": 0.13154358579060743
+  },
+  "exact": {
+    "bottleneck": {
+      "self_max": 0.0,
+      "symmetry_max": 0.0,
+      "triangle_violation": 0.0
+    },
+    "wasserstein": {
+      "self_max": 5.7048009704741684e-08,
+      "symmetry_max": 2.7755575615628914e-16,
+      "triangle_violation": 0.0
+    }
+  },
+  "approx": {
+    "sliced": {
+      "self_max": 0.0,
+      "symmetry_max": 0.0,
+      "triangle_violation": 0.0
+    },
+    "heat": {
+      "self_max": 0.0,
+      "symmetry_max": 0.0,
+      "triangle_violation": 0.0
+    }
+  }
+}

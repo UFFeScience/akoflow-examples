@@ -1,0 +1,7 @@
+runId,activityId,attempt,samples,firstObservedAt,lastObservedAt,cpuSeconds,averageCpuCores,peakMemoryBytes,readBytes,writeBytes,source,scope,status,runtimeSeconds,queueSeconds,transferSeconds,transferBytes,overheadSeconds,interferenceSeconds
+specutils-four-slot-v1,community-specutils-optical-v1-controls,1,1,1796826865.9365664,1796826865.9365664,0,0,50499420,0,0,docker-stats-estimated-cpu,container,completed,10.92781138420105,0,0.21260452270507812,86426,0,0
+specutils-four-slot-v1,community-specutils-optical-v1-recovery,1,1,1796826871.5545688,1796826871.5545688,0,0,29936844,0,0,docker-stats-estimated-cpu,container,completed,16.24272060394287,0,0.22933721542358398,86426,0,0
+specutils-four-slot-v1,community-specutils-optical-v1-render,1,1,1796826922.3363724,1796826922.3363724,0,0,51967426,0,0,docker-stats-estimated-cpu,container,completed,7.218436241149902,0,0.229111909866333,235121,0,0
+specutils-four-slot-v1,community-specutils-optical-v1-report,1,1,1796826908.3990526,1796826908.3990526,0,0,52974059,0,0,docker-stats-estimated-cpu,container,completed,5.12644100189209,0,1.456883430480957,231382,0,0
+specutils-four-slot-v1,community-specutils-optical-v1-resampling,1,1,1796826866.4011426,1796826866.4011426,0,0,62987960,0,0,docker-stats-estimated-cpu,container,completed,11.704719305038452,0,0.22181081771850586,86426,0,0
+specutils-four-slot-v1,community-specutils-optical-v1-stage,1,1,1796826839.5556457,1796826839.5556457,0,0,31100764,0,0,docker-stats-estimated-cpu,container,completed,7.111165523529053,0,0,0,0,0

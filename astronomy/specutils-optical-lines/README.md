@@ -37,3 +37,18 @@ The analysis uses the [specutils contributors' library](https://github.com/astro
 ## Measured results
 
 4 of 5 scientific checks passed. Maximum centroid error was 0.400 Å and maximum relative line-flux error was 1.18%. The maximum null excursion was 1.17 noise standard deviations. Checks outside target: centroids.
+
+## Execution measurements
+
+[Per-activity metrics](results/activity-metrics.csv) · [CPU and memory time series](results/cpu-memory-series.csv)
+
+The Docker daemon captured the samples listed for each activity. A CPU-time estimate of zero for a single-sample activity does not imply zero CPU use. Memory is the observed peak, not necessarily the true peak.
+
+| Activity | Runtime (s) | Observed memory (MiB) | Samples |
+|---|---:|---:|---:|
+| controls | 10.93 | 48.2 | 1 |
+| recovery | 16.24 | 28.5 | 1 |
+| render | 7.22 | 49.6 | 1 |
+| report | 5.13 | 50.5 | 1 |
+| resampling | 11.70 | 60.1 | 1 |
+| stage | 7.11 | 29.7 | 1 |

@@ -22,3 +22,18 @@ Prepare creates the two datasets and a permuted version of the regression target
 All six AkôFlow activities completed. 4 of 5 scientific checks passed. Baseline test R² was 0.9997, RMSE 0.0294, and classification accuracy 97.5%. The permuted control had test R² -0.1316 and RMSE 1.7245. Checks not met include classification accuracy.
 
 [Validation](results/validation.json) · [Sweep](results/sweep.csv) · [Training curves](results/convergence.csv)
+
+## Execution measurements
+
+[Per-activity metrics](results/activity-metrics.csv) · [CPU and memory time series](results/cpu-memory-series.csv)
+
+The Docker daemon captured the samples listed for each activity. A CPU-time estimate of zero for a single-sample activity does not imply zero CPU use. Memory is the observed peak, not necessarily the true peak. A dash indicates that no memory sample was recorded for that activity.
+
+| Activity | Runtime (s) | Observed memory (MiB) | Samples |
+|---|---:|---:|---:|
+| prepare | 1.05 | 0.0 | 1 |
+| sweep | 16.39 | 19.9 | 2 |
+| null | 4.39 | 19.3 | 1 |
+| baseline | 4.54 | 19.3 | 1 |
+| report | 1.19 | 0.0 | 1 |
+| render | 5.92 | 41.1 | 1 |

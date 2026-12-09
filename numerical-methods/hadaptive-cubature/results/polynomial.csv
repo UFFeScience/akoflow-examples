@@ -1,0 +1,5 @@
+shape,method,integrand,alpha,rtol,exact,estimate,estimated_error,absolute_error,evaluations,subdivisions,met_estimated_tolerance
+triangle,adaptive,polynomial,0.0,1.0e-11,0.625,0.6250000000000001,2.220446049250313e-16,1.1102230246251565e-16,19,0,true
+square,adaptive,polynomial,0.0,1.0e-11,1.5833333333333333,1.5833333333333333,0.0,0.0,17,0,true
+tetrahedron,adaptive,polynomial,0.0,1.0e-11,0.19166666666666665,0.19166666666666687,2.7755575615628914e-16,2.220446049250313e-16,35,0,true
+cube,adaptive,polynomial,0.0,1.0e-11,1.5833333333333333,1.583333333333333,0.0,2.220446049250313e-16,65,0,true

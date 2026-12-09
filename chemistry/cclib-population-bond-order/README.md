@@ -39,3 +39,18 @@ The algorithms are provided by the [cclib contributors](https://github.com/cclib
 ## Measured results
 
 5 of 6 scientific checks passed. Mayer bond orders (symmetric, polar, and dissociated) were 1.000, -0.013, 0.000. Largest basis-order change was 6.66e-16. Checks outside target: polar.
+
+## Execution measurements
+
+[Per-activity metrics](results/activity-metrics.csv) · [CPU and memory time series](results/cpu-memory-series.csv)
+
+The Docker daemon captured the samples listed for each activity. A CPU-time estimate of zero for a single-sample activity does not imply zero CPU use. Memory is the observed peak, not necessarily the true peak.
+
+| Activity | Runtime (s) | Observed memory (MiB) | Samples |
+|---|---:|---:|---:|
+| bonds | 4.46 | 40.3 | 1 |
+| invariance | 5.06 | 31.4 | 1 |
+| population | 5.12 | 33.8 | 1 |
+| render | 5.79 | 40.5 | 1 |
+| report | 3.78 | 37.5 | 1 |
+| stage | 7.19 | 24.3 | 1 |

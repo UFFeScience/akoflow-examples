@@ -33,3 +33,18 @@ The errors and entropy show what improves as the MPS retains more Schmidt states
 All six AkôFlow activities completed. 3 of 4 scientific checks passed. Relative energy error was 7.53e-09, and the relative Frobenius error of the correlation matrix was 1.07e-05. The atomic-limit control had actual bond dimension 1 and central entropy -0 nats. Checks not met include physical invariants.
 
 [Validation](results/validation.json) · [Bond-dimension sweep](results/sweep.csv) · [Atomic-limit control](results/null.json)
+
+## Execution measurements
+
+[Per-activity metrics](results/activity-metrics.csv) · [CPU and memory time series](results/cpu-memory-series.csv)
+
+The Docker daemon captured the samples listed for each activity. A CPU-time estimate of zero for a single-sample activity does not imply zero CPU use. Memory is the observed peak, not necessarily the true peak. A dash indicates that no memory sample was recorded for that activity.
+
+| Activity | Runtime (s) | Observed memory (MiB) | Samples |
+|---|---:|---:|---:|
+| prepare | 6.40 | 11.5 | 1 |
+| null | 6.07 | 61.5 | 1 |
+| sweep | 13.29 | 61.6 | 1 |
+| baseline | 6.89 | 51.0 | 1 |
+| report | 3.07 | 55.1 | 1 |
+| render | 11.67 | 62.9 | 1 |

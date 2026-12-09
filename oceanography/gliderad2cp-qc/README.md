@@ -33,3 +33,18 @@ The [MIT license notice](source/GLIDERAD2CP-LICENSE) accompanies the workflow. T
 ## Measured results
 
 4 of 4 scientific checks passed. Baseline profile RMSE: 0.00135 m/s at 79.5% retention. Maximum dwell-time-weighted reference residual: 3.47e-17 m/s. Quiescent maximum absolute current: 0 m/s.
+
+## Execution measurements
+
+[Per-activity metrics](results/activity-metrics.csv) · [CPU and memory time series](results/cpu-memory-series.csv)
+
+The Docker daemon captured the samples listed for each activity. A CPU-time estimate of zero for a single-sample activity does not imply zero CPU use. Memory is the observed peak, not necessarily the true peak.
+
+| Activity | Runtime (s) | Observed memory (MiB) | Samples |
+|---|---:|---:|---:|
+| baseline | 7.80 | 51.3 | 1 |
+| null | 6.98 | 50.6 | 1 |
+| render | 7.70 | 65.4 | 1 |
+| report | 4.66 | 43.7 | 1 |
+| stage | 11.57 | 22.0 | 1 |
+| sweep | 7.42 | 65.1 | 1 |

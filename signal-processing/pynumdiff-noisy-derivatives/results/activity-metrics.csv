@@ -1,0 +1,7 @@
+runId,activityId,attempt,samples,firstObservedAt,lastObservedAt,cpuSeconds,averageCpuCores,peakMemoryBytes,readBytes,writeBytes,source,scope,status,runtimeSeconds,queueSeconds,transferSeconds,transferBytes,overheadSeconds,interferenceSeconds
+pynumdiff-four-slot-v1,community-pynumdiff-derivatives-v1-baseline,1,1,1796829928.4398134,1796829928.4398134,0,0,38252052,0,0,docker-stats-estimated-cpu,container,completed,8.358840465545654,0,0.2196033000946045,23126,0,0
+pynumdiff-four-slot-v1,community-pynumdiff-derivatives-v1-polynomial,1,1,1796829929.629451,1796829929.629451,0,0,41041264,0,0,docker-stats-estimated-cpu,container,completed,5.658468008041382,0,0.2189316749572754,23126,0,0
+pynumdiff-four-slot-v1,community-pynumdiff-derivatives-v1-render,1,1,1796829971.3007705,1796829971.3007705,0,0,41565552,0,0,docker-stats-estimated-cpu,container,completed,6.460976600646973,0,0.2229604721069336,67856,0,0
+pynumdiff-four-slot-v1,community-pynumdiff-derivatives-v1-report,1,1,1796829959.0099332,1796829959.0099332,0,0,36312186,0,0,docker-stats-estimated-cpu,container,completed,3.6316163539886475,0,1.4958319664001465,59099,0,0
+pynumdiff-four-slot-v1,community-pynumdiff-derivatives-v1-stage,1,1,1796829910.2054062,1796829910.2054062,0,0,33648803,0,0,docker-stats-estimated-cpu,container,completed,4.026337146759033,0,0,0,0,0
+pynumdiff-four-slot-v1,community-pynumdiff-derivatives-v1-sweep,1,2,1796829929.440432,1796829943.8192565,14.493855068206788,1.008,83267420,65500,602000,docker-stats-estimated-cpu,container,completed,19.386300325393677,0,0.21295619010925293,23126,0,0

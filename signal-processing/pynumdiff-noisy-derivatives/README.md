@@ -35,3 +35,18 @@ The differentiators are provided by the [PyNumDiff contributors](https://github.
 ## Measured results
 
 4 of 4 scientific checks passed. Baseline derivative RMSE (finite difference, Savitzky–Golay, Kalman, total variation) was 6.523, 0.456, 0.084, 0.359. The cubic control RMSE was 1.31e-14.
+
+## Execution measurements
+
+[Per-activity metrics](results/activity-metrics.csv) · [CPU and memory time series](results/cpu-memory-series.csv)
+
+The Docker daemon captured the samples listed for each activity. A CPU-time estimate of zero for a single-sample activity does not imply zero CPU use. Memory is the observed peak, not necessarily the true peak.
+
+| Activity | Runtime (s) | Observed memory (MiB) | Samples |
+|---|---:|---:|---:|
+| baseline | 8.36 | 36.5 | 1 |
+| polynomial | 5.66 | 39.1 | 1 |
+| render | 6.46 | 39.6 | 1 |
+| report | 3.63 | 34.6 | 1 |
+| stage | 4.03 | 32.1 | 1 |
+| sweep | 19.39 | 79.4 | 2 |

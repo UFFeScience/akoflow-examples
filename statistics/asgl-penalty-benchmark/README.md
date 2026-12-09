@@ -31,3 +31,18 @@ Generate the definition with `python3 scripts/create_workflow.py` and import int
 All six AkôFlow activities completed. 4 of 6 benchmark checks passed. ASGL linear held-out MSE was 114 vs. 113 for Lasso. The smallest zero-coefficient fraction in the pure-noise control was 100%. Upstream tests recorded 38 tests, 1 failures, 0 errors and 0 skips. Criteria not met: asgl_sparse, upstream_tests.
 
 [Validation details](results/validation.json) · [Sweep results](results/sweep.csv)
+
+## Execution measurements
+
+[Per-activity metrics](results/activity-metrics.csv) · [CPU and memory time series](results/cpu-memory-series.csv)
+
+The Docker daemon captured the samples listed for each activity. A CPU-time estimate of zero for a single-sample activity does not imply zero CPU use. Memory is the observed peak, not necessarily the true peak. A dash indicates that no memory sample was recorded for that activity.
+
+| Activity | Runtime (s) | Observed memory (MiB) | Samples |
+|---|---:|---:|---:|
+| prepare | 11.65 | 13.5 | 1 |
+| null | 29.14 | 155.9 | 3 |
+| baseline | 11.98 | 52.0 | 1 |
+| sweep | 11.18 | 38.8 | 1 |
+| report | 4.81 | 19.2 | 1 |
+| render | 11.35 | 54.7 | 2 |

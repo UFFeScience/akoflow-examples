@@ -1,0 +1,7 @@
+runId,activityId,attempt,samples,firstObservedAt,lastObservedAt,cpuSeconds,averageCpuCores,peakMemoryBytes,readBytes,writeBytes,source,scope,status,runtimeSeconds,queueSeconds,transferSeconds,transferBytes,overheadSeconds,interferenceSeconds
+asgl1149-four-slot-v1,community-asgl1149-v1-prepare,1,1,1796850688.0494292,1796850688.0494292,0,0,14197719,0,0,docker-stats-estimated-cpu,container,completed,11.646565675735474,0,0,0,0,0
+asgl1149-four-slot-v1,community-asgl1149-v1-null,1,3,1796850710.9828978,1796850736.8947463,24.185963913583755,0.9333939981746776,163472998,6470000,1663000,docker-stats-estimated-cpu,container,completed,29.143720149993896,0,0.22199797630310059,63933,0,0
+asgl1149-four-slot-v1,community-asgl1149-v1-baseline,1,1,1796850719.290091,1796850719.290091,0,0,54504980,0,0,docker-stats-estimated-cpu,container,completed,11.984729290008545,0,0.21516108512878418,63933,0,0
+asgl1149-four-slot-v1,community-asgl1149-v1-sweep,1,1,1796850719.684004,1796850719.684004,0,0,40716206,0,0,docker-stats-estimated-cpu,container,completed,11.180917263031006,0,0.224686861038208,63933,0,0
+asgl1149-four-slot-v1,community-asgl1149-v1-report,1,1,1796850749.727165,1796850749.727165,0,0,20143144,0,0,docker-stats-estimated-cpu,container,completed,4.805556774139404,0,1.4865837097167969,73955,0,0
+asgl1149-four-slot-v1,community-asgl1149-v1-render,1,2,1796850766.8119736,1796850776.8738513,0,0,57399050,0,0,docker-stats-estimated-cpu,container,completed,11.346537590026855,0,2.561964988708496,76097,0,0

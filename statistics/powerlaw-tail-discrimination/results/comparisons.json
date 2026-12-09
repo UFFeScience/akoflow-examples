@@ -1,0 +1,83 @@
+[
+  {
+    "dataset": "pareto",
+    "alternative": "exponential",
+    "log_likelihood_ratio": 1865.7608918794492,
+    "p": 4.211907286196214e-05,
+    "tail_size": 4000,
+    "xmin": 10.0,
+    "nested": false
+  },
+  {
+    "dataset": "pareto",
+    "alternative": "lognormal",
+    "log_likelihood_ratio": -0.07836986748209851,
+    "p": 0.8505668345981036,
+    "tail_size": 4000,
+    "xmin": 10.0,
+    "nested": false
+  },
+  {
+    "dataset": "pareto",
+    "alternative": "truncated_power_law",
+    "log_likelihood_ratio": 2.4720478536854884e-05,
+    "p": 0.9943897796723884,
+    "tail_size": 4000,
+    "xmin": 10.0,
+    "nested": true
+  },
+  {
+    "dataset": "lognormal",
+    "alternative": "exponential",
+    "log_likelihood_ratio": 404.90988417455924,
+    "p": 2.3958285916179374e-08,
+    "tail_size": 2102,
+    "xmin": 10.0,
+    "nested": false
+  },
+  {
+    "dataset": "lognormal",
+    "alternative": "lognormal",
+    "log_likelihood_ratio": -69.01042907431277,
+    "p": 7.649445474093392e-12,
+    "tail_size": 2102,
+    "xmin": 10.0,
+    "nested": false
+  },
+  {
+    "dataset": "lognormal",
+    "alternative": "truncated_power_law",
+    "log_likelihood_ratio": -57.853133487455935,
+    "p": 0.0,
+    "tail_size": 2102,
+    "xmin": 10.0,
+    "nested": true
+  },
+  {
+    "dataset": "exponential",
+    "alternative": "exponential",
+    "log_likelihood_ratio": -132.6593989612502,
+    "p": 6.1022113149302614e-18,
+    "tail_size": 1808,
+    "xmin": 10.0,
+    "nested": false
+  },
+  {
+    "dataset": "exponential",
+    "alternative": "lognormal",
+    "log_likelihood_ratio": -130.39023578155545,
+    "p": 1.552287809128256e-21,
+    "tail_size": 1808,
+    "xmin": 10.0,
+    "nested": false
+  },
+  {
+    "dataset": "exponential",
+    "alternative": "truncated_power_law",
+    "log_likelihood_ratio": -133.22876071415138,
+    "p": 0.0,
+    "tail_size": 1808,
+    "xmin": 10.0,
+    "nested": true
+  }
+]

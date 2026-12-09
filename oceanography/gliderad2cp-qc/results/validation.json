@@ -1,0 +1,34 @@
+{
+  "checks": {
+    "profile_rmse": true,
+    "dac_closure": true,
+    "retention_monotone": true,
+    "zero_current": true
+  },
+  "baseline": {
+    "threshold": 80,
+    "retained": 0.7948638613861386,
+    "rmse": 0.0013504642046398053,
+    "max_abs": 0.005735302371884975,
+    "dac_residual": 3.469446951953614e-17
+  },
+  "null": {
+    "threshold": 80,
+    "retained": 0.7948638613861386,
+    "rmse": 0.0,
+    "max_abs": 0.0,
+    "dac_residual": 0.0
+  },
+  "retention": [
+    0.99009900990099,
+    0.8598391089108911,
+    0.7948638613861386,
+    0.4662747524752475
+  ],
+  "qc_rmse": [
+    0.0143698940270932,
+    0.006244597754854,
+    0.0013504642046398,
+    0.0004191290486243
+  ]
+}

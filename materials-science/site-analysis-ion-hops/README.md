@@ -31,3 +31,17 @@ The transition counter compares adjacent frames with both endpoints assigned. An
 Benjamin J. Morgan (University of Bath and The Faraday Institution), “site-analysis: A Python package for site-projection analysis of molecular dynamics trajectories,” *Journal of Open Source Software* 11(122), 9606 (2026), [doi:10.21105/joss.09606](https://doi.org/10.21105/joss.09606). The library is MIT-licensed. The workflow and synthetic benchmark are a Community Explorer adaptation, not an artifact from the paper. The generated data and derived tables are CC0-1.0 and the generated figures are CC BY 4.0.
 
 [Upstream source](https://github.com/bjmorgan/site-analysis) · [PyPI release](https://pypi.org/project/site-analysis/1.11.0/)
+
+## Execution measurements
+
+[Per-activity metrics](results/activity-metrics.csv) · [CPU and memory time series](results/cpu-memory-series.csv)
+
+The Docker daemon captured the samples listed for each activity. A CPU-time estimate of zero for a single-sample activity does not imply zero CPU use. Memory is the observed peak, not necessarily the true peak. A dash indicates that no memory sample was recorded for that activity.
+
+| Activity | Runtime (s) | Observed memory (MiB) | Samples |
+|---|---:|---:|---:|
+| stage | 8.81 | 12.4 | 1 |
+| sweep | 30.97 | 72.5 | 3 |
+| null | 6.37 | 72.7 | 1 |
+| baseline | 15.42 | 55.4 | 2 |
+| report | 3.97 | 41.7 | 1 |

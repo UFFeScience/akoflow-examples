@@ -1,0 +1,36 @@
+{
+  "spectral": {
+    "roundtrip": 8.57050252989211e-08,
+    "peaks_hz": [
+      439.89096183540823,
+      659.411740941141,
+      879.829907813837
+    ],
+    "tone_error_hz": [
+      0.10903816459176596,
+      0.16174094114103355,
+      0.17009218616294675
+    ],
+    "cqt_top_frequencies_hz": [
+      466.1637615180899,
+      659.2551138257397,
+      439.99999999999994
+    ]
+  },
+  "hpss": {
+    "conservation": 9.174372195275282e-08,
+    "harmonic_correlation": 0.9995307953055124,
+    "percussive_correlation": 0.9746218916402815,
+    "harmonic_snr_gain": 13.558778762817383,
+    "percussive_snr_gain": 30.07081890106201
+  },
+  "rhythm": {
+    "bpm": 120.18531976744185,
+    "expected_onsets": 15,
+    "matched": 15,
+    "detections": 15,
+    "recall": 1.0,
+    "precision": 1.0,
+    "timing_mae": 0.015504157218442968
+  }
+}

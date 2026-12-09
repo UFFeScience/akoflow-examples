@@ -1,0 +1,270 @@
+{
+  "checks": {
+    "vertex_monotonicity": true,
+    "finest_accuracy": true,
+    "stops": true,
+    "controls": true,
+    "speeds": true,
+    "splitting": true
+  },
+  "generalization": {
+    "DouglasPeuckerGeneralizer": [
+      {
+        "tolerance": 10,
+        "vertices": 19,
+        "retained_fraction": 0.06333333333333334,
+        "length_ratio": 0.986755352674251,
+        "hausdorff_m": 9.117006100044092
+      },
+      {
+        "tolerance": 25,
+        "vertices": 13,
+        "retained_fraction": 0.043333333333333335,
+        "length_ratio": 0.9824991247689181,
+        "hausdorff_m": 21.23197969610863
+      },
+      {
+        "tolerance": 50,
+        "vertices": 7,
+        "retained_fraction": 0.023333333333333334,
+        "length_ratio": 0.970549457131897,
+        "hausdorff_m": 39.54928321372617
+      },
+      {
+        "tolerance": 100,
+        "vertices": 6,
+        "retained_fraction": 0.02,
+        "length_ratio": 0.9675642457622807,
+        "hausdorff_m": 59.66070602222916
+      }
+    ],
+    "TopDownTimeRatioGeneralizer": [
+      {
+        "tolerance": 10,
+        "vertices": 21,
+        "retained_fraction": 0.07,
+        "length_ratio": 0.9869002199351969,
+        "hausdorff_m": 7.0119199429499295
+      },
+      {
+        "tolerance": 25,
+        "vertices": 13,
+        "retained_fraction": 0.043333333333333335,
+        "length_ratio": 0.9826749361313133,
+        "hausdorff_m": 21.23197969610863
+      },
+      {
+        "tolerance": 50,
+        "vertices": 7,
+        "retained_fraction": 0.023333333333333334,
+        "length_ratio": 0.9722956188898342,
+        "hausdorff_m": 36.10084931803219
+      },
+      {
+        "tolerance": 100,
+        "vertices": 6,
+        "retained_fraction": 0.02,
+        "length_ratio": 0.9690924424538385,
+        "hausdorff_m": 63.375965571842364
+      }
+    ],
+    "MinDistanceGeneralizer": [
+      {
+        "tolerance": 10,
+        "vertices": 182,
+        "retained_fraction": 0.6066666666666667,
+        "length_ratio": 0.9927808135514423,
+        "hausdorff_m": 2.9948411642543813
+      },
+      {
+        "tolerance": 25,
+        "vertices": 91,
+        "retained_fraction": 0.30333333333333334,
+        "length_ratio": 0.9889007238598889,
+        "hausdorff_m": 2.5796385071929784
+      },
+      {
+        "tolerance": 50,
+        "vertices": 51,
+        "retained_fraction": 0.17,
+        "length_ratio": 0.9874611980828557,
+        "hausdorff_m": 3.288628243487112
+      },
+      {
+        "tolerance": 100,
+        "vertices": 27,
+        "retained_fraction": 0.09,
+        "length_ratio": 0.9839906284922365,
+        "hausdorff_m": 11.213941512139957
+      }
+    ]
+  },
+  "stops": {
+    "count": 3,
+    "detected_centres": [
+      [
+        1530.295000627266,
+        -0.2817068403905837
+      ],
+      [
+        3144.7798861990186,
+        90.18572905845338
+      ],
+      [
+        4759.697469956768,
+        179.83564995370588
+      ]
+    ],
+    "matches": [
+      {
+        "centroid_error_m": 0.4079020887544172,
+        "duration_s": 180.0,
+        "duration_relative_error": 0.0
+      },
+      {
+        "centroid_error_m": 0.28800237592153327,
+        "duration_s": 180.0,
+        "duration_relative_error": 0.0
+      },
+      {
+        "centroid_error_m": 0.34428965243635534,
+        "duration_s": 180.0,
+        "duration_relative_error": 0.0
+      }
+    ],
+    "transit_count": 0,
+    "stationary_count": 1,
+    "stationary_fraction": 1.0
+  },
+  "kinematics": {
+    "speeds": {
+      "2": 2.0,
+      "10": 10.0
+    },
+    "gap_segments": 3,
+    "fast_segments": 2,
+    "median_bearing": 90.0,
+    "speed_series": [
+      10.0,
+      10.0,
+      10.0,
+      10.0,
+      10.0,
+      10.0,
+      10.0,
+      10.0,
+      10.0,
+      10.0,
+      10.0,
+      10.0,
+      10.0,
+      10.0,
+      10.0,
+      10.0,
+      10.0,
+      10.0,
+      10.0,
+      10.0,
+      10.0,
+      10.0,
+      10.0,
+      10.0,
+      10.0,
+      10.0,
+      10.0,
+      10.0,
+      10.0,
+      10.0,
+      10.0,
+      10.0,
+      10.0,
+      10.0,
+      10.0,
+      10.0,
+      10.0,
+      10.0,
+      10.0,
+      10.0,
+      0.18181818181818182,
+      2.0,
+      2.0,
+      2.0,
+      2.0,
+      2.0,
+      2.0,
+      2.0,
+      2.0,
+      2.0,
+      2.0,
+      2.0,
+      2.0,
+      2.0,
+      2.0,
+      2.0,
+      2.0,
+      2.0,
+      2.0,
+      2.0,
+      2.0,
+      2.0,
+      2.0,
+      2.0,
+      2.0,
+      2.0,
+      2.0,
+      2.0,
+      2.0,
+      2.0,
+      2.0,
+      2.0,
+      2.0,
+      2.0,
+      2.0,
+      2.0,
+      2.0,
+      2.0,
+      2.0,
+      2.0,
+      0.9090909090909091,
+      10.0,
+      10.0,
+      10.0,
+      10.0,
+      10.0,
+      10.0,
+      10.0,
+      10.0,
+      10.0,
+      10.0,
+      10.0,
+      10.0,
+      10.0,
+      10.0,
+      10.0,
+      10.0,
+      10.0,
+      10.0,
+      10.0,
+      10.0,
+      10.0,
+      10.0,
+      10.0,
+      10.0,
+      10.0,
+      10.0,
+      10.0,
+      10.0,
+      10.0,
+      10.0,
+      10.0,
+      10.0,
+      10.0,
+      10.0,
+      10.0,
+      10.0,
+      10.0,
+      10.0,
+      10.0
+    ]
+  }
+}

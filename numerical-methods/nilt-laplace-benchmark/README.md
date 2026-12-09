@@ -31,3 +31,18 @@ The [upstream MIT license](source/NILT-LICENSE) accompanies the build. The bench
 ## Measured results
 
 3 of 5 scientific checks passed. Maximum absolute oscillatory error through time 10: Stehfest 1.02, Talbot 0.994, DeHoog 1.39e-08. The order sweep recorded 0 non-finite estimates. Checks outside target: oscillation, null.
+
+## Execution measurements
+
+[Per-activity metrics](results/activity-metrics.csv) · [CPU and memory time series](results/cpu-memory-series.csv)
+
+The Docker daemon captured the samples listed for each activity. A CPU-time estimate of zero for a single-sample activity does not imply zero CPU use. Memory is the observed peak, not necessarily the true peak. A dash indicates that no memory sample was recorded for that activity.
+
+| Activity | Runtime (s) | Observed memory (MiB) | Samples |
+|---|---:|---:|---:|
+| stage | 1.06 | 0.0 | 1 |
+| baseline | 1.76 | — | 0 |
+| sweep | 2.53 | — | 0 |
+| null | 2.26 | — | 0 |
+| report | 2.34 | 0.0 | 1 |
+| render | 5.69 | 39.4 | 1 |

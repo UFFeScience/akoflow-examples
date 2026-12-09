@@ -1,0 +1,7 @@
+runId,activityId,attempt,samples,firstObservedAt,lastObservedAt,cpuSeconds,averageCpuCores,peakMemoryBytes,readBytes,writeBytes,source,scope,status,runtimeSeconds,queueSeconds,transferSeconds,transferBytes,overheadSeconds,interferenceSeconds
+nilt-four-slot-v1,community-nilt-laplace-v1-stage,1,1,1796837082.6195078,1796837082.6195078,0,0,0,0,0,docker-stats-estimated-cpu,container,completed,1.0552465915679932,0,0,0,0,0
+,community-nilt-laplace-v1-baseline,,0,,,,,,,,,,completed,1.7578198909759521,0,0.22211480140686035,9433,0,0
+,community-nilt-laplace-v1-sweep,,0,,,,,,,,,,completed,2.5345661640167236,0,0.21085309982299805,9433,0,0
+,community-nilt-laplace-v1-null,,0,,,,,,,,,,completed,2.2553815841674805,0,0.2186145782470703,9433,0,0
+nilt-four-slot-v1,community-nilt-laplace-v1-report,1,1,1796837120.4533637,1796837120.4533637,0,0,0,0,0,docker-stats-estimated-cpu,container,completed,2.33650803565979,0,1.487471580505371,76672,0,0
+nilt-four-slot-v1,community-nilt-laplace-v1-render,1,1,1796837132.2943776,1796837132.2943776,0,0,41366323,0,0,docker-stats-estimated-cpu,container,completed,5.6915764808654785,0,2.494661569595337,77956,0,0

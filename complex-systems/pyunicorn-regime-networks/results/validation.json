@@ -1,0 +1,83 @@
+{
+  "checks": {
+    "recurrence_order": true,
+    "recurrence_gap": true,
+    "density": true,
+    "visibility_connected": true,
+    "periodic_degree_variance": true,
+    "surrogate_signal": true
+  },
+  "recurrence": {
+    "periodic": {
+      "transitivity": 1.0,
+      "edge_density": 0.04495997176364891,
+      "average_path_length": 1.0,
+      "assortativity": 1.0
+    },
+    "lorenz": {
+      "transitivity": 0.6588931301484331,
+      "edge_density": 0.04879433989507628,
+      "average_path_length": 7.046883937479215,
+      "assortativity": 0.8311774511124808
+    },
+    "noise": {
+      "transitivity": 0.46972018065883525,
+      "edge_density": 0.048791131218815675,
+      "average_path_length": 3.503004623258853,
+      "assortativity": 0.6637394064105471
+    }
+  },
+  "visibility": {
+    "periodic": {
+      "mean_degree": 16.6475,
+      "degree_variance": 9.220743750000002,
+      "degree_p95": 19.0,
+      "largest_component": 1.0,
+      "components": 1,
+      "clustering": 0.6897509538212904
+    },
+    "lorenz": {
+      "mean_degree": 38.9725,
+      "degree_variance": 821.5017437500002,
+      "degree_p95": 87.04999999999995,
+      "largest_component": 1.0,
+      "components": 1,
+      "clustering": 0.6606623161400178
+    },
+    "noise": {
+      "mean_degree": 5.945,
+      "degree_variance": 21.764474999999997,
+      "degree_p95": 15.0,
+      "largest_component": 1.0,
+      "components": 1,
+      "clustering": 0.7538857995300122
+    }
+  },
+  "null": {
+    "observed": 0.6588931301484331,
+    "shuffled": [
+      0.5129120553552958,
+      0.5071340213973428,
+      0.5029692051703694,
+      0.4976959688165751,
+      0.49623838005332566,
+      0.4941214480561678,
+      0.5035195800596473,
+      0.5173122224629048,
+      0.5099826982940447,
+      0.4931712197760627,
+      0.5041968241737073,
+      0.49623198774127125,
+      0.5041002867233784,
+      0.5104058202728756,
+      0.5112991096825081,
+      0.5008048365766106,
+      0.4966255717376794,
+      0.5177730583802996,
+      0.500694154884197,
+      0.5113757899854157
+    ],
+    "z": 20.402617544509937,
+    "empirical_p": 0.047619047619047616
+  }
+}

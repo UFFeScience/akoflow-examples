@@ -1,0 +1,65 @@
+{
+  "seed": 20261209,
+  "n_points": 1000,
+  "wavenumber": [
+    200,
+    1800
+  ],
+  "noise": 0.02,
+  "center": [
+    355,
+    610,
+    865,
+    1180,
+    1510
+  ],
+  "width": [
+    11,
+    16,
+    19,
+    14,
+    13
+  ],
+  "height": [
+    0.62,
+    0.91,
+    1.0,
+    0.71,
+    0.8
+  ],
+  "methods": {
+    "whittaker": {
+      "asls": {
+        "lam": 1000000.0
+      },
+      "airpls": {
+        "lam": 1000000.0
+      },
+      "arpls": {
+        "lam": 1000000.0
+      }
+    },
+    "polynomial": {
+      "modpoly": {
+        "poly_order": 3
+      },
+      "imodpoly": {
+        "poly_order": 3
+      },
+      "penalized_poly": {
+        "poly_order": 3
+      }
+    },
+    "morphology": {
+      "mor": {
+        "half_window": 35
+      },
+      "imor": {
+        "half_window": 35
+      },
+      "pspline_asls": {
+        "lam": 100000.0
+      }
+    }
+  }
+}

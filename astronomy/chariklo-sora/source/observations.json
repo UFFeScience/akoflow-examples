@@ -1,0 +1,86 @@
+{
+  "observers": {
+    "out": {
+      "name": "Outeniqua",
+      "lon": "+16 49 17.710",
+      "lat": "-21 17 58.170",
+      "height": 1416
+    },
+    "ond": {
+      "name": "Onduruquea",
+      "lon": "+15 59 33.750",
+      "lat": "-21 36 26.040",
+      "height": 1220
+    },
+    "tiv": {
+      "name": "Tivoli",
+      "lon": "+18 01 01.240",
+      "lat": "-23 27 40.190",
+      "height": 1344
+    },
+    "whc": {
+      "name": "Windhoek",
+      "lon": "+17 06 31.900",
+      "lat": "-22 41 55.160",
+      "height": 1902
+    },
+    "hak": {
+      "name": "Hakos",
+      "lon": "+16 21 41.320",
+      "lat": "-23 14 11.040",
+      "height": 1843
+    }
+  },
+  "lightcurves": {
+    "out_lc": {
+      "name": "Outeniqua lc",
+      "initial_time": "2017-06-22 21:20:00.056",
+      "end_time": "2017-06-22 21:29:59.963",
+      "immersion": "2017-06-22 21:21:20.329",
+      "immersion_err": 0.32,
+      "emersion": "2017-06-22 21:21:30.343",
+      "emersion_err": 0.34
+    },
+    "ond_lc": {
+      "name": "Onduruquea lc",
+      "initial_time": "2017-06-22 21:11:52.175",
+      "end_time": "2017-06-22 21:25:13.389",
+      "immersion": "2017-06-22 21:21:22.213",
+      "immersion_err": 0.1,
+      "emersion": "2017-06-22 21:21:33.824",
+      "emersion_err": 0.11
+    },
+    "tiv_lc": {
+      "name": "Tivoli lc",
+      "initial_time": "2017-06-22 21:16:00.094",
+      "end_time": "2017-06-22 21:28:00.018",
+      "immersion": "2017-06-22 21:21:15.628",
+      "immersion_err": 0.7,
+      "emersion": "2017-06-22 21:21:19.988",
+      "emersion_err": 0.7
+    },
+    "whc_c14_lc": {
+      "name": "Windhoek C14 lc",
+      "initial_time": "2017-06-22 21:12:48.250",
+      "end_time": "2017-06-22 21:32:47.963",
+      "immersion": "2017-06-22 21:21:17.609",
+      "immersion_err": 0.24,
+      "emersion": "2017-06-22 21:21:27.564",
+      "emersion_err": 0.26
+    },
+    "whc_d16_lc": {
+      "name": "Windhoek D16 lc",
+      "initial_time": "2017-06-22 21:20:01.884",
+      "end_time": "2017-06-22 21:22:21.894",
+      "immersion": "2017-06-22 21:21:17.288",
+      "immersion_err": 0.28,
+      "emersion": "2017-06-22 21:21:27.228",
+      "emersion_err": 0.34
+    },
+    "hak_lc": {
+      "name": "Hakos lc",
+      "initial_time": "2017-06-22 21:10:19.461",
+      "end_time": "2017-06-22 21:30:19.345"
+    }
+  }
+}

@@ -22,4 +22,19 @@ Generate the portable definition with `python3 scripts/create_workflow.py > work
 
 ## Measured results
 
-Relative to the unwaked farm model, dena_mean changed annual energy by -8.36%. The ramp-rate standard deviation after smoothing was 91.58% of the unsmoothed wake scenario. The log profile matched the analytical result to 0 m/s. 5 of 6 scientific checks passed. Checks outside target: bounds.
+Relative to the unwaked farm model, dena_mean changed annual energy by -8.36%. The ramp-rate standard deviation after smoothing was 91.58% of the unsmoothed wake scenario. The log profile matched the analytical result to 0 m/s. 5 of 6 scientific checks passed. Checks outside target: bounds. The largest modeled farm value was 16.6154 MW against a nominal 16.6 MW. The raw curve output is preserved, with no clipping.
+
+## Execution measurements
+
+[Per-activity metrics](results/activity-metrics.csv) · [CPU and memory time series](results/cpu-memory-series.csv)
+
+The Docker daemon captured one sample per activity. Its CPU-time estimates are zero for these single-sample series and should not be interpreted as zero CPU use. Memory is the observed peak, not necessarily the true peak.
+
+| Activity | Runtime (s) | Observed memory (MiB) | Samples |
+|---|---:|---:|---:|
+| density | 6.10 | 77.8 | 1 |
+| extrapolation | 5.58 | 40.8 | 1 |
+| farm | 5.88 | 61.0 | 1 |
+| render | 6.38 | 34.8 | 1 |
+| stage | 5.31 | 35.5 | 1 |
+| validate | 3.60 | 40.2 | 1 |

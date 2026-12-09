@@ -31,3 +31,18 @@ The upstream [GPL notice](source/LICENSE.txt) and [LGPL notice](source/COPYING.L
 ## Measured results
 
 4 of 4 scientific checks passed. The H₂ sampled minimum is at 0.74 Å (-1.12675531 hartree). The maximum water rigid-body energy change is 2.84e-14 hartree. Water RHF energies: sto-3g -74.96304856 hartree, 3-21g -75.58542324 hartree, 6-31g -75.98397883 hartree.
+
+## Execution measurements
+
+[Per-activity metrics](results/activity-metrics.csv) · [CPU and memory time series](results/cpu-memory-series.csv)
+
+The Docker daemon captured the samples listed for each activity. A CPU-time estimate of zero for a single-sample activity does not imply zero CPU use. Memory is the observed peak, not necessarily the true peak. A dash indicates that no memory sample was recorded for that activity.
+
+| Activity | Runtime (s) | Observed memory (MiB) | Samples |
+|---|---:|---:|---:|
+| stage | 2.21 | 0.0 | 1 |
+| control | 3.84 | — | 0 |
+| scan | 2.16 | — | 0 |
+| baseline | 3.36 | — | 0 |
+| report | 1.02 | — | 0 |
+| render | 3.99 | 32.6 | 1 |

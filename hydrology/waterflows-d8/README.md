@@ -31,3 +31,17 @@ The [upstream MIT license notice](source/WATERFLOWS-LICENSE) accompanies the bui
 ## Measured results
 
 4 of 4 scientific checks passed. The baseline had 2 interior outlets before breach routing and 0 after. Maximum boundary area residual: 0 cells. Maximum interior ramp error: 0 cells across the analytic control.
+
+## Execution measurements
+
+[Per-activity metrics](results/activity-metrics.csv) · [CPU and memory time series](results/cpu-memory-series.csv)
+
+The Docker daemon captured the samples listed for each activity. A CPU-time estimate of zero for a single-sample activity does not imply zero CPU use. Memory is the observed peak, not necessarily the true peak.
+
+| Activity | Runtime (s) | Observed memory (MiB) | Samples |
+|---|---:|---:|---:|
+| baseline | 71.75 | 266.5 | 6 |
+| ramp | 70.97 | 388.4 | 6 |
+| render | 12.33 | 18.7 | 1 |
+| report | 3.49 | 19.3 | 1 |
+| sweep | 71.54 | 229.1 | 7 |

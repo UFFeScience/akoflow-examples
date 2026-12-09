@@ -1,0 +1,50 @@
+{
+  "checks": {
+    "steady_head": true,
+    "steady_flux": true,
+    "theis_rmse": true,
+    "drawdown_monotonic": true,
+    "budgets": true,
+    "hetero_steepening": true
+  },
+  "steady": {
+    "budget": {
+      "TOTAL_IN": 2040.0,
+      "TOTAL_OUT": 2040.0,
+      "PERCENT_DISCREPANCY": -0.0,
+      "relative_percent": 0.0
+    },
+    "head_max_abs": 4.668549991038162e-10,
+    "inflow": 2039.9999999818165,
+    "darcy_inflow": 2040.0,
+    "relative_flux_error": 8.91349390811086e-12,
+    "low_to_high_slope": 0.9999999998353672
+  },
+  "theis": {
+    "budget": {
+      "TOTAL_IN": 10000.0,
+      "TOTAL_OUT": 10000.0,
+      "PERCENT_DISCREPANCY": 0.0,
+      "relative_percent": 0.0
+    },
+    "relative_rmse": {
+      "100": 0.005581374010613272,
+      "250": 0.002758324292760564,
+      "500": 0.004219669826552856
+    },
+    "monotonic": true
+  },
+  "heterogeneous": {
+    "budget": {
+      "TOTAL_IN": 364.9374084472656,
+      "TOTAL_OUT": 364.9374084472656,
+      "PERCENT_DISCREPANCY": 0.0,
+      "relative_percent": 0.0
+    },
+    "head_max_abs": 3.2961366969175288e-09,
+    "inflow": 364.93738894185697,
+    "darcy_inflow": 364.93738819320214,
+    "relative_flux_error": 2.051461021101115e-09,
+    "low_to_high_slope": 9.999999980971259
+  }
+}

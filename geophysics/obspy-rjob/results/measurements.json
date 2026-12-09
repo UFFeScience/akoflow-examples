@@ -1,0 +1,64 @@
+{
+  "metadata": {
+    "station": "RJOB",
+    "channels": [
+      "EHZ",
+      "EHN",
+      "EHE"
+    ],
+    "sample_rate_hz": 100.0,
+    "samples": 3000,
+    "start": "2009-08-24T00:20:03.000000Z",
+    "duration_seconds": 29.99,
+    "trace_ids": [
+      "BW.RJOB..EHZ",
+      "BW.RJOB..EHN",
+      "BW.RJOB..EHE"
+    ],
+    "detrended_means": [
+      4.2443086082736655e-15,
+      1.2126596023639043e-15,
+      -4.850638409455617e-15
+    ]
+  },
+  "triggers": {
+    "EHZ": {
+      "peak_cf": 1.534195758872644,
+      "windows_s": []
+    },
+    "EHN": {
+      "peak_cf": 1.3134345078020095,
+      "windows_s": []
+    },
+    "EHE": {
+      "peak_cf": 1.5186815182171503,
+      "windows_s": []
+    }
+  },
+  "spectral": {
+    "EHZ": {
+      "welch_peak_hz": 0.390625,
+      "envelope_peak_s": 8.03,
+      "parseval_power": 75412.87629382788
+    },
+    "EHN": {
+      "welch_peak_hz": 0.390625,
+      "envelope_peak_s": 6.44,
+      "parseval_power": 90151.98655296417
+    },
+    "EHE": {
+      "welch_peak_hz": 0.390625,
+      "envelope_peak_s": 5.73,
+      "parseval_power": 61853.89837303
+    }
+  },
+  "polarization": {
+    "window_center_s": 6.5,
+    "rectilinearity": 0.4715543628334997,
+    "planarity": 0.4054202810613202,
+    "incidence_degrees": 59.5600975794996,
+    "radial_transverse_ratio": 1.7399648188971675,
+    "axis_degrees": 0,
+    "all_in_range": true
+  }
+}

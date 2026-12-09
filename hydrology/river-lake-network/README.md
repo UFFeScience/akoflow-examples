@@ -24,3 +24,18 @@ The geometries are schematic. Their CRS label and planar area convention follow 
 All six AkôFlow activities completed. 5 of 5 scientific checks passed. The baseline represented 4 lakes explicitly. Across the five thresholds the resolved-lake counts were [4, 4, 4, 1, 1]. Routed areas summed to 64 in the baseline and 64 in the river-only control. The maximum relative difference from the control across configurations was 0.
 
 [Validation](results/validation.json) · [Sweep](results/sweep.csv) · [Integrated network](results/integrated-rivers.geojson)
+
+## Execution measurements
+
+[Per-activity metrics](results/activity-metrics.csv) · [CPU and memory time series](results/cpu-memory-series.csv)
+
+The Docker daemon captured the samples listed for each activity. A CPU-time estimate of zero for a single-sample activity does not imply zero CPU use. Memory is the observed peak, not necessarily the true peak. A dash indicates that no memory sample was recorded for that activity.
+
+| Activity | Runtime (s) | Observed memory (MiB) | Samples |
+|---|---:|---:|---:|
+| prepare | 5.64 | 28.8 | 1 |
+| null | 4.75 | 85.9 | 1 |
+| baseline | 4.55 | 77.1 | 1 |
+| sweep | 6.68 | 87.4 | 1 |
+| report | 3.16 | 69.0 | 1 |
+| render | 7.13 | 76.3 | 1 |

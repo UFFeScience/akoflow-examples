@@ -1,0 +1,17 @@
+{
+  "checks": {
+    "strong_recovery": true,
+    "mixing_monotonicity": true,
+    "overlapping_recovery": true,
+    "metric_invariants": true
+  },
+  "mean_nmi": {
+    "strong": 1.0,
+    "moderate": 0.7146204324436728,
+    "weak": 0.02662842053741396
+  },
+  "overlap_nmi": {
+    "DEMON": 1.0,
+    "4-clique": 1.0
+  }
+}

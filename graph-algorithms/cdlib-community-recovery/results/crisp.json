@@ -1,0 +1,116 @@
+{
+  "strong": {
+    "Louvain": {
+      "nmi": 1.0,
+      "ari": 1.0,
+      "vi": 0.0,
+      "q": 0.6527459340621325,
+      "conductance": 0.09714203195081243,
+      "internal_density": 0.1527272727272727,
+      "communities": 4
+    },
+    "Leiden": {
+      "nmi": 1.0,
+      "ari": 1.0,
+      "vi": 0.0,
+      "q": 0.6527459340621325,
+      "conductance": 0.09714203195081243,
+      "internal_density": 0.1527272727272727,
+      "communities": 4
+    },
+    "Greedy": {
+      "nmi": 1.0,
+      "ari": 1.0,
+      "vi": 0.0,
+      "q": 0.6527459340621325,
+      "conductance": 0.09714203195081243,
+      "internal_density": 0.1527272727272727,
+      "communities": 4
+    },
+    "Label propagation": {
+      "nmi": 1.0,
+      "ari": 1.0,
+      "vi": 0.0,
+      "q": 0.6527459340621325,
+      "conductance": 0.09714203195081243,
+      "internal_density": 0.1527272727272727,
+      "communities": 4
+    }
+  },
+  "moderate": {
+    "Louvain": {
+      "nmi": 0.9797925168209694,
+      "ari": 0.9866666397310955,
+      "vi": 0.08082920387308039,
+      "q": 0.37975936085447015,
+      "conductance": 0.37025235384227484,
+      "internal_density": 0.12206191027265992,
+      "communities": 4
+    },
+    "Leiden": {
+      "nmi": 0.9797925168209694,
+      "ari": 0.9866666397310955,
+      "vi": 0.08082920387308039,
+      "q": 0.37975936085447015,
+      "conductance": 0.3702523538422748,
+      "internal_density": 0.12206191027265992,
+      "communities": 4
+    },
+    "Greedy": {
+      "nmi": 0.8988966961327525,
+      "ari": 0.9271904609627728,
+      "vi": 0.40430066235988077,
+      "q": 0.36859349872401403,
+      "conductance": 0.3814463902335711,
+      "internal_density": 0.12009530254407302,
+      "communities": 4
+    },
+    "Label propagation": {
+      "nmi": 0.0,
+      "ari": 0.0,
+      "vi": 2.0,
+      "q": 0.0,
+      "conductance": 0.0,
+      "internal_density": 0.04807017543859649,
+      "communities": 1
+    }
+  },
+  "weak": {
+    "Louvain": {
+      "nmi": 0.04384387349447011,
+      "ari": 0.01755790359450544,
+      "vi": 4.870946776062832,
+      "q": 0.18311326062174982,
+      "conductance": 0.7071976699723037,
+      "internal_density": 0.1603659619760992,
+      "communities": 9
+    },
+    "Leiden": {
+      "nmi": 0.04302392048067449,
+      "ari": 0.01978547486308444,
+      "vi": 4.905020841474645,
+      "q": 0.18943022601638898,
+      "conductance": 0.7009586492350873,
+      "internal_density": 0.15379024724789386,
+      "communities": 9
+    },
+    "Greedy": {
+      "nmi": 0.019645888174511232,
+      "ari": 0.00512136689197762,
+      "vi": 3.9228201797707203,
+      "q": 0.17072026359851178,
+      "conductance": 0.6543820214816837,
+      "internal_density": 0.20761676891179878,
+      "communities": 5
+    },
+    "Label propagation": {
+      "nmi": 0.0,
+      "ari": 0.0,
+      "vi": 2.0,
+      "q": 0.0,
+      "conductance": 0.0,
+      "internal_density": 0.054072681704260654,
+      "communities": 1
+    }
+  }
+}

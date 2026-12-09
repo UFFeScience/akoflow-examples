@@ -1,0 +1,68 @@
+[
+  {
+    "wavelet": "db4",
+    "reconstruction_error": 2.6645352591003757e-15,
+    "parseval_relative_error": 2.220446049250313e-16,
+    "trials": [
+      {
+        "input_snr_db": 5,
+        "soft_gain_db": 13.64136646930077,
+        "hard_gain_db": 13.64136646930077
+      },
+      {
+        "input_snr_db": 10,
+        "soft_gain_db": 12.31479577943459,
+        "hard_gain_db": 12.854866864595515
+      },
+      {
+        "input_snr_db": 20,
+        "soft_gain_db": 9.08259708688552,
+        "hard_gain_db": 11.605504137318515
+      }
+    ]
+  },
+  {
+    "wavelet": "sym6",
+    "reconstruction_error": 2.2003510125045977e-12,
+    "parseval_relative_error": 1.865174681370263e-14,
+    "trials": [
+      {
+        "input_snr_db": 5,
+        "soft_gain_db": 13.134992283959185,
+        "hard_gain_db": 13.425650248754323
+      },
+      {
+        "input_snr_db": 10,
+        "soft_gain_db": 11.83435659116828,
+        "hard_gain_db": 12.686907140194439
+      },
+      {
+        "input_snr_db": 20,
+        "soft_gain_db": 8.649571910877821,
+        "hard_gain_db": 11.258740858426268
+      }
+    ]
+  },
+  {
+    "wavelet": "coif3",
+    "reconstruction_error": 3.552713678800501e-15,
+    "parseval_relative_error": 2.220446049250313e-16,
+    "trials": [
+      {
+        "input_snr_db": 5,
+        "soft_gain_db": 13.2838619391805,
+        "hard_gain_db": 13.571588851386341
+      },
+      {
+        "input_snr_db": 10,
+        "soft_gain_db": 12.019987575620693,
+        "hard_gain_db": 12.941769767691468
+      },
+      {
+        "input_snr_db": 20,
+        "soft_gain_db": 8.91059899711734,
+        "hard_gain_db": 11.504205321931739
+      }
+    ]
+  }
+]

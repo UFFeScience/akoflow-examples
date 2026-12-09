@@ -25,3 +25,18 @@ Run `python3 scripts/create_workflow.py > workflow.json` and import the definiti
 ## Measured results
 
 4 of 4 scientific checks passed. Initialized ACC fell from 0.994 at lead 1 to 0.598 at lead 10. Lead-1 CRPS skill relative to independent climatology was 0.825.
+
+## Execution measurements
+
+[Per-activity metrics](results/activity-metrics.csv) · [CPU and memory time series](results/cpu-memory-series.csv)
+
+The Docker daemon captured the samples listed for each activity. A CPU-time estimate of zero for a single-sample activity does not imply zero CPU use. Memory is the observed peak, not necessarily the true peak.
+
+| Activity | Runtime (s) | Observed memory (MiB) | Samples |
+|---|---:|---:|---:|
+| deterministic | 19.49 | 47.9 | 1 |
+| perfect | 23.47 | 47.4 | 1 |
+| probabilistic | 24.48 | 266.7 | 2 |
+| render | 9.76 | 41.4 | 1 |
+| report | 22.93 | 83.2 | 2 |
+| stage | 30.94 | 126.1 | 3 |

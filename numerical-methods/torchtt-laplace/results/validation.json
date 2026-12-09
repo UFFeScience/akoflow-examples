@@ -1,0 +1,43 @@
+{
+  "checks": {
+    "baseline_residual_storage_and_norm": true,
+    "all_nine_within_ten_times_tolerance": true,
+    "strictly_nonincreasing_residual_by_dimension": true,
+    "rank_one_recovery_and_zero_norm": true
+  },
+  "baseline": {
+    "dimension": 6,
+    "tolerance": 1e-06,
+    "relative_residual": 2.0069666132432795e-15,
+    "relative_solution_error": 2.3936605750725695e-15,
+    "rank_max": 2,
+    "stored_elements": 160,
+    "dense_elements": 262144,
+    "compression": 1638.4,
+    "solution_norm": 1.0000000031999976,
+    "runtime_s": 0.41438521596137434,
+    "dense_stencil_residual": 3.1263660198854206e-15
+  },
+  "null": {
+    "rank_max": 1,
+    "error": 9.597160679307311e-16,
+    "zero_norm": 0.0
+  },
+  "sweep_residuals": [
+    [
+      0.0006632686036561797,
+      2.1091386592286944e-15,
+      2.1091386592286944e-15
+    ],
+    [
+      0.0006632686036561796,
+      2.0069666132432795e-15,
+      2.0069666132432795e-15
+    ],
+    [
+      0.0006632686036561797,
+      1.3699005145234512e-15,
+      1.3699005145234512e-15
+    ]
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "seed": 42,
+  "shape": [
+    5,
+    256,
+    256
+  ],
+  "wavelength_nm": [
+    475,
+    560,
+    668,
+    717,
+    842
+  ],
+  "fractions": {
+    "low": 0.006,
+    "medium": 0.02,
+    "high": 0.05
+  },
+  "irradiance": [
+    1.65,
+    1.8,
+    1.6,
+    1.48,
+    1.16
+  ],
+  "sky_radiance": [
+    0.8,
+    0.91,
+    0.96,
+    1.0,
+    1.05
+  ],
+  "input_stage": "synthetic calibrated radiance; no raw-sensor calibration"
+}

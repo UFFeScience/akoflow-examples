@@ -1,0 +1,21 @@
+{
+  "checks": {
+    "mesh_center_and_axes": false,
+    "exterior_finite": true,
+    "far_point_mass": false,
+    "homogeneous_mascon_monotonic": true,
+    "mass_conservation": true,
+    "uniform_layer_refinement": true,
+    "sphere_newton": false,
+    "sphere_werner": true
+  },
+  "passed": 5,
+  "total": 8,
+  "point_mass_mean_near": 1.9833311045559017,
+  "point_mass_max_far": 2.0003997750021023,
+  "uniform_errors_at_2r": [
+    0.0011929554488925378,
+    0.0012401079804037695,
+    0.0004617937834816084
+  ]
+}

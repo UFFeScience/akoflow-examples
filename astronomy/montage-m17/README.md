@@ -2,7 +2,15 @@
 
 This smoke workflow builds an astronomical mosaic around RA 275.1°, Dec −16.17° from three public 2MASS All-Sky Atlas images. The target grid is 288 × 288 pixels with a TAN projection and one arcsecond per pixel.
 
-The [2MASS survey](https://irsa.ipac.caltech.edu/Missions/2mass.html) was a joint project of the University of Massachusetts and the Infrared Processing and Analysis Center. The input Atlas frames are distributed by NASA/IPAC IRSA. The manifest in `inputs/smoke-j.csv` lists the archive URLs. The target grid is in `source/region.hdr`.
+## Scientific purpose and credits
+
+M17, the Omega Nebula, is a star-forming region. This workflow combines overlapping near-infrared exposures into one image on a common sky grid. Splitting reprojection by input frame lets AkôFlow schedule independent work before mosaicking.
+
+- **Workflow reference.** Gurmeet Singh, Karan Vahi, Arun Ramakrishnan, Gaurang Mehta, Ewa Deelman and coauthors used M17 as a Montage workload in [*Optimizing Workflow Data Footprint* (2007)](https://dcc.ligo.org/public/0006/P070017/000/P070017-00.pdf). The AkôFlow example adapts the reprojection and coadd stages to a three-frame cutout.
+- **Mosaicking software.** G. Bruce Berriman, John Good, Anastasia C. Laity and coauthors describe the toolkit and its parallel execution model in [*Montage: a Grid Portal and Software Toolkit for Science-Grade Astronomical Image Mosaicking*](https://arxiv.org/abs/1005.4454).
+- **Observations.** Michael F. Skrutskie, Roc M. Cutri, Robert Stiening and coauthors describe the survey in [*The Two Micron All Sky Survey (2MASS)* (2006)](https://doi.org/10.1086/498708).
+
+The [2MASS survey](https://irsa.ipac.caltech.edu/Missions/2mass.html) was a joint project of the University of Massachusetts and the Infrared Processing and Analysis Center at Caltech, funded by NASA and the National Science Foundation. The input Atlas frames are distributed by NASA/IPAC IRSA. The manifest in `inputs/smoke-j.csv` lists the archive URLs. The target grid is in `source/region.hdr`.
 
 The workflow uses [Montage](https://irsa.ipac.caltech.edu/Montage/docs/design.html) to reproject each frame with `mProject`, index the images with `mImgtbl`, combine the science and area images with `mAdd`, and render a grayscale preview with `mViewer`. The Dockerfile pins the Montage base image by digest and fetches the public archive inputs during the build.
 

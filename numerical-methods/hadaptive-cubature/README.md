@@ -31,3 +31,17 @@ The library's [MIT license notice](source/HADAPTIVE-LICENSE) accompanies the wor
 ## Measured results
 
 2 of 4 scientific checks passed. 18 of 36 adaptive cases hit the subdivision cap. Worst singular baseline absolute error: 0.01164. Worst polynomial absolute error: 2.22e-16. Checks outside target: singular_accuracy, tightening_improves.
+
+## Execution measurements
+
+[Per-activity metrics](results/activity-metrics.csv) · [CPU and memory time series](results/cpu-memory-series.csv)
+
+The Docker daemon captured the samples listed for each activity. A CPU-time estimate of zero for a single-sample activity does not imply zero CPU use. Memory is the observed peak, not necessarily the true peak.
+
+| Activity | Runtime (s) | Observed memory (MiB) | Samples |
+|---|---:|---:|---:|
+| baseline | 31.91 | 194.2 | 3 |
+| polynomial | 33.77 | 197.8 | 3 |
+| render | 13.62 | 94.3 | 2 |
+| report | 1.38 | 0.0 | 1 |
+| sweep | 31.14 | 220.0 | 3 |

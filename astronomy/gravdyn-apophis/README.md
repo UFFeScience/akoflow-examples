@@ -22,3 +22,18 @@ Prepare checks, centers, aligns and rescales the 2,000-vertex Apophis mesh using
 All six AkôFlow activities completed. 5 of 8 scientific checks passed. Mean point-mass potential discrepancy at 1.5 equivalent radii was 198.333%. The largest discrepancy at 10 equivalent radii was 200.040%. Checks not met include mesh center and axes, far point mass, sphere newton.
 
 [Validation](results/validation.json) · [Field comparison](results/field.csv) · [Layer sweep](results/sweep.csv) · [Spherical control](results/sphere.csv)
+
+## Execution measurements
+
+[Per-activity metrics](results/activity-metrics.csv) · [CPU and memory time series](results/cpu-memory-series.csv)
+
+The Docker daemon captured the samples listed for each activity. A CPU-time estimate of zero for a single-sample activity does not imply zero CPU use. Memory is the observed peak, not necessarily the true peak. A dash indicates that no memory sample was recorded for that activity.
+
+| Activity | Runtime (s) | Observed memory (MiB) | Samples |
+|---|---:|---:|---:|
+| community-gravdyn1142-v3-prepare | 56.69 | 394.8 | 6 |
+| community-gravdyn1142-v3-canonical | 14.71 | 67.9 | 1 |
+| community-gravdyn1142-v3-sweep | 25.51 | 209.8 | 3 |
+| community-gravdyn1142-v3-control | 16.80 | 151.3 | 2 |
+| community-gravdyn1142-v3-render | 14.73 | 91.7 | 1 |
+| community-gravdyn1142-v3-report | 7.49 | 91.8 | 1 |

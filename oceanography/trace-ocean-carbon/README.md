@@ -24,3 +24,18 @@ The historical 1800 estimate uses the actual values from TRACE's input curve, wh
 All six AkôFlow activities completed. 4 of 6 scientific checks passed. The historical 1800 control reached 1.33 µmol/kg in absolute magnitude. The exact zero-forcing control reached 0 µmol/kg. Checks not met include monotone attenuation, historical 1800 near zero.
 
 [Inputs](results/hydrography.csv) · [Validation details](results/validation.json) · [Baseline profiles](results/baseline.csv) · [Scenario sweep](results/sweep.csv) · [Controls](results/null.csv)
+
+## Execution measurements
+
+[Per-activity metrics](results/activity-metrics.csv) · [CPU and memory time series](results/cpu-memory-series.csv)
+
+The Docker daemon captured the samples listed for each activity. A CPU-time estimate of zero for a single-sample activity does not imply zero CPU use. Memory is the observed peak, not necessarily the true peak. A dash indicates that no memory sample was recorded for that activity.
+
+| Activity | Runtime (s) | Observed memory (MiB) | Samples |
+|---|---:|---:|---:|
+| community-trace1159-v2-prepare | 3.16 | 26.1 | 1 |
+| community-trace1159-v2-sweep | 38.88 | 304.2 | 4 |
+| community-trace1159-v2-null | 35.71 | 218.6 | 3 |
+| community-trace1159-v2-baseline | 33.84 | 214.3 | 3 |
+| community-trace1159-v2-report | 2.81 | 13.0 | 1 |
+| community-trace1159-v2-render | 8.94 | 33.0 | 1 |

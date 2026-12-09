@@ -1,0 +1,65 @@
+{
+  "checks": {
+    "balance": true,
+    "storage": true,
+    "storage_saving": true,
+    "milp_feasible": true,
+    "integrality_premium": true,
+    "emissions": true,
+    "clean_capacity": true
+  },
+  "dispatch": {
+    "no_battery": {
+      "cost": 50672.39474284917,
+      "balance_max": 1.7763568394002505e-15,
+      "soc_min": 0.0,
+      "soc_max": 0.0
+    },
+    "battery": {
+      "cost": 45020.84206856874,
+      "balance_max": 1.7763568394002505e-15,
+      "soc_min": 0.0,
+      "soc_max": 10.0
+    }
+  },
+  "commitment": {
+    "milp": {
+      "cost": 31323.345830312057,
+      "gap": 1.1614272711477674e-16,
+      "termination": "optimal",
+      "binary_error": 0.0,
+      "violation": 0.0
+    },
+    "relaxation": {
+      "cost": 30557.85384407472,
+      "gap": 2.381043397651521e-16,
+      "termination": "optimal",
+      "binary_error": 0.48662192856752595,
+      "violation": 8.881784197001252e-16
+    }
+  },
+  "investment": {
+    "30": {
+      "cost": 83192.68879993306,
+      "capacities": {
+        "PV": 4.3001969834387355,
+        "Wind": 15.888529669172303,
+        "Heat pump": 7.737093744661918,
+        "CHP": -0.0,
+        "Thermal storage": 4.884915830641328
+      },
+      "emissions": 195.95719054450387
+    },
+    "150": {
+      "cost": 93968.14575343904,
+      "capacities": {
+        "PV": 3.862084165690506,
+        "Wind": 23.852621056240256,
+        "Heat pump": 11.965182383227425,
+        "CHP": -0.0,
+        "Thermal storage": 70.0
+      },
+      "emissions": 41.14703773875116
+    }
+  }
+}

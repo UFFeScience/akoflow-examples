@@ -1,0 +1,75 @@
+{
+  "checks": {
+    "fe_recovery": true,
+    "correlated_re_bias": true,
+    "correlated_hausman": true,
+    "iv_recovery": true,
+    "null_coefficients": true,
+    "null_efficiency": true,
+    "null_hausman": true,
+    "permutation": true
+  },
+  "correlated": {
+    "fe": [
+      2.4809098907399307,
+      -1.1745720540492348
+    ],
+    "re": [
+      3.254730803439938,
+      -1.1833936502078943
+    ],
+    "fe_se": [
+      0.02786110599146558,
+      0.01697388910080259
+    ],
+    "re_se": [
+      0.019488562457786403,
+      0.02021957932026499
+    ],
+    "hausman": {
+      "estimable": true,
+      "stat": 1152.659402816298,
+      "p": 5.048832019937155e-251,
+      "minimum_covariance_eigenvalue": 1.1782129091923713e-05
+    }
+  },
+  "iv": {
+    "ols": 2.381523706959304,
+    "iv": 1.7824483596498675,
+    "ols_se": 0.01632559039288743,
+    "iv_se": 0.027578946925434646,
+    "first_stage_f": 3611.3438277258765,
+    "first_stage_dist": "F(1,2398)",
+    "first_stage_partial_r2": 0.6007548280751184,
+    "wu_hausman_p": 0.0
+  },
+  "orthogonal": {
+    "fe": [
+      2.5260588700408335,
+      -1.1951480413081823
+    ],
+    "re": [
+      2.5258132891486507,
+      -1.1960367702534156
+    ],
+    "fe_se": [
+      0.017586812221063702,
+      0.016662705504249267
+    ],
+    "re_se": [
+      0.01757089833664569,
+      0.016646271147501758
+    ],
+    "hausman": {
+      "estimable": true,
+      "stat": 1.6438403654180336,
+      "p": 0.4395867566971968,
+      "minimum_covariance_eigenvalue": 4.876604531311151e-07
+    },
+    "permutation_deltas": {
+      "fe": 8.881784197001252e-16,
+      "re": 1.7763568394002505e-15,
+      "hausman": 2.822186928597148e-13
+    }
+  }
+}

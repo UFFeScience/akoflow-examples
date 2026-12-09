@@ -1,0 +1,26 @@
+{
+  "checks": {
+    "analytic_baseline": true,
+    "all_nine_sweep_cells": true,
+    "refinement_within_0p1_K": true,
+    "greater_meridional_contrast_at_270_deg": true,
+    "isothermal_and_zero_wind": true
+  },
+  "baseline": {
+    "rmse_K": 0.00336402889624397,
+    "max_error_K": 0.004494707006386989,
+    "valid_points": 2160,
+    "nan_points": 0
+  },
+  "null": {
+    "max_temp_error_K": 2.842170943040401e-14,
+    "max_wind_error_m_s": 0.0,
+    "grid_points": 155520
+  },
+  "sweep_max_rmse_K": 0.0036332934663753993,
+  "coarse_meridional_contrast_K": {
+    "0": 9.961908808978677,
+    "90": 12.95039489623531,
+    "270": 18.927534802627065
+  }
+}

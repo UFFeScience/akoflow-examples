@@ -31,3 +31,18 @@ Generate the workflow definition with `python3 scripts/create_workflow.py`, then
 All six AkôFlow activities completed. 6 of 6 scientific checks passed. The maximum peak-center error was 0.50 frames. Recovered radii were [18.028630102793176, 29.96429410947156] Å versus [18.0, 30.0] Å. RMS residual fell from 0.043482 to 0.00062291 with two components. The flat reference returned 0 peaks.
 
 [Validation details](results/validation.json) · [Sweep results](results/sweep.csv)
+
+## Execution measurements
+
+[Per-activity metrics](results/activity-metrics.csv) · [CPU and memory time series](results/cpu-memory-series.csv)
+
+The Docker daemon captured the samples listed for each activity. A CPU-time estimate of zero for a single-sample activity does not imply zero CPU use. Memory is the observed peak, not necessarily the true peak. A dash indicates that no memory sample was recorded for that activity.
+
+| Activity | Runtime (s) | Observed memory (MiB) | Samples |
+|---|---:|---:|---:|
+| prepare | 12.56 | 19.5 | 1 |
+| null | 8.16 | 50.7 | 1 |
+| sweep | 10.60 | 61.0 | 1 |
+| baseline | 7.38 | 36.4 | 1 |
+| report | 4.14 | 47.2 | 1 |
+| render | 6.03 | 53.0 | 1 |

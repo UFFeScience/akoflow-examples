@@ -1,0 +1,7 @@
+runId,activityId,attempt,samples,firstObservedAt,lastObservedAt,cpuSeconds,averageCpuCores,peakMemoryBytes,readBytes,writeBytes,source,scope,status,runtimeSeconds,queueSeconds,transferSeconds,transferBytes,overheadSeconds,interferenceSeconds
+trainsum1163-balanced-v1,community-trainsum1163-v1-prepare,1,1,1796856824.369601,1796856824.369601,0,0,9916383,0,0,docker-stats-estimated-cpu,container,completed,8.760131597518921,0,0,0,0,0
+trainsum1163-balanced-v1,community-trainsum1163-v1-null,1,1,1796856848.2749414,1796856848.2749414,0,0,48234496,0,0,docker-stats-estimated-cpu,container,completed,3.3955421447753906,0,0.22892522811889648,378772,0,0
+,community-trainsum1163-v1-sweep,,0,,,,,,,,,,completed,3.6510379314422607,0,0.22482538223266602,378772,0,0
+,community-trainsum1163-v1-baseline,,0,,,,,,,,,,completed,3.2990031242370605,0,0.22186541557312012,378772,0,0
+trainsum1163-balanced-v1,community-trainsum1163-v1-render,1,1,1796856875.444884,1796856875.444884,0,0,58300825,0,0,docker-stats-estimated-cpu,container,completed,7.033669471740723,0,2.638322114944458,413499,0,0
+,community-trainsum1163-v1-report,,0,,,,,,,,,,completed,2.563159227371216,0,1.486722469329834,413499,0,0

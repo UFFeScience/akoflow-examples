@@ -22,3 +22,18 @@ Prepare samples a combination of Gaussian envelopes and a localized oscillation 
 All six AkôFlow activities completed. 4 of 4 scientific checks passed. Baseline reconstruction and contraction relative errors were 6.4e-13 and 3.74e-16. The finest smooth grid compressed by 11.3× at the 1e-8 cutoff. At the matched control setting, white noise had largest bond 64 and ratio 0.375× vs. 12 and 3.99× for the smooth signal.
 
 [Validation](results/validation.json) · [Sweep](results/sweep.csv) · [Noise control](results/null.json)
+
+## Execution measurements
+
+[Per-activity metrics](results/activity-metrics.csv) · [CPU and memory time series](results/cpu-memory-series.csv)
+
+The Docker daemon captured the samples listed for each activity. A CPU-time estimate of zero for a single-sample activity does not imply zero CPU use. Memory is the observed peak, not necessarily the true peak. A dash indicates that no memory sample was recorded for that activity.
+
+| Activity | Runtime (s) | Observed memory (MiB) | Samples |
+|---|---:|---:|---:|
+| prepare | 8.76 | 9.5 | 1 |
+| null | 3.40 | 46.0 | 1 |
+| sweep | 3.65 | — | 0 |
+| baseline | 3.30 | — | 0 |
+| render | 7.03 | 55.6 | 1 |
+| report | 2.56 | — | 0 |

@@ -1,0 +1,32 @@
+{
+  "methods": {
+    "standard": {
+      "rmse": 0.05822500354972778,
+      "mae": 0.03654951601985351,
+      "max_error": 0.6867737258701269,
+      "peak_abs": 12.517863840081633
+    },
+    "boosted": {
+      "rmse": 0.05809793360476521,
+      "mae": 0.036308894533507406,
+      "max_error": 0.6977297685114584,
+      "peak_abs": 12.517042398955544
+    },
+    "fft": {
+      "rmse": 0.0870314438386634,
+      "mae": 0.06472737750491658,
+      "max_error": 0.4846150652854009,
+      "peak_abs": 12.54688888647809
+    }
+  },
+  "checks": {
+    "standard_rmse": true,
+    "boosted_rmse": true,
+    "comparable": true,
+    "total_gradient_nonnegative": true,
+    "tilt_bounded": true,
+    "upward_decay": true
+  },
+  "peak_input": 16.425289024874488,
+  "peak_truth": 12.516852535646688
+}

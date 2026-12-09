@@ -32,6 +32,8 @@ The [upstream MIT license](source/NILT-LICENSE) accompanies the build. The bench
 
 3 of 5 scientific checks passed. Maximum absolute oscillatory error through time 10: Stehfest 1.02, Talbot 0.994, DeHoog 1.39e-08. The order sweep recorded 0 non-finite estimates. Checks outside target: oscillation, null.
 
+Talbot did not meet the oscillation error target and produced non-finite estimates on the delayed step. De Hoog was accurate on the oscillatory and delayed-step benchmarks, but returned non-finite values at all 100 points of the zero-transform control. Stehfest returned zero for that control but missed the unit-step tolerance with maximum error 3.81 × 10⁻⁶.
+
 ## Execution measurements
 
 [Per-activity metrics](results/activity-metrics.csv) · [CPU and memory time series](results/cpu-memory-series.csv)

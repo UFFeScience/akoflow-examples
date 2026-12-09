@@ -31,3 +31,18 @@ The [MIT license notice](source/HDP-LICENSE) accompanies the build. This is a co
 ## Measured results
 
 4 of 4 scientific checks passed. Exact planted-event recovery in 100 of 100 grid cells. Null control: 0 events and 0 days. The mean heatwave-day count was 22.00 at p90/3 days and 9.39 at p99/7 days.
+
+## Execution measurements
+
+[Per-activity metrics](results/activity-metrics.csv) · [CPU and memory time series](results/cpu-memory-series.csv)
+
+The Docker daemon captured the samples listed for each activity. A CPU-time estimate of zero for a single-sample activity does not imply zero CPU use. Memory is the observed peak, not necessarily the true peak. A dash indicates that no memory sample was recorded for that activity.
+
+| Activity | Runtime (s) | Observed memory (MiB) | Samples |
+|---|---:|---:|---:|
+| stage | 28.89 | 189.2 | 3 |
+| null | 36.08 | 142.0 | 4 |
+| sweep | 35.24 | 146.5 | 3 |
+| baseline | 34.52 | 146.1 | 3 |
+| report | 2.06 | — | 0 |
+| render | 5.35 | 28.4 | 1 |

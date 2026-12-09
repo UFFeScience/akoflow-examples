@@ -1,0 +1,7 @@
+runId,activityId,attempt,samples,firstObservedAt,lastObservedAt,cpuSeconds,averageCpuCores,peakMemoryBytes,readBytes,writeBytes,source,scope,status,runtimeSeconds,queueSeconds,transferSeconds,transferBytes,overheadSeconds,interferenceSeconds
+hdp-four-slot-v1,community-hdp-heatwave-v1-stage,1,3,1796836531.4403994,1796836553.358752,20.875555255842208,0.9524235526768554,198390579,17150000,643000,docker-stats-estimated-cpu,container,completed,28.891740560531616,0,0,0,0,0
+hdp-four-slot-v1,community-hdp-heatwave-v1-null,1,4,1796836579.3854384,1796836611.6111398,30.82316595797539,0.9564777393154772,148897792,890000,1240000,docker-stats-estimated-cpu,container,completed,36.07843279838562,0,0.41027140617370605,3532340,0,0
+hdp-four-slot-v1,community-hdp-heatwave-v1-sweep,1,3,1796836580.1171887,1796836604.5091224,24.355119590330126,0.9984907269044693,153616384,796000,643000,docker-stats-estimated-cpu,container,completed,35.237727880477905,0,0.27976346015930176,3532340,0,0
+hdp-four-slot-v1,community-hdp-heatwave-v1-baseline,1,3,1796836580.3025563,1796836604.4115536,23.507107005119323,0.9750346175231158,153196953,1122000,745000,docker-stats-estimated-cpu,container,completed,34.5153923034668,0,0.2887003421783447,3532340,0,0
+,community-hdp-heatwave-v1-report,,0,,,,,,,,,,completed,2.056922435760498,0,1.988239049911499,3540902,0,0
+hdp-four-slot-v1,community-hdp-heatwave-v1-render,1,1,1796836647.178256,1796836647.178256,0,0,29737615,0,0,docker-stats-estimated-cpu,container,completed,5.34694766998291,0,3.5864200592041016,3541275,0,0

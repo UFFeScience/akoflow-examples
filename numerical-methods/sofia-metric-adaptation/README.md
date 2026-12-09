@@ -33,3 +33,20 @@ Generate a portable definition with `python3 scripts/create_workflow.py > workfl
 Youssef Mesri (MINES Paris – PSL), “SOFIA: A Python Library for High-Quality 2D Triangular Mesh Adaptation,” *Journal of Open Source Software* 11(121), 9729 (2026), [doi:10.21105/joss.09729](https://doi.org/10.21105/joss.09729). SOFIA is MIT-licensed. This Community Explorer example uses synthetic unit-square inputs, not an experimental or upstream demonstration dataset. Synthetic meshes and tables are CC0-1.0 and generated figures are CC BY 4.0.
 
 [Pinned upstream source](https://github.com/youssef-mesri/sofia-mesh/tree/ec7bda7af42804297718127db0715c5a91b10e8b) · [Software archive](https://doi.org/10.5281/zenodo.20053887)
+
+## Execution measurements
+
+[Per-activity metrics](results/activity-metrics.csv) · [CPU and memory time series](results/cpu-memory-series.csv)
+
+The Docker daemon captured the samples listed for each activity. A CPU-time estimate of zero for a single-sample activity does not imply zero CPU use. Memory is the observed peak, not necessarily the true peak. A dash indicates that no memory sample was recorded for that activity.
+
+| Activity | Runtime (s) | Observed memory (MiB) | Samples |
+|---|---:|---:|---:|
+| stage | 11.25 | 19.3 | 1 |
+| sweep5 | 68.57 | 84.9 | 6 |
+| sweep2 | 53.39 | 85.6 | 4 |
+| sweep10 | 80.43 | 86.0 | 7 |
+| baseline | 16.82 | 84.8 | 2 |
+| null | 8.33 | 32.2 | 1 |
+| report | 3.17 | 40.6 | 1 |
+| render | 7.92 | 40.5 | 1 |

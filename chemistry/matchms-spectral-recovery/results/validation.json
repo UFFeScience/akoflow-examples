@@ -1,0 +1,40 @@
+{
+  "checks": {
+    "filtering": true,
+    "self_and_symmetry": true,
+    "replicates": true,
+    "shifted_analogs": true
+  },
+  "methods": {
+    "greedy": {
+      "diagonal_error": 5.551115123125783e-16,
+      "symmetry_error": 0.0,
+      "finite": true,
+      "replicate_mean": 0.9985969991302003,
+      "replicate_matches": 14.45,
+      "shifted_mean": 0.0,
+      "unrelated_mean": 0.00029504840381651474,
+      "auc": 0.49605263157894736
+    },
+    "modified": {
+      "diagonal_error": 2.220446049250313e-16,
+      "symmetry_error": 0.0,
+      "finite": true,
+      "replicate_mean": 0.9985969991302002,
+      "replicate_matches": 14.45,
+      "shifted_mean": 0.9995891752742813,
+      "unrelated_mean": 0.000390560321762762,
+      "auc": 1.0
+    },
+    "losses": {
+      "diagonal_error": 5.551115123125783e-16,
+      "symmetry_error": 0.0,
+      "finite": true,
+      "replicate_mean": 0.9985969991302003,
+      "replicate_matches": 14.45,
+      "shifted_mean": 0.999589175274281,
+      "unrelated_mean": 9.551191794624732e-05,
+      "auc": 1.0
+    }
+  }
+}

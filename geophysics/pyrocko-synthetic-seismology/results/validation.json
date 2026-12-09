@@ -1,0 +1,133 @@
+{
+  "checks": {
+    "arrivals": false,
+    "response": true,
+    "decomposition": true,
+    "magnitude": true,
+    "deviatoric": true
+  },
+  "picks": {
+    "20_P": {
+      "detection_rate": 1.0,
+      "median_abs_error": 0.05500000000000149,
+      "prior_triggers": 12
+    },
+    "20_S": {
+      "detection_rate": 0.6666666666666666,
+      "median_abs_error": 0.03442381562099861,
+      "prior_triggers": 8
+    },
+    "10_P": {
+      "detection_rate": 1.0,
+      "median_abs_error": 0.046212121212121815,
+      "prior_triggers": 12
+    },
+    "10_S": {
+      "detection_rate": 0.6666666666666666,
+      "median_abs_error": 0.0319654289372604,
+      "prior_triggers": 8
+    },
+    "5_P": {
+      "detection_rate": 1.0,
+      "median_abs_error": 0.04999999999999982,
+      "prior_triggers": 12
+    },
+    "5_S": {
+      "detection_rate": 0.6666666666666666,
+      "median_abs_error": 0.015160051216390968,
+      "prior_triggers": 8
+    }
+  },
+  "spectral": {
+    "relative_l2": 6.407194296194751e-13
+  },
+  "moments": {
+    "ISO": {
+      "ratios": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "target": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "scalar_moment": 1.4696938456699068e+16,
+      "decomposition_moment": 1.2e+16,
+      "magnitude": 4.744817917050311,
+      "magnitude_reference": 4.744817917050311,
+      "magnitude_9_1": 4.711484583716977,
+      "trace_relative": 0.0,
+      "dc_nodal_planes": []
+    },
+    "DC": {
+      "ratios": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "target": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "scalar_moment": 1.1999999999999998e+16,
+      "decomposition_moment": 1.2e+16,
+      "magnitude": 4.6861208306984174,
+      "magnitude_reference": 4.6861208306984174,
+      "magnitude_9_1": 4.652787497365083,
+      "trace_relative": 0.0,
+      "dc_nodal_planes": [
+        [
+          270.0,
+          45.0,
+          -90.0
+        ],
+        [
+          90.0,
+          45.00000000000001,
+          -90.0
+        ]
+      ]
+    },
+    "CLVD": {
+      "ratios": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "target": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scalar_moment": 1.0392304845413262e+16,
+      "decomposition_moment": 1.2e+16,
+      "magnitude": 4.6444745851623175,
+      "magnitude_reference": 4.6444745851623175,
+      "magnitude_9_1": 4.611141251828983,
+      "trace_relative": 0.0,
+      "dc_nodal_planes": []
+    },
+    "Mixed": {
+      "ratios": [
+        0.15000000000000002,
+        0.7,
+        0.15
+      ],
+      "target": [
+        0.15,
+        0.7,
+        0.15
+      ],
+      "scalar_moment": 1.0026464980241042e+16,
+      "decomposition_moment": 1.2e+16,
+      "magnitude": 4.634098560851646,
+      "magnitude_reference": 4.634098560851646,
+      "magnitude_9_1": 4.600765227518313,
+      "trace_relative": 0.0,
+      "dc_nodal_planes": []
+    }
+  }
+}

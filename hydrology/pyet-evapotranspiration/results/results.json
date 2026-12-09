@@ -1,0 +1,133 @@
+{
+  "methods": {
+    "graz": {
+      "pm_fao56": {
+        "annual": 785.6247701721587,
+        "correlation": 1.0,
+        "rmse": 0.0,
+        "finite": true
+      },
+      "pm_asce": {
+        "annual": 785.6247701721587,
+        "correlation": 1.0,
+        "rmse": 1.381070813750978e-16,
+        "finite": true
+      },
+      "penman": {
+        "annual": 731.2109976354384,
+        "correlation": 0.9988525013837508,
+        "rmse": 0.16554874579876727,
+        "finite": true
+      },
+      "priestley_taylor": {
+        "annual": 771.2730843753382,
+        "correlation": 0.9969824984583674,
+        "rmse": 0.25304115567208024,
+        "finite": true
+      },
+      "makkink": {
+        "annual": 767.9546954156258,
+        "correlation": 0.9908239167019733,
+        "rmse": 0.3313039308391524,
+        "finite": true
+      },
+      "turc": {
+        "annual": 751.5784649829516,
+        "correlation": 0.9930995009250909,
+        "rmse": 0.19805363673604945,
+        "finite": true
+      },
+      "hargreaves": {
+        "annual": 873.088400973684,
+        "correlation": 0.9926580733224717,
+        "rmse": 0.35116060221306894,
+        "finite": true
+      },
+      "oudin": {
+        "annual": 732.8374235957635,
+        "correlation": 0.993318789829267,
+        "rmse": 0.2363894378705819,
+        "finite": true
+      },
+      "hamon": {
+        "annual": 995.2366703179054,
+        "correlation": 0.9802395689666312,
+        "rmse": 0.9167307331305248,
+        "finite": true
+      }
+    },
+    "rio": {
+      "pm_fao56": {
+        "annual": 1351.518287783002,
+        "correlation": 1.0,
+        "rmse": 0.0,
+        "finite": true
+      },
+      "pm_asce": {
+        "annual": 1351.518287783002,
+        "correlation": 1.0,
+        "rmse": 2.183640526982191e-16,
+        "finite": true
+      },
+      "penman": {
+        "annual": 1329.0545183472734,
+        "correlation": 0.9963488391323633,
+        "rmse": 0.12179840268990101,
+        "finite": true
+      },
+      "priestley_taylor": {
+        "annual": 1497.9463105316966,
+        "correlation": 0.9890191906417308,
+        "rmse": 0.4426484920243268,
+        "finite": true
+      },
+      "makkink": {
+        "annual": 1279.1328287360939,
+        "correlation": 0.9702654045731033,
+        "rmse": 0.4563318425767094,
+        "finite": true
+      },
+      "turc": {
+        "annual": 1407.8796302665514,
+        "correlation": 0.9723172482909475,
+        "rmse": 0.4252098145966527,
+        "finite": true
+      },
+      "hargreaves": {
+        "annual": 1486.165268121958,
+        "correlation": 0.9659691336000676,
+        "rmse": 0.5628334146916613,
+        "finite": true
+      },
+      "oudin": {
+        "annual": 1478.782832777887,
+        "correlation": 0.9637906231172221,
+        "rmse": 0.4816509049874879,
+        "finite": true
+      },
+      "hamon": {
+        "annual": 1703.9119227185843,
+        "correlation": 0.9662264534532379,
+        "rmse": 1.0942063910596065,
+        "finite": true
+      }
+    }
+  },
+  "scenarios": {
+    "graz": {
+      "baseline": 773.0976772617196,
+      "warm_constant": 823.9755331604725,
+      "warm_elevated": 800.5674887392872
+    },
+    "rio": {
+      "baseline": 1342.9229333052615,
+      "warm_constant": 1422.526002278184,
+      "warm_elevated": 1390.331440812022
+    }
+  },
+  "reference": {
+    "name": "FAO-56 Chapter 4 Bangkok example 17, NCAR intermediate radiation",
+    "expected_mm_per_day": 5.72,
+    "computed_mm_per_day": 5.715407444193431
+  }
+}

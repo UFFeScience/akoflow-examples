@@ -12,7 +12,9 @@ The PDE control retains the cosmological evolution. No externally injected energ
 
 ![Full PDE and Green approximation spectra and their difference](assets/spectra.png)
 
-![Fitted μ and y amplitudes as a function of injection redshift](assets/visibility.png)
+![Fitted μ and y amplitudes as a function of injection redshift](assets/visibility-audit.png)
+
+The Green amplitudes initially saved by the sweep used only three frequencies and came back as zero. The plotted curves use a separate analytic refit on the 4,000-point baseline grid, with the original Rust PDE values unchanged. The original workflow result remains attached to the Hub v1. [Refitted sweep table](results/green-sweep-audit.csv) · [Original sweep figure](assets/visibility.png)
 
 ## Authors and references
 

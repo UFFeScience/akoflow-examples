@@ -37,3 +37,18 @@ Credit for the library and its bundled oxidation-state tables goes to the [SMACT
 ## Measured results
 
 4 of 4 scientific checks passed. Baseline unique-ratio counts were Zn-Sn-O 184, Cu-In-Se 128, Ba-Ti-O 47. The +1-only alkali control returned 0 assignments.
+
+## Execution measurements
+
+[Per-activity metrics](results/activity-metrics.csv) · [CPU and memory time series](results/cpu-memory-series.csv)
+
+The Docker daemon captured the samples listed for each activity. A CPU-time estimate of zero for a single-sample activity does not imply zero CPU use. Memory is the observed peak, not necessarily the true peak.
+
+| Activity | Runtime (s) | Observed memory (MiB) | Samples |
+|---|---:|---:|---:|
+| baseline | 3.52 | 39.4 | 1 |
+| controls | 5.14 | 65.6 | 1 |
+| render | 4.97 | 38.9 | 1 |
+| report | 3.07 | 37.3 | 1 |
+| stage | 12.27 | 12.7 | 1 |
+| sweep | 6.52 | 47.3 | 1 |

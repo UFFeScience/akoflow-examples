@@ -1,0 +1,84 @@
+{
+  "checks": {
+    "grid": true,
+    "profile_spacing": true,
+    "great_circle": true,
+    "disjoint_blocks": true,
+    "triple_median": false,
+    "increasing_block_distance": true,
+    "rotation": true,
+    "window_coverage": true
+  },
+  "geometry": {
+    "grid_bound_error": 0.0,
+    "grid_inside": true,
+    "spacing_shape": [
+      8,
+      8
+    ],
+    "specified_shape": [
+      9,
+      9
+    ],
+    "profile_relative_step_std": 2.41101216592624e-15,
+    "geodesic_relative_step_std": 1.8069566165122924e-14,
+    "geodesic_km": 2738.4526021642364,
+    "haversine_km": 2738.4526021642355,
+    "geodesic_relative_arc_error": 3.40090814016442e-16
+  },
+  "blocks": [
+    {
+      "size": 0.0,
+      "shared_blocks": null,
+      "test_points": 1250,
+      "median_km": 10.377859438607011,
+      "minimum_km": 0.553657427354762,
+      "ratio_to_random": 1.0
+    },
+    {
+      "size": 0.5,
+      "shared_blocks": 0,
+      "test_points": 1244,
+      "median_km": 24.500570200111788,
+      "minimum_km": 2.953142401993953,
+      "ratio_to_random": 2.3608500717369925
+    },
+    {
+      "size": 1.0,
+      "shared_blocks": 0,
+      "test_points": 1210,
+      "median_km": 38.67850395908155,
+      "minimum_km": 1.755134934451528,
+      "ratio_to_random": 3.72702137544785
+    },
+    {
+      "size": 2.0,
+      "shared_blocks": 0,
+      "test_points": 1231,
+      "median_km": 78.05819784079964,
+      "minimum_km": 5.931091146994866,
+      "ratio_to_random": 7.521608699999617
+    }
+  ],
+  "windows": {
+    "configurations": [
+      {
+        "window_km": 240.0,
+        "overlap": 0.25,
+        "windows": 132,
+        "empty": 0,
+        "coverage": 1.0,
+        "repeat_counts_match": true
+      },
+      {
+        "window_km": 360.0,
+        "overlap": 0.5,
+        "windows": 121,
+        "empty": 0,
+        "coverage": 1.0,
+        "repeat_counts_match": true
+      }
+    ],
+    "roundtrip_max_km": 3.410605131648481e-13
+  }
+}

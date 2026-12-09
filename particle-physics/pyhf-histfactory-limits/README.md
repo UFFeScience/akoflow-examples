@@ -37,3 +37,18 @@ The inference engine is provided by the [pyhf contributors](https://github.com/s
 ## Measured results
 
 9 of 9 scientific checks passed. The two-bin observed and median expected 95% upper limits were 1.012 and 1.062. Across 2%, 5%, 10%, and 20% normalization uncertainty, the limits were 0.759, 0.794, 0.881, 1.020.
+
+## Execution measurements
+
+[Per-activity metrics](results/activity-metrics.csv) · [CPU and memory time series](results/cpu-memory-series.csv)
+
+The Docker daemon captured the samples listed for each activity. A CPU-time estimate of zero for a single-sample activity does not imply zero CPU use. Memory is the observed peak, not necessarily the true peak.
+
+| Activity | Runtime (s) | Observed memory (MiB) | Samples |
+|---|---:|---:|---:|
+| controls | 10.70 | 34.3 | 1 |
+| render | 5.86 | 35.5 | 1 |
+| report | 3.87 | 35.0 | 1 |
+| scan | 13.52 | 32.1 | 1 |
+| stage | 6.56 | 32.0 | 1 |
+| systematic | 27.25 | 84.4 | 3 |

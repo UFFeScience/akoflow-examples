@@ -1,0 +1,89 @@
+{
+  "checks": {
+    "all_meshes_orientation_and_topology": false,
+    "all_meshes_square_boundary": false,
+    "baseline_metric_edge_band": true,
+    "baseline_boundary_layer_aspect": false,
+    "sweep_aspect_increases_with_ratio": false,
+    "sweep_finer_target_increases_count": true,
+    "isotropic_quality": false
+  },
+  "baseline": {
+    "vertices": 397,
+    "edges": 1114,
+    "triangles": 715,
+    "euler": -2,
+    "nonmanifold_edges": 0,
+    "min_signed_area": 0.0,
+    "area_sum": 0.9964434062474048,
+    "boundary_perimeter": 4.629720837072553,
+    "boundary_deviation": 0.06447368029059364,
+    "bbox_error": 0.0,
+    "metric_target_fraction": 0.8177737881508079,
+    "mean_metric_edge": 1.2331145802941557,
+    "aspect_median": 1.4627112718399793,
+    "aspect_p90": 2.1865188157301416,
+    "near_to_far_aspect": 0.9775558615339045,
+    "min_quality": 0.0,
+    "good_quality_fraction": 0.8909090909090909,
+    "iterations": 2,
+    "converged": false,
+    "runtime_s": 9.263248092029244
+  },
+  "null": {
+    "vertices": 290,
+    "edges": 802,
+    "triangles": 513,
+    "euler": 1,
+    "nonmanifold_edges": 0,
+    "min_signed_area": 0.0,
+    "area_sum": 0.998008674024845,
+    "boundary_perimeter": 4.072642353760523,
+    "boundary_deviation": 0.0,
+    "bbox_error": 0.0,
+    "metric_target_fraction": 0.9887780548628429,
+    "mean_metric_edge": 0.7966681462760146,
+    "aspect_median": 1.4989993935200612,
+    "aspect_p90": 2.9814013825758057,
+    "near_to_far_aspect": 1.0158558415756695,
+    "min_quality": 0.0,
+    "good_quality_fraction": 0.7816764132553606,
+    "iterations": 2,
+    "converged": false,
+    "runtime_s": 2.5914589680032805
+  },
+  "triangle_counts": [
+    [
+      1091.0,
+      1081.0,
+      467.0
+    ],
+    [
+      1006.0,
+      996.0,
+      996.0
+    ],
+    [
+      1040.0,
+      970.0,
+      970.0
+    ]
+  ],
+  "aspect_p90": [
+    [
+      2.1760633103113722,
+      2.1724028830324813,
+      2.3068937074032783
+    ],
+    [
+      2.1815942876098324,
+      2.1820806966774806,
+      2.1820806966774806
+    ],
+    [
+      2.181691569423362,
+      2.182567105745129,
+      2.182567105745129
+    ]
+  ]
+}

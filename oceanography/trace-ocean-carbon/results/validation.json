@@ -1,0 +1,14 @@
+{
+  "checks": {
+    "all_finite": true,
+    "surface_range": true,
+    "monotone_attenuation": false,
+    "historical_1800_near_zero": false,
+    "zero_forcing_near_zero": true,
+    "inventory_growth": true
+  },
+  "passed": 4,
+  "total": 6,
+  "historical_1800_max_abs_umol_kg": 1.334053229973506,
+  "zero_forcing_max_abs_umol_kg": 0.0
+}

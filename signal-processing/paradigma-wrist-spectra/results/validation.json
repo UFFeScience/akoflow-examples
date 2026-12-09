@@ -1,0 +1,25 @@
+{
+  "checks": {
+    "tremor_frequency": true,
+    "arm_swing": true,
+    "monotonic_power": true,
+    "rest_null": true
+  },
+  "baseline": {
+    "windows": 45,
+    "peak_hz": 5.0,
+    "mean_power": 569.089344978057,
+    "flagged": 45,
+    "finite": true,
+    "swing_peak_hz": 1.0
+  },
+  "null": {
+    "windows": 45,
+    "peak_hz": 8.5,
+    "mean_power": 0.026385137088131616,
+    "flagged": 0,
+    "finite": true
+  },
+  "power_ratio": 143.57408448790682,
+  "null_fraction": 4.6363786848177546e-05
+}

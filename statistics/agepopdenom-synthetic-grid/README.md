@@ -35,3 +35,19 @@ The dashed lines show the homogeneous RMSE and nominal 95% coverage, respectivel
 All seven activities completed. 3 of 4 scientific checks passed. With 36 survey clusters, held-out under-5 MAE was 0.88%. The spatial RMSE was 1.30%, versus 2.13% for the homogeneous control. Interval coverage was 86.05%. Baseline optimizer convergence code: 0 (zero indicates convergence). Targets not met: sweep.
 
 [Metrics](results/metrics.csv) · [Density sweep](results/density-sweep.csv) · [Validation](results/validation.csv) · [Synthetic grid](results/synthetic-grid.csv) · [Predicted age proportions and intervals](results/age-proportions.csv)
+
+## Execution measurements
+
+[Per-activity metrics](results/activity-metrics.csv) · [CPU and memory time series](results/cpu-memory-series.csv)
+
+The Docker daemon captured the samples listed for each activity. A CPU-time estimate of zero for a single-sample activity does not imply zero CPU use. Memory is the observed peak, not necessarily the true peak. A dash indicates that no memory sample was recorded for that activity.
+
+| Activity | Runtime (s) | Observed memory (MiB) | Samples |
+|---|---:|---:|---:|
+| prepare | 4.49 | 67.1 | 1 |
+| dense | 13.95 | 111.8 | 1 |
+| sparse | 7.44 | 120.4 | 1 |
+| baseline | 8.95 | 100.0 | 1 |
+| null | 2.00 | 0.0 | 1 |
+| report | 1.86 | 0.0 | 1 |
+| render | 4.47 | — | 0 |

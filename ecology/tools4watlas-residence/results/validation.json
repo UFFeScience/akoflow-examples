@@ -1,0 +1,26 @@
+{
+  "checks": {
+    "baseline_three_distinct_patches": true,
+    "centroid_error_within_15m": true,
+    "total_residence_within_10pct": true,
+    "at_least_95pct_spikes_removed": true,
+    "all_nine_finite": true,
+    "no_distinct_patches_merged_at_tight_buffer": true,
+    "null_zero_patches": true
+  },
+  "baseline": {
+    "rmse": 0.21238379565243906,
+    "worst": 0.34373415047507133,
+    "distinct": 3,
+    "false_splits": 0,
+    "patches": 3,
+    "detected_s": 6961,
+    "expected_s": 6954,
+    "outlier_recall": 1
+  },
+  "null": {
+    "patches": 0,
+    "retained": 1800,
+    "input": 1800
+  }
+}

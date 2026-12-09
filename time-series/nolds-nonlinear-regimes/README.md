@@ -25,3 +25,18 @@ Run `python3 scripts/create_workflow.py > workflow.json` and import the definiti
 ## Measured results
 
 7 of 8 scientific checks passed. Rosenstein estimates were 0.692 for the logistic map and 0.171 for the periodic control. DFA exponents were 0.479 for white noise and 1.507 for the Brownian walk. Checks outside target: periodic_exponent.
+
+## Execution measurements
+
+[Per-activity metrics](results/activity-metrics.csv) · [CPU and memory time series](results/cpu-memory-series.csv)
+
+The Docker daemon captured the samples listed for each activity. A CPU-time estimate of zero for a single-sample activity does not imply zero CPU use. Memory is the observed peak, not necessarily the true peak.
+
+| Activity | Runtime (s) | Observed memory (MiB) | Samples |
+|---|---:|---:|---:|
+| complexity | 9.76 | 38.2 | 1 |
+| lyapunov | 12.89 | 42.7 | 1 |
+| render | 4.60 | 40.4 | 1 |
+| report | 2.59 | 34.3 | 1 |
+| scaling | 5.88 | 35.5 | 1 |
+| stage | 4.07 | 23.2 | 1 |

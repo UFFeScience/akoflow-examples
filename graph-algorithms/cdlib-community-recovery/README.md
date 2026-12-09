@@ -25,3 +25,18 @@ Run `python3 scripts/create_workflow.py > workflow.json` and import the definiti
 ## Measured results
 
 4 of 4 scientific checks passed. Mean NMI by mixing regime: strong 1.000, moderate 0.715, weak 0.027. Overlapping NMI: DEMON 1.000, 4-clique 1.000.
+
+## Execution measurements
+
+[Per-activity metrics](results/activity-metrics.csv) · [CPU and memory time series](results/cpu-memory-series.csv)
+
+The Docker daemon captured the samples listed for each activity. A CPU-time estimate of zero for a single-sample activity does not imply zero CPU use. Memory is the observed peak, not necessarily the true peak.
+
+| Activity | Runtime (s) | Observed memory (MiB) | Samples |
+|---|---:|---:|---:|
+| comparison | 12.48 | 59.5 | 1 |
+| crisp | 25.94 | 58.1 | 3 |
+| overlapping | 20.31 | 58.1 | 2 |
+| render | 8.53 | 39.7 | 1 |
+| stage | 16.78 | 134.3 | 2 |
+| validate | 5.69 | 37.7 | 1 |

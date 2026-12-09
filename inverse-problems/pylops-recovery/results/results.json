@@ -1,0 +1,42 @@
+{
+  "deconvolution": {
+    "dot_errors": {
+      "convolution": 1.6966752023063706e-15,
+      "second_derivative": 4.86171049782353e-16
+    },
+    "rmse_noisy": 0.2588576196742593,
+    "rmse_regularized": 0.1254283270785422,
+    "rmse_reduction": 0.5154543751256833,
+    "pearson": 0.44408661995337706,
+    "normal_equation_status": 0,
+    "solution_difference": 3.8376201510855304e-05
+  },
+  "spectral": {
+    "bins": [
+      19,
+      71,
+      163
+    ],
+    "estimated_bins": [
+      19,
+      71,
+      163
+    ],
+    "bin_error": 0,
+    "rmse_zero_filled": 1.1098533711141843,
+    "rmse_fista": 0.002608077466601253,
+    "rmse_reduction": 0.997650070239474,
+    "snr_db": 53.958877035305115,
+    "iterations": 220
+  },
+  "tv": {
+    "rmse_noisy": 0.1501528860641696,
+    "rmse_tv": 0.10008771543516051,
+    "rmse_reduction": 0.33342796093585003,
+    "psnr_gain_db": 3.5230581559890495,
+    "mean_error": 0.002239187343777514,
+    "edge_rmse_noisy": 0.1485255203032948,
+    "edge_rmse_tv": 0.11993448878267467,
+    "iterations": 35
+  }
+}

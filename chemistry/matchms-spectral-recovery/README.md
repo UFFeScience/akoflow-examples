@@ -25,3 +25,19 @@ Run `python3 scripts/create_workflow.py > workflow.json` and import the definiti
 ## Measured results
 
 4 of 4 scientific checks passed. On the shifted pairs, mean CosineGreedy was 0.0000, versus 0.9996 for ModifiedCosine. ModifiedCosine had retrieval AUC 1.000.
+
+## Execution measurements
+
+[Per-activity metrics](results/activity-metrics.csv) · [CPU and memory time series](results/cpu-memory-series.csv)
+
+The Docker daemon captured the samples listed for each activity. A CPU-time estimate of zero for a single-sample activity does not imply zero CPU use. Memory is the observed peak, not necessarily the true peak.
+
+| Activity | Runtime (s) | Observed memory (MiB) | Samples |
+|---|---:|---:|---:|
+| evaluate | 7.58 | 36.0 | 1 |
+| filter | 9.25 | 39.0 | 2 |
+| greedy | 29.75 | 237.4 | 3 |
+| losses | 34.22 | 230.8 | 3 |
+| modified | 71.62 | 269.2 | 6 |
+| render | 9.39 | 43.4 | 1 |
+| stage | 20.50 | 15.7 | 1 |

@@ -1,0 +1,30 @@
+{
+  "library": "e5f2cf4834436e95cf266ea2cd7063cf5556efd9",
+  "root": "https://raw.githubusercontent.com/NON-GON/Testing-Dataset/0cc5e07007ba91ec3fa5aedbef63c8a3331ae60b",
+  "groups": {
+    "PQ": {
+      "EllipseEllipse": 0.9965,
+      "CylinderCylinder": 0.9685,
+      "EllipsoidEllipsoid": 0.9975
+    },
+    "SD": {
+      "PointEllipse": 0.007352,
+      "SuperellipseLineSegment": 0.010067,
+      "EllipseEllipse": 0.139106
+    },
+    "edge/PQ": {
+      "EllipseEllipse": 30,
+      "EllipsoidEllipsoid": 30,
+      "CylinderCylinder": 30,
+      "EllipsoidEllipticParaboloid": 29,
+      "HyperboloidPlane": 23
+    },
+    "edge/SD": {
+      "EllipseEllipse": null,
+      "PointEllipse": null,
+      "SuperEllipsoidPlane": null
+    }
+  },
+  "nullRowsPerFamily": 500,
+  "seed": 42
+}

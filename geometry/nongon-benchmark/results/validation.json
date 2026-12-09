@@ -1,0 +1,226 @@
+{
+  "checks": {
+    "all_random_rows": true,
+    "pq_target": false,
+    "sd_target": false,
+    "edge_pq_target": false,
+    "null_positive": false
+  },
+  "baseline": [
+    {
+      "group": "PQ",
+      "pair": "EllipseEllipse",
+      "rows": 2000,
+      "pass": 1021,
+      "nonfinite": 0,
+      "accuracy": 0.5105,
+      "reference": 0.9965,
+      "rmse": null,
+      "separatedRmse": null,
+      "sepBad": 0,
+      "overlapBad": 0,
+      "disagreements": 974
+    },
+    {
+      "group": "PQ",
+      "pair": "CylinderCylinder",
+      "rows": 2000,
+      "pass": 1024,
+      "nonfinite": 0,
+      "accuracy": 0.512,
+      "reference": 0.9685,
+      "rmse": null,
+      "separatedRmse": null,
+      "sepBad": 0,
+      "overlapBad": 0,
+      "disagreements": 1037
+    },
+    {
+      "group": "PQ",
+      "pair": "EllipsoidEllipsoid",
+      "rows": 2000,
+      "pass": 1044,
+      "nonfinite": 0,
+      "accuracy": 0.522,
+      "reference": 0.9975,
+      "rmse": null,
+      "separatedRmse": null,
+      "sepBad": 0,
+      "overlapBad": 0,
+      "disagreements": 953
+    },
+    {
+      "group": "SD",
+      "pair": "PointEllipse",
+      "rows": 2000,
+      "pass": 1059,
+      "nonfinite": 0,
+      "accuracy": null,
+      "reference": 0.007352,
+      "rmse": 0.007349183978180802,
+      "separatedRmse": 0.00031869621720569986,
+      "sepBad": 1,
+      "overlapBad": 0,
+      "disagreements": 0
+    },
+    {
+      "group": "SD",
+      "pair": "SuperellipseLineSegment",
+      "rows": 2000,
+      "pass": 0,
+      "nonfinite": 238,
+      "accuracy": null,
+      "reference": 0.010067,
+      "rmse": 2.3980280072974076,
+      "separatedRmse": 2.3426387783316756,
+      "sepBad": 886,
+      "overlapBad": 845,
+      "disagreements": 0
+    },
+    {
+      "group": "SD",
+      "pair": "EllipseEllipse",
+      "rows": 2000,
+      "pass": 231,
+      "nonfinite": 0,
+      "accuracy": null,
+      "reference": 0.139106,
+      "rmse": 0.13910488762172465,
+      "separatedRmse": 0.12077517643940984,
+      "sepBad": 814,
+      "overlapBad": 0,
+      "disagreements": 0
+    }
+  ],
+  "edges": [
+    {
+      "group": "edge/PQ",
+      "pair": "EllipseEllipse",
+      "rows": 30,
+      "pass": 13,
+      "nonfinite": 0,
+      "accuracy": 0.43333333333333335,
+      "reference": 30,
+      "rmse": null,
+      "separatedRmse": null,
+      "sepBad": 0,
+      "overlapBad": 0,
+      "disagreements": 17
+    },
+    {
+      "group": "edge/PQ",
+      "pair": "EllipsoidEllipsoid",
+      "rows": 30,
+      "pass": 29,
+      "nonfinite": 0,
+      "accuracy": 0.9666666666666667,
+      "reference": 30,
+      "rmse": null,
+      "separatedRmse": null,
+      "sepBad": 0,
+      "overlapBad": 0,
+      "disagreements": 1
+    },
+    {
+      "group": "edge/PQ",
+      "pair": "CylinderCylinder",
+      "rows": 30,
+      "pass": 25,
+      "nonfinite": 0,
+      "accuracy": 0.8333333333333334,
+      "reference": 30,
+      "rmse": null,
+      "separatedRmse": null,
+      "sepBad": 0,
+      "overlapBad": 0,
+      "disagreements": 5
+    },
+    {
+      "group": "edge/PQ",
+      "pair": "EllipsoidEllipticParaboloid",
+      "rows": 30,
+      "pass": 15,
+      "nonfinite": 0,
+      "accuracy": 0.5,
+      "reference": 29,
+      "rmse": null,
+      "separatedRmse": null,
+      "sepBad": 0,
+      "overlapBad": 0,
+      "disagreements": 16
+    },
+    {
+      "group": "edge/PQ",
+      "pair": "HyperboloidPlane",
+      "rows": 36,
+      "pass": 8,
+      "nonfinite": 0,
+      "accuracy": 0.2222222222222222,
+      "reference": 23,
+      "rmse": null,
+      "separatedRmse": null,
+      "sepBad": 0,
+      "overlapBad": 0,
+      "disagreements": 21
+    },
+    {
+      "group": "edge/SD",
+      "pair": "EllipseEllipse",
+      "rows": 30,
+      "pass": 3,
+      "nonfinite": 12,
+      "accuracy": null,
+      "reference": null,
+      "rmse": 3.104121545689622,
+      "separatedRmse": 0.02999587305569063,
+      "sepBad": 2,
+      "overlapBad": 13,
+      "disagreements": 0
+    },
+    {
+      "group": "edge/SD",
+      "pair": "PointEllipse",
+      "rows": 30,
+      "pass": 23,
+      "nonfinite": 0,
+      "accuracy": null,
+      "reference": null,
+      "rmse": 1.4892688093376967,
+      "separatedRmse": 0.00016024792452414254,
+      "sepBad": 0,
+      "overlapBad": 3,
+      "disagreements": 0
+    },
+    {
+      "group": "edge/SD",
+      "pair": "SuperEllipsoidPlane",
+      "rows": 30,
+      "pass": 0,
+      "nonfinite": 0,
+      "accuracy": null,
+      "reference": null,
+      "rmse": 1.5137593597290557,
+      "separatedRmse": 0.3526065363052339,
+      "sepBad": 27,
+      "overlapBad": 3,
+      "disagreements": 0
+    }
+  ],
+  "null": {
+    "ellipses": {
+      "falsePositive": 500,
+      "invalid": 0,
+      "min": 16.36259502306094
+    },
+    "ellipsoids": {
+      "falsePositive": 156
+    },
+    "cylinders": {
+      "falsePositive": 0
+    },
+    "points": {
+      "invalid": 0,
+      "min": 18.105328728444874
+    }
+  }
+}

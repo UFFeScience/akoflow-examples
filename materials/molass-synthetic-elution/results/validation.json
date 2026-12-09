@@ -1,0 +1,40 @@
+{
+  "checks": {
+    "peak_centers": true,
+    "radius": true,
+    "finite_positive": true,
+    "two_improves_one": true,
+    "all_nine_finite": true,
+    "flat_null": true
+  },
+  "peak_error_frames": 0.49673105915344706,
+  "rg_relative_error": 0.001590561266287649,
+  "baseline": {
+    "centers": [
+      40.97483281660783,
+      61.50326894084655
+    ],
+    "rg": [
+      18.028630102793176,
+      29.96429410947156
+    ],
+    "residual_rms": 0.0006229083514524649,
+    "finite": true,
+    "low_q_nonnegative": true
+  },
+  "null": {
+    "peaks": 0,
+    "max_signal": 8.326672684688674e-17,
+    "integrated_residual": 3.8000158575357545e-13,
+    "residual_rms": 0.0
+  },
+  "truth_rg": [
+    18.0,
+    30.0
+  ],
+  "truth_centers": [
+    41,
+    62
+  ],
+  "one_component_rms": 0.04348243527239627
+}

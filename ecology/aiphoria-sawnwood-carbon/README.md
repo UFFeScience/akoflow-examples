@@ -33,3 +33,18 @@ The bundled workbook and aiphoria source are credited to the European Forest Ins
 ## Measured results
 
 3 of 3 scientific checks passed. Maximum relative carbon balance residual: 2.4e-15. Zero-input maximum absolute stock/removal: 0. Final stock in 2030: 45% / 0.5x = 56.525 Mt C, 45% / 1x = 67.281 Mt C, 45% / 2x = 67.725 Mt C, 60% / 0.5x = 58.892 Mt C, 60% / 1x = 73.208 Mt C, 60% / 2x = 73.800 Mt C, 75% / 0.5x = 61.273 Mt C, 75% / 1x = 79.135 Mt C, 75% / 2x = 79.875 Mt C.
+
+## Execution measurements
+
+[Per-activity metrics](results/activity-metrics.csv) · [CPU and memory time series](results/cpu-memory-series.csv)
+
+The Docker daemon captured the samples listed for each activity. A CPU-time estimate of zero for a single-sample activity does not imply zero CPU use. Memory is the observed peak, not necessarily the true peak.
+
+| Activity | Runtime (s) | Observed memory (MiB) | Samples |
+|---|---:|---:|---:|
+| baseline | 11.27 | 49.9 | 1 |
+| null | 6.86 | 56.4 | 1 |
+| render | 6.81 | 49.5 | 1 |
+| report | 4.81 | 28.5 | 1 |
+| stage | 12.03 | 22.6 | 1 |
+| sweep | 12.16 | 60.5 | 1 |

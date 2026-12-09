@@ -37,3 +37,18 @@ Credit for the algorithms goes to the [tslearn contributors](https://github.com/
 ## Measured results
 
 5 of 6 scientific checks passed. ARI (Euclidean, DTW, Soft-DTW) was 0.116, 1.000, 0.767. The mean and DBA peak amplitudes were 0.399 and 0.897, and null ARI was 0.005. Checks outside target: elastic_recovery.
+
+## Execution measurements
+
+[Per-activity metrics](results/activity-metrics.csv) · [CPU and memory time series](results/cpu-memory-series.csv)
+
+The Docker daemon captured the samples listed for each activity. A CPU-time estimate of zero for a single-sample activity does not imply zero CPU use. Memory is the observed peak, not necessarily the true peak.
+
+| Activity | Runtime (s) | Observed memory (MiB) | Samples |
+|---|---:|---:|---:|
+| clustering | 51.68 | 241.9 | 5 |
+| controls | 36.87 | 224.0 | 3 |
+| prototypes | 41.90 | 241.2 | 4 |
+| render | 8.08 | 39.4 | 1 |
+| report | 6.92 | 34.8 | 1 |
+| stage | 11.40 | 14.5 | 1 |

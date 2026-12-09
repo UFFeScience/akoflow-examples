@@ -25,3 +25,18 @@ Run `python3 scripts/create_workflow.py > workflow.json` and import the definiti
 ## Measured results
 
 7 of 7 scientific checks passed. The battery changed weekly dispatch cost from €50672.39 to €45020.84. The integer model cost €765.49 more than its relaxation. Modeled emissions changed from 195.96 t to 41.15 t under the higher carbon price.
+
+## Execution measurements
+
+[Per-activity metrics](results/activity-metrics.csv) · [CPU and memory time series](results/cpu-memory-series.csv)
+
+The Docker daemon captured the samples listed for each activity. A CPU-time estimate of zero for a single-sample activity does not imply zero CPU use. Memory is the observed peak, not necessarily the true peak.
+
+| Activity | Runtime (s) | Observed memory (MiB) | Samples |
+|---|---:|---:|---:|
+| commitment | 11.47 | 34.4 | 1 |
+| dispatch | 11.03 | 38.1 | 1 |
+| investment | 10.95 | 32.5 | 1 |
+| render | 5.97 | 40.0 | 1 |
+| report | 4.63 | 31.7 | 1 |
+| stage | 11.09 | 19.4 | 1 |

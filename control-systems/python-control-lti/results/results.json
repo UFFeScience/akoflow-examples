@@ -1,0 +1,27 @@
+{
+  "pid": {
+    "gain_margin": 21.627256460364684,
+    "phase_margin": 73.95188971388626,
+    "gain_cross": 0.7333407848456852,
+    "phase_cross": 5.685682223172801,
+    "steady_state_error": 0.0,
+    "finite_horizon_error": 1.0546528761423701e-08,
+    "overshoot_pct": 0.0,
+    "maximum_pole_real": -0.5827611885360722
+  },
+  "lqr": {
+    "open_max_real": 6.793677365179843,
+    "closed_max_real": -2.160890566699125,
+    "care": 4.804815402236019e-13,
+    "angle_final": 7.326680298594031e-11,
+    "peak_force": 8.800236410158805
+  },
+  "kalman": {
+    "raw_rmse": 0.3044852623698217,
+    "kalman_rmse": 0.05332950685002969,
+    "rmse_reduction": 0.824853569479968,
+    "covariance_symmetry": 0.0,
+    "minimum_covariance_eigenvalue": 0.0008001896360809407,
+    "estimator_max_modulus": 0.9760182513136604
+  }
+}

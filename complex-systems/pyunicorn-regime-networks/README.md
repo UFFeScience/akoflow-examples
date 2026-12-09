@@ -39,3 +39,18 @@ The analysis uses [pyunicorn v1.0.0](https://github.com/pik-copan/pyunicorn/tree
 ## Measured results
 
 6 of 6 scientific checks passed. Recurrence transitivity (periodic, Lorenz-63, noise) was 1.000, 0.659, 0.470. The shuffled null gave an upper-tail empirical p of 0.0476.
+
+## Execution measurements
+
+[Per-activity metrics](results/activity-metrics.csv) · [CPU and memory time series](results/cpu-memory-series.csv)
+
+The Docker daemon captured the samples listed for each activity. A CPU-time estimate of zero for a single-sample activity does not imply zero CPU use. Memory is the observed peak, not necessarily the true peak.
+
+| Activity | Runtime (s) | Observed memory (MiB) | Samples |
+|---|---:|---:|---:|
+| null | 7.34 | 36.6 | 1 |
+| recurrence | 7.19 | 35.3 | 1 |
+| render | 7.44 | 38.9 | 1 |
+| report | 2.86 | 39.5 | 1 |
+| stage | 8.62 | 22.7 | 1 |
+| visibility | 8.55 | 35.1 | 1 |

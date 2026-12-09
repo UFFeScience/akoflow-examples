@@ -19,7 +19,13 @@ Prepare checks, centers, aligns and rescales the 2,000-vertex Apophis mesh using
 
 ## Measured results
 
-All six AkôFlow activities completed. 5 of 8 scientific checks passed. Mean point-mass potential discrepancy at 1.5 equivalent radii was 198.333%. The largest discrepancy at 10 equivalent radii was 200.040%. Checks not met include mesh center and axes, far point mass, sphere newton.
+All six AkôFlow activities completed. The original validation passed five of eight checks. Two of the three reported failures came from comparing opposite potential sign conventions. GravDyn's point-mass routine returns negative potential, while its Werner and mascon routines return positive values. The original outputs and figure are retained as execution evidence and the point-mass potential curve in that figure should not be read as a physical discrepancy.
+
+A post-processing audit of the **same execution**, using potential magnitudes, found a mean point-mass discrepancy of **2.83%** at 1.5 equivalent radii and a maximum discrepancy of **0.126%** at 10 radii. The spherical point-mass potential and acceleration magnitudes both matched Newton's analytical values to the reported precision. This leaves the strict mesh centering and principal-axis tolerance as the remaining discrepancy under a common potential convention.
+
+![Corrected radial potential comparison on the saved results](assets/potential-magnitudes.png)
+
+[Sign convention audit](results/potential-magnitude-audit.json)
 
 [Validation](results/validation.json) · [Field comparison](results/field.csv) · [Layer sweep](results/sweep.csv) · [Spherical control](results/sphere.csv)
 

@@ -1,0 +1,19 @@
+{
+  "checks": {
+    "logistic_exponent": true,
+    "periodic_exponent": false,
+    "exponent_separation": true,
+    "white_scaling": true,
+    "brownian_scaling": true,
+    "scaling_separation": true,
+    "entropy_order": true,
+    "entropy_controls": true
+  },
+  "logistic_lyapunov": 0.6921035609679109,
+  "sine_lyapunov": 0.1705423609131401,
+  "white_dfa": 0.4786736003490568,
+  "brownian_dfa": 1.5066368356969277,
+  "white_entropy": 2.2225667514953864,
+  "logistic_entropy": 0.6339346288816875,
+  "sine_entropy": 0.22038440394749784
+}

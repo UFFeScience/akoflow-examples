@@ -31,3 +31,18 @@ The code credits and [MIT license notice](source/DCTMD-LICENSE) accompany the bu
 ## Measured results
 
 1 of 4 scientific checks passed. Baseline MAE: nan kBT, barrier-bias reduction: 82.6%, interior friction relative MAE: 9.7%. Maximum reversible-limit free-energy error: 4.99e-15 kBT. Checks outside target: free_energy, friction, scaling.
+
+## Execution measurements
+
+[Per-activity metrics](results/activity-metrics.csv) · [CPU and memory time series](results/cpu-memory-series.csv)
+
+The Docker daemon captured the samples listed for each activity. A CPU-time estimate of zero for a single-sample activity does not imply zero CPU use. Memory is the observed peak, not necessarily the true peak.
+
+| Activity | Runtime (s) | Observed memory (MiB) | Samples |
+|---|---:|---:|---:|
+| baseline | 8.06 | 48.8 | 1 |
+| null | 8.26 | 43.0 | 1 |
+| render | 5.34 | 40.7 | 1 |
+| report | 1.89 | 0.0 | 1 |
+| stage | 3.24 | 32.9 | 1 |
+| sweep | 8.45 | 48.5 | 1 |

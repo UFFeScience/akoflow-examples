@@ -37,3 +37,18 @@ Credit for the model fitting goes to the [pyGAM contributors](https://github.com
 ## Measured results
 
 5 of 6 scientific checks passed. Gaussian held-out R² was 0.918, rate correlation was 0.861, and the null R² was -0.077. The maximum response-scaling residual was 0.00e+00. Checks outside target: poisson_rate.
+
+## Execution measurements
+
+[Per-activity metrics](results/activity-metrics.csv) · [CPU and memory time series](results/cpu-memory-series.csv)
+
+The Docker daemon captured the samples listed for each activity. A CPU-time estimate of zero for a single-sample activity does not imply zero CPU use. Memory is the observed peak, not necessarily the true peak.
+
+| Activity | Runtime (s) | Observed memory (MiB) | Samples |
+|---|---:|---:|---:|
+| controls | 6.43 | 59.8 | 1 |
+| counts | 5.75 | 63.0 | 1 |
+| gaussian | 5.76 | 35.9 | 1 |
+| render | 7.58 | 31.3 | 1 |
+| report | 4.44 | 32.5 | 1 |
+| stage | 4.44 | 31.5 | 1 |

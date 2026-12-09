@@ -31,3 +31,18 @@ Generate the workflow definition with `python3 scripts/create_workflow.py` and i
 All six AkôFlow activities completed. 6 of 6 scientific checks passed. The baseline log-intensity RMSE was 0.0050. The fitted Guinier radius was 38.87 Å versus the analytical 38.73 Å. The worst finest-grid forward-scaling deviation was 1.44%. The zero-contrast maximum intensity was 0 Å².
 
 [Validation details](results/validation.json) · [Sweep results](results/sweep_convergence.csv)
+
+## Execution measurements
+
+[Per-activity metrics](results/activity-metrics.csv) · [CPU and memory time series](results/cpu-memory-series.csv)
+
+The Docker daemon captured the samples listed for each activity. A CPU-time estimate of zero for a single-sample activity does not imply zero CPU use. Memory is the observed peak, not necessarily the true peak. A dash indicates that no memory sample was recorded for that activity.
+
+| Activity | Runtime (s) | Observed memory (MiB) | Samples |
+|---|---:|---:|---:|
+| prepare | 55.93 | 164.2 | 6 |
+| null | 6.92 | 32.9 | 1 |
+| sweep | 173.30 | 57.0 | 16 |
+| baseline | 39.76 | 54.1 | 4 |
+| report | 2.44 | 45.5 | 1 |
+| render | 4.94 | 50.1 | 1 |

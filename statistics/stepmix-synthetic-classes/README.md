@@ -31,3 +31,18 @@ Generate the definition with `python3 scripts/create_workflow.py` and import it 
 All six AkôFlow activities completed. 4 of 5 scientific checks passed. The naive three-step RMSE was 0.1878, compared with 0.1020 for BCH and 0.0609 for ML. At the strongest separation and 30% missingness the ARI was 0.700. The homogeneous control selected 1 class(es) by BIC. Criteria not met: canonical_ari.
 
 [Validation details](results/validation.json) · [Sweep results](results/sweep.csv)
+
+## Execution measurements
+
+[Per-activity metrics](results/activity-metrics.csv) · [CPU and memory time series](results/cpu-memory-series.csv)
+
+The Docker daemon captured the samples listed for each activity. A CPU-time estimate of zero for a single-sample activity does not imply zero CPU use. Memory is the observed peak, not necessarily the true peak. A dash indicates that no memory sample was recorded for that activity.
+
+| Activity | Runtime (s) | Observed memory (MiB) | Samples |
+|---|---:|---:|---:|
+| prepare | 6.85 | 25.6 | 1 |
+| sweep | 33.64 | 96.4 | 3 |
+| null | 62.50 | 95.3 | 6 |
+| baseline | 18.60 | 95.3 | 2 |
+| report | 4.10 | 36.2 | 1 |
+| render | 6.31 | 53.5 | 1 |

@@ -38,3 +38,18 @@ PVDeg is distributed under the BSD 3-Clause license, copyright 2026 Alliance for
 ## Measured results
 
 4 of 4 scientific checks passed. Annual exposure relative to temperate: hot-arid 1.714×, hot-humid 3.127×, temperate 1.000×. Dark/dry integrated exposure was 0.
+
+## Execution measurements
+
+[Per-activity metrics](results/activity-metrics.csv) · [CPU and memory time series](results/cpu-memory-series.csv)
+
+The Docker daemon captured the samples listed for each activity. A CPU-time estimate of zero for a single-sample activity does not imply zero CPU use. Memory is the observed peak, not necessarily the true peak.
+
+| Activity | Runtime (s) | Observed memory (MiB) | Samples |
+|---|---:|---:|---:|
+| baseline | 37.96 | 259.0 | 4 |
+| control | 42.62 | 254.9 | 4 |
+| render | 5.34 | 64.8 | 1 |
+| report | 2.26 | 54.5 | 1 |
+| stage | 12.53 | 12.9 | 1 |
+| sweep | 42.56 | 249.2 | 4 |

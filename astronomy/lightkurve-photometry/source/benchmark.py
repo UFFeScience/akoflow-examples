@@ -97,8 +97,8 @@ def noise():
     with np.load(OUT/"lightcurves.npz") as d:
         t,y,w=d["t"],d["noise"],d["white"]
     curve=lc(t,y,.00030)
-    raw=float(curve.estimate_cdpp())
-    after=float(curve.flatten(window_length=101).estimate_cdpp())
+    raw=1e6*float(curve.estimate_cdpp())
+    after=1e6*float(curve.flatten(window_length=101).estimate_cdpp())
     sizes=np.array([1,2,4,8,16])
     rms=np.array([np.std(w[:len(w)//n*n].reshape(-1,n).mean(axis=1),ddof=1)*1e6 for n in sizes])
     slope=float(np.polyfit(np.log(sizes),np.log(rms),1)[0])

@@ -39,7 +39,7 @@ replay.
 
 ## Measured results
 
-BLS recovered a period of 3.4500 days, depth 1463 ppm, and SNR 44.8. The largest frequency error was 0.0000 per day. The white-noise binning slope was -0.483; the CDPP proxy fell by 47.7% after external flattening. 7 of 7 scientific checks passed.
+BLS recovered a period of 3.4500 days, depth 1463 ppm, and SNR 44.8. The largest frequency error was 0.0000 per day. The white-noise binning slope was -0.483; the CDPP proxy fell by 47.7% after external flattening. 7 of 7 scientific checks passed. The CDPP changed from 382.7 to 200.2 ppm. The original run JSON fields labeled ppm contain fractional flux; the repository summary and gallery convert those values to ppm.
 
 ![Raw and flattened light curves and transit folded at the recovered period](assets/transit.png)
 

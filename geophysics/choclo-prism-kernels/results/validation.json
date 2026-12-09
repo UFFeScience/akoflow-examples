@@ -1,0 +1,43 @@
+{
+  "checks": {
+    "farfield": true,
+    "gauss": true,
+    "laplace": true,
+    "symmetry": true,
+    "poisson": true
+  },
+  "gravity": {
+    "far_error": 0.0016206449500054173,
+    "monotonic": true,
+    "expected_flux": -1677.4345478283485,
+    "gauss": [
+      {
+        "cells_per_face": 400,
+        "flux": -1678.4623254749604,
+        "relative_error": 0.0006127080475017371
+      },
+      {
+        "cells_per_face": 1600,
+        "flux": -1677.6914829044065,
+        "relative_error": 0.00015317144647497926
+      },
+      {
+        "cells_per_face": 6400,
+        "flux": -1677.4987809810018,
+        "relative_error": 3.8292494175969526e-05
+      }
+    ]
+  },
+  "gradients": {
+    "trace_max": 3.339741723182849e-23,
+    "mixed_derivative_differences": {
+      "en": 4.1653988675709012e-16,
+      "eu": 6.194740731393488e-15,
+      "nu": 6.194740731393488e-15
+    }
+  },
+  "magnetic": {
+    "relative_max": 1.2270890647883717e-14,
+    "absolute_max_T": 1.9096498416552335e-21
+  }
+}

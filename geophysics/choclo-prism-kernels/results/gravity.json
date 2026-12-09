@@ -1,0 +1,22 @@
+{
+  "far_error": 0.0016206449500054173,
+  "monotonic": true,
+  "expected_flux": -1677.4345478283485,
+  "gauss": [
+    {
+      "cells_per_face": 400,
+      "flux": -1678.4623254749604,
+      "relative_error": 0.0006127080475017371
+    },
+    {
+      "cells_per_face": 1600,
+      "flux": -1677.6914829044065,
+      "relative_error": 0.00015317144647497926
+    },
+    {
+      "cells_per_face": 6400,
+      "flux": -1677.4987809810018,
+      "relative_error": 3.8292494175969526e-05
+    }
+  ]
+}

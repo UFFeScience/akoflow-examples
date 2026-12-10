@@ -1,0 +1,27 @@
+{
+  "checks": {
+    "1_dynamic_between_static_bounds": true,
+    "2_monotonic_in_transition_year": true,
+    "3_static_null_equivalence": true,
+    "4_emission_conservation": true
+  },
+  "dynamic_score": 69.25,
+  "max_inventory_residual": 0.0,
+  "null_relative_difference": 0.0,
+  "result_sha256": {
+    "dynamic-inventory.csv": "bd126872b920676f59b732d4edebf031dcf666e9196c0bf4fca23ad24c9cd626",
+    "dynamic-lca.json": "85036cb696d77eda884d61408765b2f0ce525c85a46d1f5813275908e1453ad0",
+    "horizon-sweep.json": "119806a32e661d1abf186a2ff3ac537063ed73a63b788ab16788f1009a281166",
+    "lci-specification.csv": "1e14ef54d159e43bcd9287fe6719821bde7bbca78937ef066ce5a935741f923c",
+    "rf-curve.csv": "1c1519ecbe1e70dd6174a38cd7ae3ac65937df9737ad199f3964cd7964b32a9e",
+    "spec.json": "eaf9293bae7723ac0b05ec8273a8a004bb3e758ea41de75640e6052e128a0562",
+    "static-null.json": "359246c43f7000371006b850c78a1be48af289d3f7289bbc5f773053a5280a6d"
+  },
+  "static_2020": 85.0,
+  "static_2040": 15.0,
+  "sweep_scores": {
+    "2025": 36.0,
+    "2035": 64.0,
+    "2045": 72.4
+  }
+}

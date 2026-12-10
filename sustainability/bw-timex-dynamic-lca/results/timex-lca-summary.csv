@@ -1,0 +1,9 @@
+case,score_kg_co2_eq,note
+static 2020 grid,85.0,bw2calc
+static 2040 grid,15.0,bw2calc
+dynamic 2020/2040,69.25,TimexLCA
+transition 2025,36.0,TimexLCA
+transition 2035,64.0,TimexLCA
+transition 2045,72.4,TimexLCA
+null TimexLCA,85.0,zero offsets
+null static,85.0,bw2calc

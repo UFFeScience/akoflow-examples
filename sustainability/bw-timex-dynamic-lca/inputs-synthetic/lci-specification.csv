@@ -1,0 +1,8 @@
+layer,dataset,flow,amount,unit,timing,data
+foreground,product,direct CO2,5.0,kg CO2,t=0,synthetic
+foreground,product,electricity,100.0,kWh,uniform over 10 years,synthetic
+background,bg2020,CO2 per kWh,0.8,kg CO2/kWh,2020 snapshot,synthetic
+background,bg2040,CO2 per kWh,0.1,kg CO2/kWh,2040 snapshot,synthetic
+background,sweep path 2025,CO2 per kWh,0.8->0.1,kg CO2/kWh,"linear 2020..2025, flat afterwards (snapshots 2020, 2025, 2050)",synthetic
+background,sweep path 2035,CO2 per kWh,0.8->0.1,kg CO2/kWh,"linear 2020..2035, flat afterwards (snapshots 2020, 2035, 2050)",synthetic
+background,sweep path 2045,CO2 per kWh,0.8->0.1,kg CO2/kWh,"linear 2020..2045, flat afterwards (snapshots 2020, 2045, 2050)",synthetic

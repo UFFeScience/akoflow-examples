@@ -1,0 +1,81 @@
+{
+  "activities": [
+    {
+      "activityId": "community-bw-timex-dynamic-lca-v2-generate",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1796924727.5034554,
+      "startedAt": 1796924726.458036,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-bw-timex-dynamic-lca-v2-horizon-sweep",
+      "allocatedResourceId": "community-docker-balanced-slot-1",
+      "attempt": 1,
+      "finishedAt": 1796924793.2036474,
+      "startedAt": 1796924737.0751789,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-bw-timex-dynamic-lca-v2-dynamic-lca",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1796924787.1295912,
+      "startedAt": 1796924737.1525266,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-bw-timex-dynamic-lca-v2-static-null",
+      "allocatedResourceId": "community-docker-balanced-slot-1",
+      "attempt": 1,
+      "finishedAt": 1796924817.94376,
+      "startedAt": 1796924800.700099,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-bw-timex-dynamic-lca-v2-aggregate",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1796924827.8009508,
+      "startedAt": 1796924826.6715438,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-bw-timex-dynamic-lca-v2-render",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1796924843.492742,
+      "startedAt": 1796924839.4186504,
+      "status": "completed"
+    }
+  ],
+  "run": {
+    "activityCount": 6,
+    "breakdown": {
+      "computeSeconds": 129.59811210632324,
+      "interferenceSeconds": 0,
+      "overheadSeconds": 0,
+      "queueSeconds": 0,
+      "transferSeconds": 5.996206283569336
+    },
+    "completedActivityCount": 6,
+    "cost": 0,
+    "environmentNames": [
+      "Community Docker \u00b7 4 CPU slots \u00b7 960 MiB each"
+    ],
+    "finishedAt": "2026-12-10T17:47:26Z",
+    "id": "community-bwtimex-two-slot-r3",
+    "kind": "workflow",
+    "makespanSeconds": 117.03470611572266,
+    "mode": "real",
+    "schedulePlanId": "community-bwtimex-two-slot-v2",
+    "seed": 0,
+    "startedAt": "2026-12-10T17:45:18Z",
+    "status": "completed",
+    "title": "community-bwtimex-two-slot-r3",
+    "transferredBytes": 56944,
+    "workflowId": "community-bw-timex-dynamic-lca-v2",
+    "workflowName": "community-bw-timex-dynamic-lca-v2",
+    "workflowVersionId": "community-bw-timex-dynamic-lca-v2-v1"
+  }
+}

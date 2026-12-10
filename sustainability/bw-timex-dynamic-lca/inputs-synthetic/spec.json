@@ -1,0 +1,18 @@
+{
+  "bw_timex": "1.4.1",
+  "direct_co2_kg": 5.0,
+  "ef_high_kg_per_kwh": 0.8,
+  "ef_low_kg_per_kwh": 0.1,
+  "horizon_years": 100,
+  "kwh_total": 100.0,
+  "metric": "GWP (CO2 = 1 kg CO2-eq per kg)",
+  "seed_free": true,
+  "start": "2020-01-01",
+  "synthetic": true,
+  "transition_years": [
+    2025,
+    2035,
+    2045
+  ],
+  "use_years": 10
+}

@@ -1,6 +1,6 @@
 # SDWPF 48-hour wind-power persistence baselines and masking audit
 
-Hub v1: [public workflow and run](HUB_URL) · `HUB_URI`
+Hub v1: [public workflow and run](https://hub.akoflow.com/o/akoflow/community-explorer-issue-78-sdwpf-wind-persistence?version=1) · `akoflow://hub/publications/e885b629-5b2a-4102-954a-3928058e3036/versions/1`
 
 ## 1. Overview
 
@@ -36,7 +36,7 @@ Files move between activities through the AkôFlow execution workspace. The thre
 
 ## 4. Run and import
 
-Import the versioned workflow into AkôFlow Desktop from the Hub URI `HUB_URI`. The image is rebuilt from the embedded recipe: Python 3.11 on a digest-pinned `python:3.11-slim-bookworm` with NumPy, pandas and Matplotlib at pinned versions ([`source/Dockerfile`](source/Dockerfile)), plus the declared download of the 334 MB CSV ([`source/fetch_data.py`](source/fetch_data.py)); this needs network access during image preparation. Use the 1-slot plan as the reference and the 2-slot plan to place `forecast-daily` and `fixtures` on a second slot.
+Import the versioned workflow into AkôFlow Desktop from the Hub URI `akoflow://hub/publications/e885b629-5b2a-4102-954a-3928058e3036/versions/1`. The image is rebuilt from the embedded recipe: Python 3.11 on a digest-pinned `python:3.11-slim-bookworm` with NumPy, pandas and Matplotlib at pinned versions ([`source/Dockerfile`](source/Dockerfile)), plus the declared download of the 334 MB CSV ([`source/fetch_data.py`](source/fetch_data.py)); this needs network access during image preparation. Use the 1-slot plan as the reference and the 2-slot plan to place `forecast-daily` and `fixtures` on a second slot.
 
 From a checkout with the AkôFlow daemon API available, [`run.sh`](run.sh) registers the workflow and plan and runs the preflight; set `AKOFLOW_SUBMIT=1` to submit and `AKOFLOW_PROFILE=two-slot` for the 2-slot plan. Plans: [`plan-one-slot.yaml`](plan-one-slot.yaml), [`plan-two-slot.yaml`](plan-two-slot.yaml). Build registration: [`evidence/build-registration.json`](evidence/build-registration.json). Prerequisites: Docker, 4 logical CPUs and about 1 GiB of free memory per concurrent activity.
 

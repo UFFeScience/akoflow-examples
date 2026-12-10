@@ -1,6 +1,6 @@
 # Time-explicit life cycle assessment with bw_timex on a synthetic product system
 
-Hub v1: [public workflow and run](HUB_URL) · `HUB_URI`
+Hub v1: [public workflow and run](https://hub.akoflow.com/o/akoflow/community-explorer-issue-1190-bw-timex-dynamic-lca?version=1) · `akoflow://hub/publications/2627bbf5-3dea-4182-9f60-299be6d78a2f/versions/1`
 
 ## 1. Overview
 
@@ -35,7 +35,7 @@ Files move between activities through the AkôFlow execution workspace. The thre
 
 ## 4. Run and import
 
-Import the versioned workflow into AkôFlow Desktop from the Hub URI `HUB_URI`. The image is rebuilt from the embedded recipe: Python 3.11 on a digest-pinned `python:3.11-slim-bookworm` with the pinned packages in [`source/Dockerfile`](source/Dockerfile) (dependencies of those packages are resolved at image preparation). Use the 1-slot plan as the reference and the 2-slot plan to place `horizon-sweep` and `static-null` on a second slot.
+Import the versioned workflow into AkôFlow Desktop from the Hub URI `akoflow://hub/publications/2627bbf5-3dea-4182-9f60-299be6d78a2f/versions/1`. The image is rebuilt from the embedded recipe: Python 3.11 on a digest-pinned `python:3.11-slim-bookworm` with the pinned packages in [`source/Dockerfile`](source/Dockerfile) (dependencies of those packages are resolved at image preparation). Use the 1-slot plan as the reference and the 2-slot plan to place `horizon-sweep` and `static-null` on a second slot.
 
 From a checkout with the AkôFlow daemon API available, [`run.sh`](run.sh) registers the workflow and plan and runs the preflight; set `AKOFLOW_SUBMIT=1` to submit and `AKOFLOW_PROFILE=two-slot` for the 2-slot plan. Plans: [`plan-one-slot.yaml`](plan-one-slot.yaml), [`plan-two-slot.yaml`](plan-two-slot.yaml). Build registration: [`evidence/build-registration.json`](evidence/build-registration.json). Prerequisites: Docker, 4 logical CPUs and about 1 GiB of free memory per concurrent activity. Image preparation takes several minutes the first time.
 

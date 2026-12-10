@@ -1,0 +1,30 @@
+{
+  "batches": 64,
+  "batches_per_group": 16,
+  "config_sha256": "d2aa9d98f3158541afc801a10f380560dcf830e8faf4dd1bda90d5e20b2e8f20",
+  "exposure": 1.5,
+  "film": "128x128 RGB box filter",
+  "groups": 4,
+  "integrator": "path depth 8",
+  "sampler": "independent 64 spp",
+  "scene": "mitsuba.cornell_box() with overrides",
+  "seed_first": 1000,
+  "tone_map": "sRGB transfer after reduction",
+  "variance_levels_spp": [
+    64,
+    256,
+    1024
+  ],
+  "variance_mask": "pixels with full 4096-SPP luminance > 0 and below 5x the image median",
+  "versions": {
+    "drjit": "1.1.0",
+    "mitsuba": "3.7.0",
+    "numpy": "2.4.6",
+    "variant": "scalar_rgb"
+  },
+  "wheel_sha256": [
+    "d3d3574a91a7d5c90b80cde1f7311ea998cf9032c6bbe2ec3804fb354400a106  drjit-1.1.0-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+    "3100c9155c6d6de6d146e16e417eb6baa80d1cc3505f44560e70cf553f62434a  mitsuba-3.7.0-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+    ""
+  ]
+}

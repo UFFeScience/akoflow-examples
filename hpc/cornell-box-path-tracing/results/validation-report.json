@@ -1,0 +1,25 @@
+{
+  "checks": {
+    "1_each_seed_once_expected_shape": true,
+    "2_no_nonfinite_pixels": true,
+    "3_reducer_agrees_float64_1e-6": true,
+    "4_variance_reported_all_levels": true
+  },
+  "expected_ratios": {
+    "V(256)/V(1024)": 4.0,
+    "V(64)/V(256)": 4.0
+  },
+  "result_sha256": {
+    "group-means.npy": "d390272036fa52deca050315dcc211f73fb045976d96f9fe636fa9eb7abc41bc",
+    "mean-image-4096spp.npy": "830d3bccf8ff9670153f5fc55384283e922684ce588605855f652d0d6e6c63e7",
+    "reducer-check.json": "cff085f254e0554c6656ca4992e25185c2b30a2ea89cf91767b15529bc75d6bc",
+    "seed-manifest.csv": "db1bbdeadc82bc9d31e37cf85f9abfb358fae4f217fb4d8d046263cfee995f83",
+    "seed-results.csv": "ff601cba01395b43e92491a6d7e623dad617339a5eca6fd8e80724ccff7933eb",
+    "variance-report.json": "5ac390b865078eae3691266d54fa6d3ff27b9e3f3206b99c978efac24e3720e3",
+    "variance-table.csv": "bf23e5920f6f66b9046f578e853dda0eeec4ac4ff19b22e0c16bd40f2a440f54"
+  },
+  "variance_ratios": {
+    "V(256)/V(1024)": 4.026940166943641,
+    "V(64)/V(256)": 4.027771001662935
+  }
+}

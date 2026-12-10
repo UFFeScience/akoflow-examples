@@ -1,0 +1,24 @@
+{
+  "expected_ratios_1_over_spp": {
+    "V(256)/V(1024)": 4.0,
+    "V(64)/V(256)": 4.0
+  },
+  "groups": 4,
+  "levels_spp": [
+    64,
+    256,
+    1024
+  ],
+  "mask_pixels": 15234,
+  "ratios": {
+    "V(256)/V(1024)": 4.026940166943641,
+    "V(64)/V(256)": 4.027771001662935
+  },
+  "se_method": "standard error across 16x16 pixel tiles (descriptive)",
+  "total_pixels": 16384,
+  "variance_luminance_mean_over_mask": [
+    7.811482879486175e-05,
+    1.939405908692691e-05,
+    4.816078283489018e-06
+  ]
+}

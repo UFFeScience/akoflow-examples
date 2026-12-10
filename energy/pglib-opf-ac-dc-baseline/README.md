@@ -1,6 +1,6 @@
 # PGLib-OPF IEEE 14- and 30-bus AC and DC optimal power flow baseline audit
 
-Hub v1: [public workflow and run](HUB_URL) · `HUB_URI`
+Hub v1: [public workflow and run](https://hub.akoflow.com/o/akoflow/community-explorer-issue-77-pglib-opf-ac-dc-baseline?version=1) · `akoflow://hub/publications/2ebbd256-06a8-42b2-81ea-2cd229e1df59/versions/1`
 
 ## 1. Overview
 
@@ -34,7 +34,7 @@ Files move between activities through the AkôFlow execution workspace. The four
 
 ## 4. Run and import
 
-Import the versioned workflow into AkôFlow Desktop from the Hub URI `HUB_URI`. The image is rebuilt from the embedded recipe ([`source/Dockerfile`](source/Dockerfile)): a digest-pinned `julia:1.10-bookworm` with the pinned Julia packages precompiled and the two cases downloaded and hash-verified; this needs network access during image preparation and takes several minutes. Use the 1-slot plan as the reference and the 2-slot plan to place `dc-case14` and `ac-case30` on a second slot.
+Import the versioned workflow into AkôFlow Desktop from the Hub URI `akoflow://hub/publications/2ebbd256-06a8-42b2-81ea-2cd229e1df59/versions/1`. The image is rebuilt from the embedded recipe ([`source/Dockerfile`](source/Dockerfile)): a digest-pinned `julia:1.10-bookworm` with the pinned Julia packages precompiled and the two cases downloaded and hash-verified; this needs network access during image preparation and takes several minutes. Use the 1-slot plan as the reference and the 2-slot plan to place `dc-case14` and `ac-case30` on a second slot.
 
 From a checkout with the AkôFlow daemon API available, [`run.sh`](run.sh) registers the workflow and plan and runs the preflight; set `AKOFLOW_SUBMIT=1` to submit and `AKOFLOW_PROFILE=two-slot` for the 2-slot plan. Plans: [`plan-one-slot.yaml`](plan-one-slot.yaml), [`plan-two-slot.yaml`](plan-two-slot.yaml). Build registration: [`evidence/build-registration.json`](evidence/build-registration.json). Prerequisites: Docker, 4 logical CPUs and about 1 GiB of free memory per concurrent activity.
 

@@ -1,0 +1,741 @@
+name: community-healpix-cosmic-variance-v1
+spec:
+  namespace: community-explorer
+  activities:
+    - name: prepare
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-78e9f5213e83a69d383a139392af43ddafa20b33d8afaf4a13dcb50793cf45ab}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, prepare]
+    - name: batch-00
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-78e9f5213e83a69d383a139392af43ddafa20b33d8afaf4a13dcb50793cf45ab}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, batch, "0"]
+    - name: batch-01
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-78e9f5213e83a69d383a139392af43ddafa20b33d8afaf4a13dcb50793cf45ab}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, batch, "1"]
+    - name: batch-02
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-78e9f5213e83a69d383a139392af43ddafa20b33d8afaf4a13dcb50793cf45ab}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, batch, "2"]
+    - name: batch-03
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-78e9f5213e83a69d383a139392af43ddafa20b33d8afaf4a13dcb50793cf45ab}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, batch, "3"]
+    - name: batch-04
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-78e9f5213e83a69d383a139392af43ddafa20b33d8afaf4a13dcb50793cf45ab}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, batch, "4"]
+    - name: batch-05
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-78e9f5213e83a69d383a139392af43ddafa20b33d8afaf4a13dcb50793cf45ab}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, batch, "5"]
+    - name: batch-06
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-78e9f5213e83a69d383a139392af43ddafa20b33d8afaf4a13dcb50793cf45ab}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, batch, "6"]
+    - name: batch-07
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-78e9f5213e83a69d383a139392af43ddafa20b33d8afaf4a13dcb50793cf45ab}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, batch, "7"]
+    - name: batch-08
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-78e9f5213e83a69d383a139392af43ddafa20b33d8afaf4a13dcb50793cf45ab}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, batch, "8"]
+    - name: batch-09
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-78e9f5213e83a69d383a139392af43ddafa20b33d8afaf4a13dcb50793cf45ab}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, batch, "9"]
+    - name: batch-10
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-78e9f5213e83a69d383a139392af43ddafa20b33d8afaf4a13dcb50793cf45ab}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, batch, "10"]
+    - name: batch-11
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-78e9f5213e83a69d383a139392af43ddafa20b33d8afaf4a13dcb50793cf45ab}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, batch, "11"]
+    - name: batch-12
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-78e9f5213e83a69d383a139392af43ddafa20b33d8afaf4a13dcb50793cf45ab}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, batch, "12"]
+    - name: batch-13
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-78e9f5213e83a69d383a139392af43ddafa20b33d8afaf4a13dcb50793cf45ab}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, batch, "13"]
+    - name: batch-14
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-78e9f5213e83a69d383a139392af43ddafa20b33d8afaf4a13dcb50793cf45ab}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, batch, "14"]
+    - name: batch-15
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-78e9f5213e83a69d383a139392af43ddafa20b33d8afaf4a13dcb50793cf45ab}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, batch, "15"]
+    - name: batch-16
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-78e9f5213e83a69d383a139392af43ddafa20b33d8afaf4a13dcb50793cf45ab}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, batch, "16"]
+    - name: batch-17
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-78e9f5213e83a69d383a139392af43ddafa20b33d8afaf4a13dcb50793cf45ab}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, batch, "17"]
+    - name: batch-18
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-78e9f5213e83a69d383a139392af43ddafa20b33d8afaf4a13dcb50793cf45ab}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, batch, "18"]
+    - name: batch-19
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-78e9f5213e83a69d383a139392af43ddafa20b33d8afaf4a13dcb50793cf45ab}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, batch, "19"]
+    - name: batch-20
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-78e9f5213e83a69d383a139392af43ddafa20b33d8afaf4a13dcb50793cf45ab}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, batch, "20"]
+    - name: batch-21
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-78e9f5213e83a69d383a139392af43ddafa20b33d8afaf4a13dcb50793cf45ab}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, batch, "21"]
+    - name: batch-22
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-78e9f5213e83a69d383a139392af43ddafa20b33d8afaf4a13dcb50793cf45ab}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, batch, "22"]
+    - name: batch-23
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-78e9f5213e83a69d383a139392af43ddafa20b33d8afaf4a13dcb50793cf45ab}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, batch, "23"]
+    - name: batch-24
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-78e9f5213e83a69d383a139392af43ddafa20b33d8afaf4a13dcb50793cf45ab}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, batch, "24"]
+    - name: batch-25
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-78e9f5213e83a69d383a139392af43ddafa20b33d8afaf4a13dcb50793cf45ab}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, batch, "25"]
+    - name: batch-26
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-78e9f5213e83a69d383a139392af43ddafa20b33d8afaf4a13dcb50793cf45ab}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, batch, "26"]
+    - name: batch-27
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-78e9f5213e83a69d383a139392af43ddafa20b33d8afaf4a13dcb50793cf45ab}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, batch, "27"]
+    - name: batch-28
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-78e9f5213e83a69d383a139392af43ddafa20b33d8afaf4a13dcb50793cf45ab}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, batch, "28"]
+    - name: batch-29
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-78e9f5213e83a69d383a139392af43ddafa20b33d8afaf4a13dcb50793cf45ab}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, batch, "29"]
+    - name: batch-30
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-78e9f5213e83a69d383a139392af43ddafa20b33d8afaf4a13dcb50793cf45ab}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, batch, "30"]
+    - name: batch-31
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-78e9f5213e83a69d383a139392af43ddafa20b33d8afaf4a13dcb50793cf45ab}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, batch, "31"]
+    - name: batch-32
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-78e9f5213e83a69d383a139392af43ddafa20b33d8afaf4a13dcb50793cf45ab}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, batch, "32"]
+    - name: batch-33
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-78e9f5213e83a69d383a139392af43ddafa20b33d8afaf4a13dcb50793cf45ab}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, batch, "33"]
+    - name: batch-34
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-78e9f5213e83a69d383a139392af43ddafa20b33d8afaf4a13dcb50793cf45ab}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, batch, "34"]
+    - name: batch-35
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-78e9f5213e83a69d383a139392af43ddafa20b33d8afaf4a13dcb50793cf45ab}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, batch, "35"]
+    - name: batch-36
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-78e9f5213e83a69d383a139392af43ddafa20b33d8afaf4a13dcb50793cf45ab}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, batch, "36"]
+    - name: batch-37
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-78e9f5213e83a69d383a139392af43ddafa20b33d8afaf4a13dcb50793cf45ab}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, batch, "37"]
+    - name: batch-38
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-78e9f5213e83a69d383a139392af43ddafa20b33d8afaf4a13dcb50793cf45ab}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, batch, "38"]
+    - name: batch-39
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-78e9f5213e83a69d383a139392af43ddafa20b33d8afaf4a13dcb50793cf45ab}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, batch, "39"]
+    - name: batch-40
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-78e9f5213e83a69d383a139392af43ddafa20b33d8afaf4a13dcb50793cf45ab}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, batch, "40"]
+    - name: batch-41
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-78e9f5213e83a69d383a139392af43ddafa20b33d8afaf4a13dcb50793cf45ab}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, batch, "41"]
+    - name: batch-42
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-78e9f5213e83a69d383a139392af43ddafa20b33d8afaf4a13dcb50793cf45ab}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, batch, "42"]
+    - name: batch-43
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-78e9f5213e83a69d383a139392af43ddafa20b33d8afaf4a13dcb50793cf45ab}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, batch, "43"]
+    - name: batch-44
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-78e9f5213e83a69d383a139392af43ddafa20b33d8afaf4a13dcb50793cf45ab}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, batch, "44"]
+    - name: batch-45
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-78e9f5213e83a69d383a139392af43ddafa20b33d8afaf4a13dcb50793cf45ab}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, batch, "45"]
+    - name: batch-46
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-78e9f5213e83a69d383a139392af43ddafa20b33d8afaf4a13dcb50793cf45ab}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, batch, "46"]
+    - name: batch-47
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-78e9f5213e83a69d383a139392af43ddafa20b33d8afaf4a13dcb50793cf45ab}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, batch, "47"]
+    - name: batch-48
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-78e9f5213e83a69d383a139392af43ddafa20b33d8afaf4a13dcb50793cf45ab}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, batch, "48"]
+    - name: batch-49
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-78e9f5213e83a69d383a139392af43ddafa20b33d8afaf4a13dcb50793cf45ab}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, batch, "49"]
+    - name: batch-50
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-78e9f5213e83a69d383a139392af43ddafa20b33d8afaf4a13dcb50793cf45ab}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, batch, "50"]
+    - name: batch-51
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-78e9f5213e83a69d383a139392af43ddafa20b33d8afaf4a13dcb50793cf45ab}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, batch, "51"]
+    - name: batch-52
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-78e9f5213e83a69d383a139392af43ddafa20b33d8afaf4a13dcb50793cf45ab}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, batch, "52"]
+    - name: batch-53
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-78e9f5213e83a69d383a139392af43ddafa20b33d8afaf4a13dcb50793cf45ab}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, batch, "53"]
+    - name: batch-54
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-78e9f5213e83a69d383a139392af43ddafa20b33d8afaf4a13dcb50793cf45ab}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, batch, "54"]
+    - name: batch-55
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-78e9f5213e83a69d383a139392af43ddafa20b33d8afaf4a13dcb50793cf45ab}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, batch, "55"]
+    - name: batch-56
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-78e9f5213e83a69d383a139392af43ddafa20b33d8afaf4a13dcb50793cf45ab}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, batch, "56"]
+    - name: batch-57
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-78e9f5213e83a69d383a139392af43ddafa20b33d8afaf4a13dcb50793cf45ab}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, batch, "57"]
+    - name: batch-58
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-78e9f5213e83a69d383a139392af43ddafa20b33d8afaf4a13dcb50793cf45ab}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, batch, "58"]
+    - name: batch-59
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-78e9f5213e83a69d383a139392af43ddafa20b33d8afaf4a13dcb50793cf45ab}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, batch, "59"]
+    - name: batch-60
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-78e9f5213e83a69d383a139392af43ddafa20b33d8afaf4a13dcb50793cf45ab}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, batch, "60"]
+    - name: batch-61
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-78e9f5213e83a69d383a139392af43ddafa20b33d8afaf4a13dcb50793cf45ab}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, batch, "61"]
+    - name: batch-62
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-78e9f5213e83a69d383a139392af43ddafa20b33d8afaf4a13dcb50793cf45ab}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, batch, "62"]
+    - name: batch-63
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-78e9f5213e83a69d383a139392af43ddafa20b33d8afaf4a13dcb50793cf45ab}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, batch, "63"]
+    - name: reduce
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare, batch-00, batch-01, batch-02, batch-03, batch-04, batch-05, batch-06, batch-07, batch-08, batch-09, batch-10, batch-11, batch-12, batch-13, batch-14, batch-15, batch-16, batch-17, batch-18, batch-19, batch-20, batch-21, batch-22, batch-23, batch-24, batch-25, batch-26, batch-27, batch-28, batch-29, batch-30, batch-31, batch-32, batch-33, batch-34, batch-35, batch-36, batch-37, batch-38, batch-39, batch-40, batch-41, batch-42, batch-43, batch-44, batch-45, batch-46, batch-47, batch-48, batch-49, batch-50, batch-51, batch-52, batch-53, batch-54, batch-55, batch-56, batch-57, batch-58, batch-59, batch-60, batch-61, batch-62, batch-63]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-78e9f5213e83a69d383a139392af43ddafa20b33d8afaf4a13dcb50793cf45ab}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, reduce]
+    - name: report
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare, batch-00, batch-01, batch-02, batch-03, batch-04, batch-05, batch-06, batch-07, batch-08, batch-09, batch-10, batch-11, batch-12, batch-13, batch-14, batch-15, batch-16, batch-17, batch-18, batch-19, batch-20, batch-21, batch-22, batch-23, batch-24, batch-25, batch-26, batch-27, batch-28, batch-29, batch-30, batch-31, batch-32, batch-33, batch-34, batch-35, batch-36, batch-37, batch-38, batch-39, batch-40, batch-41, batch-42, batch-43, batch-44, batch-45, batch-46, batch-47, batch-48, batch-49, batch-50, batch-51, batch-52, batch-53, batch-54, batch-55, batch-56, batch-57, batch-58, batch-59, batch-60, batch-61, batch-62, batch-63, reduce]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-78e9f5213e83a69d383a139392af43ddafa20b33d8afaf4a13dcb50793cf45ab}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, report]
+  dataDependencies: []

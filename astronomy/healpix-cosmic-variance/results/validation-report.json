@@ -1,0 +1,28 @@
+{
+  "checks": {
+    "1_2048_unique_sky_ids": true,
+    "2_packed_normalization_vs_independent_1e-10": true,
+    "3_rebundled_execution_identical": true,
+    "4_ensemble_means_exact_chi2_fwer_1pct": true,
+    "5_map_roundtrip_rms_1e-3": true
+  },
+  "max_packed_vs_independent_relative_difference": 8.97333560946858e-16,
+  "result_sha256": {
+    "ensemble-tests.csv": "f748428c4d751c6e3ad394e9c377cfe431a796384eb4a0e76e945747729a5378",
+    "roundtrip.csv": "974a3fa903a934eb87f71bf1f502bca2e2502dc176da3c6c50125bb4a54b9e1c",
+    "sky-manifest.csv": "b21ea38c0a906861c5b44fc47bbbacbf10fc41d15f0f04473eac247f9ec1befa",
+    "sky-results.csv": "a6ed9254fb0b750481e3a437d051c7d15d872ee5bb9aecf61f32f8835dc7a48f",
+    "spectra-direct.npy": "90d266ac3b4adac01302cea96e362861c4ec5181ff7c27a24c86cb7245f01ec3",
+    "spectra-map.npy": "a4873812729e7f0d7929dc973e1bddd4f52eec0902e50342d8e2d185e36722b1"
+  },
+  "roundtrip_rms_all": 5.2886445926188816e-09,
+  "roundtrip_rms_max_over_l": 8.149403304648686e-09,
+  "variance_inside_calibration_interval": {
+    "16": true,
+    "2": true,
+    "32": true,
+    "4": true,
+    "64": true,
+    "8": true
+  }
+}

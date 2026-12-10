@@ -1,0 +1,29 @@
+{
+  "batches": 64,
+  "checked_multipoles": [
+    2,
+    4,
+    8,
+    16,
+    32,
+    64
+  ],
+  "coefficients": "m=0 real var C_l; m>0 re/im var C_l/2",
+  "family_wise_error": 0.01,
+  "lmax": 64,
+  "map_recovery": "healpy anafast iter=3, no pixel weights, no beam, mask or noise",
+  "master_seed": 42,
+  "multipoles": "2-64",
+  "nside": 64,
+  "ordering": "RING",
+  "skies": 2048,
+  "skies_per_batch": 32,
+  "spectrum": "C_l = 1/[l(l+1)], zero monopole and dipole",
+  "streams": "numpy SeedSequence(42, spawn_key=(sky_id,)) per sky, PCG64",
+  "variance_calibration": "20000 seeded chi-square ensembles, seed 20240601",
+  "versions": {
+    "healpy": "1.18.1",
+    "numpy": "2.4.6",
+    "omp_num_threads": "1"
+  }
+}

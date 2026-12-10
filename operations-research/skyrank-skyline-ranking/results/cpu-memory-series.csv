@@ -1,5 +1,5 @@
 profile,activity,seconds_since_run_start,cumulative_cpu_seconds_estimate,memory_bytes
-one-slot,generate,0.960,0.000,0
+one-slot,generate,0.960,0.000,not collected
 one-slot,rank-algorithms,11.052,0.000,32977715
 one-slot,rank-algorithms,22.123,11.065,32977715
 one-slot,rank-algorithms,33.300,22.281,32977715
@@ -12,9 +12,9 @@ one-slot,null-control,101.760,0.000,33155973
 one-slot,null-control,112.697,10.941,32956743
 one-slot,null-control,123.470,21.745,32956743
 one-slot,null-control,134.208,29.801,27913093
-one-slot,aggregate,148.061,0.000,0
+one-slot,aggregate,148.061,0.000,not collected
 one-slot,render,161.754,0.000,36333158
-two-slot,generate,0.900,0.000,0
+two-slot,generate,0.900,0.000,not collected
 two-slot,distribution-sweep,13.264,0.000,28206694
 two-slot,distribution-sweep,24.446,11.165,29968302
 two-slot,distribution-sweep,34.608,21.173,30041702
@@ -27,5 +27,5 @@ two-slot,null-control,62.553,0.000,33218887
 two-slot,null-control,72.701,10.178,32967229
 two-slot,null-control,82.946,20.418,32967229
 two-slot,null-control,93.862,31.300,27797749
-two-slot,aggregate,108.015,0.000,0
+two-slot,aggregate,108.015,0.000,not collected
 two-slot,render,121.173,0.000,38912655

@@ -89,7 +89,7 @@ for profile, run_id in RUNS.items():
         if not samples:
             series_rows.append([profile, name, "not collected", "not collected", "not collected"])
         for s in samples:
-            series_rows.append([profile, name, f"{s['observedAt'] - t0:.3f}", f"{s['cpuSeconds']:.3f}", s["memoryBytes"]])
+            series_rows.append([profile, name, f"{s['observedAt'] - t0:.3f}", f"{s['cpuSeconds']:.3f}", s["memoryBytes"] or "not collected"])
     run_row = (profile, run["makespanSeconds"], run["completedActivityCount"], run["activityCount"])
     print("run", *run_row)
 with open(root / "results/activity-metrics.csv", "w", newline="") as handle:

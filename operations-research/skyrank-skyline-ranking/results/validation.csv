@@ -1,0 +1,8 @@
+criterion,passed,detail
+cardinality_order_d4,1,correlated 20 < independent 72 < anticorrelated 620
+cardinality_monotone_in_d_independent,1,"independent d=3,4,5 sizes 36/72/157"
+skyline_algorithms_agree_all_tables,1,"brute-force, CoSky and RankSky skyline sizes equal on 9 tables"
+ranking_is_skyline_permutation,1,"dp-idp, cosky, ranksky return complete duplicate-free permutations; deepsky returns 10 distinct skyline ids"
+kendall_tau_in_range,1,"pairwise tau 0.0994, -0.0582, -0.7111"
+null_single_skyline_point,1,skyline size 1
+null_rank1_is_dominator,1,all four methods rank point 1 first

@@ -1,0 +1,49 @@
+{
+  "all_criteria_passed": true,
+  "criteria": [
+    {
+      "detail": "correlated 20 < independent 72 < anticorrelated 620",
+      "name": "cardinality_order_d4",
+      "passed": true
+    },
+    {
+      "detail": "independent d=3,4,5 sizes 36/72/157",
+      "name": "cardinality_monotone_in_d_independent",
+      "passed": true
+    },
+    {
+      "detail": "brute-force, CoSky and RankSky skyline sizes equal on 9 tables",
+      "name": "skyline_algorithms_agree_all_tables",
+      "passed": true
+    },
+    {
+      "detail": "dp-idp, cosky, ranksky return complete duplicate-free permutations; deepsky returns 10 distinct skyline ids",
+      "name": "ranking_is_skyline_permutation",
+      "passed": true
+    },
+    {
+      "detail": "pairwise tau 0.0994, -0.0582, -0.7111",
+      "name": "kendall_tau_in_range",
+      "passed": true
+    },
+    {
+      "detail": "skyline size 1",
+      "name": "null_single_skyline_point",
+      "passed": true
+    },
+    {
+      "detail": "all four methods rank point 1 first",
+      "name": "null_rank1_is_dominator",
+      "passed": true
+    }
+  ],
+  "rows_per_table": 1000,
+  "seed": 42,
+  "sha256": {
+    "agreement.csv": "4335062cb15a0b5b0b58d279ed62f2168e1f86d6cc477c54ae4014106e5239a8",
+    "datasets.csv": "a9043821d71ae6678da30af3659c93c83b9bc5919e104aee302b29a6d5718f9b",
+    "null-control.csv": "3664f18e55d3d9d5dfc6d69e14b250a91f199fa25382fdf5e2d8cea8012e44e2",
+    "rankings.csv": "b9884ad6cfa45e7e5876254450b35a75e44508abb2969aa37fcc24750cfe3970",
+    "sweep-metrics.csv": "5cc5d2a97c2fa5bb2d5be9fc4fd75d7a0b741b24d5e9c70b151a48ee0896529a"
+  }
+}

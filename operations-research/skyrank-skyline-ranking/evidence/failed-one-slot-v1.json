@@ -1,0 +1,32 @@
+{
+  "run": {
+    "id": "community-skyrank-one-slot-v1",
+    "schedulePlanId": "community-skyrank-one-slot-v1",
+    "mode": "real",
+    "seed": 0,
+    "status": "failed",
+    "makespanSeconds": 0,
+    "cost": 0,
+    "failureReason": "activity \"community-skyrank-skyline-ranking-v1-null-control\" failed: local Docker container exited with code 1",
+    "activityCount": 4,
+    "completedActivityCount": 3,
+    "breakdown": {
+      "computeSeconds": 79.84537887573242,
+      "transferSeconds": 0,
+      "queueSeconds": 0,
+      "interferenceSeconds": 0,
+      "overheadSeconds": 0
+    },
+    "transferredBytes": 0,
+    "kind": "workflow",
+    "title": "community-skyrank-one-slot-v1",
+    "workflowId": "community-skyrank-skyline-ranking-v1",
+    "workflowVersionId": "community-skyrank-skyline-ranking-v1-v1",
+    "workflowName": "community-skyrank-skyline-ranking-v1",
+    "environmentNames": [
+      "Community Docker · 4 CPU slots · 960 MiB each"
+    ],
+    "startedAt": "2026-12-10T11:55:32Z",
+    "finishedAt": "2026-12-10T11:59:40Z"
+  }
+}

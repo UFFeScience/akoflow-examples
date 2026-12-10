@@ -1,0 +1,13 @@
+profile,run_id,activity,status,slot,runtime_s,samples,cpu_seconds_estimate,average_cpu_cores,observed_peak_memory_mib
+one-slot,community-skyrank-one-slot-v4,generate,completed,0,1.491,1,0.000,0.000,not collected
+one-slot,community-skyrank-one-slot-v4,rank-algorithms,completed,0,37.433,4,30.662,0.923,31.4
+one-slot,community-skyrank-one-slot-v4,distribution-sweep,completed,0,38.231,4,31.720,1.002,29.5
+one-slot,community-skyrank-one-slot-v4,null-control,completed,0,36.678,4,29.801,0.918,31.6
+one-slot,community-skyrank-one-slot-v4,aggregate,completed,0,1.296,1,0.000,0.000,not collected
+one-slot,community-skyrank-one-slot-v4,render,completed,0,4.733,1,0.000,0.000,34.6
+two-slot,community-skyrank-two-slot-v4,generate,completed,0,1.363,1,0.000,0.000,not collected
+two-slot,community-skyrank-two-slot-v4,distribution-sweep,completed,1,40.456,4,31.308,0.996,35.2
+two-slot,community-skyrank-two-slot-v4,rank-algorithms,completed,0,43.425,4,31.091,0.999,36.8
+two-slot,community-skyrank-two-slot-v4,null-control,completed,1,37.135,4,31.300,1.000,31.7
+two-slot,community-skyrank-two-slot-v4,aggregate,completed,0,1.438,1,0.000,0.000,not collected
+two-slot,community-skyrank-two-slot-v4,render,completed,0,4.580,1,0.000,0.000,37.1

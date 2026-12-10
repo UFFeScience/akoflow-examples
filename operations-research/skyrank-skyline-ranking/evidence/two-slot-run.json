@@ -1,0 +1,81 @@
+{
+  "activities": [
+    {
+      "activityId": "community-skyrank-skyline-ranking-v4-generate",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1796905573.5141501,
+      "startedAt": 1796905572.150921,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-skyrank-skyline-ranking-v4-distribution-sweep",
+      "allocatedResourceId": "community-docker-balanced-slot-1",
+      "attempt": 1,
+      "finishedAt": 1796905624.2227738,
+      "startedAt": 1796905583.7669172,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-skyrank-skyline-ranking-v4-rank-algorithms",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1796905627.8931556,
+      "startedAt": 1796905584.4683948,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-skyrank-skyline-ranking-v4-null-control",
+      "allocatedResourceId": "community-docker-balanced-slot-1",
+      "attempt": 1,
+      "finishedAt": 1796905670.8921049,
+      "startedAt": 1796905633.757418,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-skyrank-skyline-ranking-v4-aggregate",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1796905680.5155385,
+      "startedAt": 1796905679.0773008,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-skyrank-skyline-ranking-v4-render",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1796905696.9263277,
+      "startedAt": 1796905692.3460388,
+      "status": "completed"
+    }
+  ],
+  "run": {
+    "activityCount": 6,
+    "breakdown": {
+      "computeSeconds": 128.39705991744995,
+      "interferenceSeconds": 0,
+      "overheadSeconds": 0,
+      "queueSeconds": 0,
+      "transferSeconds": 6.550740003585815
+    },
+    "completedActivityCount": 6,
+    "cost": 0,
+    "environmentNames": [
+      "Community Docker \u00b7 4 CPU slots \u00b7 960 MiB each"
+    ],
+    "finishedAt": "2026-12-10T12:28:19Z",
+    "id": "community-skyrank-two-slot-v4",
+    "kind": "workflow",
+    "makespanSeconds": 124.7754065990448,
+    "mode": "real",
+    "schedulePlanId": "community-skyrank-two-slot-v4",
+    "seed": 0,
+    "startedAt": "2026-12-10T12:26:06Z",
+    "status": "completed",
+    "title": "community-skyrank-two-slot-v4",
+    "transferredBytes": 3316610,
+    "workflowId": "community-skyrank-skyline-ranking-v4",
+    "workflowName": "community-skyrank-skyline-ranking-v4",
+    "workflowVersionId": "community-skyrank-skyline-ranking-v4-v1"
+  }
+}

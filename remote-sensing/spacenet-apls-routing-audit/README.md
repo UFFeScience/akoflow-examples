@@ -1,6 +1,6 @@
 # SpaceNet APLS routing metric fixture and connectivity audit
 
-Hub v1: [public workflow and run](HUB_URL) · `HUB_URI`
+Hub v1: [public workflow and run](https://hub.akoflow.com/o/akoflow/community-explorer-issue-66-spacenet-apls-routing-audit?version=1) · `akoflow://hub/publications/b34b7332-1202-42a1-89c2-11f78cd55021/versions/1`
 
 ## 1. Overview
 
@@ -32,7 +32,7 @@ The two directions (ground truth onto proposal and proposal onto ground truth) c
 
 ## 4. Run and import
 
-Import the versioned workflow into AkôFlow Desktop from the Hub URI `HUB_URI`. The image is rebuilt from the embedded recipe ([`source/Dockerfile`](source/Dockerfile)); network access is needed at that step for the Debian packages and `utm`. The Dockerfile installs packages in several layers so a slow build can resume.
+Import the versioned workflow into AkôFlow Desktop from the Hub URI `akoflow://hub/publications/b34b7332-1202-42a1-89c2-11f78cd55021/versions/1`. The image is rebuilt from the embedded recipe ([`source/Dockerfile`](source/Dockerfile)); network access is needed at that step for the Debian packages and `utm`. The Dockerfile installs packages in several layers so a slow build can resume.
 
 **Departure from the issue: georeference stub instead of the TIFF.** The metric only reads the image's size, CRS and affine transform. The 2.9 MB TIFF would be embedded in the planning context once per activity and push it past the Hub snapshot limit (24 MiB; the first complete run had a 28 MB context and could not be published). The build context therefore ships [`RGB-PanSharpen_AOI_2_Vegas_img0.tif`](source/upstream/apls/data/images/RGB-PanSharpen_AOI_2_Vegas_img0.tif) as a 10.6 KB zero-filled stub with the same 1300 × 1300 size, EPSG:4326 and transform, and `prepare` verifies those values. Scores with the stub and with the original TIFF were identical to every printed digit in a throwaway run before the final runs. No pixel data of the original is used by the metric.
 

@@ -29,3 +29,17 @@ Each curve minimizes its own conditional surface over the sampled angle values. 
 All five activities completed. The joint grid maximum was at θ₂₃ = 0.7950 rad and Δm²₃₁ = 0.002739 eV². The observed no-oscillation conditional deviance was 6761.22.
 
 [Best grid points](results/best-grid-points.csv) · [Joint likelihood](results/joint-scan.csv) · [Validation](results/validation.csv)
+
+## Execution measurements
+
+[Per-activity metrics](results/activity-metrics.csv) · [CPU and memory time series](results/cpu-memory-series.csv)
+
+The Docker daemon captured the samples listed for each activity. A CPU-time estimate of zero for a single-sample activity does not imply zero CPU use. Memory is the observed peak, not necessarily the true peak. A dash indicates that no memory sample was recorded for that activity.
+
+| Activity | Runtime (s) | Observed memory (MiB) | Samples |
+|---|---:|---:|---:|
+| prepare | 32.29 | 272.2 | 3 |
+| icecube | 217.34 | 2085.9 | 20 |
+| dayabay | 150.14 | 1923.1 | 15 |
+| combine | 5.95 | 73.6 | 1 |
+| render | 116.72 | 1143.8 | 11 |

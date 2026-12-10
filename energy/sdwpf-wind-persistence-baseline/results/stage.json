@@ -1,0 +1,26 @@
+{
+  "days": 245,
+  "duplicate_keys": 0,
+  "expected_rows": 4727520,
+  "horizon_steps": 288,
+  "missing_keys": 0,
+  "origins": 27,
+  "reason_counts_all": {
+    "abnormal": 56688,
+    "missing": 49518,
+    "unknown": 998243,
+    "valid": 3323977,
+    "zero": 299094
+  },
+  "reason_counts_holdout_windows": {
+    "abnormal": 10746,
+    "missing": 1266,
+    "unknown": 201636,
+    "valid": 312728,
+    "zero": 13912
+  },
+  "rows_read": 4727520,
+  "rules": "order missing(Patv|Wspd NaN) > zero(Patv<=0 & Wspd>2.5) > unknown(Patv<0) > abnormal(Ndir outside +-720, Wdir outside +-180, Pab1-3 > 89)",
+  "slots_per_day": 144,
+  "turbines": 134
+}

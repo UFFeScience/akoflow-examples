@@ -1,0 +1,89 @@
+{
+  "activities": [
+    {
+      "activityId": "community-sdwpf-wind-persistence-v1-stage",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1796925807.352183,
+      "startedAt": 1796925794.265304,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-sdwpf-wind-persistence-v1-forecast-constant",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1796925821.787626,
+      "startedAt": 1796925817.46331,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-sdwpf-wind-persistence-v1-forecast-daily",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1796925837.7212048,
+      "startedAt": 1796925833.2835689,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-sdwpf-wind-persistence-v1-fixtures",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1796925851.6110563,
+      "startedAt": 1796925848.3607597,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-sdwpf-wind-persistence-v1-score",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1796925864.3802042,
+      "startedAt": 1796925861.1969142,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-sdwpf-wind-persistence-v1-aggregate",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1796925878.247209,
+      "startedAt": 1796925876.7730644,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-sdwpf-wind-persistence-v1-render",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1796925904.2122903,
+      "startedAt": 1796925895.1897671,
+      "status": "completed"
+    }
+  ],
+  "run": {
+    "activityCount": 7,
+    "breakdown": {
+      "computeSeconds": 38.77908539772034,
+      "interferenceSeconds": 0,
+      "overheadSeconds": 0,
+      "queueSeconds": 0,
+      "transferSeconds": 33.00091505050659
+    },
+    "completedActivityCount": 7,
+    "cost": 0,
+    "environmentNames": [
+      "Community Docker \u00b7 4 CPU slots \u00b7 960 MiB each"
+    ],
+    "finishedAt": "2026-12-10T18:05:09Z",
+    "id": "community-sdwpf-one-slot-r1",
+    "kind": "workflow",
+    "makespanSeconds": 109.9469861984253,
+    "mode": "real",
+    "schedulePlanId": "community-sdwpf-one-slot-v1",
+    "seed": 0,
+    "startedAt": "2026-12-10T17:59:31Z",
+    "status": "completed",
+    "title": "community-sdwpf-one-slot-r1",
+    "transferredBytes": 181753814,
+    "workflowId": "community-sdwpf-wind-persistence-v1",
+    "workflowName": "community-sdwpf-wind-persistence-v1",
+    "workflowVersionId": "community-sdwpf-wind-persistence-v1-v1"
+  }
+}

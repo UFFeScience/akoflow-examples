@@ -1,0 +1,18 @@
+plan:
+  id: community-sdwpf-two-slot-v1
+  workflowVersionId: community-sdwpf-wind-persistence-v1-v1
+  executionScopeId: community-docker-balanced-scope
+  networkTopologyId: community-docker-balanced-topology
+  source: imported
+  algorithm: manual
+  algorithmVersion: "1"
+  objective: custom
+  predicted: {makespanSeconds: 120, cost: 0, feasible: true}
+  assignments:
+    - {id: community-sdwpf-two-slot-v1-000, activityId: community-sdwpf-wind-persistence-v1-stage, resourceId: community-docker-balanced-slot-0, orderOnResource: 0, priority: 0, metadata: {runtimeId: community-docker-balanced-local}}
+    - {id: community-sdwpf-two-slot-v1-001, activityId: community-sdwpf-wind-persistence-v1-forecast-constant, resourceId: community-docker-balanced-slot-0, orderOnResource: 1, priority: 1, metadata: {runtimeId: community-docker-balanced-local}}
+    - {id: community-sdwpf-two-slot-v1-002, activityId: community-sdwpf-wind-persistence-v1-forecast-daily, resourceId: community-docker-balanced-slot-1, orderOnResource: 0, priority: 2, metadata: {runtimeId: community-docker-balanced-local}}
+    - {id: community-sdwpf-two-slot-v1-003, activityId: community-sdwpf-wind-persistence-v1-fixtures, resourceId: community-docker-balanced-slot-1, orderOnResource: 1, priority: 3, metadata: {runtimeId: community-docker-balanced-local}}
+    - {id: community-sdwpf-two-slot-v1-004, activityId: community-sdwpf-wind-persistence-v1-score, resourceId: community-docker-balanced-slot-0, orderOnResource: 2, priority: 4, metadata: {runtimeId: community-docker-balanced-local}}
+    - {id: community-sdwpf-two-slot-v1-005, activityId: community-sdwpf-wind-persistence-v1-aggregate, resourceId: community-docker-balanced-slot-0, orderOnResource: 3, priority: 5, metadata: {runtimeId: community-docker-balanced-local}}
+    - {id: community-sdwpf-two-slot-v1-006, activityId: community-sdwpf-wind-persistence-v1-render, resourceId: community-docker-balanced-slot-0, orderOnResource: 4, priority: 6, metadata: {runtimeId: community-docker-balanced-local}}

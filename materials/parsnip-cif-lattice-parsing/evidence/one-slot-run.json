@@ -1,0 +1,81 @@
+{
+  "activities": [
+    {
+      "activityId": "community-parsnip-cif-lattice-parsing-v1-generate",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1796912348.1574426,
+      "startedAt": 1796912346.6362636,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-parsnip-cif-lattice-parsing-v1-bravais-benchmark",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1796912358.3990834,
+      "startedAt": 1796912357.00965,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-parsnip-cif-lattice-parsing-v1-lattice-sweep",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1796912369.1777284,
+      "startedAt": 1796912367.7267203,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-parsnip-cif-lattice-parsing-v1-null-control",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1796912379.0723324,
+      "startedAt": 1796912377.5451262,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-parsnip-cif-lattice-parsing-v1-aggregate",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1796912390.6419895,
+      "startedAt": 1796912388.007208,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-parsnip-cif-lattice-parsing-v1-render",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1796912407.9473777,
+      "startedAt": 1796912402.973207,
+      "status": "completed"
+    }
+  ],
+  "run": {
+    "activityCount": 6,
+    "breakdown": {
+      "computeSeconds": 13.49777865409851,
+      "interferenceSeconds": 0,
+      "overheadSeconds": 0,
+      "queueSeconds": 0,
+      "transferSeconds": 6.176645517349243
+    },
+    "completedActivityCount": 6,
+    "cost": 0,
+    "environmentNames": [
+      "Community Docker \u00b7 4 CPU slots \u00b7 960 MiB each"
+    ],
+    "finishedAt": "2026-12-10T14:20:10Z",
+    "id": "community-parsnip-one-slot-v1",
+    "kind": "workflow",
+    "makespanSeconds": 61.31111407279968,
+    "mode": "real",
+    "schedulePlanId": "community-parsnip-one-slot-v1",
+    "seed": 0,
+    "startedAt": "2026-12-10T14:17:33Z",
+    "status": "completed",
+    "title": "community-parsnip-one-slot-v1",
+    "transferredBytes": 31140,
+    "workflowId": "community-parsnip-cif-lattice-parsing-v1",
+    "workflowName": "community-parsnip-cif-lattice-parsing-v1",
+    "workflowVersionId": "community-parsnip-cif-lattice-parsing-v1-v1"
+  }
+}

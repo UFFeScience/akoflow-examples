@@ -1,0 +1,25 @@
+{
+  "all_passed": true,
+  "checks": {
+    "A_atom_count_exact": true,
+    "A_dmin_rel_error_le_1e-10": true,
+    "A_volume_rel_error_le_1e-10": true,
+    "B_dmin_over_a_within_1e-10": true,
+    "B_volume_over_a3_within_1e-10": true,
+    "C_Z_equals_1": true,
+    "C_fractional_norm_le_1e-12": true,
+    "C_volume_within_1e-12": true,
+    "cif_inputs_match_manifest_sha256": true
+  },
+  "max_errors": {
+    "A_dmin": 1.57e-16,
+    "A_volume": 3.331e-16,
+    "B_dmin_ratio": 1.57e-16,
+    "B_volume_ratio": 4.441e-16,
+    "C_fractional_norm": 0.0,
+    "C_volume_abs": 0.0
+  },
+  "note": "Bit-identical determinism across independent runs is checked outside the workflow by comparing SHA-256 of metric files.",
+  "parsnip_cif": "1.0.0",
+  "synthetic_data": true
+}

@@ -1,0 +1,13 @@
+profile,run_id,activity,status,slot,runtime_s,samples,cpu_seconds_estimate,average_cpu_cores,observed_peak_memory_mib
+one-slot,community-parsnip-one-slot-v1,generate,completed,0,1.521,1,0.000,0.000,not collected
+one-slot,community-parsnip-one-slot-v1,bravais-benchmark,completed,0,1.389,1,0.000,0.000,not collected
+one-slot,community-parsnip-one-slot-v1,lattice-sweep,completed,0,1.451,1,0.000,0.000,not collected
+one-slot,community-parsnip-one-slot-v1,null-control,completed,0,1.527,1,0.000,0.000,not collected
+one-slot,community-parsnip-one-slot-v1,aggregate,completed,0,2.635,1,0.000,0.000,not collected
+one-slot,community-parsnip-one-slot-v1,render,completed,0,4.974,1,0.000,0.000,38.4
+two-slot,community-parsnip-two-slot-v1,generate,completed,0,1.440,1,0.000,0.000,not collected
+two-slot,community-parsnip-two-slot-v1,lattice-sweep,completed,1,2.400,not collected,not collected,not collected,not collected
+two-slot,community-parsnip-two-slot-v1,bravais-benchmark,completed,0,1.595,not collected,not collected,not collected,not collected
+two-slot,community-parsnip-two-slot-v1,null-control,completed,1,2.337,1,0.000,0.000,not collected
+two-slot,community-parsnip-two-slot-v1,aggregate,completed,0,1.707,1,0.000,0.000,not collected
+two-slot,community-parsnip-two-slot-v1,render,completed,0,5.427,1,0.000,0.000,29.9

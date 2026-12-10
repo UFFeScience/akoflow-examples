@@ -1,6 +1,6 @@
 # HEALPix cosmic-variance audit with 64 independent sky batches
 
-Hub v1: [public workflow and run](HUB_URL) · `HUB_URI`
+Hub v1: [public workflow and run](https://hub.akoflow.com/o/akoflow/community-explorer-issue-89-healpix-cosmic-variance?version=1) · `akoflow://hub/publications/c5f6caa7-bdcf-4d7f-b073-47c8059a73bb/versions/1`
 
 ## 1. Overview
 
@@ -29,7 +29,7 @@ Each activity uses one CPU, a 960 MiB limit and a single thread, and has no netw
 
 ## 4. Run and import
 
-Import the versioned workflow into AkôFlow Desktop from the Hub URI `HUB_URI`. The image is rebuilt from the embedded recipe ([`source/Dockerfile`](source/Dockerfile)): Python 3.11 on a digest-pinned `python:3.11-slim-bookworm`, with the pinned wheels downloaded at image preparation (network needed then).
+Import the versioned workflow into AkôFlow Desktop from the Hub URI `akoflow://hub/publications/c5f6caa7-bdcf-4d7f-b073-47c8059a73bb/versions/1`. The image is rebuilt from the embedded recipe ([`source/Dockerfile`](source/Dockerfile)): Python 3.11 on a digest-pinned `python:3.11-slim-bookworm`, with the pinned wheels downloaded at image preparation (network needed then).
 
 From a checkout with the AkôFlow daemon API available, [`run.sh`](run.sh) registers the workflow and plan and runs the preflight; set `AKOFLOW_SUBMIT=1` to submit and `AKOFLOW_PROFILE=two-slot` for the 2-slot plan. Plans: [`plan-one-slot.yaml`](plan-one-slot.yaml), [`plan-two-slot.yaml`](plan-two-slot.yaml). Build registration: [`evidence/build-registration.json`](evidence/build-registration.json). The simulation code is [`source/study.py`](source/study.py).
 

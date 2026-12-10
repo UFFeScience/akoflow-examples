@@ -1,6 +1,6 @@
 # Reaction paths and transition states with PyDMF on analytical potential surfaces
 
-Hub v1: [public workflow and run](HUB_URL) · `HUB_URI`
+Hub v1: [public workflow and run](https://hub.akoflow.com/o/akoflow/community-explorer-issue-1192-pydmf-reaction-path?version=1) · `akoflow://hub/publications/f912a7d6-0298-4aa2-ae5d-566097ca77bb/versions/1`
 
 ## 1. Overview
 
@@ -37,7 +37,7 @@ Files move between activities through the AkôFlow execution workspace. `muller-
 
 ## 4. Run and import
 
-Import the versioned workflow into AkôFlow Desktop from the Hub URI `HUB_URI`. The image is rebuilt from the embedded recipe: a digest-pinned `mambaorg/micromamba` base, conda-forge packages at the versions listed in [`source/Dockerfile`](source/Dockerfile), and `pydmf` 1.2.2 from PyPI. The first reconstruction takes several minutes because it installs the IPOPT stack, and on the reference host it exceeded the daemon's preparation deadline once even though the build itself finished; rerunning uses the cached image. Use the 1-slot plan as the reference and the 2-slot plan to place `sweep` on a second slot.
+Import the versioned workflow into AkôFlow Desktop from the Hub URI `akoflow://hub/publications/f912a7d6-0298-4aa2-ae5d-566097ca77bb/versions/1`. The image is rebuilt from the embedded recipe: a digest-pinned `mambaorg/micromamba` base, conda-forge packages at the versions listed in [`source/Dockerfile`](source/Dockerfile), and `pydmf` 1.2.2 from PyPI. The first reconstruction takes several minutes because it installs the IPOPT stack, and on the reference host it exceeded the daemon's preparation deadline once even though the build itself finished; rerunning uses the cached image. Use the 1-slot plan as the reference and the 2-slot plan to place `sweep` on a second slot.
 
 From a checkout with the AkôFlow daemon API available, [`run.sh`](run.sh) registers the workflow and plan and runs the preflight; set `AKOFLOW_SUBMIT=1` to submit and `AKOFLOW_PROFILE=two-slot` for the 2-slot plan. Plans: [`plan-one-slot.yaml`](plan-one-slot.yaml), [`plan-two-slot.yaml`](plan-two-slot.yaml). Build registration: [`evidence/build-registration.json`](evidence/build-registration.json). Prerequisites: Docker, 4 logical CPUs, about 1 GiB of free memory per concurrent activity and about 3 GiB of free disk for the image.
 

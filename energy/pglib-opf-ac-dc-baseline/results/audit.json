@@ -1,0 +1,98 @@
+{
+  "case14_ieee-ac": {
+    "bounds": {
+      "angle_diff": 0.0,
+      "pg": 9.960605704071157e-09,
+      "qg": 0.0,
+      "reference_angle": 5.193138460043733e-36,
+      "thermal": 0.0,
+      "vm": 1.0340993394919451e-08
+    },
+    "cost_relative_difference": 0.0,
+    "max_bound_violation": 1.0340993394919451e-08,
+    "max_flow_difference_vs_solver": 7.438494264988549e-15,
+    "max_p_residual": 1.1213252548714081e-14,
+    "max_q_residual": 1.3233858453531866e-13,
+    "published": 2178.1,
+    "published_relative_difference": 8.9937010962756e-06,
+    "recomputed_cost": 2178.080410819642,
+    "solver_objective": 2178.080410819642,
+    "termination": "LOCALLY_SOLVED",
+    "worst_bus_p": 3
+  },
+  "case14_ieee-dc": {
+    "bounds": {
+      "angle_diff": 0.0,
+      "pg": 9.96200838714605e-09,
+      "reference_angle": 0.0,
+      "thermal": 0.0
+    },
+    "cost_relative_difference": 0.0,
+    "max_bound_violation": 9.96200838714605e-09,
+    "max_flow_difference_vs_solver": 3.8163916471489756e-16,
+    "max_p_residual": 6.106226635438361e-16,
+    "max_q_residual": 0.0,
+    "published": 2051.5,
+    "published_relative_difference": 1.2816821724909458e-05,
+    "recomputed_cost": 2051.5262937097687,
+    "solver_objective": 2051.5262937097687,
+    "termination": "LOCALLY_SOLVED",
+    "worst_bus_p": 9
+  },
+  "case14_ieee-perturbation": {
+    "affected_bus_flagged": true,
+    "detected": true,
+    "generator_bus": 1,
+    "injected_pg_p_u": 0.01,
+    "max_p_residual": 0.009999999999995346,
+    "worst_bus_p": 1
+  },
+  "case30_ieee-ac": {
+    "bounds": {
+      "angle_diff": 0.0,
+      "pg": 0.0,
+      "qg": 9.334374495573172e-09,
+      "reference_angle": 1.0720777160880363e-34,
+      "thermal": 6.887426629020865e-09,
+      "vm": 1.0549795703695963e-08
+    },
+    "cost_relative_difference": 0.0,
+    "max_bound_violation": 1.0549795703695963e-08,
+    "max_flow_difference_vs_solver": 3.4486302702418925e-15,
+    "max_p_residual": 4.3576253716537394e-15,
+    "max_q_residual": 6.29704621779581e-15,
+    "published": 8208.5,
+    "published_relative_difference": 1.8795083798484705e-06,
+    "recomputed_cost": 8208.515427944536,
+    "solver_objective": 8208.515427944536,
+    "termination": "LOCALLY_SOLVED",
+    "worst_bus_p": 21
+  },
+  "case30_ieee-dc": {
+    "bounds": {
+      "angle_diff": 0.0,
+      "pg": 0.0,
+      "reference_angle": 2.4623581344545442e-33,
+      "thermal": 1.3767848194845556e-08
+    },
+    "cost_relative_difference": 0.0,
+    "max_bound_violation": 1.3767848194845556e-08,
+    "max_flow_difference_vs_solver": 1.4224732503009818e-15,
+    "max_p_residual": 1.6375789613221059e-15,
+    "max_q_residual": 0.0,
+    "published": 7472.8,
+    "published_relative_difference": 1.955676128771295e-06,
+    "recomputed_cost": 7472.814614376575,
+    "solver_objective": 7472.814614376575,
+    "termination": "LOCALLY_SOLVED",
+    "worst_bus_p": 21
+  },
+  "case30_ieee-perturbation": {
+    "affected_bus_flagged": true,
+    "detected": true,
+    "generator_bus": 1,
+    "injected_pg_p_u": 0.01,
+    "max_p_residual": 0.009999999999999343,
+    "worst_bus_p": 1
+  }
+}

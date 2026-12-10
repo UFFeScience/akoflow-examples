@@ -1,0 +1,66 @@
+{
+  "checks": {
+    "1_manifests_match_issue": true,
+    "2_valid_solver_termination": true,
+    "3_residuals_and_bounds_1e-5": true,
+    "4_recomputed_cost_1e-4": true,
+    "5_objectives_within_0.1pct_of_published": true,
+    "6_checker_detects_perturbation": true
+  },
+  "objectives_usd_per_h": {
+    "case14_ieee-ac": 2178.080410819642,
+    "case14_ieee-dc": 2051.5262937097687,
+    "case30_ieee-ac": 8208.515427944536,
+    "case30_ieee-dc": 7472.814614376575
+  },
+  "published_usd_per_h": {
+    "case14_ieee-ac": 2178.1,
+    "case14_ieee-dc": 2051.5,
+    "case30_ieee-ac": 8208.5,
+    "case30_ieee-dc": 7472.8
+  },
+  "python_numpy": "1.24.2",
+  "relative_difference_to_published": {
+    "case14_ieee-ac": 8.9937010962756e-06,
+    "case14_ieee-dc": 1.2816821724909458e-05,
+    "case30_ieee-ac": 1.8795083798484705e-06,
+    "case30_ieee-dc": 1.955676128771295e-06
+  },
+  "result_sha256": {
+    "audit.json": "04bda20e440d6038fc0283f0677e36f466fa63636052c9c698287db2eda1b818",
+    "case-manifest.json": "34f223d297b3f10bb7ba0f4a1cee570a19da7c3ea52cd7b0e26922e0f1858d61",
+    "comparison.csv": "e9b9e6be9cd42e5274bfff3446f8fbfd517f05da895d34251f646a80ec7ccb05",
+    "residuals.csv": "b6b26a6bcd690affc0c42ca18dbb6b67fe863519a43cab0190a1bdadc7bf369b"
+  },
+  "timings_s": {
+    "case14_ieee-ac": {
+      "first_solve_with_compilation": 41.832076102,
+      "package_load": 12.807819882,
+      "warm_solve": 0.051111023
+    },
+    "case14_ieee-dc": {
+      "first_solve_with_compilation": 21.296646361,
+      "package_load": 4.10065909,
+      "warm_solve": 0.017084644
+    },
+    "case30_ieee-ac": {
+      "first_solve_with_compilation": 42.220475638,
+      "package_load": 4.342314483,
+      "warm_solve": 0.097145835
+    },
+    "case30_ieee-dc": {
+      "first_solve_with_compilation": 20.680166382,
+      "package_load": 4.175879138,
+      "warm_solve": 0.022698962
+    }
+  },
+  "versions": {
+    "Ipopt": "1.4.1",
+    "Ipopt_jll": "300.1400.1300+0",
+    "JSON": "0.21.4",
+    "JuMP": "1.32.1",
+    "MathOptInterface": "1.55.0",
+    "PowerModels": "0.19.9",
+    "julia": "1.10.14"
+  }
+}

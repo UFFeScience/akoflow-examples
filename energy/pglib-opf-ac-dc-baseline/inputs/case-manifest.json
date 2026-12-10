@@ -1,0 +1,48 @@
+{
+  "case14_ieee": {
+    "active_branches": 20,
+    "active_generators": 5,
+    "base_mva": 100.0,
+    "branches": 20,
+    "branches_with_rate_a": 20,
+    "branches_with_tap_or_shift": 3,
+    "buses": 14,
+    "cost_models": [
+      2
+    ],
+    "cost_terms": [
+      3
+    ],
+    "dimensions_match_issue": true,
+    "generators": 5,
+    "published_cost_usd_per_h": {
+      "ac": 2178.1,
+      "dc": 2051.5
+    },
+    "sha256": "bd5c568621de65e4b0922317010868bc7fa94173807faa10ea8fdbbe77c28106",
+    "sha256_matches_issue": true
+  },
+  "case30_ieee": {
+    "active_branches": 41,
+    "active_generators": 6,
+    "base_mva": 100.0,
+    "branches": 41,
+    "branches_with_rate_a": 41,
+    "branches_with_tap_or_shift": 7,
+    "buses": 30,
+    "cost_models": [
+      2
+    ],
+    "cost_terms": [
+      3
+    ],
+    "dimensions_match_issue": true,
+    "generators": 6,
+    "published_cost_usd_per_h": {
+      "ac": 8208.5,
+      "dc": 7472.8
+    },
+    "sha256": "cae3290639d989731d32428aacf30c0b918bc91db73bc54791f3aa62d3f76c70",
+    "sha256_matches_issue": true
+  }
+}

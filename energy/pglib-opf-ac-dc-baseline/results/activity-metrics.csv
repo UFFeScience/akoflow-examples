@@ -1,0 +1,17 @@
+profile,run_id,activity,status,slot,runtime_s,samples,cpu_seconds_estimate,average_cpu_cores,observed_peak_memory_mib
+one-slot,community-pglib-one-slot-r1,validate,completed,0,5.637,not collected,not collected,not collected,not collected
+one-slot,community-pglib-one-slot-r1,ac-case14,completed,0,86.529,7,63.502,0.860,604.4
+one-slot,community-pglib-one-slot-r1,dc-case14,completed,0,44.612,5,42.497,1.005,303.5
+one-slot,community-pglib-one-slot-r1,ac-case30,completed,0,66.396,6,54.825,1.019,367.7
+one-slot,community-pglib-one-slot-r1,dc-case30,completed,0,44.183,5,32.122,0.752,323.1
+one-slot,community-pglib-one-slot-r1,audit,completed,0,1.177,1,0.000,0.000,not collected
+one-slot,community-pglib-one-slot-r1,aggregate,completed,0,0.989,1,0.000,0.000,not collected
+one-slot,community-pglib-one-slot-r1,render,completed,0,3.689,1,0.000,0.000,42.1
+two-slot,community-pglib-two-slot-r1,validate,completed,0,0.926,1,0.000,0.000,not collected
+two-slot,community-pglib-two-slot-r1,dc-case14,completed,1,49.233,5,42.887,1.007,305.5
+two-slot,community-pglib-two-slot-r1,ac-case14,completed,0,70.329,7,66.633,1.008,361.4
+two-slot,community-pglib-two-slot-r1,ac-case30,completed,1,74.963,7,64.862,1.008,414.5
+two-slot,community-pglib-two-slot-r1,dc-case30,completed,0,49.327,5,45.096,1.004,327.2
+two-slot,community-pglib-two-slot-r1,audit,completed,0,1.251,1,0.000,0.000,not collected
+two-slot,community-pglib-two-slot-r1,aggregate,completed,0,1.063,1,0.000,0.000,not collected
+two-slot,community-pglib-two-slot-r1,render,completed,0,4.487,1,0.000,0.000,34.9

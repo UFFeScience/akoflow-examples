@@ -1,0 +1,97 @@
+{
+  "activities": [
+    {
+      "activityId": "community-pglib-opf-v1-validate",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1796929131.744364,
+      "startedAt": 1796929130.818568,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-pglib-opf-v1-dc-case14",
+      "allocatedResourceId": "community-docker-balanced-slot-1",
+      "attempt": 1,
+      "finishedAt": 1796929192.8852053,
+      "startedAt": 1796929143.6525753,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-pglib-opf-v1-ac-case14",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1796929214.6854799,
+      "startedAt": 1796929144.3565598,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-pglib-opf-v1-ac-case30",
+      "allocatedResourceId": "community-docker-balanced-slot-1",
+      "attempt": 1,
+      "finishedAt": 1796929274.7430282,
+      "startedAt": 1796929199.780142,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-pglib-opf-v1-dc-case30",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1796929271.5401511,
+      "startedAt": 1796929222.2128415,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-pglib-opf-v1-audit",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1796929287.3003354,
+      "startedAt": 1796929286.048907,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-pglib-opf-v1-aggregate",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1796929299.338087,
+      "startedAt": 1796929298.2753892,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-pglib-opf-v1-render",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1796929318.9820406,
+      "startedAt": 1796929314.4950173,
+      "status": "completed"
+    }
+  ],
+  "run": {
+    "activityCount": 8,
+    "breakdown": {
+      "computeSeconds": 251.57869148254395,
+      "interferenceSeconds": 0,
+      "overheadSeconds": 0,
+      "queueSeconds": 0,
+      "transferSeconds": 17.579400539398193
+    },
+    "completedActivityCount": 8,
+    "cost": 0,
+    "environmentNames": [
+      "Community Docker \u00b7 4 CPU slots \u00b7 960 MiB each"
+    ],
+    "finishedAt": "2026-12-10T19:02:03Z",
+    "id": "community-pglib-two-slot-r1",
+    "kind": "workflow",
+    "makespanSeconds": 188.1634726524353,
+    "mode": "real",
+    "schedulePlanId": "community-pglib-two-slot-v1",
+    "seed": 0,
+    "startedAt": "2026-12-10T18:58:42Z",
+    "status": "completed",
+    "title": "community-pglib-two-slot-r1",
+    "transferredBytes": 96236,
+    "workflowId": "community-pglib-opf-v1",
+    "workflowName": "community-pglib-opf-v1",
+    "workflowVersionId": "community-pglib-opf-v1-v1"
+  }
+}

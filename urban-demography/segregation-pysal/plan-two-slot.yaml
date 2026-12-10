@@ -1,0 +1,17 @@
+plan:
+  id: community-segregation-two-slot-v4
+  workflowVersionId: community-segregation-pysal-v4-v1
+  executionScopeId: community-docker-balanced-scope
+  networkTopologyId: community-docker-balanced-topology
+  source: imported
+  algorithm: manual
+  algorithmVersion: "1"
+  objective: custom
+  predicted: {makespanSeconds: 120, cost: 0, feasible: true}
+  assignments:
+    - {id: community-segregation-two-slot-v4-000, activityId: community-segregation-pysal-v4-generate, resourceId: community-docker-balanced-slot-0, orderOnResource: 0, priority: 0, metadata: {runtimeId: community-docker-balanced-local}}
+    - {id: community-segregation-two-slot-v4-001, activityId: community-segregation-pysal-v4-indices, resourceId: community-docker-balanced-slot-0, orderOnResource: 1, priority: 1, metadata: {runtimeId: community-docker-balanced-local}}
+    - {id: community-segregation-two-slot-v4-002, activityId: community-segregation-pysal-v4-inference, resourceId: community-docker-balanced-slot-1, orderOnResource: 0, priority: 2, metadata: {runtimeId: community-docker-balanced-local}}
+    - {id: community-segregation-two-slot-v4-003, activityId: community-segregation-pysal-v4-null-control, resourceId: community-docker-balanced-slot-1, orderOnResource: 1, priority: 3, metadata: {runtimeId: community-docker-balanced-local}}
+    - {id: community-segregation-two-slot-v4-004, activityId: community-segregation-pysal-v4-aggregate, resourceId: community-docker-balanced-slot-0, orderOnResource: 2, priority: 4, metadata: {runtimeId: community-docker-balanced-local}}
+    - {id: community-segregation-two-slot-v4-005, activityId: community-segregation-pysal-v4-render, resourceId: community-docker-balanced-slot-0, orderOnResource: 3, priority: 5, metadata: {runtimeId: community-docker-balanced-local}}

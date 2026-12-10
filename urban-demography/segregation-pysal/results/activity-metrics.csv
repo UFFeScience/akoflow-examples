@@ -1,0 +1,13 @@
+profile,run_id,activity,status,slot,runtime_s,samples,cpu_seconds_estimate,average_cpu_cores,observed_peak_memory_mib
+one-slot,community-segregation-one-slot-r5,generate,completed,0,4.198,1,0.000,0.000,26.3
+one-slot,community-segregation-one-slot-r5,indices,completed,0,9.847,1,0.000,0.000,43.3
+one-slot,community-segregation-one-slot-r5,inference,completed,0,19.448,2,10.243,1.005,198.1
+one-slot,community-segregation-one-slot-r5,null-control,completed,0,14.743,2,10.026,1.001,199.1
+one-slot,community-segregation-one-slot-r5,aggregate,completed,0,1.445,1,0.000,0.000,not collected
+one-slot,community-segregation-one-slot-r5,render,completed,0,5.690,1,0.000,0.000,33.8
+two-slot,community-segregation-two-slot-r5,generate,completed,0,2.681,1,0.000,0.000,43.5
+two-slot,community-segregation-two-slot-r5,inference,completed,1,20.776,2,14.257,1.006,198.0
+two-slot,community-segregation-two-slot-r5,indices,completed,0,8.902,1,0.000,0.000,55.0
+two-slot,community-segregation-two-slot-r5,null-control,completed,1,15.575,2,10.648,1.003,198.9
+two-slot,community-segregation-two-slot-r5,aggregate,completed,0,1.397,1,0.000,0.000,not collected
+two-slot,community-segregation-two-slot-r5,render,completed,0,5.237,1,0.000,0.000,35.1

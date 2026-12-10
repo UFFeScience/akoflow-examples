@@ -1,0 +1,70 @@
+name: community-segregation-pysal-v4
+spec:
+  namespace: community-explorer
+  activities:
+    - name: generate
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-f7e6c73643cc19f41dbb88107110a62727ca657378b3779ffb36c85453122752}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, generate]
+    - name: indices
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [generate]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-f7e6c73643cc19f41dbb88107110a62727ca657378b3779ffb36c85453122752}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, indices]
+    - name: inference
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [generate]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-f7e6c73643cc19f41dbb88107110a62727ca657378b3779ffb36c85453122752}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, inference]
+    - name: null-control
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [generate]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-f7e6c73643cc19f41dbb88107110a62727ca657378b3779ffb36c85453122752}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, "null"]
+    - name: aggregate
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [indices, inference, null-control]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-f7e6c73643cc19f41dbb88107110a62727ca657378b3779ffb36c85453122752}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, aggregate]
+    - name: render
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [generate, indices, inference, null-control, aggregate]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-f7e6c73643cc19f41dbb88107110a62727ca657378b3779ffb36c85453122752}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, render]
+  dataDependencies: []

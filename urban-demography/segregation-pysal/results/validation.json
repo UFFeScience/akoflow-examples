@@ -1,0 +1,69 @@
+{
+  "all_passed": false,
+  "criteria": {
+    "1_D_clustered_gt_D_gradient_gt_0.10": true,
+    "1_SD_clustered_gt_SD_gradient": true,
+    "1_clustered_D_ge_0.70": true,
+    "1_clustered_SD_ge_0.65": true,
+    "2_uniform_D_zero": true,
+    "2_uniform_H_zero": true,
+    "2_uniform_p_ge_0.10": false,
+    "3_clustered_p_le_0.02_at_500": true,
+    "3_mc_se_decreases_100_to_500": true,
+    "4_decomposition_identity_1e-6": true
+  },
+  "supplementary": {
+    "note": "Criterion 2_uniform_p_ge_0.10 uses the library two-tailed p_value; observed D=0 lies below the null mean (small-population upward bias of D), so the two-tailed test flags it. The one-sided upper-tail p tests whether segregation exceeds the null.",
+    "uniform_p_upper_one_sided_ge_0.10": true
+  },
+  "values": {
+    "decomposition": {
+      "D_1": 0.80368,
+      "D_2": 0.8024400051356161,
+      "abs_difference": 0.0012399948643838643,
+      "c_a": 0.0012461616775368833,
+      "c_s": -6.166813153019035e-06,
+      "identity_residual": 0.0024799897287677286,
+      "identity_residual_vs_abs": 0.0,
+      "observed_difference": -0.0012399948643838643
+    },
+    "indices": {
+      "clustered.D": 0.80368,
+      "clustered.H": 0.308292964632,
+      "clustered.SD": 0.729253099415,
+      "clustered.xPx": 0.82308864,
+      "gradient.D": 0.196195953909,
+      "gradient.H": 0.01661033517,
+      "gradient.SD": 0.168611158587,
+      "gradient.xPx": 0.331295363974,
+      "shifted.D": 0.802440005136,
+      "shifted.H": 0.307249091246,
+      "shifted.SD": 0.726787958352,
+      "shifted.xPx": 0.822154147668
+    },
+    "mc_se": [
+      0.00019638710073050452,
+      0.00011977500127372357,
+      8.643191164553406e-05
+    ],
+    "p_value_500": 0.0,
+    "uniform": {
+      "indices": {
+        "D": 0.0,
+        "H": 0.0,
+        "SD": 0.0,
+        "xPx": 0.3
+      },
+      "permutation": {
+        "iterations": 500,
+        "mc_standard_error_of_null_mean": 9.305694208792576e-05,
+        "n_sim": 500,
+        "null_mean": 0.027430923809523812,
+        "null_std": 0.0020808164828686323,
+        "observed_D": 0.0,
+        "p_upper_one_sided": 1.0,
+        "p_value": 0.0
+      }
+    }
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "activities": [
+    {
+      "activityId": "community-segregation-pysal-v4-generate",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1796908737.0794396,
+      "startedAt": 1796908732.8816025,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-segregation-pysal-v4-indices",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1796908755.3757293,
+      "startedAt": 1796908745.5290651,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-segregation-pysal-v4-inference",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1796908781.7074873,
+      "startedAt": 1796908762.2592533,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-segregation-pysal-v4-null-control",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1796908804.0282,
+      "startedAt": 1796908789.2847795,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-segregation-pysal-v4-aggregate",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1796908813.5284183,
+      "startedAt": 1796908812.083377,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-segregation-pysal-v4-render",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1796908833.5712128,
+      "startedAt": 1796908827.8815792,
+      "status": "completed"
+    }
+  ],
+  "run": {
+    "activityCount": 6,
+    "breakdown": {
+      "computeSeconds": 55.37083077430725,
+      "interferenceSeconds": 0,
+      "overheadSeconds": 0,
+      "queueSeconds": 0,
+      "transferSeconds": 6.089682579040527
+    },
+    "completedActivityCount": 6,
+    "cost": 0,
+    "environmentNames": [
+      "Community Docker \u00b7 4 CPU slots \u00b7 960 MiB each"
+    ],
+    "finishedAt": "2026-12-10T13:20:36Z",
+    "id": "community-segregation-one-slot-r5",
+    "kind": "workflow",
+    "makespanSeconds": 100.68961024284363,
+    "mode": "real",
+    "schedulePlanId": "community-segregation-one-slot-v4",
+    "seed": 0,
+    "startedAt": "2026-12-10T13:18:17Z",
+    "status": "completed",
+    "title": "community-segregation-one-slot-r5",
+    "transferredBytes": 594211,
+    "workflowId": "community-segregation-pysal-v4",
+    "workflowName": "community-segregation-pysal-v4",
+    "workflowVersionId": "community-segregation-pysal-v4-v1"
+  }
+}

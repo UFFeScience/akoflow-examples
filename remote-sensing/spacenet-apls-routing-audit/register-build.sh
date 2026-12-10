@@ -20,7 +20,7 @@ with target.open('wb') as raw, gzip.GzipFile(filename='',mode='wb',fileobj=raw,c
 PY
 
 if curl --fail -sS -H "Authorization: Bearer $token" \
-  "$api/workflow-definitions/community-spacenet-apls-routing-v2/" > "$tmp/existing-workflow.json" 2>/dev/null; then
+  "$api/workflow-definitions/community-spacenet-apls-routing-v3/" > "$tmp/existing-workflow.json" 2>/dev/null; then
   build_id=$("$jq_bin" -er '.version.activities[0].command.executable.source.artifactBuildRef' "$tmp/existing-workflow.json")
   curl --fail-with-body -sS -H "Authorization: Bearer $token" \
     "$api/artifact-builds/$build_id/" > "$tmp/response.json"

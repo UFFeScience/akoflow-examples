@@ -1,89 +1,89 @@
 {
   "activities": [
     {
-      "activityId": "community-spacenet-apls-routing-v2-prepare",
+      "activityId": "community-spacenet-apls-routing-v3-prepare",
       "allocatedResourceId": "community-docker-balanced-slot-0",
       "attempt": 1,
-      "finishedAt": 1796943359.982739,
-      "startedAt": 1796943335.9090958,
+      "finishedAt": 1796944474.7146058,
+      "startedAt": 1796944464.715106,
       "status": "completed"
     },
     {
-      "activityId": "community-spacenet-apls-routing-v2-apls-snap-02",
+      "activityId": "community-spacenet-apls-routing-v3-apls-snap-02",
       "allocatedResourceId": "community-docker-balanced-slot-0",
       "attempt": 1,
-      "finishedAt": 1796943431.8233619,
-      "startedAt": 1796943384.746907,
+      "finishedAt": 1796944517.0775614,
+      "startedAt": 1796944484.241082,
       "status": "completed"
     },
     {
-      "activityId": "community-spacenet-apls-routing-v2-apls-snap-04",
+      "activityId": "community-spacenet-apls-routing-v3-apls-snap-04",
       "allocatedResourceId": "community-docker-balanced-slot-0",
       "attempt": 1,
-      "finishedAt": 1796943467.6719708,
-      "startedAt": 1796943445.3549123,
+      "finishedAt": 1796944542.8898728,
+      "startedAt": 1796944525.3230348,
       "status": "completed"
     },
     {
-      "activityId": "community-spacenet-apls-routing-v2-apls-snap-08",
+      "activityId": "community-spacenet-apls-routing-v3-apls-snap-08",
       "allocatedResourceId": "community-docker-balanced-slot-0",
       "attempt": 1,
-      "finishedAt": 1796943500.46172,
-      "startedAt": 1796943476.9403484,
+      "finishedAt": 1796944568.8282893,
+      "startedAt": 1796944551.8939886,
       "status": "completed"
     },
     {
-      "activityId": "community-spacenet-apls-routing-v2-controls",
+      "activityId": "community-spacenet-apls-routing-v3-controls",
       "allocatedResourceId": "community-docker-balanced-slot-0",
       "attempt": 1,
-      "finishedAt": 1796943519.743767,
-      "startedAt": 1796943510.256493,
+      "finishedAt": 1796944582.5745695,
+      "startedAt": 1796944577.333163,
       "status": "completed"
     },
     {
-      "activityId": "community-spacenet-apls-routing-v2-reduce",
+      "activityId": "community-spacenet-apls-routing-v3-reduce",
       "allocatedResourceId": "community-docker-balanced-slot-0",
       "attempt": 1,
-      "finishedAt": 1796943534.89538,
-      "startedAt": 1796943533.643599,
+      "finishedAt": 1796944595.7052662,
+      "startedAt": 1796944591.749864,
       "status": "completed"
     },
     {
-      "activityId": "community-spacenet-apls-routing-v2-report",
+      "activityId": "community-spacenet-apls-routing-v3-report",
       "allocatedResourceId": "community-docker-balanced-slot-0",
       "attempt": 1,
-      "finishedAt": 1796943558.4996786,
-      "startedAt": 1796943555.6213984,
+      "finishedAt": 1796944614.4651358,
+      "startedAt": 1796944610.1833622,
       "status": "completed"
     }
   ],
   "run": {
     "activityCount": 7,
     "breakdown": {
-      "computeSeconds": 130.6058633327484,
+      "computeSeconds": 90.8157000541687,
       "interferenceSeconds": 0,
       "overheadSeconds": 0,
       "queueSeconds": 0,
-      "transferSeconds": 11.045402526855469
+      "transferSeconds": 9.771038293838501
     },
     "completedActivityCount": 7,
     "cost": 0,
     "environmentNames": [
       "Community Docker \u00b7 4 CPU slots \u00b7 960 MiB each"
     ],
-    "finishedAt": "2026-12-10T22:59:23Z",
-    "id": "community-apls-one-slot-r3",
+    "finishedAt": "2026-12-10T23:16:57Z",
+    "id": "community-apls-one-slot-r4",
     "kind": "workflow",
-    "makespanSeconds": 222.59058284759521,
+    "makespanSeconds": 149.7500298023224,
     "mode": "real",
-    "schedulePlanId": "community-apls-one-slot-v2",
+    "schedulePlanId": "community-apls-one-slot-v3",
     "seed": 0,
-    "startedAt": "2026-12-10T22:33:48Z",
+    "startedAt": "2026-12-10T23:10:54Z",
     "status": "completed",
-    "title": "community-apls-one-slot-r3",
-    "transferredBytes": 53479,
-    "workflowId": "community-spacenet-apls-routing-v2",
-    "workflowName": "community-spacenet-apls-routing-v2",
-    "workflowVersionId": "community-spacenet-apls-routing-v2-v1"
+    "title": "community-apls-one-slot-r4",
+    "transferredBytes": 56506,
+    "workflowId": "community-spacenet-apls-routing-v3",
+    "workflowName": "community-spacenet-apls-routing-v3",
+    "workflowVersionId": "community-spacenet-apls-routing-v3-v1"
   }
 }

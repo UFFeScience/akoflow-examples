@@ -1,4 +1,4 @@
-name: community-spacenet-apls-routing-v2
+name: community-spacenet-apls-routing-v3
 spec:
   namespace: community-explorer
   activities:
@@ -8,7 +8,7 @@ spec:
       memoryLimit: 960Mi
       command:
         executable:
-          source: {type: build, artifactBuildRef: recipe-build-8a89b888efa5bcc8e49bedf153eadf891e17588f9efc24913d1918c78467f3f2}
+          source: {type: build, artifactBuildRef: recipe-build-f366e9e8b0994cb2aee41922474f478cfa8748800e36fda4fe8ca90403d374bc}
           delivery: {strategy: auto, targetFormat: oci}
         entrypoint: python3
         arguments: [/app/study.py, prepare]
@@ -19,7 +19,7 @@ spec:
       dependsOn: [prepare]
       command:
         executable:
-          source: {type: build, artifactBuildRef: recipe-build-8a89b888efa5bcc8e49bedf153eadf891e17588f9efc24913d1918c78467f3f2}
+          source: {type: build, artifactBuildRef: recipe-build-f366e9e8b0994cb2aee41922474f478cfa8748800e36fda4fe8ca90403d374bc}
           delivery: {strategy: auto, targetFormat: oci}
         entrypoint: python3
         arguments: [/app/study.py, apls, snap-02]
@@ -30,7 +30,7 @@ spec:
       dependsOn: [prepare]
       command:
         executable:
-          source: {type: build, artifactBuildRef: recipe-build-8a89b888efa5bcc8e49bedf153eadf891e17588f9efc24913d1918c78467f3f2}
+          source: {type: build, artifactBuildRef: recipe-build-f366e9e8b0994cb2aee41922474f478cfa8748800e36fda4fe8ca90403d374bc}
           delivery: {strategy: auto, targetFormat: oci}
         entrypoint: python3
         arguments: [/app/study.py, apls, snap-04]
@@ -41,7 +41,7 @@ spec:
       dependsOn: [prepare]
       command:
         executable:
-          source: {type: build, artifactBuildRef: recipe-build-8a89b888efa5bcc8e49bedf153eadf891e17588f9efc24913d1918c78467f3f2}
+          source: {type: build, artifactBuildRef: recipe-build-f366e9e8b0994cb2aee41922474f478cfa8748800e36fda4fe8ca90403d374bc}
           delivery: {strategy: auto, targetFormat: oci}
         entrypoint: python3
         arguments: [/app/study.py, apls, snap-08]
@@ -52,7 +52,7 @@ spec:
       dependsOn: [prepare]
       command:
         executable:
-          source: {type: build, artifactBuildRef: recipe-build-8a89b888efa5bcc8e49bedf153eadf891e17588f9efc24913d1918c78467f3f2}
+          source: {type: build, artifactBuildRef: recipe-build-f366e9e8b0994cb2aee41922474f478cfa8748800e36fda4fe8ca90403d374bc}
           delivery: {strategy: auto, targetFormat: oci}
         entrypoint: python3
         arguments: [/app/study.py, controls]
@@ -63,7 +63,7 @@ spec:
       dependsOn: [prepare, apls-snap-02, apls-snap-04, apls-snap-08, controls]
       command:
         executable:
-          source: {type: build, artifactBuildRef: recipe-build-8a89b888efa5bcc8e49bedf153eadf891e17588f9efc24913d1918c78467f3f2}
+          source: {type: build, artifactBuildRef: recipe-build-f366e9e8b0994cb2aee41922474f478cfa8748800e36fda4fe8ca90403d374bc}
           delivery: {strategy: auto, targetFormat: oci}
         entrypoint: python3
         arguments: [/app/study.py, reduce]
@@ -74,7 +74,7 @@ spec:
       dependsOn: [prepare, apls-snap-02, apls-snap-04, apls-snap-08, controls, reduce]
       command:
         executable:
-          source: {type: build, artifactBuildRef: recipe-build-8a89b888efa5bcc8e49bedf153eadf891e17588f9efc24913d1918c78467f3f2}
+          source: {type: build, artifactBuildRef: recipe-build-f366e9e8b0994cb2aee41922474f478cfa8748800e36fda4fe8ca90403d374bc}
           delivery: {strategy: auto, targetFormat: oci}
         entrypoint: python3
         arguments: [/app/study.py, report]

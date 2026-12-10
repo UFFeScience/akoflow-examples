@@ -61,13 +61,30 @@
       "sha256": "2289b8fa394e723fb0308f3dcb0ac6f1ee377d6c747e35c57757b4966e6a144f"
     },
     "images/RGB-PanSharpen_AOI_2_Vegas_img0.tif": {
-      "bytes": 2889592,
-      "git_blob_sha1": "0c8762faf8fd79948918085f20ea898ced3cc041",
-      "matches_recorded": true,
-      "sha256": "b8edfac12f8760722fedd18d646d38f5fb9b65ac7140014dbf4276989d408b3f"
+      "bytes": 10642,
+      "georeference_matches_original": true,
+      "georeference_read": {
+        "crs": "EPSG:4326",
+        "height": 1300,
+        "transform": [
+          2.7000000000043656e-06,
+          0.0,
+          -115.1706276,
+          0.0,
+          -2.7000000769233496e-06,
+          36.2406177
+        ],
+        "width": 1300
+      },
+      "original_not_shipped": {
+        "bytes": 2889592,
+        "sha256": "b8edfac12f8760722fedd18d646d38f5fb9b65ac7140014dbf4276989d408b3f"
+      },
+      "role": "georeference stub (zero-filled, same size, CRS and transform as the original)",
+      "sha256": "db41cffbca7f86f979eddf67423fa353f119eb4a546622716cdcc6dbbf0b6455"
     }
   },
-  "image_for_crs": "RGB-PanSharpen_AOI_2_Vegas_img0.tif",
+  "image_for_crs": "RGB-PanSharpen_AOI_2_Vegas_img0.tif (georeference stub)",
   "pickled_graphs": {
     "ground_truth_randomized": {
       "edges": 90,

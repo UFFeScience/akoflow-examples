@@ -10,8 +10,11 @@ ARCHIVED = {"gt_onto_prop": 0.7973714316363272, "prop_onto_gt": 0.68374888202544
 FIXTURES = {  # file -> (bytes, sha256) recorded from the pinned checkout
     "gt_json_prop_wkt/ground_truth_randomized/AOI_2_Vegas_img0.geojson": (18526, "8b12a218dcbc97eb482ab854b68588384925a1c758a48c7ad51a80e5cc83aba1"),
     "gt_json_prop_wkt/proposal/sn3_sample_submission_albu.csv": (6481, "2289b8fa394e723fb0308f3dcb0ac6f1ee377d6c747e35c57757b4966e6a144f"),
-    "images/RGB-PanSharpen_AOI_2_Vegas_img0.tif": (2889592, "b8edfac12f8760722fedd18d646d38f5fb9b65ac7140014dbf4276989d408b3f"),
 }
+# The 2.9 MB RGB TIFF of the fixture is not shipped (the planning context embeds the build context once per activity and would exceed the Hub snapshot limit).
+# Only its georeferencing is used by the metric, so a zero-filled stub with identical size, CRS and transform is shipped instead.
+ORIGINAL_TIF = {"bytes": 2889592, "sha256": "b8edfac12f8760722fedd18d646d38f5fb9b65ac7140014dbf4276989d408b3f"}
+TIF_GEOREF = {"width": 1300, "height": 1300, "crs": "EPSG:4326", "transform": [2.7000000000043656e-06, 0.0, -115.1706276, 0.0, -2.7000000769233496e-06, 36.2406177]}
 SETTINGS = {"snap-02": 2, "snap-04": 4, "snap-08": 8}   # max_snap_dist = topo_hole_size (metres)
 BUNDLE = ("fixture-manifest.json", "apls-scores.csv", "control-results.json", "validation-report.json", "run-log-tails.txt", "scores-snap-02.csv", "scores-snap-04.csv", "scores-snap-08.csv")
 
@@ -48,6 +51,14 @@ def prepare():
         got = (p.stat().st_size, sha256(p))
         files[rel] = {"bytes": got[0], "sha256": got[1], "git_blob_sha1": git_blob(p), "matches_recorded": got == (size, digest)}
         ok &= files[rel]["matches_recorded"]
+    import rasterio
+    with rasterio.open(data / "images/RGB-PanSharpen_AOI_2_Vegas_img0.tif") as r:
+        got = {"width": r.width, "height": r.height, "crs": r.crs.to_string(), "transform": list(tuple(r.transform))[:6]}
+    stub_ok = got == TIF_GEOREF
+    ok &= stub_ok
+    files["images/RGB-PanSharpen_AOI_2_Vegas_img0.tif"] = {"role": "georeference stub (zero-filled, same size, CRS and transform as the original)", "bytes": (data / "images/RGB-PanSharpen_AOI_2_Vegas_img0.tif").stat().st_size,
+                                                           "sha256": sha256(data / "images/RGB-PanSharpen_AOI_2_Vegas_img0.tif"), "georeference_read": got,
+                                                           "georeference_matches_original": stub_ok, "original_not_shipped": ORIGINAL_TIF}
     graphs = {}
     for role in ("ground_truth_randomized", "proposal"):
         g = nx.read_gpickle(data / "gt_pkl_prop_pkl" / role / "RGB-PanSharpen_AOI_2_Vegas_img0.gpickle")
@@ -57,7 +68,7 @@ def prepare():
     compat = json.loads((APP / "compat-report.json").read_text())
     dump("fixture-manifest.json", {"upstream_commit": "4a78807cafde62b773e3a1190177526853c61207", "files": files, "all_files_match_issue": ok,
                                    "pickled_graphs": graphs, "compat_patch": compat, "units": "metres (edge 'length' in projected UTM metres)",
-                                   "weight": "length", "image_for_crs": "RGB-PanSharpen_AOI_2_Vegas_img0.tif"})
+                                   "weight": "length", "image_for_crs": "RGB-PanSharpen_AOI_2_Vegas_img0.tif (georeference stub)"})
     print("prepared", ok, graphs)
 
 
@@ -148,7 +159,7 @@ def reduce_():
     ctrl = json.loads(locate("control-results.json").read_text())
     dev = {k: ref[key] - ARCHIVED[k] for k, key in (("gt_onto_prop", "APLS_gt_onto_prop"), ("prop_onto_gt", "APLS_prop_onto_gt"), ("total", "APLS"))}
     harm = max(abs(combine(r["APLS_gt_onto_prop"], r["APLS_prop_onto_gt"]) - r["APLS"]) for r in res.values())
-    checks = {"1_fixture_files_match_recorded_hashes_and_sizes": manifest["all_files_match_issue"],
+    checks = {"1_fixture_files_and_georeference_match_recorded_values": manifest["all_files_match_issue"],
               "2_no_missing_edge_weights": all(g["edges_missing_length"] == 0 for g in manifest["pickled_graphs"].values()),
               "3_harmonic_mean_matches_upstream_combined_1e-6": harm <= TOL,
               "4_synthetic_path_controls_match_independent_expectation": ctrl["all_match"]

@@ -19,8 +19,8 @@ create() {
 }
 
 case "$profile" in
-  one-slot) plan_file=plan-one-slot.yaml; plan_id=community-apls-one-slot-v2 ;;
-  two-slot) plan_file=plan-two-slot.yaml; plan_id=community-apls-two-slot-v2 ;;
+  one-slot) plan_file=plan-one-slot.yaml; plan_id=community-apls-one-slot-v3 ;;
+  two-slot) plan_file=plan-two-slot.yaml; plan_id=community-apls-two-slot-v3 ;;
   *) echo 'AKOFLOW_PROFILE must be one-slot or two-slot' >&2; exit 2 ;;
 esac
 
@@ -29,7 +29,7 @@ create schedule-plans/import "$plan_file"
 request GET environments/community-docker-balanced > "$tmp/environment.json"
 request GET execution-scopes/community-docker-balanced-scope > "$tmp/scope.json"
 request GET network-topologies/community-docker-balanced-topology > "$tmp/topology.json"
-request GET workflow-definitions/community-spacenet-apls-routing-v2 > "$tmp/workflow.json"
+request GET workflow-definitions/community-spacenet-apls-routing-v3 > "$tmp/workflow.json"
 request GET "schedule-plans/$plan_id" > "$tmp/plan.json"
 
 "$jq_bin" -n --arg run_id "$run_id" --slurpfile env "$tmp/environment.json" \

@@ -6,7 +6,7 @@
     "total": 0.7362019410731921
   },
   "checks": {
-    "1_fixture_files_match_recorded_hashes_and_sizes": true,
+    "1_fixture_files_and_georeference_match_recorded_values": true,
     "2_no_missing_edge_weights": true,
     "3_harmonic_mean_matches_upstream_combined_1e-6": true,
     "4_synthetic_path_controls_match_independent_expectation": true,

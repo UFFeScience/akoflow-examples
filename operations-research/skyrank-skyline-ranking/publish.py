@@ -26,7 +26,24 @@ def call(path, value=None, method=None):
         raise SystemExit(f"Hub API {error.code} {path}: {error.read().decode()}") from None
 
 
+def readme_for(uri, url):
+    text = (root / "README.md").read_text()
+    tree = raw.replace("raw.githubusercontent.com", "github.com").replace(f"/{commit}/", f"/tree/{commit}/")
+    for folder in ("assets/", "results/", "inputs-synthetic/", "evidence/", "source/"):
+        text = text.replace(f"]({folder})", f"]({tree}{folder})")  # directory links
+        text = text.replace(f"]({folder}", f"]({raw}{folder}")  # file links
+    for name in ("run.sh", "plan-one-slot.yaml", "plan-two-slot.yaml"):
+        text = text.replace(f"]({name})", f"]({raw}{name})")
+    return text.replace("HUB_URI", uri).replace("HUB_URL", url)
+
+
+import sys
 if receipt_path.exists() and json.loads(receipt_path.read_text()).get("runId") == run_id:
+    if "--readme-only" in sys.argv:
+        saved = json.loads(receipt_path.read_text())
+        call(f"hub/publications/{saved['publicationId']}/", {"readme": readme_for(saved["uri"].rsplit("/", 2)[0] + "/versions/" + str(saved["version"]), saved["url"] + "?version=" + str(saved["version"])), "visibility": "public", "acknowledgePublic": True}, method="PATCH")
+        print("Hub README updated")
+        raise SystemExit(0)
     print(receipt_path.read_text())
     raise SystemExit(0)
 status = call("hub/status/")
@@ -36,15 +53,6 @@ if not status.get("connected") or identity.get("projectId") != project_id or ide
 run = call(f"execution-runs/{run_id}/")
 if run["run"].get("status") != "completed" or len(run.get("activities", [])) != activities or any(a.get("status") != "completed" for a in run["activities"]):
     raise SystemExit("The run must have all activities completed before publication")
-
-
-def readme_for(uri, url):
-    text = (root / "README.md").read_text()
-    for folder in ("assets/", "results/", "inputs-synthetic/", "evidence/", "source/"):
-        text = text.replace(f"]({folder}", f"]({raw}{folder}")
-    for name in ("run.sh", "plan-one-slot.yaml", "plan-two-slot.yaml"):
-        text = text.replace(f"]({name})", f"]({raw}{name})")
-    return text.replace("HUB_URI", uri).replace("HUB_URL", url)
 
 
 publications = call("hub/publications/")

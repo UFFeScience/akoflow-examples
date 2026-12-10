@@ -1,0 +1,81 @@
+name: community-spacenet-apls-routing-v2
+spec:
+  namespace: community-explorer
+  activities:
+    - name: prepare
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-8a89b888efa5bcc8e49bedf153eadf891e17588f9efc24913d1918c78467f3f2}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python3
+        arguments: [/app/study.py, prepare]
+    - name: apls-snap-02
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-8a89b888efa5bcc8e49bedf153eadf891e17588f9efc24913d1918c78467f3f2}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python3
+        arguments: [/app/study.py, apls, snap-02]
+    - name: apls-snap-04
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-8a89b888efa5bcc8e49bedf153eadf891e17588f9efc24913d1918c78467f3f2}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python3
+        arguments: [/app/study.py, apls, snap-04]
+    - name: apls-snap-08
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-8a89b888efa5bcc8e49bedf153eadf891e17588f9efc24913d1918c78467f3f2}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python3
+        arguments: [/app/study.py, apls, snap-08]
+    - name: controls
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-8a89b888efa5bcc8e49bedf153eadf891e17588f9efc24913d1918c78467f3f2}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python3
+        arguments: [/app/study.py, controls]
+    - name: reduce
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare, apls-snap-02, apls-snap-04, apls-snap-08, controls]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-8a89b888efa5bcc8e49bedf153eadf891e17588f9efc24913d1918c78467f3f2}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python3
+        arguments: [/app/study.py, reduce]
+    - name: report
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare, apls-snap-02, apls-snap-04, apls-snap-08, controls, reduce]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-8a89b888efa5bcc8e49bedf153eadf891e17588f9efc24913d1918c78467f3f2}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python3
+        arguments: [/app/study.py, report]
+  dataDependencies: []

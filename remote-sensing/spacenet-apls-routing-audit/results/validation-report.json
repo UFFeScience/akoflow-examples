@@ -1,0 +1,28 @@
+{
+  "archived_match_within_1e-6": false,
+  "archived_scores_from_upstream_sample_output": {
+    "gt_onto_prop": 0.7973714316363272,
+    "prop_onto_gt": 0.6837488820254419,
+    "total": 0.7362019410731921
+  },
+  "checks": {
+    "1_fixture_files_match_recorded_hashes_and_sizes": true,
+    "2_no_missing_edge_weights": true,
+    "3_harmonic_mean_matches_upstream_combined_1e-6": true,
+    "4_synthetic_path_controls_match_independent_expectation": true,
+    "5_all_scores_finite_in_unit_interval": true
+  },
+  "deviation_reference_minus_archived": {
+    "gt_onto_prop": 0.013717559930575107,
+    "prop_onto_gt": 0.024366894265882233,
+    "total": 0.019910629208502284
+  },
+  "max_abs_harmonic_difference": 5.551115123125783e-17,
+  "note": "The archived sample output does not state its input mode, library versions or settings; a compatibility-patched upstream run on modern libraries is a different measurement.",
+  "reference_scores": {
+    "APLS": 0.7561125702816944,
+    "APLS_gt_onto_prop": 0.8110889915669023,
+    "APLS_prop_onto_gt": 0.7081157762913242
+  },
+  "reference_setting": "snap-04 (max_snap_dist 4 m, topo_hole_size 4 m)"
+}

@@ -1,0 +1,18 @@
+plan:
+  id: community-apls-two-slot-v2
+  workflowVersionId: community-spacenet-apls-routing-v2-v1
+  executionScopeId: community-docker-balanced-scope
+  networkTopologyId: community-docker-balanced-topology
+  source: imported
+  algorithm: manual
+  algorithmVersion: "1"
+  objective: custom
+  predicted: {makespanSeconds: 200, cost: 0, feasible: true}
+  assignments:
+    - {id: community-apls-two-slot-v2-000, activityId: community-spacenet-apls-routing-v2-prepare, resourceId: community-docker-balanced-slot-0, orderOnResource: 0, priority: 0, metadata: {runtimeId: community-docker-balanced-local}}
+    - {id: community-apls-two-slot-v2-001, activityId: community-spacenet-apls-routing-v2-apls-snap-02, resourceId: community-docker-balanced-slot-0, orderOnResource: 1, priority: 1, metadata: {runtimeId: community-docker-balanced-local}}
+    - {id: community-apls-two-slot-v2-002, activityId: community-spacenet-apls-routing-v2-apls-snap-04, resourceId: community-docker-balanced-slot-1, orderOnResource: 0, priority: 2, metadata: {runtimeId: community-docker-balanced-local}}
+    - {id: community-apls-two-slot-v2-003, activityId: community-spacenet-apls-routing-v2-apls-snap-08, resourceId: community-docker-balanced-slot-0, orderOnResource: 2, priority: 3, metadata: {runtimeId: community-docker-balanced-local}}
+    - {id: community-apls-two-slot-v2-004, activityId: community-spacenet-apls-routing-v2-controls, resourceId: community-docker-balanced-slot-1, orderOnResource: 1, priority: 4, metadata: {runtimeId: community-docker-balanced-local}}
+    - {id: community-apls-two-slot-v2-005, activityId: community-spacenet-apls-routing-v2-reduce, resourceId: community-docker-balanced-slot-0, orderOnResource: 3, priority: 5, metadata: {runtimeId: community-docker-balanced-local}}
+    - {id: community-apls-two-slot-v2-006, activityId: community-spacenet-apls-routing-v2-report, resourceId: community-docker-balanced-slot-0, orderOnResource: 4, priority: 6, metadata: {runtimeId: community-docker-balanced-local}}

@@ -1,0 +1,123 @@
+== snap-02
+Total time to compute metric: 0.29460906982421875 seconds
+APLS Metric =  0.30556554047846485
+
+Computing TOPO Metric...
+0 Origin node: 10134
+20 Origin node: 10001
+40 Origin node: 10130
+60 Origin node: 10063
+TOPO metric:
+  total time elapsed to compute TOPO and make plots: 4.868297576904297 seconds
+  total precison: 0.15112540192926044
+  total recall: 0.036181678214010776
+  total f1: 0.05838509316770186
+TOPO Metric subgraph_radius, interval: 150 30
+TOPO Metric = (141, 792, 3756, 0.15112540192926044, 0.036181678214010776, 0.05838509316770186) for 1000 nodes, subgraph_radius = 150
+
+Computing sp Metric...
+(0, '/', 1000)
+(100, '/', 1000)
+(200, '/', 1000)
+(300, '/', 1000)
+(400, '/', 1000)
+(500, '/', 1000)
+(600, '/', 1000)
+(700, '/', 1000)
+(800, '/', 1000)
+(900, '/', 1000)
+sp metric:
+('  total time elapsed to compute sp:', 0.6201262474060059, 'seconds')
+sp_length_buffer: 0.05
+sp Metric = 0.03 for 1000 routes, length buffer = 0.05
+Ground truth total length of edges (km): 4.461288
+Proposal total length of edges (km): 4.748369337454776
+Total time to create graphs and compute metric: 7.237322807312012 seconds
+('C_arr:', [['outroot', 'APLS', 'APLS_gt_onto_prop', 'APLS_prop_onto_gt', 'topo_tp_tot', 'topo_fp_tot', 'topo_fn_tot', 'topo_precision', 'topo_recall', 'topo_f1', 'sp_metric', 'tot_meters_gt', 'tot_meters_p'], ['RGB-PanSharpen_AOI_2_Vegas_img0', 0.30556554047846485, 0.29216135360925743, 0.3202588222809134, 141, 792, 3756, 0.15112540192926044, 0.036181678214010776, 0.05838509316770186, 0.03, 4461.288, 4748.3693374547765]])
+('Time to compute metric:', 7.237437725067139, 'seconds')
+('N input images:', 1)
+Save to csv: /app/outputs/run-snap-02/weight=length/gt_pkl_prop_pkl/scores__max_snap=2m_hole=2.0m.csv
+len df: 3
+('Tot APLS = np.mean(APLS_arr:', 0.20371036031897657)
+== snap-04
+Total time to compute metric: 0.5885210037231445 seconds
+APLS Metric =  0.7561125702816944
+
+Computing TOPO Metric...
+0 Origin node: 10047
+20 Origin node: 10009
+40 Origin node: 10017
+60 Origin node: 10131
+TOPO metric:
+  total time elapsed to compute TOPO and make plots: 7.938915491104126 seconds
+  total precison: 0.6934935981186308
+  total recall: 0.6370619299087854
+  total f1: 0.6640810709370699
+TOPO Metric subgraph_radius, interval: 150 30
+TOPO Metric = (2654, 1173, 1512, 0.6934935981186308, 0.6370619299087854, 0.6640810709370699) for 1000 nodes, subgraph_radius = 150
+
+Computing sp Metric...
+(0, '/', 1000)
+(100, '/', 1000)
+(200, '/', 1000)
+(300, '/', 1000)
+(400, '/', 1000)
+(500, '/', 1000)
+(600, '/', 1000)
+(700, '/', 1000)
+(800, '/', 1000)
+(900, '/', 1000)
+sp metric:
+('  total time elapsed to compute sp:', 0.8260877132415771, 'seconds')
+sp_length_buffer: 0.05
+sp Metric = 0.461 for 1000 routes, length buffer = 0.05
+Ground truth total length of edges (km): 4.461288
+Proposal total length of edges (km): 4.748369337454776
+Total time to create graphs and compute metric: 10.975959062576294 seconds
+('C_arr:', [['outroot', 'APLS', 'APLS_gt_onto_prop', 'APLS_prop_onto_gt', 'topo_tp_tot', 'topo_fp_tot', 'topo_fn_tot', 'topo_precision', 'topo_recall', 'topo_f1', 'sp_metric', 'tot_meters_gt', 'tot_meters_p'], ['RGB-PanSharpen_AOI_2_Vegas_img0', 0.7561125702816944, 0.8110889915669023, 0.7081157762913242, 2654, 1173, 1512, 0.6934935981186308, 0.6370619299087854, 0.6640810709370699, 0.461, 4461.288, 4748.3693374547765]])
+('Time to compute metric:', 10.976062059402466, 'seconds')
+('N input images:', 1)
+Save to csv: /app/outputs/run-snap-04/weight=length/gt_pkl_prop_pkl/scores__max_snap=4m_hole=4.0m.csv
+len df: 3
+('Tot APLS = np.mean(APLS_arr:', 0.5040750468544629)
+== snap-08
+Total time to compute metric: 0.5725598335266113 seconds
+APLS Metric =  0.8186454762856531
+
+Computing TOPO Metric...
+0 Origin node: 10051
+20 Origin node: 10128
+40 Origin node: 10121
+60 Origin node: 10014
+TOPO metric:
+  total time elapsed to compute TOPO and make plots: 9.130388498306274 seconds
+  total precison: 0.8359197186012829
+  total recall: 0.9401908308121946
+  total f1: 0.8849945235487404
+TOPO Metric subgraph_radius, interval: 150 30
+TOPO Metric = (4040, 793, 257, 0.8359197186012829, 0.9401908308121946, 0.8849945235487404) for 1000 nodes, subgraph_radius = 150
+
+Computing sp Metric...
+(0, '/', 1000)
+(100, '/', 1000)
+(200, '/', 1000)
+(300, '/', 1000)
+(400, '/', 1000)
+(500, '/', 1000)
+(600, '/', 1000)
+(700, '/', 1000)
+(800, '/', 1000)
+(900, '/', 1000)
+sp metric:
+('  total time elapsed to compute sp:', 0.870945930480957, 'seconds')
+sp_length_buffer: 0.05
+sp Metric = 0.64 for 1000 routes, length buffer = 0.05
+Ground truth total length of edges (km): 4.461288
+Proposal total length of edges (km): 4.748369337454776
+Total time to create graphs and compute metric: 12.242489576339722 seconds
+('C_arr:', [['outroot', 'APLS', 'APLS_gt_onto_prop', 'APLS_prop_onto_gt', 'topo_tp_tot', 'topo_fp_tot', 'topo_fn_tot', 'topo_precision', 'topo_recall', 'topo_f1', 'sp_metric', 'tot_meters_gt', 'tot_meters_p'], ['RGB-PanSharpen_AOI_2_Vegas_img0', 0.8186454762856531, 0.8938344754919509, 0.7551246889426542, 4040, 793, 257, 0.8359197186012829, 0.9401908308121946, 0.8849945235487404, 0.64, 4461.288, 4748.3693374547765]])
+('Time to compute metric:', 12.242588996887207, 'seconds')
+('N input images:', 1)
+Save to csv: /app/outputs/run-snap-08/weight=length/gt_pkl_prop_pkl/scores__max_snap=8m_hole=8.0m.csv
+len df: 3
+('Tot APLS = np.mean(APLS_arr:', 0.5457636508571021)

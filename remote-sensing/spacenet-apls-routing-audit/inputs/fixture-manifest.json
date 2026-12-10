@@ -1,0 +1,90 @@
+{
+  "all_files_match_issue": true,
+  "compat_patch": {
+    "changed_files": [
+      "apls.py",
+      "apls_plots.py",
+      "apls_utils.py",
+      "graphTools.py",
+      "osmnx_funcs.py",
+      "sp_metric.py",
+      "topo_metric.py"
+    ],
+    "node_attr_replacements": 23,
+    "reasons": [
+      "DataFrame.append removed (pandas 2 API drift): use concat",
+      "GeoDataFrame needs an active geometry column before crs assignment; crs is a pyproj CRS object, converted with to_dict() where the legacy code expects a dict",
+      "nx.connected_component_subgraphs removed in networkx 2.4: use subgraph(c).copy()",
+      "add_travel_time returned None when the speed key is missing, which breaks length-weighted scoring: skip the edge instead",
+      "Graph.node[...] removed in networkx 2.4: use .nodes[...]"
+    ],
+    "sha256_patched": {
+      "__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "apls.py": "40510a6c86036e8a4bab7a8e1fde59cdf9174495ed6f1e94b8cfcfc9e182ff9b",
+      "apls_plots.py": "38d3249616274c2783dc6c09d0ed7df7bf5dfae61a8a67c922bad852dc1c4407",
+      "apls_utils.py": "abd96baee972dc75fce0a507e48e86fdcce043e384874a44acd3ac99bdf7d0a1",
+      "create_spacenet_masks.py": "1b798d827b7a0d51785ac26671c55f98eba45b1525637df19d9fb8d5c8c00d04",
+      "graphTools.py": "e63443e7a992f9d1a6291b333b2f2f8095bf8bd8fdaa9e29b64fe441d2c977a7",
+      "gt_graph_to_wkt.py": "06a77dd004755d3c97c9bc947b702a5dcd780b9c24f8b57e3821dcc2a6db921b",
+      "osmnx_funcs.py": "574146d6764519c60f0ca040d0cbd5aad9117add0f2294773cfc7d8ef41b01af",
+      "road_speed.py": "45da995e8e6a632ca7304289df8477bd35179ab650b70b98a32ad9e8c8202b9b",
+      "sp_metric.py": "85cc0ce120a04c575b72ff9d1c116d2b4e4bd24d30fa18d50dfdcf48be82d56d",
+      "topo_metric.py": "288a5a3fee45bf33236c1349c5e9d18a99596808adeae48b1f196b2add878798",
+      "wkt_to_G.py": "83af4ce24abb12f7dd68f33fd08aadcf87dac06ef3965578b36daa6639a2f243"
+    },
+    "sha256_pristine": {
+      "__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "apls.py": "7f42bff9391f56d9939db6689424d42aad44e40b89d6cb933b101ae3d5ae5a3a",
+      "apls_plots.py": "49010c356ae6fd9a417638d1cc1983d882a8c50f0ba9afbee7bc4f9b42774c56",
+      "apls_utils.py": "27a3270f1309ad49eb453b13c1b571abf5f9c913bf48c560c560ba9198d99319",
+      "create_spacenet_masks.py": "1b798d827b7a0d51785ac26671c55f98eba45b1525637df19d9fb8d5c8c00d04",
+      "graphTools.py": "a118b147e6a6722e8e68724e4da05d8981f0072c73be10f4e3fcb48301c45ad3",
+      "gt_graph_to_wkt.py": "06a77dd004755d3c97c9bc947b702a5dcd780b9c24f8b57e3821dcc2a6db921b",
+      "osmnx_funcs.py": "ca5c370df7b04af203b217c9661f5f9d6127cfd72e935b2b7d3c8533fc8815fc",
+      "road_speed.py": "45da995e8e6a632ca7304289df8477bd35179ab650b70b98a32ad9e8c8202b9b",
+      "sp_metric.py": "12db21bd5574aa0fbbc3a980366ee8a89fb312aab7d39306db2b63d9e073abca",
+      "topo_metric.py": "9427ecd3a6b94eae17154fb7f0670b2fbb0b21bac8f53fd78c4a894dcd5dbe12",
+      "wkt_to_G.py": "83af4ce24abb12f7dd68f33fd08aadcf87dac06ef3965578b36daa6639a2f243"
+    }
+  },
+  "files": {
+    "gt_json_prop_wkt/ground_truth_randomized/AOI_2_Vegas_img0.geojson": {
+      "bytes": 18526,
+      "git_blob_sha1": "41aa43037b0155e7463be4d387465e9e119a882b",
+      "matches_recorded": true,
+      "sha256": "8b12a218dcbc97eb482ab854b68588384925a1c758a48c7ad51a80e5cc83aba1"
+    },
+    "gt_json_prop_wkt/proposal/sn3_sample_submission_albu.csv": {
+      "bytes": 6481,
+      "git_blob_sha1": "f4e4dc0826c74fa066be2655073830014e6c39ab",
+      "matches_recorded": true,
+      "sha256": "2289b8fa394e723fb0308f3dcb0ac6f1ee377d6c747e35c57757b4966e6a144f"
+    },
+    "images/RGB-PanSharpen_AOI_2_Vegas_img0.tif": {
+      "bytes": 2889592,
+      "git_blob_sha1": "0c8762faf8fd79948918085f20ea898ced3cc041",
+      "matches_recorded": true,
+      "sha256": "b8edfac12f8760722fedd18d646d38f5fb9b65ac7140014dbf4276989d408b3f"
+    }
+  },
+  "image_for_crs": "RGB-PanSharpen_AOI_2_Vegas_img0.tif",
+  "pickled_graphs": {
+    "ground_truth_randomized": {
+      "edges": 90,
+      "edges_missing_length": 0,
+      "nodes": 71,
+      "total_length_m": 4461.288,
+      "type": "MultiGraph"
+    },
+    "proposal": {
+      "edges": 108,
+      "edges_missing_length": 0,
+      "nodes": 83,
+      "total_length_m": 4748.369,
+      "type": "MultiGraph"
+    }
+  },
+  "units": "metres (edge 'length' in projected UTM metres)",
+  "upstream_commit": "4a78807cafde62b773e3a1190177526853c61207",
+  "weight": "length"
+}

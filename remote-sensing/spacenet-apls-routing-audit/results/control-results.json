@@ -1,0 +1,67 @@
+{
+  "all_match": true,
+  "cases": [
+    {
+      "abs_diff": 0.0,
+      "case": "identical",
+      "independent_expectation": 1.0,
+      "n_routes": 6,
+      "route_diffs": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "score": 1.0
+    },
+    {
+      "abs_diff": 0.0,
+      "case": "disconnected",
+      "independent_expectation": 0.33333333333333337,
+      "n_routes": 6,
+      "route_diffs": [
+        0.0,
+        1.0,
+        1.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "score": 0.33333333333333337
+    },
+    {
+      "abs_diff": 0.0,
+      "case": "longer-path 1.5x",
+      "independent_expectation": 0.5,
+      "n_routes": 6,
+      "route_diffs": [
+        0.0,
+        0.5,
+        1.0,
+        0.0,
+        1.0,
+        0.5
+      ],
+      "score": 0.5
+    },
+    {
+      "abs_diff": 0.0,
+      "case": "much-longer 5x",
+      "independent_expectation": 0.33333333333333337,
+      "n_routes": 6,
+      "route_diffs": [
+        0.0,
+        1.0,
+        1.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "score": 0.33333333333333337
+    }
+  ],
+  "gt_chain": "A-B-C, edges 100 m each; all six ordered pairs of A, B, C are control pairs",
+  "tolerance": 1e-12
+}

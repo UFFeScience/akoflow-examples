@@ -1,0 +1,81 @@
+{
+  "activities": [
+    {
+      "activityId": "community-pydmf-reaction-path-v2-setup",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1796911572.0869493,
+      "startedAt": 1796911569.9736934,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-pydmf-reaction-path-v2-muller-brown",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1796911588.549224,
+      "startedAt": 1796911582.4434078,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-pydmf-reaction-path-v2-sweep",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1796911609.298294,
+      "startedAt": 1796911596.2668512,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-pydmf-reaction-path-v2-double-well",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1796911623.0797286,
+      "startedAt": 1796911618.577484,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-pydmf-reaction-path-v2-aggregate",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1796911633.4731295,
+      "startedAt": 1796911632.4120376,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-pydmf-reaction-path-v2-render",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1796911657.3232718,
+      "startedAt": 1796911647.4890947,
+      "status": "completed"
+    }
+  ],
+  "run": {
+    "activityCount": 6,
+    "breakdown": {
+      "computeSeconds": 36.64802861213684,
+      "interferenceSeconds": 0,
+      "overheadSeconds": 0,
+      "queueSeconds": 0,
+      "transferSeconds": 7.259804964065552
+    },
+    "completedActivityCount": 6,
+    "cost": 0,
+    "environmentNames": [
+      "Community Docker \u00b7 4 CPU slots \u00b7 960 MiB each"
+    ],
+    "finishedAt": "2026-12-10T14:07:40Z",
+    "id": "community-pydmf-one-slot-r3",
+    "kind": "workflow",
+    "makespanSeconds": 87.34957838058472,
+    "mode": "real",
+    "schedulePlanId": "community-pydmf-one-slot-v2",
+    "seed": 0,
+    "startedAt": "2026-12-10T14:04:06Z",
+    "status": "completed",
+    "title": "community-pydmf-one-slot-r3",
+    "transferredBytes": 72980,
+    "workflowId": "community-pydmf-reaction-path-v2",
+    "workflowName": "community-pydmf-reaction-path-v2",
+    "workflowVersionId": "community-pydmf-reaction-path-v2-v1"
+  }
+}

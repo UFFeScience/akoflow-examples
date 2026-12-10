@@ -1,0 +1,10 @@
+criterion,passed,detail
+A1_refined_saddle_within_1e-2_of_reference,1,distance 0.000e+00
+A2_saddle_energy_within_0.5,1,energy difference 0.000e+00
+A3_gradient_norm_le_1e-3,1,gradient norm 3.742e-14
+A4_exactly_one_negative_hessian_eigenvalue,1,"eigenvalues [-750.862662573589, 490.2407077441461]"
+B1_barrier_stable_N13_vs_N9_le_0.25_dmf_estimate,0,|dE(13)-dE(9)| = 0.3612 at beta 10 (max-image barrier)
+B2_all_sweep_outputs_finite,1,"9 (beta, N) runs"
+C1_double_well_saddle_xy_le_1e-4,1,"refined saddle [-1.80411256428881e-26, 1.5776269179923474e-13]"
+C2_double_well_barrier_error_le_1e-4,1,barrier error 0.000e+00
+C3_double_well_path_transverse_le_1e-4,0,max |y(s)| = 1.577e-01

@@ -1,0 +1,81 @@
+{
+  "activities": [
+    {
+      "activityId": "community-pydmf-reaction-path-v2-setup",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1796911705.6968217,
+      "startedAt": 1796911704.368765,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-pydmf-reaction-path-v2-sweep",
+      "allocatedResourceId": "community-docker-balanced-slot-1",
+      "attempt": 1,
+      "finishedAt": 1796911730.934183,
+      "startedAt": 1796911715.8335855,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-pydmf-reaction-path-v2-muller-brown",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1796911720.7648242,
+      "startedAt": 1796911717.7554457,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-pydmf-reaction-path-v2-double-well",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1796911734.9892776,
+      "startedAt": 1796911730.1742604,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-pydmf-reaction-path-v2-aggregate",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1796911746.2002919,
+      "startedAt": 1796911745.1514397,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-pydmf-reaction-path-v2-render",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1796911766.027641,
+      "startedAt": 1796911760.3614893,
+      "status": "completed"
+    }
+  ],
+  "run": {
+    "activityCount": 6,
+    "breakdown": {
+      "computeSeconds": 30.968053579330444,
+      "interferenceSeconds": 0,
+      "overheadSeconds": 0,
+      "queueSeconds": 0,
+      "transferSeconds": 7.0367724895477295
+    },
+    "completedActivityCount": 6,
+    "cost": 0,
+    "environmentNames": [
+      "Community Docker \u00b7 4 CPU slots \u00b7 960 MiB each"
+    ],
+    "finishedAt": "2026-12-10T14:09:29Z",
+    "id": "community-pydmf-two-slot-r3",
+    "kind": "workflow",
+    "makespanSeconds": 61.658875942230225,
+    "mode": "real",
+    "schedulePlanId": "community-pydmf-two-slot-v2",
+    "seed": 0,
+    "startedAt": "2026-12-10T14:08:16Z",
+    "status": "completed",
+    "title": "community-pydmf-two-slot-r3",
+    "transferredBytes": 72980,
+    "workflowId": "community-pydmf-reaction-path-v2",
+    "workflowName": "community-pydmf-reaction-path-v2",
+    "workflowVersionId": "community-pydmf-reaction-path-v2-v1"
+  }
+}

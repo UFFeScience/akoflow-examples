@@ -1,0 +1,40 @@
+{
+  "barrier_dmf": 1.0497612588343423,
+  "barrier_error_dmf_image": 0.04976125883434235,
+  "barrier_error_refined": 0.0,
+  "beta": 10.0,
+  "dmf_image_saddle_error": 0.1577359483984902,
+  "finite": true,
+  "hessian_eigenvalues": [
+    -3.9999999996,
+    4.0
+  ],
+  "ipopt_status": 0,
+  "max_abs_y": 0.1577359483984902,
+  "max_energy": 1.0497612588343423,
+  "max_index": 100,
+  "max_point": [
+    1.8041124150158794e-16,
+    0.1577359483984902
+  ],
+  "negative_eigenvalues": 1,
+  "nmove": 9,
+  "path_length": 2.029909551028708,
+  "reactant_energy": 0.0,
+  "refined_energy": 1.0,
+  "refined_gradient_norm": 6.31050767196939e-13,
+  "refined_saddle": [
+    -1.80411256428881e-26,
+    1.5776269179923474e-13
+  ],
+  "refined_saddle_error": 1.5776269179923474e-13,
+  "supplementary_tight_tolerance": {
+    "barrier_error_dmf_image": 1.0782109255202954e-05,
+    "dmf_image_saddle_error": 0.002321864472281646,
+    "dual_inf_tol": 0.001,
+    "ipopt_status": 0,
+    "max_abs_y": 0.003770650879619084,
+    "nmove": 13,
+    "nsegs": 8
+  }
+}

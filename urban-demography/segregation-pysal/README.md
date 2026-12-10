@@ -1,6 +1,6 @@
 # Urban segregation indices, permutation inference and decomposition with PySAL segregation
 
-Hub v1: [public workflow and run](HUB_URL) · `HUB_URI`
+Hub v1: [public workflow and run](https://hub.akoflow.com/o/akoflow/community-explorer-issue-1189-segregation-pysal?version=1) · `akoflow://hub/publications/c83f5d2c-0aaf-401a-89fd-13abb5411710/versions/1`
 
 ## 1. Overview
 
@@ -35,7 +35,7 @@ Files move between activities through the AkôFlow execution workspace. `indices
 
 ## 4. Run and import
 
-Import the versioned workflow into AkôFlow Desktop from the Hub URI `HUB_URI`. The image is rebuilt from the embedded recipe: Python 3.12 on a digest-pinned `python:3.12-slim-bookworm` with the pinned packages listed in [`source/Dockerfile`](source/Dockerfile). Use the 1-slot plan as the reference and the 2-slot plan to place `inference` and `null-control` on a second slot.
+Import the versioned workflow into AkôFlow Desktop from the Hub URI `akoflow://hub/publications/c83f5d2c-0aaf-401a-89fd-13abb5411710/versions/1`. The image is rebuilt from the embedded recipe: Python 3.12 on a digest-pinned `python:3.12-slim-bookworm` with the pinned packages listed in [`source/Dockerfile`](source/Dockerfile). Use the 1-slot plan as the reference and the 2-slot plan to place `inference` and `null-control` on a second slot.
 
 From a checkout with the AkôFlow daemon API available, [`run.sh`](run.sh) registers the workflow and plan and runs the preflight; set `AKOFLOW_SUBMIT=1` to submit and `AKOFLOW_PROFILE=two-slot` for the 2-slot plan. Plans: [`plan-one-slot.yaml`](plan-one-slot.yaml), [`plan-two-slot.yaml`](plan-two-slot.yaml). Build registration: [`evidence/build-registration.json`](evidence/build-registration.json). Prerequisites: Docker, 4 logical CPUs and about 1 GiB of free memory per concurrent activity.
 

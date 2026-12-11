@@ -1,6 +1,6 @@
 # Ripser loop persistence under noise with 128 parallel activities
 
-Hub v1: [public workflow and run](HUB_URL) · `HUB_URI`
+Hub v1: [public workflow and run](https://hub.akoflow.com/o/akoflow/community-explorer-issue-90-ripser-circle-disk-noise?version=1) · `akoflow://hub/publications/e943e97c-1355-4e0f-b463-438e9159b9eb/versions/1`
 
 ## 1. Overview
 
@@ -32,7 +32,7 @@ Each activity uses one CPU, a 960 MiB limit and one thread, and has no network a
 
 ## 4. Run and import
 
-Import the versioned workflow into AkôFlow Desktop from the Hub URI `HUB_URI`. The image is rebuilt from the embedded recipe ([`source/Dockerfile`](source/Dockerfile)): digest-pinned `python:3.11-slim-bookworm`, g++ from Debian (removed after compiling), the Ripser source files fetched from GitHub at the pinned commit, and pinned Python wheels; network access is needed at that step.
+Import the versioned workflow into AkôFlow Desktop from the Hub URI `akoflow://hub/publications/e943e97c-1355-4e0f-b463-438e9159b9eb/versions/1`. The image is rebuilt from the embedded recipe ([`source/Dockerfile`](source/Dockerfile)): digest-pinned `python:3.11-slim-bookworm`, g++ from Debian (removed after compiling), the Ripser source files fetched from GitHub at the pinned commit, and pinned Python wheels; network access is needed at that step.
 
 From a checkout with the AkôFlow daemon API available, [`run.sh`](run.sh) registers the workflow and plan and runs the preflight; set `AKOFLOW_SUBMIT=1` to submit and `AKOFLOW_PROFILE=two-slot` for the 2-slot plan. Plans: [`plan-one-slot.yaml`](plan-one-slot.yaml), [`plan-two-slot.yaml`](plan-two-slot.yaml). Build registration: [`evidence/build-registration.json`](evidence/build-registration.json). The code is [`source/study.py`](source/study.py).
 

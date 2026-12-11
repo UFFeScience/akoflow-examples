@@ -1,0 +1,81 @@
+{
+  "activities": [
+    {
+      "activityId": "community-discreteentropy-bias-v1-generate",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1796966665.9886513,
+      "startedAt": 1796966622.3252811,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-discreteentropy-bias-v1-undersampled",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1796966815.637611,
+      "startedAt": 1796966678.7380524,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-discreteentropy-bias-v1-uniform",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1796966850.4884121,
+      "startedAt": 1796966825.8451164,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-discreteentropy-bias-v1-degenerate",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1796966878.8091893,
+      "startedAt": 1796966857.9734004,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-discreteentropy-bias-v1-validate",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1796966905.3066568,
+      "startedAt": 1796966890.3791795,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-discreteentropy-bias-v1-render",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1796966922.7582357,
+      "startedAt": 1796966917.9480758,
+      "status": "completed"
+    }
+  ],
+  "run": {
+    "activityCount": 6,
+    "breakdown": {
+      "computeSeconds": 245.7796506881714,
+      "interferenceSeconds": 0,
+      "overheadSeconds": 0,
+      "queueSeconds": 0,
+      "transferSeconds": 7.440598487854004
+    },
+    "completedActivityCount": 6,
+    "cost": 0,
+    "environmentNames": [
+      "Community Docker \u00b7 4 CPU slots \u00b7 960 MiB each"
+    ],
+    "finishedAt": "2026-12-11T05:28:48Z",
+    "id": "community-discreteentropy-one-slot-r2",
+    "kind": "workflow",
+    "makespanSeconds": 300.43295454978943,
+    "mode": "real",
+    "schedulePlanId": "community-discreteentropy-one-slot-v1",
+    "seed": 0,
+    "startedAt": "2026-12-11T05:04:26Z",
+    "status": "completed",
+    "title": "community-discreteentropy-one-slot-r2",
+    "transferredBytes": 186978,
+    "workflowId": "community-discreteentropy-bias-v1",
+    "workflowName": "community-discreteentropy-bias-v1",
+    "workflowVersionId": "community-discreteentropy-bias-v1-v1"
+  }
+}

@@ -1,0 +1,15 @@
+case,estimator,h_bits,status
+single_bin,MLE,0.0,ok
+single_bin,MillerMadow,0.0,ok
+single_bin,ChaoShen,-0.0,ok
+single_bin,Grassberger,-0.0007197860420828748,ok
+single_bin,Zhang,0.0,ok
+single_bin,Jeffrey,0.0,ok
+single_bin,NSB,NaN,error: DomainError with 0.0:
+padded_50_bins,MLE,0.0,ok
+padded_50_bins,MillerMadow,0.0,ok
+padded_50_bins,ChaoShen,-0.0,ok
+padded_50_bins,Grassberger,-0.0007197860420828748,ok
+padded_50_bins,Zhang,0.0,ok
+padded_50_bins,Jeffrey,0.0,ok
+padded_50_bins,NSB,NaN,error: DomainError with 0.0:

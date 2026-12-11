@@ -1,0 +1,9 @@
+{
+  "checks": [
+    {"id": "C1", "criterion": "N/K in {0.5, 1, 2}: at least one corrected estimator has lower absolute bias than the MLE; N/K = 20: all estimators within 2.5% relative error", "passed": true, "observed": "N/K=0.5: MLE bias 0.919 bits, 6 of 6 corrected estimators lower (best ChaoShen 0.170); N/K=1.0: MLE bias 0.681 bits, 6 of 6 corrected estimators lower (best ChaoShen 0.108); N/K=2.0: MLE bias 0.346 bits, 6 of 6 corrected estimators lower (best NSB 0.043); N/K=20 relative errors (%): MLE 0.46, MillerMadow 0.25, ChaoShen 0.14, Grassberger 0.26, Zhang 0.27, Jeffrey 0.96, NSB 1.38"},
+    {"id": "C2", "criterion": "uniform alphabets K = 4, 16, 64, 256 at N = 20K: every estimator within 1.5% of log2 K and strictly increasing with K", "passed": true, "observed": "all estimators within 1.5% and monotone"},
+    {"id": "C3", "criterion": "degenerate point mass: MLE at most 1e-12 bits and every estimator finite and non-negative", "passed": false, "observed": "MLE 0.0, 0.0 bits; estimators that failed finite/non-negative: single_bin/Grassberger=-0.0007197860420828748; single_bin/NSB=error: DomainError with 0.0:; padded_50_bins/Grassberger=-0.0007197860420828748; padded_50_bins/NSB=error: DomainError with 0.0:"},
+    {"id": "C4", "criterion": "all result tables are non-empty", "passed": true, "observed": "8 files"}
+  ],
+  "all_passed": false
+}

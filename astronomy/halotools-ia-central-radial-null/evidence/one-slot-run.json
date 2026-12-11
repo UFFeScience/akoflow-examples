@@ -1,0 +1,81 @@
+{
+  "activities": [
+    {
+      "activityId": "community-halotools-ia-v1-generate",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1796999996.1614776,
+      "startedAt": 1796999988.9748082,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-halotools-ia-v1-central",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797000015.1528776,
+      "startedAt": 1797000007.2801454,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-halotools-ia-v1-radial",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797000031.7756152,
+      "startedAt": 1797000026.1848376,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-halotools-ia-v1-randnull",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797000046.4328473,
+      "startedAt": 1797000040.5297697,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-halotools-ia-v1-aggregate",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797000058.8472238,
+      "startedAt": 1797000057.4815361,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-halotools-ia-v1-render",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797000077.501949,
+      "startedAt": 1797000073.1574483,
+      "status": "completed"
+    }
+  ],
+  "run": {
+    "activityCount": 6,
+    "breakdown": {
+      "computeSeconds": 32.263445138931274,
+      "interferenceSeconds": 0,
+      "overheadSeconds": 0,
+      "queueSeconds": 0,
+      "transferSeconds": 7.6858930587768555
+    },
+    "completedActivityCount": 6,
+    "cost": 0,
+    "environmentNames": [
+      "Community Docker \u00b7 4 CPU slots \u00b7 960 MiB each"
+    ],
+    "finishedAt": "2026-12-11T14:41:20Z",
+    "id": "community-halotools-one-slot-r1",
+    "kind": "workflow",
+    "makespanSeconds": 88.52714085578918,
+    "mode": "real",
+    "schedulePlanId": "community-halotools-one-slot-v1",
+    "seed": 0,
+    "startedAt": "2026-12-11T14:21:15Z",
+    "status": "completed",
+    "title": "community-halotools-one-slot-r1",
+    "transferredBytes": 2402742,
+    "workflowId": "community-halotools-ia-v1",
+    "workflowName": "community-halotools-ia-v1",
+    "workflowVersionId": "community-halotools-ia-v1-v1"
+  }
+}

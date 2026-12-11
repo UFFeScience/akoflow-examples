@@ -1,0 +1,18 @@
+{
+  "box_size_Mpc_over_h": 100.0,
+  "halotools_rng_context_seed": 42,
+  "n_centrals": 5000,
+  "n_satellites": 10000,
+  "note": "Synthetic catalog: uniform halo positions, isotropic halo axes, satellites within 0.1 to 1.0 of a random host. No N-body data.",
+  "satellite_offset_range": [
+    0.1,
+    1.0
+  ],
+  "seed": 202507421,
+  "versions": {
+    "astropy": "8.0.3",
+    "halotools": "0.9.5",
+    "numpy": "2.4.6",
+    "scipy": "1.17.1"
+  }
+}

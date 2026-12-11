@@ -1,6 +1,6 @@
 # Functional PCA recovery of a known Karhunen–Loève process: noise sweep, sample-size sweep and white-noise null (FDApy)
 
-Hub v1: [public workflow and run](HUB_URL) · `HUB_URI`
+Hub v1: [public workflow and run](https://hub.akoflow.com/o/akoflow/community-explorer-issue-1375-fdapy-kl-ufpca-noise-sweep?version=1) · `akoflow://hub/publications/5947de69-89da-4cdb-88b9-799ce02ff2a2/versions/1`
 
 ## 1. Overview
 
@@ -37,7 +37,7 @@ Every activity uses one CPU and a 960 MiB limit, no network, and no Hub credenti
 
 ## 4. Run and import
 
-Import the versioned workflow into AkôFlow Desktop from the Hub URI `HUB_URI`. The image is rebuilt from the embedded recipe: Python 3.11 on a digest-pinned `python:3.11-slim-bookworm` with `FDApy` 1.0.3, `numpy` 1.26.4, `scipy` 1.17.1, `pandas` 3.0.6 and `matplotlib` 3.11.2. Run the 1-slot plan for the reference measurement or the 2-slot plan to place the sample sweep on a second slot.
+Import the versioned workflow into AkôFlow Desktop from the Hub URI `akoflow://hub/publications/5947de69-89da-4cdb-88b9-799ce02ff2a2/versions/1`. The image is rebuilt from the embedded recipe: Python 3.11 on a digest-pinned `python:3.11-slim-bookworm` with `FDApy` 1.0.3, `numpy` 1.26.4, `scipy` 1.17.1, `pandas` 3.0.6 and `matplotlib` 3.11.2. Run the 1-slot plan for the reference measurement or the 2-slot plan to place the sample sweep on a second slot.
 
 From a checkout with the AkôFlow daemon API available, [`run.sh`](run.sh) registers the workflow and plan and runs the preflight; set `AKOFLOW_SUBMIT=1` to submit and `AKOFLOW_PROFILE=two-slot` for the 2-slot plan. Source and recipe: [`source/`](source/). Plans: [`plan-one-slot.yaml`](plan-one-slot.yaml), [`plan-two-slot.yaml`](plan-two-slot.yaml). Build registration: [`evidence/build-registration.json`](evidence/build-registration.json). Prerequisites: Docker, 4 logical CPUs and about 1 GiB of free memory per concurrent activity.
 

@@ -1,0 +1,70 @@
+name: community-qicharts2-run-spc-v1
+spec:
+  namespace: community-explorer
+  activities:
+    - name: generate
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: RECIPE_BUILD_ID}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: Rscript
+        arguments: [/app/study.R, generate]
+    - name: runchart
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [generate]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: RECIPE_BUILD_ID}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: Rscript
+        arguments: [/app/study.R, runchart]
+    - name: spc
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [generate]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: RECIPE_BUILD_ID}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: Rscript
+        arguments: [/app/study.R, spc]
+    - name: constant
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [generate]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: RECIPE_BUILD_ID}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: Rscript
+        arguments: [/app/study.R, constant]
+    - name: aggregate
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [generate, runchart, spc, constant]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: RECIPE_BUILD_ID}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: Rscript
+        arguments: [/app/study.R, aggregate]
+    - name: render
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [generate, runchart, spc, constant, aggregate]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: RECIPE_BUILD_ID}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: Rscript
+        arguments: [/app/study.R, render]
+  dataDependencies: []

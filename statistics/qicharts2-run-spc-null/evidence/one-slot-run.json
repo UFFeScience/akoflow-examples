@@ -1,0 +1,81 @@
+{
+  "activities": [
+    {
+      "activityId": "community-qicharts2-run-spc-v1-generate",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1796962466.8343647,
+      "startedAt": 1796962461.4197874,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-qicharts2-run-spc-v1-runchart",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1796962491.269624,
+      "startedAt": 1796962488.6447854,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-qicharts2-run-spc-v1-spc",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1796962602.9885252,
+      "startedAt": 1796962498.1642158,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-qicharts2-run-spc-v1-constant",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1796962614.2033646,
+      "startedAt": 1796962611.8799355,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-qicharts2-run-spc-v1-aggregate",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1796962625.890075,
+      "startedAt": 1796962623.6396518,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-qicharts2-run-spc-v1-render",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1796962646.0095584,
+      "startedAt": 1796962638.7167785,
+      "status": "completed"
+    }
+  ],
+  "run": {
+    "activityCount": 6,
+    "breakdown": {
+      "computeSeconds": 124.73035740852356,
+      "interferenceSeconds": 0,
+      "overheadSeconds": 0,
+      "queueSeconds": 0,
+      "transferSeconds": 7.063770055770874
+    },
+    "completedActivityCount": 6,
+    "cost": 0,
+    "environmentNames": [
+      "Community Docker \u00b7 4 CPU slots \u00b7 960 MiB each"
+    ],
+    "finishedAt": "2026-12-11T04:17:29Z",
+    "id": "community-qicharts2-one-slot-r1",
+    "kind": "workflow",
+    "makespanSeconds": 184.58977103233337,
+    "mode": "real",
+    "schedulePlanId": "community-qicharts2-one-slot-v1",
+    "seed": 0,
+    "startedAt": "2026-12-11T04:09:57Z",
+    "status": "completed",
+    "title": "community-qicharts2-one-slot-r1",
+    "transferredBytes": 94331,
+    "workflowId": "community-qicharts2-run-spc-v1",
+    "workflowName": "community-qicharts2-run-spc-v1",
+    "workflowVersionId": "community-qicharts2-run-spc-v1-v1"
+  }
+}

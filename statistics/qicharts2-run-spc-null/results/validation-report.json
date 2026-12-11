@@ -1,0 +1,52 @@
+{
+  "checks": [
+    {
+      "id": "C1",
+      "criterion": "run chart: no signal at delta 0; signal at delta 3 sigma with longest run above its maximum or crossings below their minimum; longest run strictly larger than at delta 0",
+      "passed": true,
+      "observed": "delta 0: signal FALSE, longest run 6 (max 9), crossings 24 (min 18); delta 3: signal TRUE, longest run 12 (max 9), crossings 13 (min 18)"
+    },
+    {
+      "id": "C2",
+      "criterion": "p, u and i charts flag both planted spikes, and each centerline is within 8% overall or 5% with the spikes excluded",
+      "passed": false,
+      "observed": "p: flagged [15 30], centerline error 13.75% overall / 8.16% excluding spikes; u: flagged [15 30], centerline error 5.00% overall / 8.42% excluding spikes; i: flagged [15 30], centerline error 0.23% overall / 0.78% excluding spikes"
+    },
+    {
+      "id": "C3",
+      "criterion": "constant series: no sigma or runs signal, control-limit width at most 1e-12 and centerline within 1e-12 of 10",
+      "passed": false,
+      "observed": "sigma signal any: FALSE; i-chart runs.signal: FALSE; run-chart runs.signal: FALSE; max |CL - 10| = 0; UCL - LCL defined for 0 of 40 periods (NA elsewhere)"
+    },
+    {
+      "id": "C4",
+      "criterion": "all result tables are non-empty",
+      "passed": true,
+      "observed": "8 files"
+    }
+  ],
+  "supplementary_replicates": [
+    {
+      "chart": "p",
+      "n_seeds": 200,
+      "fraction_spikes_flagged": 1,
+      "fraction_centerline_ok": 0.865,
+      "median_rel_err_overall": 0.06
+    },
+    {
+      "chart": "u",
+      "n_seeds": 200,
+      "fraction_spikes_flagged": 0.985,
+      "fraction_centerline_ok": 0.59,
+      "median_rel_err_overall": 0.13
+    },
+    {
+      "chart": "i",
+      "n_seeds": 200,
+      "fraction_spikes_flagged": 0.41,
+      "fraction_centerline_ok": 1,
+      "median_rel_err_overall": 0.0076
+    }
+  ],
+  "all_passed": false
+}

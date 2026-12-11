@@ -1,0 +1,81 @@
+{
+  "activities": [
+    {
+      "activityId": "community-fdapy-ufpca-noise-sweep-v2-prepare-specs",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797011479.350028,
+      "startedAt": 1797011478.460217,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-fdapy-ufpca-noise-sweep-v2-sample-branch",
+      "allocatedResourceId": "community-docker-balanced-slot-1",
+      "attempt": 1,
+      "finishedAt": 1797011522.5379937,
+      "startedAt": 1797011489.0221848,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-fdapy-ufpca-noise-sweep-v2-noise-branch",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797011513.6342754,
+      "startedAt": 1797011490.321333,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-fdapy-ufpca-noise-sweep-v2-null-branch",
+      "allocatedResourceId": "community-docker-balanced-slot-1",
+      "attempt": 1,
+      "finishedAt": 1797011539.0014338,
+      "startedAt": 1797011531.8566546,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-fdapy-ufpca-noise-sweep-v2-aggregate-validate",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797011548.6311023,
+      "startedAt": 1797011547.566265,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-fdapy-ufpca-noise-sweep-v2-render-figures",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797011567.550779,
+      "startedAt": 1797011561.8002222,
+      "status": "completed"
+    }
+  ],
+  "run": {
+    "activityCount": 6,
+    "breakdown": {
+      "computeSeconds": 71.67873573303223,
+      "interferenceSeconds": 0,
+      "overheadSeconds": 0,
+      "queueSeconds": 0,
+      "transferSeconds": 5.977477312088013
+    },
+    "completedActivityCount": 6,
+    "cost": 0,
+    "environmentNames": [
+      "Community Docker \u00b7 4 CPU slots \u00b7 960 MiB each"
+    ],
+    "finishedAt": "2026-12-11T17:52:50Z",
+    "id": "community-fdapy-two-slot-v2",
+    "kind": "workflow",
+    "makespanSeconds": 89.09056210517883,
+    "mode": "real",
+    "schedulePlanId": "community-fdapy-two-slot-v2",
+    "seed": 0,
+    "startedAt": "2026-12-11T17:51:12Z",
+    "status": "completed",
+    "title": "community-fdapy-two-slot-v2",
+    "transferredBytes": 61516,
+    "workflowId": "community-fdapy-ufpca-noise-sweep-v2",
+    "workflowName": "community-fdapy-ufpca-noise-sweep-v2",
+    "workflowVersionId": "community-fdapy-ufpca-noise-sweep-v2-v1"
+  }
+}

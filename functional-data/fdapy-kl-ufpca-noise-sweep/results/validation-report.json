@@ -1,0 +1,35 @@
+{
+  "null_ev1_mean": 0.028054999999999997,
+  "criteria": [
+    {
+      "name": "zero_noise_align1_ge_0.99",
+      "observed": 0.9927,
+      "threshold": 0.99,
+      "pass": true
+    },
+    {
+      "name": "zero_noise_ev1_rel_err_le_0.15",
+      "observed": 0.0523,
+      "threshold": 0.15,
+      "pass": true
+    },
+    {
+      "name": "align1_nonincreasing_with_noise_tol0.02",
+      "observed": 0.005400000000000071,
+      "threshold": 0.0,
+      "pass": true
+    },
+    {
+      "name": "ev1_error_smaller_n800_than_n25",
+      "observed": 0.101,
+      "threshold": 0.0,
+      "pass": true
+    },
+    {
+      "name": "null_align1_le_0.5",
+      "observed": 0.07815944999999999,
+      "threshold": 0.5,
+      "pass": true
+    }
+  ]
+}

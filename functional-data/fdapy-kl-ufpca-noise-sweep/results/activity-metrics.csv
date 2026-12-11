@@ -1,0 +1,13 @@
+profile,run_id,activity,status,slot,runtime_s,samples,cpu_seconds_estimate,average_cpu_cores,observed_peak_memory_mib
+one-slot,community-fdapy-one-slot-v2,prepare-specs,completed,0,1.793,not collected,not collected,not collected,not collected
+one-slot,community-fdapy-one-slot-v2,noise-branch,completed,0,23.585,3,21.017,1.003,98.5
+one-slot,community-fdapy-one-slot-v2,sample-branch,completed,0,31.115,3,21.449,1.002,96.9
+one-slot,community-fdapy-one-slot-v2,null-branch,completed,0,7.154,1,0.000,0.000,67.4
+one-slot,community-fdapy-one-slot-v2,aggregate-validate,completed,0,1.034,1,0.000,0.000,not collected
+one-slot,community-fdapy-one-slot-v2,render-figures,completed,0,6.934,1,0.000,0.000,36.8
+two-slot,community-fdapy-two-slot-v2,prepare-specs,completed,0,0.890,1,0.000,0.000,not collected
+two-slot,community-fdapy-two-slot-v2,sample-branch,completed,1,33.516,4,20.742,0.658,96.5
+two-slot,community-fdapy-two-slot-v2,noise-branch,completed,0,23.313,2,12.379,1.003,96.2
+two-slot,community-fdapy-two-slot-v2,null-branch,completed,1,7.145,1,0.000,0.000,66.3
+two-slot,community-fdapy-two-slot-v2,aggregate-validate,completed,0,1.065,1,0.000,0.000,not collected
+two-slot,community-fdapy-two-slot-v2,render-figures,completed,0,5.751,1,0.000,0.000,35.7

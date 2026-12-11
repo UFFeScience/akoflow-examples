@@ -1,0 +1,81 @@
+{
+  "activities": [
+    {
+      "activityId": "community-iwopy-solver-grid-v1-generate",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1796968301.9198785,
+      "startedAt": 1796968293.6104412,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-iwopy-solver-grid-v1-solvers",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1796968324.2008166,
+      "startedAt": 1796968310.6621602,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-iwopy-solver-grid-v1-grid",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1796968336.1756432,
+      "startedAt": 1796968332.4069035,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-iwopy-solver-grid-v1-convex",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1796968348.7296588,
+      "startedAt": 1796968343.8335397,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-iwopy-solver-grid-v1-aggregate",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1796968359.5991757,
+      "startedAt": 1796968358.223037,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-iwopy-solver-grid-v1-render",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1796968378.9500852,
+      "startedAt": 1796968374.032224,
+      "status": "completed"
+    }
+  ],
+  "run": {
+    "activityCount": 6,
+    "breakdown": {
+      "computeSeconds": 36.806952476501465,
+      "interferenceSeconds": 0,
+      "overheadSeconds": 0,
+      "queueSeconds": 0,
+      "transferSeconds": 7.007333278656006
+    },
+    "completedActivityCount": 6,
+    "cost": 0,
+    "environmentNames": [
+      "Community Docker \u00b7 4 CPU slots \u00b7 960 MiB each"
+    ],
+    "finishedAt": "2026-12-11T05:53:01Z",
+    "id": "community-iwopy-one-slot-r1",
+    "kind": "workflow",
+    "makespanSeconds": 85.33964395523071,
+    "mode": "real",
+    "schedulePlanId": "community-iwopy-one-slot-v1",
+    "seed": 0,
+    "startedAt": "2026-12-11T05:48:36Z",
+    "status": "completed",
+    "title": "community-iwopy-one-slot-r1",
+    "transferredBytes": 12180,
+    "workflowId": "community-iwopy-solver-grid-v1",
+    "workflowName": "community-iwopy-solver-grid-v1",
+    "workflowVersionId": "community-iwopy-solver-grid-v1-v1"
+  }
+}

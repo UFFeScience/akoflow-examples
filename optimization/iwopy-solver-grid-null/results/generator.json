@@ -1,0 +1,60 @@
+{
+  "convex": {
+    "bounds": [
+      -5.0,
+      5.0
+    ],
+    "optimum": [
+      0.3,
+      -0.7,
+      1.1
+    ],
+    "shift": 100.0,
+    "start": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "grid": {
+    "domain": [
+      0.0,
+      1.0
+    ],
+    "n_points_per_axis": [
+      11,
+      21,
+      41,
+      81
+    ],
+    "optimum": [
+      0.37,
+      0.61
+    ]
+  },
+  "note": "No random numbers are used: all problems, starting points and solver options are fixed; the seed is recorded for completeness.",
+  "rosenbrock": {
+    "a": 1.0,
+    "b": 100.0,
+    "bounds": [
+      -2.0,
+      2.0
+    ],
+    "fd_order": 2,
+    "local_fd_delta": 1e-06,
+    "optimum": [
+      1.0,
+      1.0
+    ],
+    "start": [
+      -1.2,
+      1.0
+    ]
+  },
+  "seed": 42,
+  "versions": {
+    "iwopy": "1.0.0",
+    "numpy": "2.4.6",
+    "scipy": "1.17.1"
+  }
+}

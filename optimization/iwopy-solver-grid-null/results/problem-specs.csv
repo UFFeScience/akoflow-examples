@@ -1,0 +1,4 @@
+problem,variables,bounds,start,analytical_optimum,objective
+rosenbrock,"x,y","[-2,2]^2","(-1.2,1.0)","(1,1)",(1-x)^2+100(y-x^2)^2
+grid-quadratic,"x,y","[0,1]^2","(0.5,0.5)","(0.37,0.61)",(x-0.37)^2+(y-0.61)^2
+convex-null,"a,b,c","[-5,5]^3","(0,0,0)","(0.3,-0.7,1.1)",||v-v*||^2 (+100 in the shifted copy)

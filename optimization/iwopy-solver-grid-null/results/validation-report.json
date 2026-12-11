@@ -1,0 +1,80 @@
+{
+  "all_passed": true,
+  "checks": {
+    "C1_solver_accuracy_SLSQP_and_scipy": {
+      "criterion": "distance <= 1e-3 and objective <= 1e-5 for iwopy SLSQP and the scipy backend",
+      "observed": {
+        "GG": {
+          "distance": 0.9551727608679135,
+          "objective": 0.13778717422814188
+        },
+        "SLSQP": {
+          "distance": 0.00023125947274172637,
+          "objective": 1.2171086713399374e-08
+        },
+        "scipy-SLSQP": {
+          "distance": 0.00015052713971951717,
+          "objective": 1.4631128733468037e-08
+        }
+      },
+      "passed": true
+    },
+    "C2_grid_monotone_and_bound": {
+      "criterion": "error non-increasing over N=11,21,41,81 and error(81) <= sqrt(2)/80",
+      "observed": {
+        "bound_sqrt2_over_80": 0.017677669529663688,
+        "errors": [
+          0.031622776601683784,
+          0.022360679774997817,
+          0.011180339887498858,
+          0.005590169943749504
+        ],
+        "monotone": true
+      },
+      "passed": true
+    },
+    "C3_convex_null_and_shift_invariance": {
+      "criterion": "distance <= 1e-6 and shift deviation <= 1e-6 (SLSQP and scipy backend)",
+      "observed": {
+        "distance": {
+          "GG": {
+            "shift0": 7.249598254683299e-09,
+            "shift100": 2.783672498667944e-08
+          },
+          "SLSQP": {
+            "shift0": 1.4154438568234782e-08,
+            "shift100": 1.6458095176873216e-08
+          },
+          "scipy-SLSQP": {
+            "shift0": 5.363835198890858e-11,
+            "shift100": 3.79743274504282e-09
+          }
+        },
+        "shift_deviation": {
+          "GG": 3.499785792035771e-08,
+          "SLSQP": 3.795802721206044e-09,
+          "scipy-SLSQP": 3.744487684705053e-09
+        }
+      },
+      "passed": true
+    },
+    "C4_determinism_and_files": {
+      "criterion": "repeat SLSQP identical; result tables non-empty",
+      "observed": {
+        "slsqp_repeat_identical": true
+      },
+      "passed": true
+    }
+  },
+  "supplementary_GG": {
+    "GG_on_convex": {
+      "shift0": 7.249598254683299e-09,
+      "shift100": 2.783672498667944e-08
+    },
+    "GG_on_rosenbrock": {
+      "distance": 0.9551727608679135,
+      "evaluations": 601423,
+      "objective": 0.13778717422814188
+    }
+  }
+}

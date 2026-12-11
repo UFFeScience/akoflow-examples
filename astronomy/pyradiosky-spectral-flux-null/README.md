@@ -1,6 +1,6 @@
 # Radio point-source spectral index, flux-scale linearity and zero-flux null with pyradiosky
 
-Hub v1: [public workflow and run](HUB_URL) · `HUB_URI`
+Hub v1: [public workflow and run](https://hub.akoflow.com/o/akoflow/community-explorer-issue-1380-pyradiosky-spectral-flux-null?version=1) · `akoflow://hub/publications/5e43abca-7b96-41ce-9cc8-0e03da8f620d/versions/1`
 
 ## 1. Overview
 
@@ -35,7 +35,7 @@ Six activities form three independent branches after the catalog is generated:
 
 ## 4. Run and import
 
-Import the versioned workflow into AkôFlow Desktop from the Hub URI `HUB_URI`. The image is rebuilt from the embedded recipe ([`source/Dockerfile`](source/Dockerfile)) and takes about a minute. From a checkout with the AkôFlow daemon API available, [`run.sh`](run.sh) registers the workflow and plan and runs the preflight; set `AKOFLOW_SUBMIT=1` to submit. Plan: [`plan-one-slot.yaml`](plan-one-slot.yaml). Build registration: [`evidence/build-registration.json`](evidence/build-registration.json). Prerequisites: Docker, about 1 GiB of free memory and about 1 GiB of free disk for the image.
+Import the versioned workflow into AkôFlow Desktop from the Hub URI `akoflow://hub/publications/5e43abca-7b96-41ce-9cc8-0e03da8f620d/versions/1`. The image is rebuilt from the embedded recipe ([`source/Dockerfile`](source/Dockerfile)) and takes about a minute. From a checkout with the AkôFlow daemon API available, [`run.sh`](run.sh) registers the workflow and plan and runs the preflight; set `AKOFLOW_SUBMIT=1` to submit. Plan: [`plan-one-slot.yaml`](plan-one-slot.yaml). Build registration: [`evidence/build-registration.json`](evidence/build-registration.json). Prerequisites: Docker, about 1 GiB of free memory and about 1 GiB of free disk for the image.
 
 ## 5. Inputs and outputs
 
@@ -58,7 +58,7 @@ Scientific checks ([`results/validation-report.json`](results/validation-report.
 | Zero-flux catalog below 1e-15 Jy before and after the round trip | 0 Jy over 8,192 values |
 | Result tables non-empty | 7 files, all non-empty |
 
-How strong these checks are: the spectral comparison against extended precision is the only one with a nonzero error (rounding of the float64 power law). The scaling error is exactly 0 because a power of two and multiplication by 2 or 4 are exact in floating point, but 0.5, 1, 2 and 4 are the only factors tested; the position update does not touch the flux arrays, so conserved flux is expected by construction; and the zero-flux null is trivial for a multiplicative model. They confirm that the package behaves as documented on these inputs and do not probe edge cases such as negative or extreme indices, polarized fluxes, extended sources or HEALPix maps.
+How strong these checks are: the spectral comparison against extended precision is the only one with a nonzero error (rounding of the float64 power law). The scaling error is exactly 0 most likely because the tested factors 0.5, 1, 2 and 4 are powers of two, which multiply exactly in floating point; the position update is not expected to change the flux arrays (I did not read the package source to confirm), so conserved flux is the expected outcome; and the zero-flux null is trivial for a multiplicative model. They confirm that the package behaves as documented on these inputs and do not probe edge cases such as negative or extreme indices, polarized fluxes, extended sources or HEALPix maps.
 
 Resources: each activity is short (1.4 to 9.1 s) and has one Docker statistics sample, so CPU seconds are recorded as 0, meaning too short to estimate. Observed memory values were 14.7 to 35.2 MiB; these are observed samples, not true peaks, and `aggregate` recorded no memory sample (“not collected”). Tables: [`results/activity-metrics.csv`](results/activity-metrics.csv), [`results/cpu-memory-series.csv`](results/cpu-memory-series.csv), [`results/activity-timeline.csv`](results/activity-timeline.csv).
 

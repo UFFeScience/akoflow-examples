@@ -1,6 +1,6 @@
 # FASTQ filtering with grepq: IUPAC motifs, quality/length predicates and the inverted partition
 
-Hub v1: [public workflow and run](HUB_URL) · `HUB_URI`
+Hub v1: [public workflow and run](https://hub.akoflow.com/o/akoflow/community-explorer-issue-1372-grepq-fastq-iupac-predicate-sweep?version=1) · `akoflow://hub/publications/f5cbb354-0f8f-41a0-a53c-489c752bd226/versions/1`
 
 ## 1. Overview
 
@@ -39,7 +39,7 @@ The three branches are independent and can run concurrently. All activities run 
 
 ## 4. Run and import
 
-Import the versioned workflow into AkôFlow Desktop from the Hub URI `HUB_URI`. The image is rebuilt from the embedded recipe: a Rust builder (digest-pinned) compiles `grepq` 1.7.1, and a digest-pinned `python:3.11-slim-bookworm` runtime adds `numpy` 1.24.4 and `matplotlib` 3.7.5. Run the 1-slot plan for the reference measurement or the 2-slot plan to place the branches on two slots.
+Import the versioned workflow into AkôFlow Desktop from the Hub URI `akoflow://hub/publications/f5cbb354-0f8f-41a0-a53c-489c752bd226/versions/1`. The image is rebuilt from the embedded recipe: a Rust builder (digest-pinned) compiles `grepq` 1.7.1, and a digest-pinned `python:3.11-slim-bookworm` runtime adds `numpy` 1.24.4 and `matplotlib` 3.7.5. Run the 1-slot plan for the reference measurement or the 2-slot plan to place the branches on two slots.
 
 From a checkout with the AkôFlow daemon API available, [`run.sh`](run.sh) registers the workflow and plan and runs the preflight; set `AKOFLOW_SUBMIT=1` to submit and `AKOFLOW_PROFILE=two-slot` for the 2-slot plan. Source and recipe: [`source/`](source/). Plans: [`plan-one-slot.yaml`](plan-one-slot.yaml), [`plan-two-slot.yaml`](plan-two-slot.yaml). Build registration: [`evidence/build-registration.json`](evidence/build-registration.json). Prerequisites: Docker, 4 logical CPUs and about 1 GiB of free memory per concurrent activity.
 

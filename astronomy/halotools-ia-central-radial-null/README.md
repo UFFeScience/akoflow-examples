@@ -1,6 +1,6 @@
 # Central and radial intrinsic-alignment strength sweep and isotropic null with Halotools
 
-Hub v1: [public workflow and run](HUB_URL) · `HUB_URI`
+Hub v1: [public workflow and run](https://hub.akoflow.com/o/akoflow/community-explorer-issue-1371-halotools-ia-central-radial-null) · `akoflow://hub/publications/6927c928-e67a-46a0-9461-ca2919ad26cd/versions/1`
 
 ## 1. Overview
 
@@ -31,7 +31,7 @@ Issue: [UFFeScience/akoflow-community-explorer#1371](https://github.com/UFFeScie
 
 ## 4. Run and import
 
-Import the versioned workflow into AkôFlow Desktop from `HUB_URI`. The image is rebuilt from [`source/Dockerfile`](source/Dockerfile); compiling the Cython extensions takes about 11 minutes on the reference host (not part of the makespan), so a build deadline on a first attempt is possible: rerun, because finished layers are cached. [`run.sh`](run.sh) registers the workflow and plan and runs the preflight (`AKOFLOW_SUBMIT=1` submits). Plan: [`plan-one-slot.yaml`](plan-one-slot.yaml). Build registration: [`evidence/build-registration.json`](evidence/build-registration.json).
+Import the versioned workflow into AkôFlow Desktop from `akoflow://hub/publications/6927c928-e67a-46a0-9461-ca2919ad26cd/versions/1`. The image is rebuilt from [`source/Dockerfile`](source/Dockerfile); compiling the Cython extensions takes about 11 minutes on the reference host (not part of the makespan), so a build deadline on a first attempt is possible: rerun, because finished layers are cached. [`run.sh`](run.sh) registers the workflow and plan and runs the preflight (`AKOFLOW_SUBMIT=1` submits). Plan: [`plan-one-slot.yaml`](plan-one-slot.yaml). Build registration: [`evidence/build-registration.json`](evidence/build-registration.json).
 
 ## 5. Inputs and outputs
 

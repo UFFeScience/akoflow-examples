@@ -1,0 +1,121 @@
+{
+  "activities": [
+    {
+      "activityId": "community-rebound-megno-stability-map-v1-prepare",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797020762.8096712,
+      "startedAt": 1797020761.045305,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-rebound-megno-stability-map-v1-tile-0",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797020891.132288,
+      "startedAt": 1797020771.751195,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-rebound-megno-stability-map-v1-tile-1",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797021017.7406013,
+      "startedAt": 1797020897.0825944,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-rebound-megno-stability-map-v1-tile-2",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797021148.3384387,
+      "startedAt": 1797021026.1640146,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-rebound-megno-stability-map-v1-tile-3",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797021278.618061,
+      "startedAt": 1797021155.3891642,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-rebound-megno-stability-map-v1-tile-4",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797021410.6261363,
+      "startedAt": 1797021286.0455494,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-rebound-megno-stability-map-v1-tile-5",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797021542.2471633,
+      "startedAt": 1797021416.5691547,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-rebound-megno-stability-map-v1-tile-6",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797021677.166066,
+      "startedAt": 1797021549.577628,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-rebound-megno-stability-map-v1-tile-7",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797021813.1885226,
+      "startedAt": 1797021684.982403,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-rebound-megno-stability-map-v1-assemble",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797021827.7453184,
+      "startedAt": 1797021824.148423,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-rebound-megno-stability-map-v1-validate",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797021864.187309,
+      "startedAt": 1797021844.0288966,
+      "status": "completed"
+    }
+  ],
+  "run": {
+    "activityCount": 11,
+    "breakdown": {
+      "computeSeconds": 1017.0152480602264,
+      "interferenceSeconds": 0,
+      "overheadSeconds": 0,
+      "queueSeconds": 0,
+      "transferSeconds": 23.0861074924469
+    },
+    "completedActivityCount": 11,
+    "cost": 0,
+    "environmentNames": [
+      "Community Docker \u00b7 4 CPU slots \u00b7 960 MiB each"
+    ],
+    "finishedAt": "2026-12-11T20:44:27Z",
+    "id": "community-rmegno-one-slot-v1",
+    "kind": "workflow",
+    "makespanSeconds": 1103.1420040130615,
+    "mode": "real",
+    "schedulePlanId": "community-rmegno-one-slot-v1",
+    "seed": 0,
+    "startedAt": "2026-12-11T20:24:06Z",
+    "status": "completed",
+    "title": "community-rmegno-one-slot-v1",
+    "transferredBytes": 1291361,
+    "workflowId": "community-rebound-megno-stability-map-v1",
+    "workflowName": "community-rebound-megno-stability-map-v1",
+    "workflowVersionId": "community-rebound-megno-stability-map-v1-v1"
+  }
+}

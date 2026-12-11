@@ -1,0 +1,22 @@
+plan:
+  id: community-rmegno-one-slot-v1
+  workflowVersionId: community-rebound-megno-stability-map-v1-v1
+  executionScopeId: community-docker-balanced-scope
+  networkTopologyId: community-docker-balanced-topology
+  source: imported
+  algorithm: manual
+  algorithmVersion: "1"
+  objective: custom
+  predicted: {makespanSeconds: 1200, cost: 0, feasible: true}
+  assignments:
+    - {id: community-rmegno-one-slot-v1-000, activityId: community-rebound-megno-stability-map-v1-prepare, resourceId: community-docker-balanced-slot-0, orderOnResource: 0, priority: 0, metadata: {runtimeId: community-docker-balanced-local}}
+    - {id: community-rmegno-one-slot-v1-001, activityId: community-rebound-megno-stability-map-v1-tile-0, resourceId: community-docker-balanced-slot-0, orderOnResource: 1, priority: 1, metadata: {runtimeId: community-docker-balanced-local}}
+    - {id: community-rmegno-one-slot-v1-002, activityId: community-rebound-megno-stability-map-v1-tile-1, resourceId: community-docker-balanced-slot-0, orderOnResource: 2, priority: 2, metadata: {runtimeId: community-docker-balanced-local}}
+    - {id: community-rmegno-one-slot-v1-003, activityId: community-rebound-megno-stability-map-v1-tile-2, resourceId: community-docker-balanced-slot-0, orderOnResource: 3, priority: 3, metadata: {runtimeId: community-docker-balanced-local}}
+    - {id: community-rmegno-one-slot-v1-004, activityId: community-rebound-megno-stability-map-v1-tile-3, resourceId: community-docker-balanced-slot-0, orderOnResource: 4, priority: 4, metadata: {runtimeId: community-docker-balanced-local}}
+    - {id: community-rmegno-one-slot-v1-005, activityId: community-rebound-megno-stability-map-v1-tile-4, resourceId: community-docker-balanced-slot-0, orderOnResource: 5, priority: 5, metadata: {runtimeId: community-docker-balanced-local}}
+    - {id: community-rmegno-one-slot-v1-006, activityId: community-rebound-megno-stability-map-v1-tile-5, resourceId: community-docker-balanced-slot-0, orderOnResource: 6, priority: 6, metadata: {runtimeId: community-docker-balanced-local}}
+    - {id: community-rmegno-one-slot-v1-007, activityId: community-rebound-megno-stability-map-v1-tile-6, resourceId: community-docker-balanced-slot-0, orderOnResource: 7, priority: 7, metadata: {runtimeId: community-docker-balanced-local}}
+    - {id: community-rmegno-one-slot-v1-008, activityId: community-rebound-megno-stability-map-v1-tile-7, resourceId: community-docker-balanced-slot-0, orderOnResource: 8, priority: 8, metadata: {runtimeId: community-docker-balanced-local}}
+    - {id: community-rmegno-one-slot-v1-009, activityId: community-rebound-megno-stability-map-v1-assemble, resourceId: community-docker-balanced-slot-0, orderOnResource: 9, priority: 9, metadata: {runtimeId: community-docker-balanced-local}}
+    - {id: community-rmegno-one-slot-v1-010, activityId: community-rebound-megno-stability-map-v1-validate, resourceId: community-docker-balanced-slot-0, orderOnResource: 10, priority: 10, metadata: {runtimeId: community-docker-balanced-local}}

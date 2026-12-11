@@ -1,0 +1,125 @@
+name: community-rebound-megno-stability-map-v1
+spec:
+  namespace: community-explorer
+  activities:
+    - name: prepare
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-8d9f50b931e2f63f25f77fcf90bf4e50073647378b2a3a53edb6281e485972a3}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: ["/app/study.py", "prepare"]
+    - name: tile-0
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-8d9f50b931e2f63f25f77fcf90bf4e50073647378b2a3a53edb6281e485972a3}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: ["/app/study.py", "tile", "0"]
+    - name: tile-1
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-8d9f50b931e2f63f25f77fcf90bf4e50073647378b2a3a53edb6281e485972a3}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: ["/app/study.py", "tile", "1"]
+    - name: tile-2
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-8d9f50b931e2f63f25f77fcf90bf4e50073647378b2a3a53edb6281e485972a3}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: ["/app/study.py", "tile", "2"]
+    - name: tile-3
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-8d9f50b931e2f63f25f77fcf90bf4e50073647378b2a3a53edb6281e485972a3}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: ["/app/study.py", "tile", "3"]
+    - name: tile-4
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-8d9f50b931e2f63f25f77fcf90bf4e50073647378b2a3a53edb6281e485972a3}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: ["/app/study.py", "tile", "4"]
+    - name: tile-5
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-8d9f50b931e2f63f25f77fcf90bf4e50073647378b2a3a53edb6281e485972a3}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: ["/app/study.py", "tile", "5"]
+    - name: tile-6
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-8d9f50b931e2f63f25f77fcf90bf4e50073647378b2a3a53edb6281e485972a3}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: ["/app/study.py", "tile", "6"]
+    - name: tile-7
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-8d9f50b931e2f63f25f77fcf90bf4e50073647378b2a3a53edb6281e485972a3}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: ["/app/study.py", "tile", "7"]
+    - name: assemble
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [tile-0, tile-1, tile-2, tile-3, tile-4, tile-5, tile-6, tile-7]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-8d9f50b931e2f63f25f77fcf90bf4e50073647378b2a3a53edb6281e485972a3}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: ["/app/study.py", "assemble"]
+    - name: validate
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [assemble, tile-0, tile-1, tile-2, tile-3, tile-4, tile-5, tile-6, tile-7]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-8d9f50b931e2f63f25f77fcf90bf4e50073647378b2a3a53edb6281e485972a3}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: ["/app/study.py", "validate"]
+  dataDependencies: []

@@ -1,0 +1,35 @@
+{
+  "all_pass": true,
+  "criteria": {
+    "C1_recall_precision_1": {
+      "pass": true,
+      "precision": 1.0,
+      "recall": 1.0
+    },
+    "C2_sweep_exact_and_monotone": {
+      "max_abs_diff": 0,
+      "pass": true
+    },
+    "C3_partition": {
+      "intersection": 0,
+      "inverted": 13962,
+      "matched": 6038,
+      "pass": true
+    },
+    "C4_null_zero": {
+      "inverted": 20000,
+      "matched": 0,
+      "pass": true
+    },
+    "C5_forward_only_misses_rc": {
+      "forward_only_matched": 3037,
+      "forward_only_recall": 0.502981,
+      "info": true,
+      "inverted_with_predicates_reads": 3453
+    }
+  },
+  "inverted_ids_sha256": "5433b0c9ca0f97fb8464d5866666b0c67f4c0dfc1a1de5745fcd1f43099d5e8c",
+  "matched_ids_sha256": "7d4f454f59fc3704df9bc4acc82c469db426d64a9af549bc0221eb1367a3bb7c",
+  "n_reads": 20000,
+  "sweep_ids_sha256": "0d6b4fa256812d3b2faae9fdd7bcabe90f1da4c08d4c9547aebcc39e304715db"
+}

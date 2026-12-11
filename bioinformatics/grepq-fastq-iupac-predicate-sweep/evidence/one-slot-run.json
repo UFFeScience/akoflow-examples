@@ -1,0 +1,81 @@
+{
+  "activities": [
+    {
+      "activityId": "community-grepq-fastq-iupac-predicate-sweep-v1-generate",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797004945.932023,
+      "startedAt": 1797004935.0476558,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-grepq-fastq-iupac-predicate-sweep-v1-iupac-filter",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797004966.1555996,
+      "startedAt": 1797004963.993309,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-grepq-fastq-iupac-predicate-sweep-v1-predicate-sweep",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797004981.8793113,
+      "startedAt": 1797004979.2696848,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-grepq-fastq-iupac-predicate-sweep-v1-inverted-null",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797005052.3343291,
+      "startedAt": 1797005050.7943897,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-grepq-fastq-iupac-predicate-sweep-v1-aggregate",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797005064.3984575,
+      "startedAt": 1797005063.1534095,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-grepq-fastq-iupac-predicate-sweep-v1-render",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797005117.5986593,
+      "startedAt": 1797005112.0458555,
+      "status": "completed"
+    }
+  ],
+  "run": {
+    "activityCount": 6,
+    "breakdown": {
+      "computeSeconds": 23.994075536727905,
+      "interferenceSeconds": 0,
+      "overheadSeconds": 0,
+      "queueSeconds": 0,
+      "transferSeconds": 9.920630931854248
+    },
+    "completedActivityCount": 6,
+    "cost": 0,
+    "environmentNames": [
+      "Community Docker \u00b7 4 CPU slots \u00b7 960 MiB each"
+    ],
+    "finishedAt": "2026-12-11T16:05:21Z",
+    "id": "community-grepq-one-slot-v1",
+    "kind": "workflow",
+    "makespanSeconds": 182.55100345611572,
+    "mode": "real",
+    "schedulePlanId": "community-grepq-one-slot-v1",
+    "seed": 0,
+    "startedAt": "2026-12-11T15:45:34Z",
+    "status": "completed",
+    "title": "community-grepq-one-slot-v1",
+    "transferredBytes": 27819484,
+    "workflowId": "community-grepq-fastq-iupac-predicate-sweep-v1",
+    "workflowName": "community-grepq-fastq-iupac-predicate-sweep-v1",
+    "workflowVersionId": "community-grepq-fastq-iupac-predicate-sweep-v1-v1"
+  }
+}

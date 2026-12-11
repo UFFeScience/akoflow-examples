@@ -1,6 +1,6 @@
 # pDEMtools terrain attributes against analytic surfaces, coregistration offset recovery and a planar null
 
-Hub v1: [public workflow and run](HUB_URL) · `HUB_URI`
+Hub v1: [public workflow and run](https://hub.akoflow.com/o/akoflow/community-explorer-issue-1385-pdemtools-terrain-coregistration?version=1) · `akoflow://hub/publications/3be83b34-887d-4270-82a7-19aca57eb5fe/versions/1`
 
 ## 1. Overview
 
@@ -35,7 +35,7 @@ Six activities form three independent branches after the data are generated:
 
 ## 4. Run and import
 
-Import the versioned workflow into AkôFlow Desktop from the Hub URI `HUB_URI`. The image is rebuilt from the embedded recipe ([`source/Dockerfile`](source/Dockerfile)): a digest-pinned `debian:trixie-slim`, Debian GDAL bindings, and the pinned Python packages. The image is large (about 2.8 GB) and its first build is slow; on the reference host the first run failed at image preparation with “context deadline exceeded” while BuildKit still finished and cached the layers, and the identical rerun succeeded. If that happens, rerun.
+Import the versioned workflow into AkôFlow Desktop from the Hub URI `akoflow://hub/publications/3be83b34-887d-4270-82a7-19aca57eb5fe/versions/1`. The image is rebuilt from the embedded recipe ([`source/Dockerfile`](source/Dockerfile)): a digest-pinned `debian:trixie-slim`, Debian GDAL bindings, and the pinned Python packages. The image is large (about 2.8 GB) and its first build is slow; on the reference host the first run failed at image preparation with “context deadline exceeded” while BuildKit still finished and cached the layers, and the identical rerun succeeded. If that happens, rerun.
 
 From a checkout with the AkôFlow daemon API available, [`run.sh`](run.sh) registers the workflow and plan and runs the preflight; set `AKOFLOW_SUBMIT=1` to submit. Plans: [`plan-one-slot.yaml`](plan-one-slot.yaml) (the one measured) and [`plan-two-slot.yaml`](plan-two-slot.yaml) (placing `coreg` and `planar` on a second slot; **not run**). Build registration: [`evidence/build-registration.json`](evidence/build-registration.json). Prerequisites: Docker, about 1 GiB of free memory per concurrent activity and about 6 GiB of free disk for the image and its build cache.
 

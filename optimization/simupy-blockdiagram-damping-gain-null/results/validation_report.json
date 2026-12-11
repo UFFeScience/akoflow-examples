@@ -1,0 +1,76 @@
+{
+  "all_passed": false,
+  "checks": {
+    "C1_baseline_trajectory_accuracy": {
+      "criterion": "max |x_sim - x_exact| <= 1e-4 and |x(15) - Kp/(wn^2+Kp)| <= 1e-4 at zeta=0.3, Kp=2",
+      "observed": {
+        "abs_final_minus_xss_formula": 2.9006822967081458e-05,
+        "max_abs_err_x": 1.2335132915097802e-12
+      },
+      "passed": true
+    },
+    "C2a_overshoot_monotone_in_zeta": {
+      "criterion": "percent overshoot non-increasing in zeta for every Kp",
+      "observed": {
+        "0.5": true,
+        "1.0": true,
+        "2.0": true,
+        "4.0": true
+      },
+      "passed": true
+    },
+    "C2b_zero_overshoot_for_zeta_ge_1": {
+      "criterion": "overshoot 0% for zeta >= 1.0 (all Kp)",
+      "observed": {
+        "0.5": {
+          "1.0": 0.013834123662463671,
+          "1.5": 0.0
+        },
+        "1.0": {
+          "1.0": 0.1867419010819632,
+          "1.5": 0.0
+        },
+        "2.0": {
+          "1.0": 1.1761882077783559,
+          "1.5": 0.0
+        },
+        "4.0": {
+          "1.0": 4.32121449786016,
+          "1.5": 0.0
+        }
+      },
+      "passed": false
+    },
+    "C2c_steady_state_error_vs_formula": {
+      "criterion": "|e_ss(t=15) - wn^2/(wn^2+Kp)| <= 1e-3 for all 20 (zeta, Kp)",
+      "n_cases": 20,
+      "observed_failures": {
+        "zeta=0.1,kp=0.5": 0.005478676197635535,
+        "zeta=0.1,kp=1.0": 0.00324246080557522,
+        "zeta=0.1,kp=2.0": 0.0066314122078618976,
+        "zeta=0.1,kp=4.0": 0.004026754354746864
+      },
+      "passed": false
+    },
+    "C3_equilibrium_and_energy": {
+      "criterion": "max state norm <= 1e-10; relative energy drift <= 1e-4 over 20 s",
+      "observed": {
+        "max_rel_energy_drift": 7.104916655009674e-11,
+        "max_state_norm": 0.0
+      },
+      "passed": true
+    },
+    "C4_artifacts": {
+      "criterion": "required artifacts non-empty (1-slot vs 2-slot equality not evaluated: 2 slots not run)",
+      "passed": true
+    }
+  },
+  "deviations": [
+    "Only the 1-slot profile was measured; 2-slot equality (criterion 4) not evaluated."
+  ],
+  "supplementary": {
+    "baseline_overshoot_pct_exact": 45.21516760010591,
+    "baseline_overshoot_pct_sim": 45.2151675999674,
+    "max_abs_err_x_over_sweep": 1.3083312211392695e-11
+  }
+}

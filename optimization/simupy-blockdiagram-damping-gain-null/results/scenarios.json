@@ -1,0 +1,36 @@
+{
+  "baseline": {
+    "kp": 2.0,
+    "zeta": 0.3
+  },
+  "exact_solution": "matrix exponential of the closed-loop state matrix",
+  "horizon_s": 15.0,
+  "horizon_undamped_s": 20.0,
+  "integrator": {
+    "atol": 1e-10,
+    "max_step": 0.01,
+    "name": "dopri5",
+    "nsteps": 1000000,
+    "rtol": 1e-08
+  },
+  "kps": [
+    0.5,
+    1.0,
+    2.0,
+    4.0
+  ],
+  "note": "No random numbers are used.",
+  "numpy_version": "1.26.4",
+  "reference_steady_state": "kp/(wn^2+kp)",
+  "scipy_version": "1.13.1",
+  "simupy_version": "1.1.2",
+  "synthetic": true,
+  "wn": 2.0,
+  "zetas": [
+    0.1,
+    0.3,
+    0.7,
+    1.0,
+    1.5
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "activities": [
+    {
+      "activityId": "community-simupy-blockdiagram-v1-generate",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1796970003.2639394,
+      "startedAt": 1796969997.6564212,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-simupy-blockdiagram-v1-baseline",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1796970016.6343122,
+      "startedAt": 1796970013.0996625,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-simupy-blockdiagram-v1-sweep",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1796970051.8425221,
+      "startedAt": 1796970023.9940753,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-simupy-blockdiagram-v1-equilibrium",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1796970062.718795,
+      "startedAt": 1796970058.3753037,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-simupy-blockdiagram-v1-aggregate",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1796970072.8916032,
+      "startedAt": 1796970071.4555418,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-simupy-blockdiagram-v1-render",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1796970095.217388,
+      "startedAt": 1796970085.3121595,
+      "status": "completed"
+    }
+  ],
+  "run": {
+    "activityCount": 6,
+    "breakdown": {
+      "computeSeconds": 52.67539572715759,
+      "interferenceSeconds": 0,
+      "overheadSeconds": 0,
+      "queueSeconds": 0,
+      "transferSeconds": 7.1077728271484375
+    },
+    "completedActivityCount": 6,
+    "cost": 0,
+    "environmentNames": [
+      "Community Docker \u00b7 4 CPU slots \u00b7 960 MiB each"
+    ],
+    "finishedAt": "2026-12-11T06:21:38Z",
+    "id": "community-simupy-one-slot-r1",
+    "kind": "workflow",
+    "makespanSeconds": 97.5609667301178,
+    "mode": "real",
+    "schedulePlanId": "community-simupy-one-slot-v1",
+    "seed": 0,
+    "startedAt": "2026-12-11T06:17:35Z",
+    "status": "completed",
+    "title": "community-simupy-one-slot-r1",
+    "transferredBytes": 494571,
+    "workflowId": "community-simupy-blockdiagram-v1",
+    "workflowName": "community-simupy-blockdiagram-v1",
+    "workflowVersionId": "community-simupy-blockdiagram-v1-v1"
+  }
+}

@@ -1,0 +1,70 @@
+name: community-simupy-blockdiagram-v1
+spec:
+  namespace: community-explorer
+  activities:
+    - name: generate
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-6ceb3a47aab7e6463e043345744cf60a24ce957fbaf139026d6ddd6d8debd723}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, generate]
+    - name: baseline
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [generate]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-6ceb3a47aab7e6463e043345744cf60a24ce957fbaf139026d6ddd6d8debd723}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, baseline]
+    - name: sweep
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [generate]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-6ceb3a47aab7e6463e043345744cf60a24ce957fbaf139026d6ddd6d8debd723}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, sweep]
+    - name: equilibrium
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [generate]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-6ceb3a47aab7e6463e043345744cf60a24ce957fbaf139026d6ddd6d8debd723}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, equilibrium]
+    - name: aggregate
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [generate, baseline, sweep, equilibrium]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-6ceb3a47aab7e6463e043345744cf60a24ce957fbaf139026d6ddd6d8debd723}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, aggregate]
+    - name: render
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [generate, baseline, sweep, equilibrium, aggregate]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-6ceb3a47aab7e6463e043345744cf60a24ce957fbaf139026d6ddd6d8debd723}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, render]
+  dataDependencies: []

@@ -1,0 +1,81 @@
+{
+  "activities": [
+    {
+      "activityId": "community-pyradiosky-spectral-flux-v1-generate",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1796960582.5126595,
+      "startedAt": 1796960575.524206,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-pyradiosky-spectral-flux-v1-spectral",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1796960606.4997075,
+      "startedAt": 1796960597.934299,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-pyradiosky-spectral-flux-v1-flux",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1796960622.4901602,
+      "startedAt": 1796960615.1415224,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-pyradiosky-spectral-flux-v1-zero",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1796960642.592468,
+      "startedAt": 1796960633.4914322,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-pyradiosky-spectral-flux-v1-aggregate",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1796960653.277021,
+      "startedAt": 1796960651.8746088,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-pyradiosky-spectral-flux-v1-render",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1796960673.4480715,
+      "startedAt": 1796960667.7837398,
+      "status": "completed"
+    }
+  ],
+  "run": {
+    "activityCount": 6,
+    "breakdown": {
+      "computeSeconds": 39.070279598236084,
+      "interferenceSeconds": 0,
+      "overheadSeconds": 0,
+      "queueSeconds": 0,
+      "transferSeconds": 7.295488119125366
+    },
+    "completedActivityCount": 6,
+    "cost": 0,
+    "environmentNames": [
+      "Community Docker \u00b7 4 CPU slots \u00b7 960 MiB each"
+    ],
+    "finishedAt": "2026-12-11T03:44:36Z",
+    "id": "community-pyradiosky-one-slot-r1",
+    "kind": "workflow",
+    "makespanSeconds": 97.92386555671692,
+    "mode": "real",
+    "schedulePlanId": "community-pyradiosky-one-slot-v1",
+    "seed": 0,
+    "startedAt": "2026-12-11T03:38:25Z",
+    "status": "completed",
+    "title": "community-pyradiosky-one-slot-r1",
+    "transferredBytes": 34914,
+    "workflowId": "community-pyradiosky-spectral-flux-v1",
+    "workflowName": "community-pyradiosky-spectral-flux-v1",
+    "workflowVersionId": "community-pyradiosky-spectral-flux-v1-v1"
+  }
+}

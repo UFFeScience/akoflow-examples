@@ -1,6 +1,6 @@
 # Run-chart shift sweep, Shewhart SPC spike detection and a constant-process null with qicharts2
 
-Hub v1: [public workflow and run](HUB_URL) · `HUB_URI`
+Hub v1: [public workflow and run](https://hub.akoflow.com/o/akoflow/community-explorer-issue-1381-qicharts2-run-spc-null?version=1) · `akoflow://hub/publications/1d9b2c21-193f-447f-8e52-f772eb8a4885/versions/1`
 
 ## 1. Overview
 
@@ -35,7 +35,7 @@ Six activities form three independent branches after the series are generated:
 
 ## 4. Run and import
 
-Import the versioned workflow into AkôFlow Desktop from the Hub URI `HUB_URI`. The image is rebuilt from the embedded recipe ([`source/Dockerfile`](source/Dockerfile)): a digest-pinned `rocker/r-ver` base, CRAN binaries from the Posit snapshot and the hash-checked qicharts2 tarball; the build took a few minutes on the reference host. From a checkout with the AkôFlow daemon API available, [`run.sh`](run.sh) registers the workflow and plan and runs the preflight; set `AKOFLOW_SUBMIT=1` to submit. Plan: [`plan-one-slot.yaml`](plan-one-slot.yaml). Build registration: [`evidence/build-registration.json`](evidence/build-registration.json). Prerequisites: Docker, about 1 GiB of free memory and about 3 GiB of free disk for the image.
+Import the versioned workflow into AkôFlow Desktop from the Hub URI `akoflow://hub/publications/1d9b2c21-193f-447f-8e52-f772eb8a4885/versions/1`. The image is rebuilt from the embedded recipe ([`source/Dockerfile`](source/Dockerfile)): a digest-pinned `rocker/r-ver` base, CRAN binaries from the Posit snapshot and the hash-checked qicharts2 tarball; the build took a few minutes on the reference host. From a checkout with the AkôFlow daemon API available, [`run.sh`](run.sh) registers the workflow and plan and runs the preflight; set `AKOFLOW_SUBMIT=1` to submit. Plan: [`plan-one-slot.yaml`](plan-one-slot.yaml). Build registration: [`evidence/build-registration.json`](evidence/build-registration.json). Prerequisites: Docker, about 1 GiB of free memory and about 3 GiB of free disk for the image.
 
 ## 5. Inputs and outputs
 

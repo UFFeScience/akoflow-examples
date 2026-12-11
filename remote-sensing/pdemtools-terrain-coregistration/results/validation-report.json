@@ -1,0 +1,41 @@
+{
+  "all_passed": false,
+  "checks": [
+    {
+      "criterion": "[Florinsky] Gaussian hill at 2 m: median |slope error| <= 0.5 deg, mean-curvature RMSE <= 5% of range, slope RMSE not larger than at 4 m",
+      "id": "C1-Florinsky",
+      "observed": "median |slope error| 1.037171 deg; curvature RMSE 0.5187% of range; slope RMSE 2 m 1.999790 deg vs 4 m 1.998321 deg",
+      "passed": false
+    },
+    {
+      "criterion": "[ZevenbergThorne] Gaussian hill at 2 m: median |slope error| <= 0.5 deg, mean-curvature RMSE <= 5% of range, slope RMSE not larger than at 4 m",
+      "id": "C1-ZevenbergThorne",
+      "observed": "median |slope error| 0.001530 deg; curvature RMSE 8.3730% of range; slope RMSE 2 m 0.004126 deg vs 4 m 0.016498 deg",
+      "passed": false
+    },
+    {
+      "criterion": "coregistration recovers the imposed shift (horizontal error <= 1 m, vertical error <= 0.25 m) and lowers RMSE",
+      "id": "C2",
+      "observed": "offsets (x, y, z) = (-6.033194, 4.021803, 2.999913) m; horizontal error 0.039714 m, vertical error 0.000087 m; RMSE 3.784452 -> 0.098038 m; noise-only control offset 0.000000 m horizontal",
+      "passed": true
+    },
+    {
+      "criterion": "[Florinsky] planar 10 deg surface: slope within 0.01 deg of 10 everywhere in the interior and every curvature layer max |value| <= 1e-9 per m",
+      "id": "C3-Florinsky",
+      "observed": "slope range 8.406259537 to 8.406259537 deg (max deviation 1.593740463; tan-slope ratio 0.838095143); largest curvature magnitude 7.899e-15 per m",
+      "passed": false
+    },
+    {
+      "criterion": "[ZevenbergThorne] planar 10 deg surface: slope within 0.01 deg of 10 everywhere in the interior and every curvature layer max |value| <= 1e-9 per m",
+      "id": "C3-ZevenbergThorne",
+      "observed": "slope range 9.999999046 to 9.999999046 deg (max deviation 0.000000954; tan-slope ratio 0.999999903); largest curvature magnitude 8.483e-16 per m",
+      "passed": true
+    },
+    {
+      "criterion": "all result tables are non-empty and finite",
+      "id": "C5",
+      "observed": "5 tables, finite=True",
+      "passed": true
+    }
+  ]
+}

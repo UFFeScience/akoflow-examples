@@ -1,0 +1,81 @@
+{
+  "activities": [
+    {
+      "activityId": "community-pdemtools-terrain-coreg-v1-generate",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1796959557.3715167,
+      "startedAt": 1796959516.213147,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-pdemtools-terrain-coreg-v1-terrain",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1796959598.749671,
+      "startedAt": 1796959570.7636628,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-pdemtools-terrain-coreg-v1-coreg",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1796959632.7945027,
+      "startedAt": 1796959606.4431415,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-pdemtools-terrain-coreg-v1-planar",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1796959667.6293726,
+      "startedAt": 1796959640.8684137,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-pdemtools-terrain-coreg-v1-aggregate",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1796959690.1800919,
+      "startedAt": 1796959678.6109252,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-pdemtools-terrain-coreg-v1-render",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1796959714.9037516,
+      "startedAt": 1796959704.1166685,
+      "status": "completed"
+    }
+  ],
+  "run": {
+    "activityCount": 6,
+    "breakdown": {
+      "computeSeconds": 144.61294794082642,
+      "interferenceSeconds": 0,
+      "overheadSeconds": 0,
+      "queueSeconds": 0,
+      "transferSeconds": 9.590409278869629
+    },
+    "completedActivityCount": 6,
+    "cost": 0,
+    "environmentNames": [
+      "Community Docker \u00b7 4 CPU slots \u00b7 960 MiB each"
+    ],
+    "finishedAt": "2026-12-11T03:28:38Z",
+    "id": "community-pdemtools-one-slot-r2",
+    "kind": "workflow",
+    "makespanSeconds": 198.69060468673706,
+    "mode": "real",
+    "schedulePlanId": "community-pdemtools-one-slot-v1",
+    "seed": 0,
+    "startedAt": "2026-12-11T03:24:47Z",
+    "status": "completed",
+    "title": "community-pdemtools-one-slot-r2",
+    "transferredBytes": 10098257,
+    "workflowId": "community-pdemtools-terrain-coreg-v1",
+    "workflowName": "community-pdemtools-terrain-coreg-v1",
+    "workflowVersionId": "community-pdemtools-terrain-coreg-v1-v1"
+  }
+}

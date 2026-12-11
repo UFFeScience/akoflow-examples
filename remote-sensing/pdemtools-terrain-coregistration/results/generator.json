@@ -1,0 +1,21 @@
+{
+  "crs": "EPSG:3413",
+  "extent_m": 400,
+  "hill": {
+    "amplitude_m": 50.0,
+    "sigma_m": 60.0
+  },
+  "imposed_shift_xyz_m": [
+    6.0,
+    -4.0,
+    3.0
+  ],
+  "noise_sd_m": 0.1,
+  "seed": 20261210,
+  "sine": {
+    "amplitude_m": 8.0,
+    "wavelength_x_m": 120.0,
+    "wavelength_y_m": 160.0
+  },
+  "tilt_deg": 10.0
+}

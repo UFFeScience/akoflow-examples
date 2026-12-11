@@ -1,0 +1,40 @@
+{
+  "all_criteria_passed": false,
+  "criteria": [
+    {
+      "detail": "max deviation 0.202% (per-N: 0.20%, 0.11%, 0.11%, 0.00%)",
+      "name": "energy_per_household_within_5pct_of_N100",
+      "passed": true
+    },
+    {
+      "detail": "PAR 3.460 > 2.832 > 2.432 > 2.447",
+      "name": "par_monotone_decreasing_in_N",
+      "passed": false
+    },
+    {
+      "detail": "max deviation 2.457%",
+      "name": "variability_energy_within_5pct_of_rt0",
+      "passed": true
+    },
+    {
+      "detail": "load std (W) 1355.51, 1323.98, 1251.01, 1115.63; peak (W) 7045, 6788, 6408, 5831",
+      "name": "variability_changes_temporal_dispersion",
+      "passed": true
+    },
+    {
+      "detail": "max |P| 4.700e-02 W, energy 1.209e+01 Wh (0.0016% of the N=20 powered baseline; RAMP emits a sub-0.1 W stochastic noise floor)",
+      "name": "zero_power_null_max_abs_le_1e-12",
+      "passed": false
+    }
+  ],
+  "data_origin": "synthetic",
+  "days": 30,
+  "seed": 42,
+  "sha256": {
+    "aggregation-hourly-profile.csv": "0129e9d5485f5d4c86c18ba7cf3f7ddecc03a6066e0d4ee5cd1ad8622d2aef6b",
+    "aggregation-metrics.csv": "d5f1d5902dafd83667496b294e33138e7ae1d428fb6166b242b58dbf3bc143ce",
+    "null-control.csv": "c9e7efbe005c60b3e55020b2783c413f39faf27e977a6c6c91d6ddfeb1b545a9",
+    "variability-hourly-profile.csv": "ae32301947b2cc584a0daf48c76f4264b1dbb43898a6877cf5e844cefefb5740",
+    "variability-metrics.csv": "ab8440496e39f922396a4a0a64eb0554871af87cc1c66a09eec23a279297f8c2"
+  }
+}

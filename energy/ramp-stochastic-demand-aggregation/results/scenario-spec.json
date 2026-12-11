@@ -1,0 +1,87 @@
+{
+  "aggregation": {
+    "n_households": [
+      5,
+      20,
+      50,
+      100
+    ],
+    "r_t": 0.2
+  },
+  "appliances": [
+    {
+      "func_cycle_min": 10,
+      "func_time_min": 240,
+      "name": "led-lighting",
+      "number": 4,
+      "power_w": 7.0,
+      "windows": [
+        [
+          330,
+          480
+        ],
+        [
+          1080,
+          1380
+        ]
+      ]
+    },
+    {
+      "func_cycle_min": 30,
+      "func_time_min": 180,
+      "name": "mobile-charger",
+      "number": 2,
+      "power_w": 5.0,
+      "windows": [
+        [
+          1080,
+          1320
+        ]
+      ]
+    },
+    {
+      "func_cycle_min": 60,
+      "func_time_min": 180,
+      "name": "radio-tv",
+      "number": 1,
+      "power_w": 70.0,
+      "windows": [
+        [
+          1100,
+          1400
+        ]
+      ]
+    },
+    {
+      "func_cycle_min": 20,
+      "func_time_min": 480,
+      "name": "fridge-fan",
+      "number": 1,
+      "power_w": 120.0,
+      "windows": [
+        [
+          0,
+          1440
+        ]
+      ]
+    }
+  ],
+  "data_origin": "synthetic",
+  "days": 30,
+  "null": {
+    "n_households": 20,
+    "power_scale": 0.0,
+    "r_t": 0.2
+  },
+  "resolution_minutes": 1,
+  "seed": 42,
+  "variability": {
+    "n_households": 50,
+    "r_t": [
+      0.0,
+      0.1,
+      0.2,
+      0.4
+    ]
+  }
+}

@@ -1,0 +1,70 @@
+name: community-ramp-stochastic-demand-v2
+spec:
+  namespace: community-explorer
+  activities:
+    - name: prepare-specs
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-234c85a9a7edd3aaa0b00358d6d81ccd8f1e7b484f5ea083a1b93f31b0f8e07f}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, prepare]
+    - name: aggregation-branch
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare-specs]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-234c85a9a7edd3aaa0b00358d6d81ccd8f1e7b484f5ea083a1b93f31b0f8e07f}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, aggregation]
+    - name: variability-branch
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare-specs]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-234c85a9a7edd3aaa0b00358d6d81ccd8f1e7b484f5ea083a1b93f31b0f8e07f}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, variability]
+    - name: null-branch
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare-specs]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-234c85a9a7edd3aaa0b00358d6d81ccd8f1e7b484f5ea083a1b93f31b0f8e07f}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, null-control]
+    - name: aggregate-validate
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [aggregation-branch, variability-branch, null-branch]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-234c85a9a7edd3aaa0b00358d6d81ccd8f1e7b484f5ea083a1b93f31b0f8e07f}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, aggregate]
+    - name: render-figures
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare-specs, aggregation-branch, variability-branch, null-branch, aggregate-validate]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-234c85a9a7edd3aaa0b00358d6d81ccd8f1e7b484f5ea083a1b93f31b0f8e07f}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, render]
+  dataDependencies: []

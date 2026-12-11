@@ -1,0 +1,81 @@
+{
+  "activities": [
+    {
+      "activityId": "community-ramp-stochastic-demand-v2-prepare-specs",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797009707.0022323,
+      "startedAt": 1797009704.4360943,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-ramp-stochastic-demand-v2-aggregation-branch",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797009732.2577493,
+      "startedAt": 1797009716.3737576,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-ramp-stochastic-demand-v2-variability-branch",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797009773.2787373,
+      "startedAt": 1797009758.1016164,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-ramp-stochastic-demand-v2-null-branch",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797009788.2343495,
+      "startedAt": 1797009783.2424045,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-ramp-stochastic-demand-v2-aggregate-validate",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797009799.0331614,
+      "startedAt": 1797009797.7432086,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-ramp-stochastic-demand-v2-render-figures",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797009817.3594434,
+      "startedAt": 1797009812.987367,
+      "status": "completed"
+    }
+  ],
+  "run": {
+    "activityCount": 6,
+    "breakdown": {
+      "computeSeconds": 44.281224966049194,
+      "interferenceSeconds": 0,
+      "overheadSeconds": 0,
+      "queueSeconds": 0,
+      "transferSeconds": 6.033206224441528
+    },
+    "completedActivityCount": 6,
+    "cost": 0,
+    "environmentNames": [
+      "Community Docker \u00b7 4 CPU slots \u00b7 960 MiB each"
+    ],
+    "finishedAt": "2026-12-11T17:23:40Z",
+    "id": "community-ramp-one-slot-v2-r2",
+    "kind": "workflow",
+    "makespanSeconds": 112.92334914207458,
+    "mode": "real",
+    "schedulePlanId": "community-ramp-one-slot-v2",
+    "seed": 0,
+    "startedAt": "2026-12-11T17:21:37Z",
+    "status": "completed",
+    "title": "community-ramp-one-slot-v2-r2",
+    "transferredBytes": 28916,
+    "workflowId": "community-ramp-stochastic-demand-v2",
+    "workflowName": "community-ramp-stochastic-demand-v2",
+    "workflowVersionId": "community-ramp-stochastic-demand-v2-v1"
+  }
+}

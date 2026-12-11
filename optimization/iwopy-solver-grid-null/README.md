@@ -1,6 +1,6 @@
 # Multi-solver comparison, regular-grid discretization sweep and convex quadratic null with iwopy
 
-Hub v1: [public workflow and run](HUB_URL) · `HUB_URI`
+Hub v1: [public workflow and run](https://hub.akoflow.com/o/akoflow/community-explorer-issue-1370-iwopy-solver-grid-null) · `akoflow://hub/publications/f37cbe06-2ab9-48a6-9ca4-1553c050d287/versions/1`
 
 ## 1. Overview
 
@@ -33,7 +33,7 @@ Deviations from the issue text: the Rosenbrock problem has box bounds only (no e
 
 ## 4. Run and import
 
-Import the versioned workflow into AkôFlow Desktop from the Hub URI `HUB_URI`; the image is rebuilt from the embedded recipe ([`source/Dockerfile`](source/Dockerfile)), which downloads iwopy and its dependencies from PyPI at build time. From a checkout with the AkôFlow daemon API available, [`run.sh`](run.sh) registers the workflow and plan and runs the preflight (`AKOFLOW_SUBMIT=1` submits). Plan: [`plan-one-slot.yaml`](plan-one-slot.yaml). Build registration: [`evidence/build-registration.json`](evidence/build-registration.json). Needs Docker, about 1 GiB of memory and about 1 GiB of disk.
+Import the versioned workflow into AkôFlow Desktop from the Hub URI `akoflow://hub/publications/f37cbe06-2ab9-48a6-9ca4-1553c050d287/versions/1`; the image is rebuilt from the embedded recipe ([`source/Dockerfile`](source/Dockerfile)), which downloads iwopy and its dependencies from PyPI at build time. From a checkout with the AkôFlow daemon API available, [`run.sh`](run.sh) registers the workflow and plan and runs the preflight (`AKOFLOW_SUBMIT=1` submits). Plan: [`plan-one-slot.yaml`](plan-one-slot.yaml). Build registration: [`evidence/build-registration.json`](evidence/build-registration.json). Needs Docker, about 1 GiB of memory and about 1 GiB of disk.
 
 ## 5. Inputs and outputs
 

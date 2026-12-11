@@ -1,0 +1,505 @@
+{
+  "activities": [
+    {
+      "activityId": "community-tiled-cholesky-kernel-graph-v2-generate",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797013641.2680886,
+      "startedAt": 1797013639.5849197,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-tiled-cholesky-kernel-graph-v2-potrf-0",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797013654.7292285,
+      "startedAt": 1797013653.1084337,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-tiled-cholesky-kernel-graph-v2-trsm-1-0",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797013665.3147557,
+      "startedAt": 1797013663.636608,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-tiled-cholesky-kernel-graph-v2-trsm-2-0",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797013675.5704513,
+      "startedAt": 1797013673.887356,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-tiled-cholesky-kernel-graph-v2-trsm-3-0",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797013686.0805185,
+      "startedAt": 1797013684.3712878,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-tiled-cholesky-kernel-graph-v2-trsm-4-0",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797013696.2434077,
+      "startedAt": 1797013694.6663299,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-tiled-cholesky-kernel-graph-v2-trsm-5-0",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797013706.9048393,
+      "startedAt": 1797013705.2165475,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-tiled-cholesky-kernel-graph-v2-syrk-1-0",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797013717.1823635,
+      "startedAt": 1797013715.4785826,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-tiled-cholesky-kernel-graph-v2-syrk-2-0",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797013726.1727066,
+      "startedAt": 1797013724.1650462,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-tiled-cholesky-kernel-graph-v2-gemm-2-1-0",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797013738.7865098,
+      "startedAt": 1797013736.967707,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-tiled-cholesky-kernel-graph-v2-syrk-3-0",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797013747.0995853,
+      "startedAt": 1797013745.5097408,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-tiled-cholesky-kernel-graph-v2-gemm-3-1-0",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797013758.0761654,
+      "startedAt": 1797013756.3818488,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-tiled-cholesky-kernel-graph-v2-gemm-3-2-0",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797013768.7028747,
+      "startedAt": 1797013767.043238,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-tiled-cholesky-kernel-graph-v2-syrk-4-0",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797013778.8474703,
+      "startedAt": 1797013777.1609976,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-tiled-cholesky-kernel-graph-v2-gemm-4-1-0",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797013789.5550935,
+      "startedAt": 1797013787.877757,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-tiled-cholesky-kernel-graph-v2-gemm-4-2-0",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797013800.2238889,
+      "startedAt": 1797013798.572399,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-tiled-cholesky-kernel-graph-v2-gemm-4-3-0",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797013812.148362,
+      "startedAt": 1797013810.4984555,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-tiled-cholesky-kernel-graph-v2-syrk-5-0",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797013824.7447793,
+      "startedAt": 1797013822.9128094,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-tiled-cholesky-kernel-graph-v2-gemm-5-1-0",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797013838.1498778,
+      "startedAt": 1797013836.3253045,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-tiled-cholesky-kernel-graph-v2-gemm-5-2-0",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797013855.060167,
+      "startedAt": 1797013853.188473,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-tiled-cholesky-kernel-graph-v2-gemm-5-3-0",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797013871.7986767,
+      "startedAt": 1797013869.5567777,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-tiled-cholesky-kernel-graph-v2-gemm-5-4-0",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797013885.0006237,
+      "startedAt": 1797013883.064583,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-tiled-cholesky-kernel-graph-v2-potrf-1",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797013897.4706926,
+      "startedAt": 1797013895.756171,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-tiled-cholesky-kernel-graph-v2-trsm-2-1",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797013911.2746537,
+      "startedAt": 1797013909.3572118,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-tiled-cholesky-kernel-graph-v2-trsm-3-1",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797013925.741697,
+      "startedAt": 1797013923.8794327,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-tiled-cholesky-kernel-graph-v2-trsm-4-1",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797013940.0438926,
+      "startedAt": 1797013938.1130948,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-tiled-cholesky-kernel-graph-v2-trsm-5-1",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797013955.4276495,
+      "startedAt": 1797013953.6114278,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-tiled-cholesky-kernel-graph-v2-syrk-2-1",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797013969.155241,
+      "startedAt": 1797013967.467717,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-tiled-cholesky-kernel-graph-v2-syrk-3-1",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797013981.6774936,
+      "startedAt": 1797013979.948582,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-tiled-cholesky-kernel-graph-v2-gemm-3-2-1",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797013994.4872897,
+      "startedAt": 1797013992.8288581,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-tiled-cholesky-kernel-graph-v2-syrk-4-1",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797014008.1961505,
+      "startedAt": 1797014006.5411072,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-tiled-cholesky-kernel-graph-v2-gemm-4-2-1",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797014021.1204233,
+      "startedAt": 1797014019.5100307,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-tiled-cholesky-kernel-graph-v2-gemm-4-3-1",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797014036.8164086,
+      "startedAt": 1797014035.086238,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-tiled-cholesky-kernel-graph-v2-syrk-5-1",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797014049.4078898,
+      "startedAt": 1797014047.5892415,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-tiled-cholesky-kernel-graph-v2-gemm-5-2-1",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797014061.994844,
+      "startedAt": 1797014060.3586154,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-tiled-cholesky-kernel-graph-v2-gemm-5-3-1",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797014074.376619,
+      "startedAt": 1797014072.695079,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-tiled-cholesky-kernel-graph-v2-gemm-5-4-1",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797014088.205526,
+      "startedAt": 1797014086.5185337,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-tiled-cholesky-kernel-graph-v2-potrf-2",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797014100.4630852,
+      "startedAt": 1797014098.7552357,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-tiled-cholesky-kernel-graph-v2-trsm-3-2",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797014114.94967,
+      "startedAt": 1797014113.299531,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-tiled-cholesky-kernel-graph-v2-trsm-4-2",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797014130.2883177,
+      "startedAt": 1797014128.4876382,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-tiled-cholesky-kernel-graph-v2-trsm-5-2",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797014148.1200047,
+      "startedAt": 1797014146.4375346,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-tiled-cholesky-kernel-graph-v2-syrk-3-2",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797014163.2498941,
+      "startedAt": 1797014161.2705321,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-tiled-cholesky-kernel-graph-v2-syrk-4-2",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797014178.0881286,
+      "startedAt": 1797014176.324668,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-tiled-cholesky-kernel-graph-v2-gemm-4-3-2",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797014196.6078632,
+      "startedAt": 1797014194.4662395,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-tiled-cholesky-kernel-graph-v2-syrk-5-2",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797014209.5198185,
+      "startedAt": 1797014207.898629,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-tiled-cholesky-kernel-graph-v2-gemm-5-3-2",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797014222.3257616,
+      "startedAt": 1797014220.6678703,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-tiled-cholesky-kernel-graph-v2-gemm-5-4-2",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797014237.2480826,
+      "startedAt": 1797014235.5561929,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-tiled-cholesky-kernel-graph-v2-potrf-3",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797014253.11723,
+      "startedAt": 1797014251.2206752,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-tiled-cholesky-kernel-graph-v2-trsm-4-3",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797014266.8649275,
+      "startedAt": 1797014265.2218778,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-tiled-cholesky-kernel-graph-v2-trsm-5-3",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797014280.3190918,
+      "startedAt": 1797014278.6125684,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-tiled-cholesky-kernel-graph-v2-syrk-4-3",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797014293.3588579,
+      "startedAt": 1797014291.6813817,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-tiled-cholesky-kernel-graph-v2-syrk-5-3",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797014308.7993984,
+      "startedAt": 1797014307.1355445,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-tiled-cholesky-kernel-graph-v2-gemm-5-4-3",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797014322.5876417,
+      "startedAt": 1797014320.8701613,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-tiled-cholesky-kernel-graph-v2-potrf-4",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797014334.3419414,
+      "startedAt": 1797014332.7519174,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-tiled-cholesky-kernel-graph-v2-trsm-5-4",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797014347.3651142,
+      "startedAt": 1797014345.7208903,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-tiled-cholesky-kernel-graph-v2-syrk-5-4",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797014362.6897848,
+      "startedAt": 1797014361.0642006,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-tiled-cholesky-kernel-graph-v2-potrf-5",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797014375.808433,
+      "startedAt": 1797014374.1389415,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-tiled-cholesky-kernel-graph-v2-gather",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797014412.9658272,
+      "startedAt": 1797014410.987651,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-tiled-cholesky-kernel-graph-v2-render",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797014459.1344688,
+      "startedAt": 1797014453.456088,
+      "status": "completed"
+    }
+  ],
+  "run": {
+    "activityCount": 59,
+    "breakdown": {
+      "computeSeconds": 106.80773591995239,
+      "interferenceSeconds": 0,
+      "overheadSeconds": 0,
+      "queueSeconds": 0,
+      "transferSeconds": 139.549236536026
+    },
+    "completedActivityCount": 59,
+    "cost": 0,
+    "environmentNames": [
+      "Community Docker \u00b7 4 CPU slots \u00b7 960 MiB each"
+    ],
+    "finishedAt": "2026-12-11T18:41:05Z",
+    "id": "community-tchol-one-slot-v2",
+    "kind": "workflow",
+    "makespanSeconds": 819.5495491027832,
+    "mode": "real",
+    "schedulePlanId": "community-tchol-one-slot-v2",
+    "seed": 0,
+    "startedAt": "2026-12-11T18:26:29Z",
+    "status": "completed",
+    "title": "community-tchol-one-slot-v2",
+    "transferredBytes": 115861248,
+    "workflowId": "community-tiled-cholesky-kernel-graph-v2",
+    "workflowName": "community-tiled-cholesky-kernel-graph-v2",
+    "workflowVersionId": "community-tiled-cholesky-kernel-graph-v2-v1"
+  }
+}

@@ -1,0 +1,668 @@
+[
+ {
+  "id": "potrf-0",
+  "op": "POTRF",
+  "i": 0,
+  "j": 0,
+  "k": 0,
+  "preds": [
+   "generate"
+  ],
+  "level": 1
+ },
+ {
+  "id": "trsm-1-0",
+  "op": "TRSM",
+  "i": 1,
+  "j": 0,
+  "k": 0,
+  "preds": [
+   "potrf-0"
+  ],
+  "level": 2
+ },
+ {
+  "id": "trsm-2-0",
+  "op": "TRSM",
+  "i": 2,
+  "j": 0,
+  "k": 0,
+  "preds": [
+   "potrf-0"
+  ],
+  "level": 2
+ },
+ {
+  "id": "trsm-3-0",
+  "op": "TRSM",
+  "i": 3,
+  "j": 0,
+  "k": 0,
+  "preds": [
+   "potrf-0"
+  ],
+  "level": 2
+ },
+ {
+  "id": "trsm-4-0",
+  "op": "TRSM",
+  "i": 4,
+  "j": 0,
+  "k": 0,
+  "preds": [
+   "potrf-0"
+  ],
+  "level": 2
+ },
+ {
+  "id": "trsm-5-0",
+  "op": "TRSM",
+  "i": 5,
+  "j": 0,
+  "k": 0,
+  "preds": [
+   "potrf-0"
+  ],
+  "level": 2
+ },
+ {
+  "id": "syrk-1-0",
+  "op": "SYRK",
+  "i": 1,
+  "j": 1,
+  "k": 0,
+  "preds": [
+   "trsm-1-0"
+  ],
+  "level": 3
+ },
+ {
+  "id": "syrk-2-0",
+  "op": "SYRK",
+  "i": 2,
+  "j": 2,
+  "k": 0,
+  "preds": [
+   "trsm-2-0"
+  ],
+  "level": 3
+ },
+ {
+  "id": "gemm-2-1-0",
+  "op": "GEMM",
+  "i": 2,
+  "j": 1,
+  "k": 0,
+  "preds": [
+   "trsm-2-0",
+   "trsm-1-0"
+  ],
+  "level": 3
+ },
+ {
+  "id": "syrk-3-0",
+  "op": "SYRK",
+  "i": 3,
+  "j": 3,
+  "k": 0,
+  "preds": [
+   "trsm-3-0"
+  ],
+  "level": 3
+ },
+ {
+  "id": "gemm-3-1-0",
+  "op": "GEMM",
+  "i": 3,
+  "j": 1,
+  "k": 0,
+  "preds": [
+   "trsm-3-0",
+   "trsm-1-0"
+  ],
+  "level": 3
+ },
+ {
+  "id": "gemm-3-2-0",
+  "op": "GEMM",
+  "i": 3,
+  "j": 2,
+  "k": 0,
+  "preds": [
+   "trsm-3-0",
+   "trsm-2-0"
+  ],
+  "level": 3
+ },
+ {
+  "id": "syrk-4-0",
+  "op": "SYRK",
+  "i": 4,
+  "j": 4,
+  "k": 0,
+  "preds": [
+   "trsm-4-0"
+  ],
+  "level": 3
+ },
+ {
+  "id": "gemm-4-1-0",
+  "op": "GEMM",
+  "i": 4,
+  "j": 1,
+  "k": 0,
+  "preds": [
+   "trsm-4-0",
+   "trsm-1-0"
+  ],
+  "level": 3
+ },
+ {
+  "id": "gemm-4-2-0",
+  "op": "GEMM",
+  "i": 4,
+  "j": 2,
+  "k": 0,
+  "preds": [
+   "trsm-4-0",
+   "trsm-2-0"
+  ],
+  "level": 3
+ },
+ {
+  "id": "gemm-4-3-0",
+  "op": "GEMM",
+  "i": 4,
+  "j": 3,
+  "k": 0,
+  "preds": [
+   "trsm-4-0",
+   "trsm-3-0"
+  ],
+  "level": 3
+ },
+ {
+  "id": "syrk-5-0",
+  "op": "SYRK",
+  "i": 5,
+  "j": 5,
+  "k": 0,
+  "preds": [
+   "trsm-5-0"
+  ],
+  "level": 3
+ },
+ {
+  "id": "gemm-5-1-0",
+  "op": "GEMM",
+  "i": 5,
+  "j": 1,
+  "k": 0,
+  "preds": [
+   "trsm-5-0",
+   "trsm-1-0"
+  ],
+  "level": 3
+ },
+ {
+  "id": "gemm-5-2-0",
+  "op": "GEMM",
+  "i": 5,
+  "j": 2,
+  "k": 0,
+  "preds": [
+   "trsm-5-0",
+   "trsm-2-0"
+  ],
+  "level": 3
+ },
+ {
+  "id": "gemm-5-3-0",
+  "op": "GEMM",
+  "i": 5,
+  "j": 3,
+  "k": 0,
+  "preds": [
+   "trsm-5-0",
+   "trsm-3-0"
+  ],
+  "level": 3
+ },
+ {
+  "id": "gemm-5-4-0",
+  "op": "GEMM",
+  "i": 5,
+  "j": 4,
+  "k": 0,
+  "preds": [
+   "trsm-5-0",
+   "trsm-4-0"
+  ],
+  "level": 3
+ },
+ {
+  "id": "potrf-1",
+  "op": "POTRF",
+  "i": 1,
+  "j": 1,
+  "k": 1,
+  "preds": [
+   "syrk-1-0"
+  ],
+  "level": 4
+ },
+ {
+  "id": "trsm-2-1",
+  "op": "TRSM",
+  "i": 2,
+  "j": 1,
+  "k": 1,
+  "preds": [
+   "potrf-1",
+   "gemm-2-1-0"
+  ],
+  "level": 5
+ },
+ {
+  "id": "trsm-3-1",
+  "op": "TRSM",
+  "i": 3,
+  "j": 1,
+  "k": 1,
+  "preds": [
+   "potrf-1",
+   "gemm-3-1-0"
+  ],
+  "level": 5
+ },
+ {
+  "id": "trsm-4-1",
+  "op": "TRSM",
+  "i": 4,
+  "j": 1,
+  "k": 1,
+  "preds": [
+   "potrf-1",
+   "gemm-4-1-0"
+  ],
+  "level": 5
+ },
+ {
+  "id": "trsm-5-1",
+  "op": "TRSM",
+  "i": 5,
+  "j": 1,
+  "k": 1,
+  "preds": [
+   "potrf-1",
+   "gemm-5-1-0"
+  ],
+  "level": 5
+ },
+ {
+  "id": "syrk-2-1",
+  "op": "SYRK",
+  "i": 2,
+  "j": 2,
+  "k": 1,
+  "preds": [
+   "trsm-2-1",
+   "syrk-2-0"
+  ],
+  "level": 6
+ },
+ {
+  "id": "syrk-3-1",
+  "op": "SYRK",
+  "i": 3,
+  "j": 3,
+  "k": 1,
+  "preds": [
+   "trsm-3-1",
+   "syrk-3-0"
+  ],
+  "level": 6
+ },
+ {
+  "id": "gemm-3-2-1",
+  "op": "GEMM",
+  "i": 3,
+  "j": 2,
+  "k": 1,
+  "preds": [
+   "trsm-3-1",
+   "trsm-2-1",
+   "gemm-3-2-0"
+  ],
+  "level": 6
+ },
+ {
+  "id": "syrk-4-1",
+  "op": "SYRK",
+  "i": 4,
+  "j": 4,
+  "k": 1,
+  "preds": [
+   "trsm-4-1",
+   "syrk-4-0"
+  ],
+  "level": 6
+ },
+ {
+  "id": "gemm-4-2-1",
+  "op": "GEMM",
+  "i": 4,
+  "j": 2,
+  "k": 1,
+  "preds": [
+   "trsm-4-1",
+   "trsm-2-1",
+   "gemm-4-2-0"
+  ],
+  "level": 6
+ },
+ {
+  "id": "gemm-4-3-1",
+  "op": "GEMM",
+  "i": 4,
+  "j": 3,
+  "k": 1,
+  "preds": [
+   "trsm-4-1",
+   "trsm-3-1",
+   "gemm-4-3-0"
+  ],
+  "level": 6
+ },
+ {
+  "id": "syrk-5-1",
+  "op": "SYRK",
+  "i": 5,
+  "j": 5,
+  "k": 1,
+  "preds": [
+   "trsm-5-1",
+   "syrk-5-0"
+  ],
+  "level": 6
+ },
+ {
+  "id": "gemm-5-2-1",
+  "op": "GEMM",
+  "i": 5,
+  "j": 2,
+  "k": 1,
+  "preds": [
+   "trsm-5-1",
+   "trsm-2-1",
+   "gemm-5-2-0"
+  ],
+  "level": 6
+ },
+ {
+  "id": "gemm-5-3-1",
+  "op": "GEMM",
+  "i": 5,
+  "j": 3,
+  "k": 1,
+  "preds": [
+   "trsm-5-1",
+   "trsm-3-1",
+   "gemm-5-3-0"
+  ],
+  "level": 6
+ },
+ {
+  "id": "gemm-5-4-1",
+  "op": "GEMM",
+  "i": 5,
+  "j": 4,
+  "k": 1,
+  "preds": [
+   "trsm-5-1",
+   "trsm-4-1",
+   "gemm-5-4-0"
+  ],
+  "level": 6
+ },
+ {
+  "id": "potrf-2",
+  "op": "POTRF",
+  "i": 2,
+  "j": 2,
+  "k": 2,
+  "preds": [
+   "syrk-2-1"
+  ],
+  "level": 7
+ },
+ {
+  "id": "trsm-3-2",
+  "op": "TRSM",
+  "i": 3,
+  "j": 2,
+  "k": 2,
+  "preds": [
+   "potrf-2",
+   "gemm-3-2-1"
+  ],
+  "level": 8
+ },
+ {
+  "id": "trsm-4-2",
+  "op": "TRSM",
+  "i": 4,
+  "j": 2,
+  "k": 2,
+  "preds": [
+   "potrf-2",
+   "gemm-4-2-1"
+  ],
+  "level": 8
+ },
+ {
+  "id": "trsm-5-2",
+  "op": "TRSM",
+  "i": 5,
+  "j": 2,
+  "k": 2,
+  "preds": [
+   "potrf-2",
+   "gemm-5-2-1"
+  ],
+  "level": 8
+ },
+ {
+  "id": "syrk-3-2",
+  "op": "SYRK",
+  "i": 3,
+  "j": 3,
+  "k": 2,
+  "preds": [
+   "trsm-3-2",
+   "syrk-3-1"
+  ],
+  "level": 9
+ },
+ {
+  "id": "syrk-4-2",
+  "op": "SYRK",
+  "i": 4,
+  "j": 4,
+  "k": 2,
+  "preds": [
+   "trsm-4-2",
+   "syrk-4-1"
+  ],
+  "level": 9
+ },
+ {
+  "id": "gemm-4-3-2",
+  "op": "GEMM",
+  "i": 4,
+  "j": 3,
+  "k": 2,
+  "preds": [
+   "trsm-4-2",
+   "trsm-3-2",
+   "gemm-4-3-1"
+  ],
+  "level": 9
+ },
+ {
+  "id": "syrk-5-2",
+  "op": "SYRK",
+  "i": 5,
+  "j": 5,
+  "k": 2,
+  "preds": [
+   "trsm-5-2",
+   "syrk-5-1"
+  ],
+  "level": 9
+ },
+ {
+  "id": "gemm-5-3-2",
+  "op": "GEMM",
+  "i": 5,
+  "j": 3,
+  "k": 2,
+  "preds": [
+   "trsm-5-2",
+   "trsm-3-2",
+   "gemm-5-3-1"
+  ],
+  "level": 9
+ },
+ {
+  "id": "gemm-5-4-2",
+  "op": "GEMM",
+  "i": 5,
+  "j": 4,
+  "k": 2,
+  "preds": [
+   "trsm-5-2",
+   "trsm-4-2",
+   "gemm-5-4-1"
+  ],
+  "level": 9
+ },
+ {
+  "id": "potrf-3",
+  "op": "POTRF",
+  "i": 3,
+  "j": 3,
+  "k": 3,
+  "preds": [
+   "syrk-3-2"
+  ],
+  "level": 10
+ },
+ {
+  "id": "trsm-4-3",
+  "op": "TRSM",
+  "i": 4,
+  "j": 3,
+  "k": 3,
+  "preds": [
+   "potrf-3",
+   "gemm-4-3-2"
+  ],
+  "level": 11
+ },
+ {
+  "id": "trsm-5-3",
+  "op": "TRSM",
+  "i": 5,
+  "j": 3,
+  "k": 3,
+  "preds": [
+   "potrf-3",
+   "gemm-5-3-2"
+  ],
+  "level": 11
+ },
+ {
+  "id": "syrk-4-3",
+  "op": "SYRK",
+  "i": 4,
+  "j": 4,
+  "k": 3,
+  "preds": [
+   "trsm-4-3",
+   "syrk-4-2"
+  ],
+  "level": 12
+ },
+ {
+  "id": "syrk-5-3",
+  "op": "SYRK",
+  "i": 5,
+  "j": 5,
+  "k": 3,
+  "preds": [
+   "trsm-5-3",
+   "syrk-5-2"
+  ],
+  "level": 12
+ },
+ {
+  "id": "gemm-5-4-3",
+  "op": "GEMM",
+  "i": 5,
+  "j": 4,
+  "k": 3,
+  "preds": [
+   "trsm-5-3",
+   "trsm-4-3",
+   "gemm-5-4-2"
+  ],
+  "level": 12
+ },
+ {
+  "id": "potrf-4",
+  "op": "POTRF",
+  "i": 4,
+  "j": 4,
+  "k": 4,
+  "preds": [
+   "syrk-4-3"
+  ],
+  "level": 13
+ },
+ {
+  "id": "trsm-5-4",
+  "op": "TRSM",
+  "i": 5,
+  "j": 4,
+  "k": 4,
+  "preds": [
+   "potrf-4",
+   "gemm-5-4-3"
+  ],
+  "level": 14
+ },
+ {
+  "id": "syrk-5-4",
+  "op": "SYRK",
+  "i": 5,
+  "j": 5,
+  "k": 4,
+  "preds": [
+   "trsm-5-4",
+   "syrk-5-3"
+  ],
+  "level": 15
+ },
+ {
+  "id": "potrf-5",
+  "op": "POTRF",
+  "i": 5,
+  "j": 5,
+  "k": 5,
+  "preds": [
+   "syrk-5-4"
+  ],
+  "level": 16
+ }
+]

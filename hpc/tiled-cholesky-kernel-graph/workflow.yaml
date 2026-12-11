@@ -1,0 +1,653 @@
+name: community-tiled-cholesky-kernel-graph-v2
+spec:
+  namespace: community-explorer
+  activities:
+    - name: generate
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-af08b5636f11fa33312bb6b82b29a1dcc766f5b4aa7dc8155ae1588a61fcaaed}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: ["/app/study.py", "generate"]
+    - name: potrf-0
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [generate]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-af08b5636f11fa33312bb6b82b29a1dcc766f5b4aa7dc8155ae1588a61fcaaed}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: ["/app/study.py", "kernel", "potrf", "0", "0", "0"]
+    - name: trsm-1-0
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [potrf-0]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-af08b5636f11fa33312bb6b82b29a1dcc766f5b4aa7dc8155ae1588a61fcaaed}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: ["/app/study.py", "kernel", "trsm", "1", "0", "0"]
+    - name: trsm-2-0
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [potrf-0]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-af08b5636f11fa33312bb6b82b29a1dcc766f5b4aa7dc8155ae1588a61fcaaed}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: ["/app/study.py", "kernel", "trsm", "2", "0", "0"]
+    - name: trsm-3-0
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [potrf-0]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-af08b5636f11fa33312bb6b82b29a1dcc766f5b4aa7dc8155ae1588a61fcaaed}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: ["/app/study.py", "kernel", "trsm", "3", "0", "0"]
+    - name: trsm-4-0
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [potrf-0]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-af08b5636f11fa33312bb6b82b29a1dcc766f5b4aa7dc8155ae1588a61fcaaed}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: ["/app/study.py", "kernel", "trsm", "4", "0", "0"]
+    - name: trsm-5-0
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [potrf-0]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-af08b5636f11fa33312bb6b82b29a1dcc766f5b4aa7dc8155ae1588a61fcaaed}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: ["/app/study.py", "kernel", "trsm", "5", "0", "0"]
+    - name: syrk-1-0
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [trsm-1-0]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-af08b5636f11fa33312bb6b82b29a1dcc766f5b4aa7dc8155ae1588a61fcaaed}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: ["/app/study.py", "kernel", "syrk", "1", "1", "0"]
+    - name: syrk-2-0
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [trsm-2-0]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-af08b5636f11fa33312bb6b82b29a1dcc766f5b4aa7dc8155ae1588a61fcaaed}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: ["/app/study.py", "kernel", "syrk", "2", "2", "0"]
+    - name: gemm-2-1-0
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [trsm-2-0, trsm-1-0]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-af08b5636f11fa33312bb6b82b29a1dcc766f5b4aa7dc8155ae1588a61fcaaed}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: ["/app/study.py", "kernel", "gemm", "2", "1", "0"]
+    - name: syrk-3-0
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [trsm-3-0]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-af08b5636f11fa33312bb6b82b29a1dcc766f5b4aa7dc8155ae1588a61fcaaed}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: ["/app/study.py", "kernel", "syrk", "3", "3", "0"]
+    - name: gemm-3-1-0
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [trsm-3-0, trsm-1-0]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-af08b5636f11fa33312bb6b82b29a1dcc766f5b4aa7dc8155ae1588a61fcaaed}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: ["/app/study.py", "kernel", "gemm", "3", "1", "0"]
+    - name: gemm-3-2-0
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [trsm-3-0, trsm-2-0]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-af08b5636f11fa33312bb6b82b29a1dcc766f5b4aa7dc8155ae1588a61fcaaed}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: ["/app/study.py", "kernel", "gemm", "3", "2", "0"]
+    - name: syrk-4-0
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [trsm-4-0]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-af08b5636f11fa33312bb6b82b29a1dcc766f5b4aa7dc8155ae1588a61fcaaed}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: ["/app/study.py", "kernel", "syrk", "4", "4", "0"]
+    - name: gemm-4-1-0
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [trsm-4-0, trsm-1-0]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-af08b5636f11fa33312bb6b82b29a1dcc766f5b4aa7dc8155ae1588a61fcaaed}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: ["/app/study.py", "kernel", "gemm", "4", "1", "0"]
+    - name: gemm-4-2-0
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [trsm-4-0, trsm-2-0]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-af08b5636f11fa33312bb6b82b29a1dcc766f5b4aa7dc8155ae1588a61fcaaed}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: ["/app/study.py", "kernel", "gemm", "4", "2", "0"]
+    - name: gemm-4-3-0
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [trsm-4-0, trsm-3-0]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-af08b5636f11fa33312bb6b82b29a1dcc766f5b4aa7dc8155ae1588a61fcaaed}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: ["/app/study.py", "kernel", "gemm", "4", "3", "0"]
+    - name: syrk-5-0
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [trsm-5-0]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-af08b5636f11fa33312bb6b82b29a1dcc766f5b4aa7dc8155ae1588a61fcaaed}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: ["/app/study.py", "kernel", "syrk", "5", "5", "0"]
+    - name: gemm-5-1-0
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [trsm-5-0, trsm-1-0]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-af08b5636f11fa33312bb6b82b29a1dcc766f5b4aa7dc8155ae1588a61fcaaed}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: ["/app/study.py", "kernel", "gemm", "5", "1", "0"]
+    - name: gemm-5-2-0
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [trsm-5-0, trsm-2-0]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-af08b5636f11fa33312bb6b82b29a1dcc766f5b4aa7dc8155ae1588a61fcaaed}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: ["/app/study.py", "kernel", "gemm", "5", "2", "0"]
+    - name: gemm-5-3-0
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [trsm-5-0, trsm-3-0]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-af08b5636f11fa33312bb6b82b29a1dcc766f5b4aa7dc8155ae1588a61fcaaed}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: ["/app/study.py", "kernel", "gemm", "5", "3", "0"]
+    - name: gemm-5-4-0
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [trsm-5-0, trsm-4-0]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-af08b5636f11fa33312bb6b82b29a1dcc766f5b4aa7dc8155ae1588a61fcaaed}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: ["/app/study.py", "kernel", "gemm", "5", "4", "0"]
+    - name: potrf-1
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [syrk-1-0]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-af08b5636f11fa33312bb6b82b29a1dcc766f5b4aa7dc8155ae1588a61fcaaed}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: ["/app/study.py", "kernel", "potrf", "1", "1", "1"]
+    - name: trsm-2-1
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [potrf-1, gemm-2-1-0]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-af08b5636f11fa33312bb6b82b29a1dcc766f5b4aa7dc8155ae1588a61fcaaed}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: ["/app/study.py", "kernel", "trsm", "2", "1", "1"]
+    - name: trsm-3-1
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [potrf-1, gemm-3-1-0]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-af08b5636f11fa33312bb6b82b29a1dcc766f5b4aa7dc8155ae1588a61fcaaed}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: ["/app/study.py", "kernel", "trsm", "3", "1", "1"]
+    - name: trsm-4-1
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [potrf-1, gemm-4-1-0]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-af08b5636f11fa33312bb6b82b29a1dcc766f5b4aa7dc8155ae1588a61fcaaed}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: ["/app/study.py", "kernel", "trsm", "4", "1", "1"]
+    - name: trsm-5-1
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [potrf-1, gemm-5-1-0]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-af08b5636f11fa33312bb6b82b29a1dcc766f5b4aa7dc8155ae1588a61fcaaed}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: ["/app/study.py", "kernel", "trsm", "5", "1", "1"]
+    - name: syrk-2-1
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [trsm-2-1, syrk-2-0]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-af08b5636f11fa33312bb6b82b29a1dcc766f5b4aa7dc8155ae1588a61fcaaed}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: ["/app/study.py", "kernel", "syrk", "2", "2", "1"]
+    - name: syrk-3-1
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [trsm-3-1, syrk-3-0]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-af08b5636f11fa33312bb6b82b29a1dcc766f5b4aa7dc8155ae1588a61fcaaed}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: ["/app/study.py", "kernel", "syrk", "3", "3", "1"]
+    - name: gemm-3-2-1
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [trsm-3-1, trsm-2-1, gemm-3-2-0]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-af08b5636f11fa33312bb6b82b29a1dcc766f5b4aa7dc8155ae1588a61fcaaed}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: ["/app/study.py", "kernel", "gemm", "3", "2", "1"]
+    - name: syrk-4-1
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [trsm-4-1, syrk-4-0]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-af08b5636f11fa33312bb6b82b29a1dcc766f5b4aa7dc8155ae1588a61fcaaed}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: ["/app/study.py", "kernel", "syrk", "4", "4", "1"]
+    - name: gemm-4-2-1
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [trsm-4-1, trsm-2-1, gemm-4-2-0]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-af08b5636f11fa33312bb6b82b29a1dcc766f5b4aa7dc8155ae1588a61fcaaed}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: ["/app/study.py", "kernel", "gemm", "4", "2", "1"]
+    - name: gemm-4-3-1
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [trsm-4-1, trsm-3-1, gemm-4-3-0]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-af08b5636f11fa33312bb6b82b29a1dcc766f5b4aa7dc8155ae1588a61fcaaed}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: ["/app/study.py", "kernel", "gemm", "4", "3", "1"]
+    - name: syrk-5-1
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [trsm-5-1, syrk-5-0]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-af08b5636f11fa33312bb6b82b29a1dcc766f5b4aa7dc8155ae1588a61fcaaed}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: ["/app/study.py", "kernel", "syrk", "5", "5", "1"]
+    - name: gemm-5-2-1
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [trsm-5-1, trsm-2-1, gemm-5-2-0]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-af08b5636f11fa33312bb6b82b29a1dcc766f5b4aa7dc8155ae1588a61fcaaed}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: ["/app/study.py", "kernel", "gemm", "5", "2", "1"]
+    - name: gemm-5-3-1
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [trsm-5-1, trsm-3-1, gemm-5-3-0]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-af08b5636f11fa33312bb6b82b29a1dcc766f5b4aa7dc8155ae1588a61fcaaed}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: ["/app/study.py", "kernel", "gemm", "5", "3", "1"]
+    - name: gemm-5-4-1
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [trsm-5-1, trsm-4-1, gemm-5-4-0]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-af08b5636f11fa33312bb6b82b29a1dcc766f5b4aa7dc8155ae1588a61fcaaed}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: ["/app/study.py", "kernel", "gemm", "5", "4", "1"]
+    - name: potrf-2
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [syrk-2-1]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-af08b5636f11fa33312bb6b82b29a1dcc766f5b4aa7dc8155ae1588a61fcaaed}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: ["/app/study.py", "kernel", "potrf", "2", "2", "2"]
+    - name: trsm-3-2
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [potrf-2, gemm-3-2-1]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-af08b5636f11fa33312bb6b82b29a1dcc766f5b4aa7dc8155ae1588a61fcaaed}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: ["/app/study.py", "kernel", "trsm", "3", "2", "2"]
+    - name: trsm-4-2
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [potrf-2, gemm-4-2-1]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-af08b5636f11fa33312bb6b82b29a1dcc766f5b4aa7dc8155ae1588a61fcaaed}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: ["/app/study.py", "kernel", "trsm", "4", "2", "2"]
+    - name: trsm-5-2
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [potrf-2, gemm-5-2-1]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-af08b5636f11fa33312bb6b82b29a1dcc766f5b4aa7dc8155ae1588a61fcaaed}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: ["/app/study.py", "kernel", "trsm", "5", "2", "2"]
+    - name: syrk-3-2
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [trsm-3-2, syrk-3-1]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-af08b5636f11fa33312bb6b82b29a1dcc766f5b4aa7dc8155ae1588a61fcaaed}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: ["/app/study.py", "kernel", "syrk", "3", "3", "2"]
+    - name: syrk-4-2
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [trsm-4-2, syrk-4-1]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-af08b5636f11fa33312bb6b82b29a1dcc766f5b4aa7dc8155ae1588a61fcaaed}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: ["/app/study.py", "kernel", "syrk", "4", "4", "2"]
+    - name: gemm-4-3-2
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [trsm-4-2, trsm-3-2, gemm-4-3-1]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-af08b5636f11fa33312bb6b82b29a1dcc766f5b4aa7dc8155ae1588a61fcaaed}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: ["/app/study.py", "kernel", "gemm", "4", "3", "2"]
+    - name: syrk-5-2
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [trsm-5-2, syrk-5-1]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-af08b5636f11fa33312bb6b82b29a1dcc766f5b4aa7dc8155ae1588a61fcaaed}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: ["/app/study.py", "kernel", "syrk", "5", "5", "2"]
+    - name: gemm-5-3-2
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [trsm-5-2, trsm-3-2, gemm-5-3-1]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-af08b5636f11fa33312bb6b82b29a1dcc766f5b4aa7dc8155ae1588a61fcaaed}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: ["/app/study.py", "kernel", "gemm", "5", "3", "2"]
+    - name: gemm-5-4-2
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [trsm-5-2, trsm-4-2, gemm-5-4-1]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-af08b5636f11fa33312bb6b82b29a1dcc766f5b4aa7dc8155ae1588a61fcaaed}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: ["/app/study.py", "kernel", "gemm", "5", "4", "2"]
+    - name: potrf-3
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [syrk-3-2]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-af08b5636f11fa33312bb6b82b29a1dcc766f5b4aa7dc8155ae1588a61fcaaed}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: ["/app/study.py", "kernel", "potrf", "3", "3", "3"]
+    - name: trsm-4-3
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [potrf-3, gemm-4-3-2]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-af08b5636f11fa33312bb6b82b29a1dcc766f5b4aa7dc8155ae1588a61fcaaed}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: ["/app/study.py", "kernel", "trsm", "4", "3", "3"]
+    - name: trsm-5-3
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [potrf-3, gemm-5-3-2]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-af08b5636f11fa33312bb6b82b29a1dcc766f5b4aa7dc8155ae1588a61fcaaed}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: ["/app/study.py", "kernel", "trsm", "5", "3", "3"]
+    - name: syrk-4-3
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [trsm-4-3, syrk-4-2]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-af08b5636f11fa33312bb6b82b29a1dcc766f5b4aa7dc8155ae1588a61fcaaed}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: ["/app/study.py", "kernel", "syrk", "4", "4", "3"]
+    - name: syrk-5-3
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [trsm-5-3, syrk-5-2]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-af08b5636f11fa33312bb6b82b29a1dcc766f5b4aa7dc8155ae1588a61fcaaed}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: ["/app/study.py", "kernel", "syrk", "5", "5", "3"]
+    - name: gemm-5-4-3
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [trsm-5-3, trsm-4-3, gemm-5-4-2]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-af08b5636f11fa33312bb6b82b29a1dcc766f5b4aa7dc8155ae1588a61fcaaed}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: ["/app/study.py", "kernel", "gemm", "5", "4", "3"]
+    - name: potrf-4
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [syrk-4-3]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-af08b5636f11fa33312bb6b82b29a1dcc766f5b4aa7dc8155ae1588a61fcaaed}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: ["/app/study.py", "kernel", "potrf", "4", "4", "4"]
+    - name: trsm-5-4
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [potrf-4, gemm-5-4-3]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-af08b5636f11fa33312bb6b82b29a1dcc766f5b4aa7dc8155ae1588a61fcaaed}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: ["/app/study.py", "kernel", "trsm", "5", "4", "4"]
+    - name: syrk-5-4
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [trsm-5-4, syrk-5-3]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-af08b5636f11fa33312bb6b82b29a1dcc766f5b4aa7dc8155ae1588a61fcaaed}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: ["/app/study.py", "kernel", "syrk", "5", "5", "4"]
+    - name: potrf-5
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [syrk-5-4]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-af08b5636f11fa33312bb6b82b29a1dcc766f5b4aa7dc8155ae1588a61fcaaed}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: ["/app/study.py", "kernel", "potrf", "5", "5", "5"]
+    - name: gather
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [potrf-0, trsm-1-0, trsm-2-0, trsm-3-0, trsm-4-0, trsm-5-0, potrf-1, trsm-2-1, trsm-3-1, trsm-4-1, trsm-5-1, potrf-2, trsm-3-2, trsm-4-2, trsm-5-2, potrf-3, trsm-4-3, trsm-5-3, potrf-4, trsm-5-4, potrf-5, generate]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-af08b5636f11fa33312bb6b82b29a1dcc766f5b4aa7dc8155ae1588a61fcaaed}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: ["/app/study.py", "gather"]
+    - name: render
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [gather, generate]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-af08b5636f11fa33312bb6b82b29a1dcc766f5b4aa7dc8155ae1588a61fcaaed}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: ["/app/study.py", "render"]
+  dataDependencies: []

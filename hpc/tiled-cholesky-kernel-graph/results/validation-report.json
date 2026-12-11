@@ -1,0 +1,23 @@
+{
+  "L_sha256": "1bad0858e5ee8afc73d0df4d881202553e8f05f8c8883e4fbe536d68a42d0d3d",
+  "critical_path_nodes": 16,
+  "critical_path_pass": true,
+  "expected_counts_pass": true,
+  "first_step_trailing_updates": 15,
+  "first_step_updates_pass": true,
+  "kernel_counts": {
+    "GEMM": 20,
+    "POTRF": 6,
+    "SYRK": 15,
+    "TRSM": 15
+  },
+  "lapack_match_pass": true,
+  "max_abs_diff_vs_lapack_potrf": 4.440892098500626e-16,
+  "n": 768,
+  "positive_diagonal": true,
+  "residual_fro_rel": 1.4357034999807066e-16,
+  "residual_pass": true,
+  "tile": 128,
+  "tolerance_n_eps": 1.7053025658242404e-13,
+  "total_kernels": 56
+}

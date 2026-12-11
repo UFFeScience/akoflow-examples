@@ -1,0 +1,39 @@
+{
+  "blas_threads": 1,
+  "critical_path_nodes": 16,
+  "first_step_trailing_updates": 15,
+  "generator": "numpy.random.default_rng(seed).standard_normal; A=G G^T/n+I",
+  "ideal_width_by_level": [
+    1,
+    5,
+    15,
+    1,
+    4,
+    10,
+    1,
+    3,
+    6,
+    1,
+    2,
+    3,
+    1,
+    1,
+    1,
+    1
+  ],
+  "kernel_counts": {
+    "GEMM": 20,
+    "POTRF": 6,
+    "SYRK": 15,
+    "TRSM": 15
+  },
+  "matrix_sha256": "491407f23586a13186956ad6783ed331bc1fb2ff459c4896279a25f650cf9121",
+  "n": 768,
+  "numpy": "1.26.4",
+  "precision": "float64",
+  "seed": 42,
+  "tile": 128,
+  "tiles_per_side": 6,
+  "tolerance_n_eps": 1.7053025658242404e-13,
+  "total_kernels": 56
+}

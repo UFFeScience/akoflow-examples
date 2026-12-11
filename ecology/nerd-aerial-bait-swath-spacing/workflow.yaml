@@ -1,0 +1,92 @@
+name: community-nerd-aerial-bait-swath-spacing-v1
+spec:
+  namespace: community-explorer
+  activities:
+    - name: generate
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-73564290e0d75fec048848dca1c364479f098b03aca9c0fb0d21843d2d166307}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, generate]
+    - name: solve-uniform
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [generate]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-73564290e0d75fec048848dca1c364479f098b03aca9c0fb0d21843d2d166307}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, solve-uniform]
+    - name: solve-triangular
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [generate]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-73564290e0d75fec048848dca1c364479f098b03aca9c0fb0d21843d2d166307}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, solve-triangular]
+    - name: solve-normal
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [generate]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-73564290e0d75fec048848dca1c364479f098b03aca9c0fb0d21843d2d166307}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, solve-normal]
+    - name: spacing-sweep
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [generate]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-73564290e0d75fec048848dca1c364479f098b03aca9c0fb0d21843d2d166307}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, sweep]
+    - name: null-control
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [generate]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-73564290e0d75fec048848dca1c364479f098b03aca9c0fb0d21843d2d166307}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, null-control]
+    - name: aggregate
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [solve-uniform, solve-triangular, solve-normal, spacing-sweep, null-control]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-73564290e0d75fec048848dca1c364479f098b03aca9c0fb0d21843d2d166307}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, aggregate]
+    - name: render
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [aggregate]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-73564290e0d75fec048848dca1c364479f098b03aca9c0fb0d21843d2d166307}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, render]
+  dataDependencies: []

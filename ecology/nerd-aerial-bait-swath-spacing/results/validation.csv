@@ -1,0 +1,8 @@
+criterion,passed,detail
+mass_conservation_all_fits,1,"27 fits, max rel error 2.60e-16, tol 1e-06"
+densities_non_negative,1,min density over all fits >= 0
+null_uniform_flat_coverage,1,"uniform profile, spacing = swath: CV < 1e-9 and mean = flow/(v*w)"
+uniform_cv_zero_at_full_swath,1,uniform CV at spacing fraction 1.0
+triangular_best_below_target,1,best triangular CV <= 0.15 for every swath
+normal_best_below_target,1,best normal CV <= 0.15 for every swath
+triangular_optimum_narrower_than_swath,1,triangular best spacing fraction < 1

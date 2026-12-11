@@ -1,0 +1,97 @@
+{
+  "activities": [
+    {
+      "activityId": "community-nerd-aerial-bait-swath-spacing-v1-generate",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797018775.8775816,
+      "startedAt": 1797018774.4482098,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-nerd-aerial-bait-swath-spacing-v1-solve-uniform",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797018787.7505627,
+      "startedAt": 1797018785.0984893,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-nerd-aerial-bait-swath-spacing-v1-solve-triangular",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797018799.0287042,
+      "startedAt": 1797018796.0818713,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-nerd-aerial-bait-swath-spacing-v1-solve-normal",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797018809.5113366,
+      "startedAt": 1797018806.7989547,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-nerd-aerial-bait-swath-spacing-v1-spacing-sweep",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797018819.4137998,
+      "startedAt": 1797018815.7188063,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-nerd-aerial-bait-swath-spacing-v1-null-control",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797018830.160649,
+      "startedAt": 1797018827.667331,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-nerd-aerial-bait-swath-spacing-v1-aggregate",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797018843.3583217,
+      "startedAt": 1797018842.0232663,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-nerd-aerial-bait-swath-spacing-v1-render",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797018857.972129,
+      "startedAt": 1797018852.574062,
+      "status": "completed"
+    }
+  ],
+  "run": {
+    "activityCount": 8,
+    "breakdown": {
+      "computeSeconds": 22.66209387779236,
+      "interferenceSeconds": 0,
+      "overheadSeconds": 0,
+      "queueSeconds": 0,
+      "transferSeconds": 5.195991039276123
+    },
+    "completedActivityCount": 8,
+    "cost": 0,
+    "environmentNames": [
+      "Community Docker \u00b7 4 CPU slots \u00b7 960 MiB each"
+    ],
+    "finishedAt": "2026-12-11T19:54:21Z",
+    "id": "community-nerd-one-slot-v1",
+    "kind": "workflow",
+    "makespanSeconds": 83.52391934394836,
+    "mode": "real",
+    "schedulePlanId": "community-nerd-one-slot-v1",
+    "seed": 0,
+    "startedAt": "2026-12-11T19:49:01Z",
+    "status": "completed",
+    "title": "community-nerd-one-slot-v1",
+    "transferredBytes": 240194,
+    "workflowId": "community-nerd-aerial-bait-swath-spacing-v1",
+    "workflowName": "community-nerd-aerial-bait-swath-spacing-v1",
+    "workflowVersionId": "community-nerd-aerial-bait-swath-spacing-v1-v1"
+  }
+}

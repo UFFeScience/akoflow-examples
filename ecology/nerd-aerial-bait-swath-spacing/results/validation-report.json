@@ -1,0 +1,47 @@
+{
+  "all_criteria_passed": true,
+  "criteria": [
+    {
+      "detail": "27 fits, max rel error 2.60e-16, tol 1e-06",
+      "name": "mass_conservation_all_fits",
+      "passed": true
+    },
+    {
+      "detail": "min density over all fits >= 0",
+      "name": "densities_non_negative",
+      "passed": true
+    },
+    {
+      "detail": "uniform profile, spacing = swath: CV < 1e-9 and mean = flow/(v*w)",
+      "name": "null_uniform_flat_coverage",
+      "passed": true
+    },
+    {
+      "detail": "uniform CV at spacing fraction 1.0",
+      "name": "uniform_cv_zero_at_full_swath",
+      "passed": true
+    },
+    {
+      "detail": "best triangular CV <= 0.15 for every swath",
+      "name": "triangular_best_below_target",
+      "passed": true
+    },
+    {
+      "detail": "best normal CV <= 0.15 for every swath",
+      "name": "normal_best_below_target",
+      "passed": true
+    },
+    {
+      "detail": "triangular best spacing fraction < 1",
+      "name": "triangular_optimum_narrower_than_swath",
+      "passed": true
+    }
+  ],
+  "seed": 42,
+  "sha256": {
+    "best-spacing.csv": "9e4e164db8b65d584f89c49c2431f489518609094a45a1ffdb6d82937440f981",
+    "null-control.csv": "51f797c7026888f3879961f087cc0b78f1a35c5025c8ded861e670eb8438479c",
+    "spacing-cv.csv": "b823c08e64abf3456ea5d2fadec4145988f1ac2d49d63c49868ac6d4a809ae96"
+  },
+  "synthetic_inputs": true
+}

@@ -1,0 +1,138 @@
+[
+ {
+  "kind": "pressure",
+  "system": "orthorhombic",
+  "noise": "clean",
+  "recovered": [
+   -14.998163129828841,
+   29.98475366901127,
+   59.874981400410306
+  ],
+  "recovered_err": null,
+  "true": [
+   -15.0,
+   30.0,
+   60.0
+  ],
+  "volumetric": 77.81983651720186,
+  "coefficient_keys": [
+   "VolCoef",
+   "VolCoefErr",
+   "CalEpsilon0",
+   "CalLambda",
+   "CalPc",
+   "CalNu",
+   "XCal",
+   "B0",
+   "SigB0",
+   "V0",
+   "SigV0",
+   "BPrime",
+   "SigBPrime",
+   "PcCoef",
+   "CalPress"
+  ]
+ },
+ {
+  "kind": "pressure",
+  "system": "orthorhombic",
+  "noise": "noisy",
+  "recovered": [
+   -14.993158508763397,
+   29.980565699240337,
+   59.88146195276654
+  ],
+  "recovered_err": null,
+  "true": [
+   -15.0,
+   30.0,
+   60.0
+  ],
+  "volumetric": 77.81300759194025,
+  "coefficient_keys": [
+   "VolCoef",
+   "VolCoefErr",
+   "CalEpsilon0",
+   "CalLambda",
+   "CalPc",
+   "CalNu",
+   "XCal",
+   "B0",
+   "SigB0",
+   "V0",
+   "SigV0",
+   "BPrime",
+   "SigBPrime",
+   "PcCoef",
+   "CalPress"
+  ]
+ },
+ {
+  "kind": "pressure",
+  "system": "monoclinic",
+  "noise": "clean",
+  "recovered": [
+   -11.058837966162933,
+   24.991213411310653,
+   48.94097366721872
+  ],
+  "recovered_err": null,
+  "true": [
+   -10.0,
+   25.0,
+   50.0
+  ],
+  "volumetric": 67.85268534901559,
+  "coefficient_keys": [
+   "VolCoef",
+   "VolCoefErr",
+   "CalEpsilon0",
+   "CalLambda",
+   "CalPc",
+   "CalNu",
+   "XCal",
+   "B0",
+   "SigB0",
+   "V0",
+   "SigV0",
+   "BPrime",
+   "SigBPrime",
+   "PcCoef",
+   "CalPress"
+  ]
+ },
+ {
+  "kind": "pressure",
+  "system": "monoclinic",
+  "noise": "noisy",
+  "recovered": [
+   -11.077737368730864,
+   24.975479713931435,
+   48.941580151614055
+  ],
+  "recovered_err": null,
+  "true": [
+   -10.0,
+   25.0,
+   50.0
+  ],
+  "volumetric": 67.81459008021186,
+  "coefficient_keys": [
+   "VolCoef",
+   "VolCoefErr",
+   "CalEpsilon0",
+   "CalLambda",
+   "CalPc",
+   "CalNu",
+   "XCal",
+   "B0",
+   "SigB0",
+   "V0",
+   "SigV0",
+   "BPrime",
+   "SigBPrime",
+   "PcCoef",
+   "CalPress"
+  ]
+ }
+]

@@ -1,0 +1,15 @@
+rule,passed,detail
+R1 temperature orthorhombic clean within 5%,1,max rel err 0.0000
+R1 temperature orthorhombic noisy within 3 sigma,1,abs diff 0.034/0.086/0.011 sigma 0.036/0.042/0.028
+R1 temperature monoclinic clean within 5%,1,max rel err 0.0091
+R1 temperature monoclinic noisy within 3 sigma,1,abs diff 0.053/0.053/0.055 sigma 0.073/0.032/0.029
+R2 pressure orthorhombic clean within 5% and sign,1,"max rel err 0.0021, signs ok True"
+R2 pressure orthorhombic noisy within 5% and sign,1,"max rel err 0.0020, signs ok True"
+R2 pressure monoclinic clean within 5% and sign,0,"max rel err 0.1059, signs ok True"
+R2 pressure monoclinic noisy within 5% and sign,0,"max rel err 0.1078, signs ok True"
+R3 null |strain|<=1e-6,1,max 6.02e-30
+R4 temperature orthorhombic sum vs volumetric within 2%,1,sum 38.999 vol 39.152
+R4 temperature monoclinic sum vs volumetric within 2%,1,sum 40.091 vol 40.160
+R4 pressure orthorhombic sum vs volumetric within 2%,0,sum 74.862 vol 77.820
+R4 pressure monoclinic sum vs volumetric within 2%,0,sum 62.873 vol 67.853
+R5 all outputs exist and non-empty,1,16 files

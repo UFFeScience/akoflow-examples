@@ -1,0 +1,81 @@
+{
+  "activities": [
+    {
+      "activityId": "community-pascal-principal-axis-strain-v2-generate-inputs",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1796973066.845619,
+      "startedAt": 1796973065.5277495,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-pascal-principal-axis-strain-v2-pascal-pressure",
+      "allocatedResourceId": "community-docker-balanced-slot-1",
+      "attempt": 1,
+      "finishedAt": 1796973088.1937795,
+      "startedAt": 1796973079.4069245,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-pascal-principal-axis-strain-v2-pascal-temperature",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1796973086.1942203,
+      "startedAt": 1796973081.146701,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-pascal-principal-axis-strain-v2-pascal-null",
+      "allocatedResourceId": "community-docker-balanced-slot-1",
+      "attempt": 1,
+      "finishedAt": 1796973100.768679,
+      "startedAt": 1796973096.1147075,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-pascal-principal-axis-strain-v2-validate",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1796973110.38353,
+      "startedAt": 1796973109.0507169,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-pascal-principal-axis-strain-v2-report-figures",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1796973128.05119,
+      "startedAt": 1796973123.950231,
+      "status": "completed"
+    }
+  ],
+  "run": {
+    "activityCount": 6,
+    "breakdown": {
+      "computeSeconds": 25.239986896514893,
+      "interferenceSeconds": 0,
+      "overheadSeconds": 0,
+      "queueSeconds": 0,
+      "transferSeconds": 6.079810380935669
+    },
+    "completedActivityCount": 6,
+    "cost": 0,
+    "environmentNames": [
+      "Community Docker \u00b7 4 CPU slots \u00b7 960 MiB each"
+    ],
+    "finishedAt": "2026-12-11T07:12:10Z",
+    "id": "community-pascal-two-slot-v2",
+    "kind": "workflow",
+    "makespanSeconds": 62.52344036102295,
+    "mode": "real",
+    "schedulePlanId": "community-pascal-two-slot-v2",
+    "seed": 0,
+    "startedAt": "2026-12-11T07:10:59Z",
+    "status": "completed",
+    "title": "community-pascal-two-slot-v2",
+    "transferredBytes": 52989,
+    "workflowId": "community-pascal-principal-axis-strain-v2",
+    "workflowName": "community-pascal-principal-axis-strain-v2",
+    "workflowVersionId": "community-pascal-principal-axis-strain-v2-v1"
+  }
+}

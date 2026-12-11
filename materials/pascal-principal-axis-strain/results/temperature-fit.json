@@ -1,0 +1,114 @@
+[
+ {
+  "kind": "temperature",
+  "system": "orthorhombic",
+  "noise": "clean",
+  "recovered": [
+   -7.999992135903756,
+   11.999977843561858,
+   34.999472959770934
+  ],
+  "recovered_err": [
+   3.1262584195462745e-06,
+   3.8992972185383995e-06,
+   9.35245111102017e-05
+  ],
+  "true": [
+   -8.0,
+   12.0,
+   35.0
+  ],
+  "volumetric": 39.15247208734626,
+  "coefficient_keys": [
+   "CalAlphaErr",
+   "VolLin",
+   "VolCoef",
+   "VolCoefErr",
+   "XCal"
+  ]
+ },
+ {
+  "kind": "temperature",
+  "system": "orthorhombic",
+  "noise": "noisy",
+  "recovered": [
+   -8.034324008906676,
+   12.086029218366749,
+   35.01065699024972
+  ],
+  "recovered_err": [
+   0.03635123058641255,
+   0.04156313642249406,
+   0.028251987900685734
+  ],
+  "true": [
+   -8.0,
+   12.0,
+   35.0
+  ],
+  "volumetric": 39.21565193421532,
+  "coefficient_keys": [
+   "CalAlphaErr",
+   "VolLin",
+   "VolCoef",
+   "VolCoefErr",
+   "XCal"
+  ]
+ },
+ {
+  "kind": "temperature",
+  "system": "monoclinic",
+  "noise": "clean",
+  "recovered": [
+   -4.954464143044208,
+   14.999958731701955,
+   30.045494848009177
+  ],
+  "recovered_err": [
+   0.0049056870825317156,
+   7.374880178569137e-06,
+   0.004898985027178609
+  ],
+  "true": [
+   -5.0,
+   15.0,
+   30.0
+  ],
+  "volumetric": 40.160398499214274,
+  "coefficient_keys": [
+   "CalAlphaErr",
+   "VolLin",
+   "VolCoef",
+   "VolCoefErr",
+   "XCal"
+  ]
+ },
+ {
+  "kind": "temperature",
+  "system": "monoclinic",
+  "noise": "noisy",
+  "recovered": [
+   -4.947013364433258,
+   14.947412549141703,
+   30.055312203348468
+  ],
+  "recovered_err": [
+   0.07335978702218124,
+   0.03177179462811799,
+   0.028975749533351216
+  ],
+  "true": [
+   -5.0,
+   15.0,
+   30.0
+  ],
+  "volumetric": 40.12426397021316,
+  "coefficient_keys": [
+   "CalAlphaErr",
+   "VolLin",
+   "VolCoef",
+   "VolCoefErr",
+   "XCal"
+  ]
+ }
+]

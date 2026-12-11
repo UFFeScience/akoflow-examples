@@ -1,0 +1,13 @@
+profile,run_id,activity,status,slot,runtime_s,samples,cpu_seconds_estimate,average_cpu_cores,observed_peak_memory_mib
+one-slot,community-wfdb-one-slot-r1,generate,completed,0,5.106,1,0.000,0.000,17.8
+one-slot,community-wfdb-one-slot-r1,xqrs,completed,0,5.068,1,0.000,0.000,50.4
+one-slot,community-wfdb-one-slot-r1,gqrs,completed,0,5.359,1,0.000,0.000,50.1
+one-slot,community-wfdb-one-slot-r1,roundtrip,completed,0,3.342,1,0.000,0.000,50.0
+one-slot,community-wfdb-one-slot-r1,aggregate,completed,0,6.695,1,0.000,0.000,35.6
+one-slot,community-wfdb-one-slot-r1,validate,completed,0,4.676,1,0.000,0.000,43.7
+two-slot,community-wfdb-two-slot-r1,generate,completed,0,4.070,1,0.000,0.000,49.8
+two-slot,community-wfdb-two-slot-r1,xqrs,completed,0,5.337,1,0.000,0.000,50.5
+two-slot,community-wfdb-two-slot-r1,gqrs,completed,1,6.426,1,0.000,0.000,65.1
+two-slot,community-wfdb-two-slot-r1,roundtrip,completed,1,5.538,1,0.000,0.000,46.0
+two-slot,community-wfdb-two-slot-r1,aggregate,completed,0,6.559,1,0.000,0.000,35.0
+two-slot,community-wfdb-two-slot-r1,validate,completed,0,2.558,1,0.000,0.000,50.1

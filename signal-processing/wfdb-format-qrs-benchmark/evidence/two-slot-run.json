@@ -1,0 +1,81 @@
+{
+  "activities": [
+    {
+      "activityId": "community-wfdb-format-qrs-v1-generate",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1796955025.4260304,
+      "startedAt": 1796955021.3559406,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-wfdb-format-qrs-v1-xqrs",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1796955041.1271148,
+      "startedAt": 1796955035.7896302,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-wfdb-format-qrs-v1-gqrs",
+      "allocatedResourceId": "community-docker-balanced-slot-1",
+      "attempt": 1,
+      "finishedAt": 1796955042.2599463,
+      "startedAt": 1796955035.8335278,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-wfdb-format-qrs-v1-roundtrip",
+      "allocatedResourceId": "community-docker-balanced-slot-1",
+      "attempt": 1,
+      "finishedAt": 1796955061.852242,
+      "startedAt": 1796955056.313885,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-wfdb-format-qrs-v1-aggregate",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1796955079.9911525,
+      "startedAt": 1796955073.4324567,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-wfdb-format-qrs-v1-validate",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1796955096.3257308,
+      "startedAt": 1796955093.767904,
+      "status": "completed"
+    }
+  ],
+  "run": {
+    "activityCount": 6,
+    "breakdown": {
+      "computeSeconds": 30.488872528076172,
+      "interferenceSeconds": 0,
+      "overheadSeconds": 0,
+      "queueSeconds": 0,
+      "transferSeconds": 11.308196544647217
+    },
+    "completedActivityCount": 6,
+    "cost": 0,
+    "environmentNames": [
+      "Community Docker \u00b7 4 CPU slots \u00b7 960 MiB each"
+    ],
+    "finishedAt": "2026-12-11T02:11:38Z",
+    "id": "community-wfdb-two-slot-r1",
+    "kind": "workflow",
+    "makespanSeconds": 74.96979022026062,
+    "mode": "real",
+    "schedulePlanId": "community-wfdb-two-slot-v1",
+    "seed": 0,
+    "startedAt": "2026-12-11T02:10:14Z",
+    "status": "completed",
+    "title": "community-wfdb-two-slot-r1",
+    "transferredBytes": 25924547,
+    "workflowId": "community-wfdb-format-qrs-v1",
+    "workflowName": "community-wfdb-format-qrs-v1",
+    "workflowVersionId": "community-wfdb-format-qrs-v1-v1"
+  }
+}

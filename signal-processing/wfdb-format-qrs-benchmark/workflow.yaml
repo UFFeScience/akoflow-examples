@@ -1,0 +1,70 @@
+name: community-wfdb-format-qrs-v1
+spec:
+  namespace: community-explorer
+  activities:
+    - name: generate
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-78b5c5dec879b9a06543124a8041ebc65524b4b35f49c2aebf5020cedb6336b7}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, generate]
+    - name: xqrs
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [generate]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-78b5c5dec879b9a06543124a8041ebc65524b4b35f49c2aebf5020cedb6336b7}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, xqrs]
+    - name: gqrs
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [generate]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-78b5c5dec879b9a06543124a8041ebc65524b4b35f49c2aebf5020cedb6336b7}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, gqrs]
+    - name: roundtrip
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [generate]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-78b5c5dec879b9a06543124a8041ebc65524b4b35f49c2aebf5020cedb6336b7}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, roundtrip]
+    - name: aggregate
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [generate, xqrs, gqrs, roundtrip]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-78b5c5dec879b9a06543124a8041ebc65524b4b35f49c2aebf5020cedb6336b7}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, aggregate]
+    - name: validate
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [generate, xqrs, gqrs, roundtrip, aggregate]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-78b5c5dec879b9a06543124a8041ebc65524b4b35f49c2aebf5020cedb6336b7}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, validate]
+  dataDependencies: []

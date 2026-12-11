@@ -1,0 +1,42 @@
+{
+  "all_passed": true,
+  "checks": [
+    {
+      "criterion": "format 16 and 24 bit-exact, 212 within 1 ADC unit, physical error below one quantization step",
+      "id": "C1",
+      "observed": "max ADC error 16=0, 212=0, 24=0; max physical error mV {'16': 0.0, '212': 0.0, '24': 0.0}; step 0.005 mV",
+      "passed": true
+    },
+    {
+      "criterion": "both detectors sensitivity and PPV >= 0.98 on clean records",
+      "id": "C2a",
+      "observed": "clean (sens, ppv): {'xqrs': (1.0, 1.0), 'gqrs': (1.0, 1.0)}",
+      "passed": true
+    },
+    {
+      "criterion": "at least one detector sensitivity and PPV >= 0.90 on the highest noise level",
+      "id": "C2b",
+      "observed": "high noise (sens, ppv): {'xqrs': (1.0, 1.0), 'gqrs': (0.9949238578680203, 0.944578313253012)}",
+      "passed": true
+    },
+    {
+      "criterion": "mean heart rate within 1.0 bpm of truth on clean records",
+      "id": "C3",
+      "observed": "max |HR error| bpm on clean records: {'xqrs': 0.0, 'gqrs': 0.0221}",
+      "passed": true
+    },
+    {
+      "criterion": "annotation file read back with exactly the written number of beats",
+      "id": "C4",
+      "observed": "beat-count differences per record: [0, 0, 0, 0, 0, 0, 0, 0]",
+      "passed": true
+    },
+    {
+      "criterion": "all outputs non-empty and free of NaN/Inf",
+      "id": "C5",
+      "observed": "8 files non-empty, finite=True",
+      "passed": true
+    }
+  ],
+  "verified_wfdb_version": "6.2.0"
+}

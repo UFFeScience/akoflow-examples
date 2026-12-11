@@ -1,0 +1,91 @@
+{
+  "collinear": {
+    "h1_positive": 0,
+    "matches_expected": true
+  },
+  "gudhi_version": "3.13.0",
+  "independent_gudhi_48_points": [
+    {
+      "abs_diff": 7.190104223120386e-08,
+      "gudhi": 0.9009003480989578,
+      "points": 48,
+      "ripser": 0.90090042,
+      "shape": "circle",
+      "sigma": 0.025
+    },
+    {
+      "abs_diff": 2.8029051302169705e-09,
+      "gudhi": 0.8224752481970947,
+      "points": 48,
+      "ripser": 0.8224752509999999,
+      "shape": "circle",
+      "sigma": 0.1
+    },
+    {
+      "abs_diff": 1.1412869038718298e-08,
+      "gudhi": 0.19583861858713092,
+      "points": 48,
+      "ripser": 0.19583862999999996,
+      "shape": "disk",
+      "sigma": 0.025
+    },
+    {
+      "abs_diff": 4.259407049289621e-09,
+      "gudhi": 0.264794464740593,
+      "points": 48,
+      "ripser": 0.26479446900000003,
+      "shape": "disk",
+      "sigma": 0.1
+    }
+  ],
+  "invariance_rotation_0p7rad_translation": [
+    {
+      "abs_diff": 0.0,
+      "original": 1.4220718699,
+      "rotated_translated": 1.4220718699,
+      "shape": "circle",
+      "sigma": 0.05
+    },
+    {
+      "abs_diff": 0.0,
+      "original": 0.16071257,
+      "rotated_translated": 0.16071257,
+      "shape": "disk",
+      "sigma": 0.05
+    },
+    {
+      "abs_diff": 0.0,
+      "original": 1.6357668090000002,
+      "rotated_translated": 1.6357668090000002,
+      "shape": "circle",
+      "sigma": 0.0
+    }
+  ],
+  "square": {
+    "h0": [
+      [
+        0.0,
+        1.0
+      ],
+      [
+        0.0,
+        1.0
+      ],
+      [
+        0.0,
+        1.0
+      ],
+      [
+        0.0,
+        Infinity
+      ]
+    ],
+    "h1": [
+      [
+        1.0,
+        1.41421354
+      ]
+    ],
+    "matches_expected_1e-6": true
+  }
+}

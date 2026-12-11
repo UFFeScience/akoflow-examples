@@ -1,0 +1,1456 @@
+name: community-ripser-circle-disk-v1
+spec:
+  namespace: community-explorer
+  activities:
+    - name: prepare
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-1d785fdadeb22590788d5fc33ea94b74c4eaaa881819e5f605f2b9c06f2dab46}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, prepare]
+    - name: ph-circle-s0-b00
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-1d785fdadeb22590788d5fc33ea94b74c4eaaa881819e5f605f2b9c06f2dab46}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, work, circle, "0", "0"]
+    - name: ph-circle-s0-b01
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-1d785fdadeb22590788d5fc33ea94b74c4eaaa881819e5f605f2b9c06f2dab46}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, work, circle, "0", "1"]
+    - name: ph-circle-s0-b02
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-1d785fdadeb22590788d5fc33ea94b74c4eaaa881819e5f605f2b9c06f2dab46}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, work, circle, "0", "2"]
+    - name: ph-circle-s0-b03
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-1d785fdadeb22590788d5fc33ea94b74c4eaaa881819e5f605f2b9c06f2dab46}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, work, circle, "0", "3"]
+    - name: ph-circle-s0-b04
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-1d785fdadeb22590788d5fc33ea94b74c4eaaa881819e5f605f2b9c06f2dab46}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, work, circle, "0", "4"]
+    - name: ph-circle-s0-b05
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-1d785fdadeb22590788d5fc33ea94b74c4eaaa881819e5f605f2b9c06f2dab46}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, work, circle, "0", "5"]
+    - name: ph-circle-s0-b06
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-1d785fdadeb22590788d5fc33ea94b74c4eaaa881819e5f605f2b9c06f2dab46}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, work, circle, "0", "6"]
+    - name: ph-circle-s0-b07
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-1d785fdadeb22590788d5fc33ea94b74c4eaaa881819e5f605f2b9c06f2dab46}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, work, circle, "0", "7"]
+    - name: ph-circle-s0-b08
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-1d785fdadeb22590788d5fc33ea94b74c4eaaa881819e5f605f2b9c06f2dab46}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, work, circle, "0", "8"]
+    - name: ph-circle-s0-b09
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-1d785fdadeb22590788d5fc33ea94b74c4eaaa881819e5f605f2b9c06f2dab46}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, work, circle, "0", "9"]
+    - name: ph-circle-s0-b10
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-1d785fdadeb22590788d5fc33ea94b74c4eaaa881819e5f605f2b9c06f2dab46}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, work, circle, "0", "10"]
+    - name: ph-circle-s0-b11
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-1d785fdadeb22590788d5fc33ea94b74c4eaaa881819e5f605f2b9c06f2dab46}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, work, circle, "0", "11"]
+    - name: ph-circle-s0-b12
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-1d785fdadeb22590788d5fc33ea94b74c4eaaa881819e5f605f2b9c06f2dab46}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, work, circle, "0", "12"]
+    - name: ph-circle-s0-b13
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-1d785fdadeb22590788d5fc33ea94b74c4eaaa881819e5f605f2b9c06f2dab46}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, work, circle, "0", "13"]
+    - name: ph-circle-s0-b14
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-1d785fdadeb22590788d5fc33ea94b74c4eaaa881819e5f605f2b9c06f2dab46}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, work, circle, "0", "14"]
+    - name: ph-circle-s0-b15
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-1d785fdadeb22590788d5fc33ea94b74c4eaaa881819e5f605f2b9c06f2dab46}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, work, circle, "0", "15"]
+    - name: ph-circle-s1-b00
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-1d785fdadeb22590788d5fc33ea94b74c4eaaa881819e5f605f2b9c06f2dab46}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, work, circle, "1", "0"]
+    - name: ph-circle-s1-b01
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-1d785fdadeb22590788d5fc33ea94b74c4eaaa881819e5f605f2b9c06f2dab46}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, work, circle, "1", "1"]
+    - name: ph-circle-s1-b02
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-1d785fdadeb22590788d5fc33ea94b74c4eaaa881819e5f605f2b9c06f2dab46}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, work, circle, "1", "2"]
+    - name: ph-circle-s1-b03
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-1d785fdadeb22590788d5fc33ea94b74c4eaaa881819e5f605f2b9c06f2dab46}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, work, circle, "1", "3"]
+    - name: ph-circle-s1-b04
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-1d785fdadeb22590788d5fc33ea94b74c4eaaa881819e5f605f2b9c06f2dab46}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, work, circle, "1", "4"]
+    - name: ph-circle-s1-b05
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-1d785fdadeb22590788d5fc33ea94b74c4eaaa881819e5f605f2b9c06f2dab46}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, work, circle, "1", "5"]
+    - name: ph-circle-s1-b06
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-1d785fdadeb22590788d5fc33ea94b74c4eaaa881819e5f605f2b9c06f2dab46}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, work, circle, "1", "6"]
+    - name: ph-circle-s1-b07
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-1d785fdadeb22590788d5fc33ea94b74c4eaaa881819e5f605f2b9c06f2dab46}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, work, circle, "1", "7"]
+    - name: ph-circle-s1-b08
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-1d785fdadeb22590788d5fc33ea94b74c4eaaa881819e5f605f2b9c06f2dab46}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, work, circle, "1", "8"]
+    - name: ph-circle-s1-b09
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-1d785fdadeb22590788d5fc33ea94b74c4eaaa881819e5f605f2b9c06f2dab46}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, work, circle, "1", "9"]
+    - name: ph-circle-s1-b10
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-1d785fdadeb22590788d5fc33ea94b74c4eaaa881819e5f605f2b9c06f2dab46}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, work, circle, "1", "10"]
+    - name: ph-circle-s1-b11
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-1d785fdadeb22590788d5fc33ea94b74c4eaaa881819e5f605f2b9c06f2dab46}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, work, circle, "1", "11"]
+    - name: ph-circle-s1-b12
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-1d785fdadeb22590788d5fc33ea94b74c4eaaa881819e5f605f2b9c06f2dab46}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, work, circle, "1", "12"]
+    - name: ph-circle-s1-b13
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-1d785fdadeb22590788d5fc33ea94b74c4eaaa881819e5f605f2b9c06f2dab46}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, work, circle, "1", "13"]
+    - name: ph-circle-s1-b14
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-1d785fdadeb22590788d5fc33ea94b74c4eaaa881819e5f605f2b9c06f2dab46}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, work, circle, "1", "14"]
+    - name: ph-circle-s1-b15
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-1d785fdadeb22590788d5fc33ea94b74c4eaaa881819e5f605f2b9c06f2dab46}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, work, circle, "1", "15"]
+    - name: ph-circle-s2-b00
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-1d785fdadeb22590788d5fc33ea94b74c4eaaa881819e5f605f2b9c06f2dab46}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, work, circle, "2", "0"]
+    - name: ph-circle-s2-b01
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-1d785fdadeb22590788d5fc33ea94b74c4eaaa881819e5f605f2b9c06f2dab46}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, work, circle, "2", "1"]
+    - name: ph-circle-s2-b02
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-1d785fdadeb22590788d5fc33ea94b74c4eaaa881819e5f605f2b9c06f2dab46}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, work, circle, "2", "2"]
+    - name: ph-circle-s2-b03
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-1d785fdadeb22590788d5fc33ea94b74c4eaaa881819e5f605f2b9c06f2dab46}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, work, circle, "2", "3"]
+    - name: ph-circle-s2-b04
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-1d785fdadeb22590788d5fc33ea94b74c4eaaa881819e5f605f2b9c06f2dab46}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, work, circle, "2", "4"]
+    - name: ph-circle-s2-b05
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-1d785fdadeb22590788d5fc33ea94b74c4eaaa881819e5f605f2b9c06f2dab46}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, work, circle, "2", "5"]
+    - name: ph-circle-s2-b06
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-1d785fdadeb22590788d5fc33ea94b74c4eaaa881819e5f605f2b9c06f2dab46}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, work, circle, "2", "6"]
+    - name: ph-circle-s2-b07
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-1d785fdadeb22590788d5fc33ea94b74c4eaaa881819e5f605f2b9c06f2dab46}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, work, circle, "2", "7"]
+    - name: ph-circle-s2-b08
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-1d785fdadeb22590788d5fc33ea94b74c4eaaa881819e5f605f2b9c06f2dab46}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, work, circle, "2", "8"]
+    - name: ph-circle-s2-b09
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-1d785fdadeb22590788d5fc33ea94b74c4eaaa881819e5f605f2b9c06f2dab46}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, work, circle, "2", "9"]
+    - name: ph-circle-s2-b10
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-1d785fdadeb22590788d5fc33ea94b74c4eaaa881819e5f605f2b9c06f2dab46}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, work, circle, "2", "10"]
+    - name: ph-circle-s2-b11
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-1d785fdadeb22590788d5fc33ea94b74c4eaaa881819e5f605f2b9c06f2dab46}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, work, circle, "2", "11"]
+    - name: ph-circle-s2-b12
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-1d785fdadeb22590788d5fc33ea94b74c4eaaa881819e5f605f2b9c06f2dab46}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, work, circle, "2", "12"]
+    - name: ph-circle-s2-b13
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-1d785fdadeb22590788d5fc33ea94b74c4eaaa881819e5f605f2b9c06f2dab46}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, work, circle, "2", "13"]
+    - name: ph-circle-s2-b14
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-1d785fdadeb22590788d5fc33ea94b74c4eaaa881819e5f605f2b9c06f2dab46}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, work, circle, "2", "14"]
+    - name: ph-circle-s2-b15
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-1d785fdadeb22590788d5fc33ea94b74c4eaaa881819e5f605f2b9c06f2dab46}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, work, circle, "2", "15"]
+    - name: ph-circle-s3-b00
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-1d785fdadeb22590788d5fc33ea94b74c4eaaa881819e5f605f2b9c06f2dab46}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, work, circle, "3", "0"]
+    - name: ph-circle-s3-b01
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-1d785fdadeb22590788d5fc33ea94b74c4eaaa881819e5f605f2b9c06f2dab46}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, work, circle, "3", "1"]
+    - name: ph-circle-s3-b02
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-1d785fdadeb22590788d5fc33ea94b74c4eaaa881819e5f605f2b9c06f2dab46}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, work, circle, "3", "2"]
+    - name: ph-circle-s3-b03
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-1d785fdadeb22590788d5fc33ea94b74c4eaaa881819e5f605f2b9c06f2dab46}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, work, circle, "3", "3"]
+    - name: ph-circle-s3-b04
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-1d785fdadeb22590788d5fc33ea94b74c4eaaa881819e5f605f2b9c06f2dab46}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, work, circle, "3", "4"]
+    - name: ph-circle-s3-b05
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-1d785fdadeb22590788d5fc33ea94b74c4eaaa881819e5f605f2b9c06f2dab46}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, work, circle, "3", "5"]
+    - name: ph-circle-s3-b06
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-1d785fdadeb22590788d5fc33ea94b74c4eaaa881819e5f605f2b9c06f2dab46}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, work, circle, "3", "6"]
+    - name: ph-circle-s3-b07
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-1d785fdadeb22590788d5fc33ea94b74c4eaaa881819e5f605f2b9c06f2dab46}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, work, circle, "3", "7"]
+    - name: ph-circle-s3-b08
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-1d785fdadeb22590788d5fc33ea94b74c4eaaa881819e5f605f2b9c06f2dab46}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, work, circle, "3", "8"]
+    - name: ph-circle-s3-b09
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-1d785fdadeb22590788d5fc33ea94b74c4eaaa881819e5f605f2b9c06f2dab46}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, work, circle, "3", "9"]
+    - name: ph-circle-s3-b10
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-1d785fdadeb22590788d5fc33ea94b74c4eaaa881819e5f605f2b9c06f2dab46}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, work, circle, "3", "10"]
+    - name: ph-circle-s3-b11
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-1d785fdadeb22590788d5fc33ea94b74c4eaaa881819e5f605f2b9c06f2dab46}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, work, circle, "3", "11"]
+    - name: ph-circle-s3-b12
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-1d785fdadeb22590788d5fc33ea94b74c4eaaa881819e5f605f2b9c06f2dab46}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, work, circle, "3", "12"]
+    - name: ph-circle-s3-b13
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-1d785fdadeb22590788d5fc33ea94b74c4eaaa881819e5f605f2b9c06f2dab46}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, work, circle, "3", "13"]
+    - name: ph-circle-s3-b14
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-1d785fdadeb22590788d5fc33ea94b74c4eaaa881819e5f605f2b9c06f2dab46}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, work, circle, "3", "14"]
+    - name: ph-circle-s3-b15
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-1d785fdadeb22590788d5fc33ea94b74c4eaaa881819e5f605f2b9c06f2dab46}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, work, circle, "3", "15"]
+    - name: ph-disk-s0-b00
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-1d785fdadeb22590788d5fc33ea94b74c4eaaa881819e5f605f2b9c06f2dab46}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, work, disk, "0", "0"]
+    - name: ph-disk-s0-b01
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-1d785fdadeb22590788d5fc33ea94b74c4eaaa881819e5f605f2b9c06f2dab46}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, work, disk, "0", "1"]
+    - name: ph-disk-s0-b02
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-1d785fdadeb22590788d5fc33ea94b74c4eaaa881819e5f605f2b9c06f2dab46}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, work, disk, "0", "2"]
+    - name: ph-disk-s0-b03
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-1d785fdadeb22590788d5fc33ea94b74c4eaaa881819e5f605f2b9c06f2dab46}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, work, disk, "0", "3"]
+    - name: ph-disk-s0-b04
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-1d785fdadeb22590788d5fc33ea94b74c4eaaa881819e5f605f2b9c06f2dab46}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, work, disk, "0", "4"]
+    - name: ph-disk-s0-b05
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-1d785fdadeb22590788d5fc33ea94b74c4eaaa881819e5f605f2b9c06f2dab46}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, work, disk, "0", "5"]
+    - name: ph-disk-s0-b06
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-1d785fdadeb22590788d5fc33ea94b74c4eaaa881819e5f605f2b9c06f2dab46}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, work, disk, "0", "6"]
+    - name: ph-disk-s0-b07
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-1d785fdadeb22590788d5fc33ea94b74c4eaaa881819e5f605f2b9c06f2dab46}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, work, disk, "0", "7"]
+    - name: ph-disk-s0-b08
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-1d785fdadeb22590788d5fc33ea94b74c4eaaa881819e5f605f2b9c06f2dab46}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, work, disk, "0", "8"]
+    - name: ph-disk-s0-b09
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-1d785fdadeb22590788d5fc33ea94b74c4eaaa881819e5f605f2b9c06f2dab46}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, work, disk, "0", "9"]
+    - name: ph-disk-s0-b10
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-1d785fdadeb22590788d5fc33ea94b74c4eaaa881819e5f605f2b9c06f2dab46}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, work, disk, "0", "10"]
+    - name: ph-disk-s0-b11
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-1d785fdadeb22590788d5fc33ea94b74c4eaaa881819e5f605f2b9c06f2dab46}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, work, disk, "0", "11"]
+    - name: ph-disk-s0-b12
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-1d785fdadeb22590788d5fc33ea94b74c4eaaa881819e5f605f2b9c06f2dab46}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, work, disk, "0", "12"]
+    - name: ph-disk-s0-b13
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-1d785fdadeb22590788d5fc33ea94b74c4eaaa881819e5f605f2b9c06f2dab46}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, work, disk, "0", "13"]
+    - name: ph-disk-s0-b14
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-1d785fdadeb22590788d5fc33ea94b74c4eaaa881819e5f605f2b9c06f2dab46}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, work, disk, "0", "14"]
+    - name: ph-disk-s0-b15
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-1d785fdadeb22590788d5fc33ea94b74c4eaaa881819e5f605f2b9c06f2dab46}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, work, disk, "0", "15"]
+    - name: ph-disk-s1-b00
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-1d785fdadeb22590788d5fc33ea94b74c4eaaa881819e5f605f2b9c06f2dab46}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, work, disk, "1", "0"]
+    - name: ph-disk-s1-b01
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-1d785fdadeb22590788d5fc33ea94b74c4eaaa881819e5f605f2b9c06f2dab46}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, work, disk, "1", "1"]
+    - name: ph-disk-s1-b02
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-1d785fdadeb22590788d5fc33ea94b74c4eaaa881819e5f605f2b9c06f2dab46}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, work, disk, "1", "2"]
+    - name: ph-disk-s1-b03
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-1d785fdadeb22590788d5fc33ea94b74c4eaaa881819e5f605f2b9c06f2dab46}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, work, disk, "1", "3"]
+    - name: ph-disk-s1-b04
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-1d785fdadeb22590788d5fc33ea94b74c4eaaa881819e5f605f2b9c06f2dab46}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, work, disk, "1", "4"]
+    - name: ph-disk-s1-b05
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-1d785fdadeb22590788d5fc33ea94b74c4eaaa881819e5f605f2b9c06f2dab46}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, work, disk, "1", "5"]
+    - name: ph-disk-s1-b06
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-1d785fdadeb22590788d5fc33ea94b74c4eaaa881819e5f605f2b9c06f2dab46}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, work, disk, "1", "6"]
+    - name: ph-disk-s1-b07
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-1d785fdadeb22590788d5fc33ea94b74c4eaaa881819e5f605f2b9c06f2dab46}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, work, disk, "1", "7"]
+    - name: ph-disk-s1-b08
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-1d785fdadeb22590788d5fc33ea94b74c4eaaa881819e5f605f2b9c06f2dab46}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, work, disk, "1", "8"]
+    - name: ph-disk-s1-b09
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-1d785fdadeb22590788d5fc33ea94b74c4eaaa881819e5f605f2b9c06f2dab46}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, work, disk, "1", "9"]
+    - name: ph-disk-s1-b10
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-1d785fdadeb22590788d5fc33ea94b74c4eaaa881819e5f605f2b9c06f2dab46}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, work, disk, "1", "10"]
+    - name: ph-disk-s1-b11
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-1d785fdadeb22590788d5fc33ea94b74c4eaaa881819e5f605f2b9c06f2dab46}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, work, disk, "1", "11"]
+    - name: ph-disk-s1-b12
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-1d785fdadeb22590788d5fc33ea94b74c4eaaa881819e5f605f2b9c06f2dab46}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, work, disk, "1", "12"]
+    - name: ph-disk-s1-b13
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-1d785fdadeb22590788d5fc33ea94b74c4eaaa881819e5f605f2b9c06f2dab46}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, work, disk, "1", "13"]
+    - name: ph-disk-s1-b14
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-1d785fdadeb22590788d5fc33ea94b74c4eaaa881819e5f605f2b9c06f2dab46}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, work, disk, "1", "14"]
+    - name: ph-disk-s1-b15
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-1d785fdadeb22590788d5fc33ea94b74c4eaaa881819e5f605f2b9c06f2dab46}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, work, disk, "1", "15"]
+    - name: ph-disk-s2-b00
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-1d785fdadeb22590788d5fc33ea94b74c4eaaa881819e5f605f2b9c06f2dab46}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, work, disk, "2", "0"]
+    - name: ph-disk-s2-b01
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-1d785fdadeb22590788d5fc33ea94b74c4eaaa881819e5f605f2b9c06f2dab46}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, work, disk, "2", "1"]
+    - name: ph-disk-s2-b02
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-1d785fdadeb22590788d5fc33ea94b74c4eaaa881819e5f605f2b9c06f2dab46}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, work, disk, "2", "2"]
+    - name: ph-disk-s2-b03
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-1d785fdadeb22590788d5fc33ea94b74c4eaaa881819e5f605f2b9c06f2dab46}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, work, disk, "2", "3"]
+    - name: ph-disk-s2-b04
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-1d785fdadeb22590788d5fc33ea94b74c4eaaa881819e5f605f2b9c06f2dab46}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, work, disk, "2", "4"]
+    - name: ph-disk-s2-b05
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-1d785fdadeb22590788d5fc33ea94b74c4eaaa881819e5f605f2b9c06f2dab46}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, work, disk, "2", "5"]
+    - name: ph-disk-s2-b06
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-1d785fdadeb22590788d5fc33ea94b74c4eaaa881819e5f605f2b9c06f2dab46}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, work, disk, "2", "6"]
+    - name: ph-disk-s2-b07
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-1d785fdadeb22590788d5fc33ea94b74c4eaaa881819e5f605f2b9c06f2dab46}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, work, disk, "2", "7"]
+    - name: ph-disk-s2-b08
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-1d785fdadeb22590788d5fc33ea94b74c4eaaa881819e5f605f2b9c06f2dab46}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, work, disk, "2", "8"]
+    - name: ph-disk-s2-b09
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-1d785fdadeb22590788d5fc33ea94b74c4eaaa881819e5f605f2b9c06f2dab46}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, work, disk, "2", "9"]
+    - name: ph-disk-s2-b10
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-1d785fdadeb22590788d5fc33ea94b74c4eaaa881819e5f605f2b9c06f2dab46}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, work, disk, "2", "10"]
+    - name: ph-disk-s2-b11
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-1d785fdadeb22590788d5fc33ea94b74c4eaaa881819e5f605f2b9c06f2dab46}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, work, disk, "2", "11"]
+    - name: ph-disk-s2-b12
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-1d785fdadeb22590788d5fc33ea94b74c4eaaa881819e5f605f2b9c06f2dab46}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, work, disk, "2", "12"]
+    - name: ph-disk-s2-b13
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-1d785fdadeb22590788d5fc33ea94b74c4eaaa881819e5f605f2b9c06f2dab46}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, work, disk, "2", "13"]
+    - name: ph-disk-s2-b14
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-1d785fdadeb22590788d5fc33ea94b74c4eaaa881819e5f605f2b9c06f2dab46}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, work, disk, "2", "14"]
+    - name: ph-disk-s2-b15
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-1d785fdadeb22590788d5fc33ea94b74c4eaaa881819e5f605f2b9c06f2dab46}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, work, disk, "2", "15"]
+    - name: ph-disk-s3-b00
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-1d785fdadeb22590788d5fc33ea94b74c4eaaa881819e5f605f2b9c06f2dab46}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, work, disk, "3", "0"]
+    - name: ph-disk-s3-b01
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-1d785fdadeb22590788d5fc33ea94b74c4eaaa881819e5f605f2b9c06f2dab46}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, work, disk, "3", "1"]
+    - name: ph-disk-s3-b02
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-1d785fdadeb22590788d5fc33ea94b74c4eaaa881819e5f605f2b9c06f2dab46}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, work, disk, "3", "2"]
+    - name: ph-disk-s3-b03
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-1d785fdadeb22590788d5fc33ea94b74c4eaaa881819e5f605f2b9c06f2dab46}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, work, disk, "3", "3"]
+    - name: ph-disk-s3-b04
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-1d785fdadeb22590788d5fc33ea94b74c4eaaa881819e5f605f2b9c06f2dab46}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, work, disk, "3", "4"]
+    - name: ph-disk-s3-b05
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-1d785fdadeb22590788d5fc33ea94b74c4eaaa881819e5f605f2b9c06f2dab46}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, work, disk, "3", "5"]
+    - name: ph-disk-s3-b06
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-1d785fdadeb22590788d5fc33ea94b74c4eaaa881819e5f605f2b9c06f2dab46}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, work, disk, "3", "6"]
+    - name: ph-disk-s3-b07
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-1d785fdadeb22590788d5fc33ea94b74c4eaaa881819e5f605f2b9c06f2dab46}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, work, disk, "3", "7"]
+    - name: ph-disk-s3-b08
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-1d785fdadeb22590788d5fc33ea94b74c4eaaa881819e5f605f2b9c06f2dab46}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, work, disk, "3", "8"]
+    - name: ph-disk-s3-b09
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-1d785fdadeb22590788d5fc33ea94b74c4eaaa881819e5f605f2b9c06f2dab46}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, work, disk, "3", "9"]
+    - name: ph-disk-s3-b10
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-1d785fdadeb22590788d5fc33ea94b74c4eaaa881819e5f605f2b9c06f2dab46}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, work, disk, "3", "10"]
+    - name: ph-disk-s3-b11
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-1d785fdadeb22590788d5fc33ea94b74c4eaaa881819e5f605f2b9c06f2dab46}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, work, disk, "3", "11"]
+    - name: ph-disk-s3-b12
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-1d785fdadeb22590788d5fc33ea94b74c4eaaa881819e5f605f2b9c06f2dab46}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, work, disk, "3", "12"]
+    - name: ph-disk-s3-b13
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-1d785fdadeb22590788d5fc33ea94b74c4eaaa881819e5f605f2b9c06f2dab46}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, work, disk, "3", "13"]
+    - name: ph-disk-s3-b14
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-1d785fdadeb22590788d5fc33ea94b74c4eaaa881819e5f605f2b9c06f2dab46}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, work, disk, "3", "14"]
+    - name: ph-disk-s3-b15
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-1d785fdadeb22590788d5fc33ea94b74c4eaaa881819e5f605f2b9c06f2dab46}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, work, disk, "3", "15"]
+    - name: controls
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-1d785fdadeb22590788d5fc33ea94b74c4eaaa881819e5f605f2b9c06f2dab46}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, controls]
+    - name: reduce
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare, ph-circle-s0-b00, ph-circle-s0-b01, ph-circle-s0-b02, ph-circle-s0-b03, ph-circle-s0-b04, ph-circle-s0-b05, ph-circle-s0-b06, ph-circle-s0-b07, ph-circle-s0-b08, ph-circle-s0-b09, ph-circle-s0-b10, ph-circle-s0-b11, ph-circle-s0-b12, ph-circle-s0-b13, ph-circle-s0-b14, ph-circle-s0-b15, ph-circle-s1-b00, ph-circle-s1-b01, ph-circle-s1-b02, ph-circle-s1-b03, ph-circle-s1-b04, ph-circle-s1-b05, ph-circle-s1-b06, ph-circle-s1-b07, ph-circle-s1-b08, ph-circle-s1-b09, ph-circle-s1-b10, ph-circle-s1-b11, ph-circle-s1-b12, ph-circle-s1-b13, ph-circle-s1-b14, ph-circle-s1-b15, ph-circle-s2-b00, ph-circle-s2-b01, ph-circle-s2-b02, ph-circle-s2-b03, ph-circle-s2-b04, ph-circle-s2-b05, ph-circle-s2-b06, ph-circle-s2-b07, ph-circle-s2-b08, ph-circle-s2-b09, ph-circle-s2-b10, ph-circle-s2-b11, ph-circle-s2-b12, ph-circle-s2-b13, ph-circle-s2-b14, ph-circle-s2-b15, ph-circle-s3-b00, ph-circle-s3-b01, ph-circle-s3-b02, ph-circle-s3-b03, ph-circle-s3-b04, ph-circle-s3-b05, ph-circle-s3-b06, ph-circle-s3-b07, ph-circle-s3-b08, ph-circle-s3-b09, ph-circle-s3-b10, ph-circle-s3-b11, ph-circle-s3-b12, ph-circle-s3-b13, ph-circle-s3-b14, ph-circle-s3-b15, ph-disk-s0-b00, ph-disk-s0-b01, ph-disk-s0-b02, ph-disk-s0-b03, ph-disk-s0-b04, ph-disk-s0-b05, ph-disk-s0-b06, ph-disk-s0-b07, ph-disk-s0-b08, ph-disk-s0-b09, ph-disk-s0-b10, ph-disk-s0-b11, ph-disk-s0-b12, ph-disk-s0-b13, ph-disk-s0-b14, ph-disk-s0-b15, ph-disk-s1-b00, ph-disk-s1-b01, ph-disk-s1-b02, ph-disk-s1-b03, ph-disk-s1-b04, ph-disk-s1-b05, ph-disk-s1-b06, ph-disk-s1-b07, ph-disk-s1-b08, ph-disk-s1-b09, ph-disk-s1-b10, ph-disk-s1-b11, ph-disk-s1-b12, ph-disk-s1-b13, ph-disk-s1-b14, ph-disk-s1-b15, ph-disk-s2-b00, ph-disk-s2-b01, ph-disk-s2-b02, ph-disk-s2-b03, ph-disk-s2-b04, ph-disk-s2-b05, ph-disk-s2-b06, ph-disk-s2-b07, ph-disk-s2-b08, ph-disk-s2-b09, ph-disk-s2-b10, ph-disk-s2-b11, ph-disk-s2-b12, ph-disk-s2-b13, ph-disk-s2-b14, ph-disk-s2-b15, ph-disk-s3-b00, ph-disk-s3-b01, ph-disk-s3-b02, ph-disk-s3-b03, ph-disk-s3-b04, ph-disk-s3-b05, ph-disk-s3-b06, ph-disk-s3-b07, ph-disk-s3-b08, ph-disk-s3-b09, ph-disk-s3-b10, ph-disk-s3-b11, ph-disk-s3-b12, ph-disk-s3-b13, ph-disk-s3-b14, ph-disk-s3-b15, controls]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-1d785fdadeb22590788d5fc33ea94b74c4eaaa881819e5f605f2b9c06f2dab46}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, reduce]
+    - name: report
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare, ph-circle-s0-b00, ph-circle-s0-b01, ph-circle-s0-b02, ph-circle-s0-b03, ph-circle-s0-b04, ph-circle-s0-b05, ph-circle-s0-b06, ph-circle-s0-b07, ph-circle-s0-b08, ph-circle-s0-b09, ph-circle-s0-b10, ph-circle-s0-b11, ph-circle-s0-b12, ph-circle-s0-b13, ph-circle-s0-b14, ph-circle-s0-b15, ph-circle-s1-b00, ph-circle-s1-b01, ph-circle-s1-b02, ph-circle-s1-b03, ph-circle-s1-b04, ph-circle-s1-b05, ph-circle-s1-b06, ph-circle-s1-b07, ph-circle-s1-b08, ph-circle-s1-b09, ph-circle-s1-b10, ph-circle-s1-b11, ph-circle-s1-b12, ph-circle-s1-b13, ph-circle-s1-b14, ph-circle-s1-b15, ph-circle-s2-b00, ph-circle-s2-b01, ph-circle-s2-b02, ph-circle-s2-b03, ph-circle-s2-b04, ph-circle-s2-b05, ph-circle-s2-b06, ph-circle-s2-b07, ph-circle-s2-b08, ph-circle-s2-b09, ph-circle-s2-b10, ph-circle-s2-b11, ph-circle-s2-b12, ph-circle-s2-b13, ph-circle-s2-b14, ph-circle-s2-b15, ph-circle-s3-b00, ph-circle-s3-b01, ph-circle-s3-b02, ph-circle-s3-b03, ph-circle-s3-b04, ph-circle-s3-b05, ph-circle-s3-b06, ph-circle-s3-b07, ph-circle-s3-b08, ph-circle-s3-b09, ph-circle-s3-b10, ph-circle-s3-b11, ph-circle-s3-b12, ph-circle-s3-b13, ph-circle-s3-b14, ph-circle-s3-b15, ph-disk-s0-b00, ph-disk-s0-b01, ph-disk-s0-b02, ph-disk-s0-b03, ph-disk-s0-b04, ph-disk-s0-b05, ph-disk-s0-b06, ph-disk-s0-b07, ph-disk-s0-b08, ph-disk-s0-b09, ph-disk-s0-b10, ph-disk-s0-b11, ph-disk-s0-b12, ph-disk-s0-b13, ph-disk-s0-b14, ph-disk-s0-b15, ph-disk-s1-b00, ph-disk-s1-b01, ph-disk-s1-b02, ph-disk-s1-b03, ph-disk-s1-b04, ph-disk-s1-b05, ph-disk-s1-b06, ph-disk-s1-b07, ph-disk-s1-b08, ph-disk-s1-b09, ph-disk-s1-b10, ph-disk-s1-b11, ph-disk-s1-b12, ph-disk-s1-b13, ph-disk-s1-b14, ph-disk-s1-b15, ph-disk-s2-b00, ph-disk-s2-b01, ph-disk-s2-b02, ph-disk-s2-b03, ph-disk-s2-b04, ph-disk-s2-b05, ph-disk-s2-b06, ph-disk-s2-b07, ph-disk-s2-b08, ph-disk-s2-b09, ph-disk-s2-b10, ph-disk-s2-b11, ph-disk-s2-b12, ph-disk-s2-b13, ph-disk-s2-b14, ph-disk-s2-b15, ph-disk-s3-b00, ph-disk-s3-b01, ph-disk-s3-b02, ph-disk-s3-b03, ph-disk-s3-b04, ph-disk-s3-b05, ph-disk-s3-b06, ph-disk-s3-b07, ph-disk-s3-b08, ph-disk-s3-b09, ph-disk-s3-b10, ph-disk-s3-b11, ph-disk-s3-b12, ph-disk-s3-b13, ph-disk-s3-b14, ph-disk-s3-b15, controls, reduce]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-1d785fdadeb22590788d5fc33ea94b74c4eaaa881819e5f605f2b9c06f2dab46}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, report]
+  dataDependencies: []

@@ -1,0 +1,31 @@
+{
+  "batches_per_cell": 16,
+  "circle": "unit circle at the matched angles",
+  "disk": "radius sqrt(U) at the same angles",
+  "master_seed": 90,
+  "noise": "one Gaussian draw per parent point and coordinate, scaled by sigma, shared by shapes and levels",
+  "noise_sigmas": [
+    0.0,
+    0.025,
+    0.05,
+    0.1
+  ],
+  "parent_sha256": {
+    "circle": "42a565b0faf196bd59a863ac56efd5ebe87ced9995d82ec8a54a2d8f1d6328f3",
+    "disk": "7e6bc0dd1880fa718a3884fdc6867da35bac05f566c01e68303fc626cdf05495",
+    "noise": "3663e2fcfd4d84f3647df5968e8b94772d17969b4d0410e1ea364e0f0310256a",
+    "sets": "399bcf3b6256c53f754b8b7208895435bd53e16f78baade9b3017744f829ce88"
+  },
+  "parents": 4096,
+  "ripser": "v1.2.1 commit eacd8ce28682b53227ac62c3a807686d8b5d0e1c, lower-distance input, --dim 1, no threshold (complete), coefficients F2",
+  "shapes": [
+    "circle",
+    "disk"
+  ],
+  "streams": "SeedSequence(90).spawn(4): angles, disk radius draws, perturbation, index sets (PCG64)",
+  "subsample_sets": 128,
+  "subsample_size": 512,
+  "subsamples": "128 index sets of 512 without replacement, identical for both shapes and all levels",
+  "subsamples_per_activity": 8,
+  "zero_rule": "longest finite H1 lifetime is 0 when no positive-length H1 interval exists"
+}

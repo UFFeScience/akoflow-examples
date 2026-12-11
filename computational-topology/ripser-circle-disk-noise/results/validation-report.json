@@ -1,0 +1,18 @@
+{
+  "checks": {
+    "1_all_1024_diagram_keys_once": true,
+    "2_square_exact_barcode_1e-6": true,
+    "3_collinear_no_positive_h1": true,
+    "4_rotation_translation_invariance_1e-5": true,
+    "5_independent_gudhi_agrees_1e-5_on_48_point_subsets": true,
+    "6_reordered_rebundled_recompute_identical": true,
+    "7_all_lifetimes_finite_nonnegative": true
+  },
+  "gap_median_by_sigma": {
+    "0.0": 1.5258172012,
+    "0.025": 1.4350079676999998,
+    "0.05": 1.334021938,
+    "0.1": 1.12947018335
+  },
+  "note": "Quantiles describe subsampling from two fixed parent clouds, not independent parent-cloud variability."
+}

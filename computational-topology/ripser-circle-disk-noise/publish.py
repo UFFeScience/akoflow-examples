@@ -74,7 +74,7 @@ uri = f"akoflow://hub/publications/{publication['id']}/versions/1"
 call(f"hub/publications/{publication['id']}/", {"readme": readme_for(uri, url + "?version=1"), "visibility": "public", "acknowledgePublic": True}, method="PATCH")
 preview = call("hub/publications/preview/", {
     "runId": run_id, "publicationId": publication["id"],
-    "message": "Issue #66 reference execution: all 132 activities completed, with the matching two-slot comparison run recorded in the README.",
+    "message": "Issue #90 reference execution: all 132 activities completed, with the matching two-slot comparison run recorded in the README.",
     "content": {"files": True, "events": True, "metrics": True, "logs": True, "machineLabel": "Community Explorer CPU"},
 })
 (root / "evidence/hub-preview.json").write_text(json.dumps(preview, indent=2, sort_keys=True) + "\n")

@@ -1,6 +1,6 @@
 # Stochastic residential demand aggregation, time-variability sweep and zero-power null with RAMP
 
-Hub v1: [public workflow and run](HUB_URL) · `HUB_URI`
+Hub v1: [public workflow and run](https://hub.akoflow.com/o/akoflow/community-explorer-issue-1377-ramp-stochastic-demand-aggregation) · `akoflow://hub/publications/40604a64-587e-4b33-abf2-c536bd37beec/versions/1`
 
 ## 1. Overview
 
@@ -31,7 +31,7 @@ The three branches are independent. Each activity has 1 CPU, 960 MiB and one thr
 
 ## 4. Run and import
 
-Import the versioned workflow into AkôFlow Desktop from `HUB_URI`; the image is rebuilt from [`source/Dockerfile`](source/Dockerfile), which downloads rampdemand and dependencies from PyPI at build time. A first attempt can hit the daemon's build deadline; rerun, since finished layers are cached (this happened here once). [`run.sh`](run.sh) registers the workflow and plan and runs the preflight (`AKOFLOW_SUBMIT=1` submits). Plan: [`plan-one-slot.yaml`](plan-one-slot.yaml). Build registration: [`evidence/build-registration.json`](evidence/build-registration.json).
+Import the versioned workflow into AkôFlow Desktop from `akoflow://hub/publications/40604a64-587e-4b33-abf2-c536bd37beec/versions/1`; the image is rebuilt from [`source/Dockerfile`](source/Dockerfile), which downloads rampdemand and dependencies from PyPI at build time. A first attempt can hit the daemon's build deadline; rerun, since finished layers are cached (this happened here once). [`run.sh`](run.sh) registers the workflow and plan and runs the preflight (`AKOFLOW_SUBMIT=1` submits). Plan: [`plan-one-slot.yaml`](plan-one-slot.yaml). Build registration: [`evidence/build-registration.json`](evidence/build-registration.json).
 
 ## 5. Inputs and outputs
 

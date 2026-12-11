@@ -1,0 +1,81 @@
+{
+  "activities": [
+    {
+      "activityId": "community-oce-ctd-eos-stratification-v3-prepare",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1796979354.130402,
+      "startedAt": 1796979351.785687,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-oce-ctd-eos-stratification-v3-stratification-sweep",
+      "allocatedResourceId": "community-docker-balanced-slot-1",
+      "attempt": 1,
+      "finishedAt": 1796979365.954171,
+      "startedAt": 1796979363.4689028,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-oce-ctd-eos-stratification-v3-eos-comparison",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1796979366.4247806,
+      "startedAt": 1796979364.3784294,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-oce-ctd-eos-stratification-v3-uniform-null",
+      "allocatedResourceId": "community-docker-balanced-slot-1",
+      "attempt": 1,
+      "finishedAt": 1796979378.9110057,
+      "startedAt": 1796979376.8038695,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-oce-ctd-eos-stratification-v3-aggregate",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1796979391.5039918,
+      "startedAt": 1796979389.5841446,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-oce-ctd-eos-stratification-v3-render",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1796979405.837554,
+      "startedAt": 1796979403.5077019,
+      "status": "completed"
+    }
+  ],
+  "run": {
+    "activityCount": 6,
+    "breakdown": {
+      "computeSeconds": 13.23317003250122,
+      "interferenceSeconds": 0,
+      "overheadSeconds": 0,
+      "queueSeconds": 0,
+      "transferSeconds": 6.084555625915527
+    },
+    "completedActivityCount": 6,
+    "cost": 0,
+    "environmentNames": [
+      "Community Docker \u00b7 4 CPU slots \u00b7 960 MiB each"
+    ],
+    "finishedAt": "2026-12-11T08:56:49Z",
+    "id": "community-oce-two-slot-v3",
+    "kind": "workflow",
+    "makespanSeconds": 54.05186700820923,
+    "mode": "real",
+    "schedulePlanId": "community-oce-two-slot-v3",
+    "seed": 0,
+    "startedAt": "2026-12-11T08:55:44Z",
+    "status": "completed",
+    "title": "community-oce-two-slot-v3",
+    "transferredBytes": 546038,
+    "workflowId": "community-oce-ctd-eos-stratification-v3",
+    "workflowName": "community-oce-ctd-eos-stratification-v3",
+    "workflowVersionId": "community-oce-ctd-eos-stratification-v3-v1"
+  }
+}

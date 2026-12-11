@@ -1,0 +1,70 @@
+name: community-oce-ctd-eos-stratification-v3
+spec:
+  namespace: community-explorer
+  activities:
+    - name: prepare
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-08eb735a53fe5fecba58be0439bf40aeade4a9ab521a6399b3779fbf9f92a231}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: Rscript
+        arguments: [/app/study.R, prepare]
+    - name: eos-comparison
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-08eb735a53fe5fecba58be0439bf40aeade4a9ab521a6399b3779fbf9f92a231}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: Rscript
+        arguments: [/app/study.R, eos]
+    - name: stratification-sweep
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-08eb735a53fe5fecba58be0439bf40aeade4a9ab521a6399b3779fbf9f92a231}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: Rscript
+        arguments: [/app/study.R, sweep]
+    - name: uniform-null
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-08eb735a53fe5fecba58be0439bf40aeade4a9ab521a6399b3779fbf9f92a231}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: Rscript
+        arguments: [/app/study.R, nullctl]
+    - name: aggregate
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [eos-comparison, stratification-sweep, uniform-null]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-08eb735a53fe5fecba58be0439bf40aeade4a9ab521a6399b3779fbf9f92a231}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: Rscript
+        arguments: [/app/study.R, aggregate]
+    - name: render
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare, eos-comparison, stratification-sweep, uniform-null, aggregate]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-08eb735a53fe5fecba58be0439bf40aeade4a9ab521a6399b3779fbf9f92a231}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: Rscript
+        arguments: [/app/study.R, render]
+  dataDependencies: []

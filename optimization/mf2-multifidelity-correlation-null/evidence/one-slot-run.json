@@ -1,0 +1,81 @@
+{
+  "activities": [
+    {
+      "activityId": "community-mf2-multifidelity-v1-generate",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1796968997.2791781,
+      "startedAt": 1796968994.4109309,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-mf2-multifidelity-v1-standard",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1796969010.1436272,
+      "startedAt": 1796969006.5814092,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-mf2-multifidelity-v1-adjustable",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1796969020.3728154,
+      "startedAt": 1796969016.6994045,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-mf2-multifidelity-v1-nullctl",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1796969030.3713174,
+      "startedAt": 1796969026.784427,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-mf2-multifidelity-v1-aggregate",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1796969043.9907758,
+      "startedAt": 1796969040.463542,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-mf2-multifidelity-v1-render",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1796969060.5377884,
+      "startedAt": 1796969054.9194486,
+      "status": "completed"
+    }
+  ],
+  "run": {
+    "activityCount": 6,
+    "breakdown": {
+      "computeSeconds": 22.836340188980103,
+      "interferenceSeconds": 0,
+      "overheadSeconds": 0,
+      "queueSeconds": 0,
+      "transferSeconds": 7.42141580581665
+    },
+    "completedActivityCount": 6,
+    "cost": 0,
+    "environmentNames": [
+      "Community Docker \u00b7 4 CPU slots \u00b7 960 MiB each"
+    ],
+    "finishedAt": "2026-12-11T06:04:23Z",
+    "id": "community-mf2-one-slot-r1",
+    "kind": "workflow",
+    "makespanSeconds": 66.12685751914978,
+    "mode": "real",
+    "schedulePlanId": "community-mf2-one-slot-v1",
+    "seed": 0,
+    "startedAt": "2026-12-11T06:00:41Z",
+    "status": "completed",
+    "title": "community-mf2-one-slot-r1",
+    "transferredBytes": 2277311,
+    "workflowId": "community-mf2-multifidelity-v1",
+    "workflowName": "community-mf2-multifidelity-v1",
+    "workflowVersionId": "community-mf2-multifidelity-v1-v1"
+  }
+}

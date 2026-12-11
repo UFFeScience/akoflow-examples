@@ -1,0 +1,145 @@
+{
+  "adjustable_summary": {
+    "branin": {
+      "rmse_at_A": {
+        "0.0": 33.62071919455056,
+        "0.25": 50.43107879182583,
+        "0.5": 67.24143838910112,
+        "0.75": 84.0517979863764,
+        "1.0": 100.86215758365167
+      }
+    },
+    "hartmann3": {
+      "rmse_at_A": {
+        "0.0": 1.311844349375997,
+        "0.25": 0.3529838609488534,
+        "0.5": 0.5487123217266903,
+        "0.75": 1.0258988563773186,
+        "1.0": 1.2651738061709032
+      }
+    },
+    "paciorek": {
+      "rmse_at_A": {
+        "0.0": 0.0,
+        "0.25": 0.36477887718429,
+        "0.5": 1.45911550873716,
+        "0.75": 3.2830098946586097,
+        "1.0": 5.83646203494864
+      }
+    }
+  },
+  "all_passed": false,
+  "checks": {
+    "C1_standard_suite_finite_bounded": {
+      "criterion": "finite, non-zero variance, |r|<=1, RMSE>0 for 5 standard functions",
+      "observed": {
+        "bohachevsky": {
+          "pearson_r": 0.8664269700850744,
+          "rmse": 18.534489598247
+        },
+        "borehole": {
+          "pearson_r": 0.999999999996956,
+          "rmse": 18.364332800023874
+        },
+        "currin": {
+          "pearson_r": 0.9973602104649288,
+          "rmse": 0.21645279583035928
+        },
+        "forrester": {
+          "pearson_r": 0.7462969508644268,
+          "rmse": 6.082113170521928
+        },
+        "park91a": {
+          "pearson_r": 0.9938619703383674,
+          "rmse": 0.8788599210732256
+        }
+      },
+      "passed": true
+    },
+    "C2_adjustable_sweep_consistent": {
+      "criterion": "finite metrics and RMSE(A) monotone (either direction) for each adjustable function over A=0,0.25,0.5,0.75,1",
+      "observed": {
+        "branin": {
+          "finite": true,
+          "pearson_by_A": [
+            0.9914275826748238,
+            0.9330486429762773,
+            0.09595902430690081,
+            -0.8141088989419395,
+            -0.9231220462915103
+          ],
+          "rmse_by_A": [
+            33.62071919455056,
+            50.43107879182583,
+            67.24143838910112,
+            84.0517979863764,
+            100.86215758365167
+          ],
+          "rmse_monotone": true
+        },
+        "hartmann3": {
+          "finite": true,
+          "pearson_by_A": [
+            0.19019008663844822,
+            0.9366623156071417,
+            0.8575180064869655,
+            0.517584455533072,
+            -0.017479215193252632
+          ],
+          "rmse_by_A": [
+            1.311844349375997,
+            0.3529838609488534,
+            0.5487123217266903,
+            1.0258988563773186,
+            1.2651738061709032
+          ],
+          "rmse_monotone": false
+        },
+        "paciorek": {
+          "finite": true,
+          "pearson_by_A": [
+            1.0,
+            0.9009589662697264,
+            0.37130273935381597,
+            0.0890698873778995,
+            -0.019233809987661468
+          ],
+          "rmse_by_A": [
+            0.0,
+            0.36477887718429,
+            1.45911550873716,
+            3.2830098946586097,
+            5.83646203494864
+          ],
+          "rmse_monotone": true
+        }
+      },
+      "passed": false
+    },
+    "C3_zero_discrepancy_null": {
+      "criterion": "high-vs-high RMSE, max abs err and |r-1| <= 1e-12 on all 8 functions",
+      "observed": {
+        "bohachevsky": 0.0,
+        "borehole": 0.0,
+        "branin": 0.0,
+        "currin": 0.0,
+        "forrester": 0.0,
+        "hartmann3": 0.0,
+        "paciorek": 0.0,
+        "park91a": 0.0
+      },
+      "passed": true
+    },
+    "C4_determinism_and_files": {
+      "criterion": "recomputation of the standard table reproduces it exactly; artifacts non-empty (seed 42)",
+      "observed": {
+        "standard_table_recomputed_identical": true
+      },
+      "passed": true
+    }
+  },
+  "deviations": [
+    "adjustable_forrester is not available in mf2 2022.6.0; adjustable hartmann3 used as the third adjustable function.",
+    "Only the 1-slot profile was measured (criterion 5 partially evaluated)."
+  ]
+}

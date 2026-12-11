@@ -1,0 +1,129 @@
+{
+  "adjustable_A": [
+    0.0,
+    0.25,
+    0.5,
+    0.75,
+    1.0
+  ],
+  "functions": {
+    "bohachevsky": {
+      "group": "standard",
+      "lower": [
+        -5.0,
+        -5.0
+      ],
+      "ndim": 2,
+      "upper": [
+        5.0,
+        5.0
+      ]
+    },
+    "borehole": {
+      "group": "standard",
+      "lower": [
+        0.05,
+        100.0,
+        63070.0,
+        990.0,
+        63.1,
+        700.0,
+        1120.0,
+        9855.0
+      ],
+      "ndim": 8,
+      "upper": [
+        0.15,
+        50000.0,
+        115600.0,
+        1110.0,
+        116.0,
+        820.0,
+        1680.0,
+        12045.0
+      ]
+    },
+    "branin": {
+      "group": "adjustable",
+      "lower": [
+        -5.0,
+        0.0
+      ],
+      "ndim": 2,
+      "upper": [
+        10.0,
+        15.0
+      ]
+    },
+    "currin": {
+      "group": "standard",
+      "lower": [
+        0.0,
+        0.0
+      ],
+      "ndim": 2,
+      "upper": [
+        1.0,
+        1.0
+      ]
+    },
+    "forrester": {
+      "group": "standard",
+      "lower": [
+        0.0
+      ],
+      "ndim": 1,
+      "upper": [
+        1.0
+      ]
+    },
+    "hartmann3": {
+      "group": "adjustable",
+      "lower": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "ndim": 3,
+      "upper": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "paciorek": {
+      "group": "adjustable",
+      "lower": [
+        0.3,
+        0.3
+      ],
+      "ndim": 2,
+      "upper": [
+        1.0,
+        1.0
+      ]
+    },
+    "park91a": {
+      "group": "standard",
+      "lower": [
+        1e-08,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "ndim": 4,
+      "upper": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    }
+  },
+  "mf2_version": "2022.6.0",
+  "n_per_function": 2000,
+  "note": "Synthetic deterministic samples; adjustable_forrester does not exist in mf2 2022.6.0, so adjustable hartmann3 replaces it.",
+  "numpy_version": "2.4.6",
+  "seed": 42,
+  "synthetic": true
+}

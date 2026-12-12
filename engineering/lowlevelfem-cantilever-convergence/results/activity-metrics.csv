@@ -1,0 +1,13 @@
+profile,run_id,activity,status,slot,runtime_s,samples,cpu_seconds_estimate,average_cpu_cores,observed_peak_memory_mib
+one-slot,community-lowlevelfem-one-slot-r3,prepare-specs,completed,0,8.673,1,0.000,0.000,101.3
+one-slot,community-lowlevelfem-one-slot-r3,mesh-convergence,completed,0,13.200,2,10.811,1.004,320.8
+one-slot,community-lowlevelfem-one-slot-r3,load-linearity,completed,0,17.690,2,10.436,1.003,324.5
+one-slot,community-lowlevelfem-one-slot-r3,zero-load-null,completed,0,13.393,1,0.000,0.000,118.9
+one-slot,community-lowlevelfem-one-slot-r3,aggregate-validate,completed,0,1.899,1,0.000,0.000,not collected
+one-slot,community-lowlevelfem-one-slot-r3,render-figures,completed,0,10.843,2,0.000,0.000,24.1
+two-slot,community-lowlevelfem-two-slot-r3,prepare-specs,completed,0,6.279,1,0.000,0.000,130.1
+two-slot,community-lowlevelfem-two-slot-r3,load-linearity,completed,1,16.063,2,9.916,0.939,334.9
+two-slot,community-lowlevelfem-two-slot-r3,mesh-convergence,completed,0,15.583,2,10.292,1.003,326.9
+two-slot,community-lowlevelfem-two-slot-r3,zero-load-null,completed,1,12.944,2,10.524,1.003,328.6
+two-slot,community-lowlevelfem-two-slot-r3,aggregate-validate,completed,0,1.189,1,0.000,0.000,not collected
+two-slot,community-lowlevelfem-two-slot-r3,render-figures,completed,0,8.061,1,0.000,0.000,18.9

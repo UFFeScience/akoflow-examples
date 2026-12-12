@@ -1,0 +1,81 @@
+{
+  "activities": [
+    {
+      "activityId": "community-lowlevelfem-cantilever-convergence-v2-prepare-specs",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797036628.4231522,
+      "startedAt": 1797036619.749783,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-lowlevelfem-cantilever-convergence-v2-mesh-convergence",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797036648.2266138,
+      "startedAt": 1797036635.0267522,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-lowlevelfem-cantilever-convergence-v2-load-linearity",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797036672.863978,
+      "startedAt": 1797036655.174044,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-lowlevelfem-cantilever-convergence-v2-zero-load-null",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797036692.1194365,
+      "startedAt": 1797036678.7265728,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-lowlevelfem-cantilever-convergence-v2-aggregate-validate",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797036702.9588037,
+      "startedAt": 1797036701.0599892,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-lowlevelfem-cantilever-convergence-v2-render-figures",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797036723.6076,
+      "startedAt": 1797036712.764627,
+      "status": "completed"
+    }
+  ],
+  "run": {
+    "activityCount": 6,
+    "breakdown": {
+      "computeSeconds": 65.69781589508057,
+      "interferenceSeconds": 0,
+      "overheadSeconds": 0,
+      "queueSeconds": 0,
+      "transferSeconds": 2.4108974933624268
+    },
+    "completedActivityCount": 6,
+    "cost": 0,
+    "environmentNames": [
+      "Community Docker \u00b7 4 CPU slots \u00b7 960 MiB each"
+    ],
+    "finishedAt": "2026-12-12T00:52:08Z",
+    "id": "community-lowlevelfem-one-slot-r3",
+    "kind": "workflow",
+    "makespanSeconds": 103.85781693458557,
+    "mode": "real",
+    "schedulePlanId": "community-lowlevelfem-cantilever-one-slot-v2",
+    "seed": 0,
+    "startedAt": "2026-12-12T00:50:12Z",
+    "status": "completed",
+    "title": "community-lowlevelfem-one-slot-r3",
+    "transferredBytes": 5347,
+    "workflowId": "community-lowlevelfem-cantilever-convergence-v2",
+    "workflowName": "community-lowlevelfem-cantilever-convergence-v2",
+    "workflowVersionId": "community-lowlevelfem-cantilever-convergence-v2-v1"
+  }
+}

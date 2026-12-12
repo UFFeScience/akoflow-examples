@@ -1,0 +1,32 @@
+{
+  "all_pass": false,
+  "checks": {
+    "A1_energy_work_identity_le_1e-10": {
+      "pass": true,
+      "value": 6.3363764220992695e-12
+    },
+    "A2_monotonic_increase_U_and_tip": {
+      "U_increasing": true,
+      "pass": true,
+      "tip_increasing": true
+    },
+    "A3_finest_two_change_le_2pct": {
+      "U_change": 0.0274004970220621,
+      "pass": false,
+      "tip_change": 0.02738871981007229
+    },
+    "B_load_scaling_le_1e-10": {
+      "max_disp_dev": 0.0,
+      "max_energy_dev": 0.0,
+      "pass": true
+    },
+    "C_zero_load_null": {
+      "abs_U": 0.0,
+      "max_abs_stress": 0.0,
+      "max_abs_u": 0.0,
+      "pass": true
+    }
+  },
+  "euler_bernoulli_tip_reference": 0.018199999999999997,
+  "finest_tip_over_euler_bernoulli": 0.9951034615384617
+}

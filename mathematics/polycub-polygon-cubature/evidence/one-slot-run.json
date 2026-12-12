@@ -1,0 +1,81 @@
+{
+  "activities": [
+    {
+      "activityId": "community-polycub-polygon-cubature-v1-prepare-polygons",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797038970.5617478,
+      "startedAt": 1797038967.174511,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-polycub-polygon-cubature-v1-sv-gauss-sweep",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797038981.2696922,
+      "startedAt": 1797038978.0800548,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-polycub-polygon-cubature-v1-midpoint-sweep",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797038991.4911351,
+      "startedAt": 1797038988.109278,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-polycub-polygon-cubature-v1-iso-and-null",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797039001.7793658,
+      "startedAt": 1797038998.4601865,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-polycub-polygon-cubature-v1-aggregate-and-validate",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797039014.1347208,
+      "startedAt": 1797039011.107501,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-polycub-polygon-cubature-v1-render-gallery",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797039034.220018,
+      "startedAt": 1797039027.8821776,
+      "status": "completed"
+    }
+  ],
+  "run": {
+    "activityCount": 6,
+    "breakdown": {
+      "computeSeconds": 22.64297080039978,
+      "interferenceSeconds": 0,
+      "overheadSeconds": 0,
+      "queueSeconds": 0,
+      "transferSeconds": 6.894635200500488
+    },
+    "completedActivityCount": 6,
+    "cost": 0,
+    "environmentNames": [
+      "Community Docker \u00b7 4 CPU slots \u00b7 960 MiB each"
+    ],
+    "finishedAt": "2026-12-12T01:30:37Z",
+    "id": "community-polycub-one-slot-v1",
+    "kind": "workflow",
+    "makespanSeconds": 67.04550695419312,
+    "mode": "real",
+    "schedulePlanId": "community-polycub-one-slot-v1",
+    "seed": 0,
+    "startedAt": "2026-12-12T01:25:31Z",
+    "status": "completed",
+    "title": "community-polycub-one-slot-v1",
+    "transferredBytes": 30556,
+    "workflowId": "community-polycub-polygon-cubature-v1",
+    "workflowName": "community-polycub-polygon-cubature-v1",
+    "workflowVersionId": "community-polycub-polygon-cubature-v1-v1"
+  }
+}

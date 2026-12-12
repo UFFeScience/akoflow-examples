@@ -1,0 +1,17 @@
+plan:
+  id: community-polycub-two-slot-v1
+  workflowVersionId: community-polycub-polygon-cubature-v1-v1
+  executionScopeId: community-docker-balanced-scope
+  networkTopologyId: community-docker-balanced-topology
+  source: imported
+  algorithm: manual
+  algorithmVersion: "1"
+  objective: custom
+  predicted: {makespanSeconds: 120, cost: 0, feasible: true}
+  assignments:
+    - {id: community-polycub-two-slot-v1-000, activityId: community-polycub-polygon-cubature-v1-prepare-polygons, resourceId: community-docker-balanced-slot-0, orderOnResource: 0, priority: 0, metadata: {runtimeId: community-docker-balanced-local}}
+    - {id: community-polycub-two-slot-v1-001, activityId: community-polycub-polygon-cubature-v1-sv-gauss-sweep, resourceId: community-docker-balanced-slot-0, orderOnResource: 1, priority: 1, metadata: {runtimeId: community-docker-balanced-local}}
+    - {id: community-polycub-two-slot-v1-002, activityId: community-polycub-polygon-cubature-v1-midpoint-sweep, resourceId: community-docker-balanced-slot-1, orderOnResource: 0, priority: 2, metadata: {runtimeId: community-docker-balanced-local}}
+    - {id: community-polycub-two-slot-v1-003, activityId: community-polycub-polygon-cubature-v1-iso-and-null, resourceId: community-docker-balanced-slot-0, orderOnResource: 2, priority: 3, metadata: {runtimeId: community-docker-balanced-local}}
+    - {id: community-polycub-two-slot-v1-004, activityId: community-polycub-polygon-cubature-v1-aggregate-and-validate, resourceId: community-docker-balanced-slot-0, orderOnResource: 3, priority: 4, metadata: {runtimeId: community-docker-balanced-local}}
+    - {id: community-polycub-two-slot-v1-005, activityId: community-polycub-polygon-cubature-v1-render-gallery, resourceId: community-docker-balanced-slot-0, orderOnResource: 4, priority: 5, metadata: {runtimeId: community-docker-balanced-local}}

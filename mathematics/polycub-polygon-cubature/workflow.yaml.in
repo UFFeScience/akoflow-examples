@@ -1,0 +1,70 @@
+name: community-polycub-polygon-cubature-v1
+spec:
+  namespace: community-explorer
+  activities:
+    - name: prepare-polygons
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: RECIPE_BUILD_ID}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: Rscript
+        arguments: [/app/study.R, prepare]
+    - name: sv-gauss-sweep
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare-polygons]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: RECIPE_BUILD_ID}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: Rscript
+        arguments: [/app/study.R, sv]
+    - name: midpoint-sweep
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare-polygons]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: RECIPE_BUILD_ID}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: Rscript
+        arguments: [/app/study.R, midpoint]
+    - name: iso-and-null
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare-polygons]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: RECIPE_BUILD_ID}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: Rscript
+        arguments: [/app/study.R, iso_null]
+    - name: aggregate-and-validate
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [sv-gauss-sweep, midpoint-sweep, iso-and-null, prepare-polygons]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: RECIPE_BUILD_ID}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: Rscript
+        arguments: [/app/study.R, aggregate]
+    - name: render-gallery
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare-polygons, sv-gauss-sweep, midpoint-sweep, iso-and-null, aggregate-and-validate]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: RECIPE_BUILD_ID}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: Rscript
+        arguments: [/app/study.R, render]
+  dataDependencies: []

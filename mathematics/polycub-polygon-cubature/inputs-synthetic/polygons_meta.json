@@ -1,0 +1,55 @@
+{
+  "seed": 42,
+  "data_note": "Synthetic deterministic polygons; no external data",
+  "center": [0.5, 0.5],
+  "sigmas": [0.15, 0.3, 0.6],
+  "nGQ": [5, 10, 20, 40],
+  "eps": [0.1, 0.05, 0.025, 0.0125],
+  "polygons": [
+    {
+      "name": "square",
+      "exact_area": 1,
+      "rings": [
+        {
+          "x": [0, 1, 1, 0],
+          "y": [0, 0, 1, 1]
+        }
+      ],
+      "n_vertices": 4,
+      "n_rings": 1
+    },
+    {
+      "name": "L_shape",
+      "exact_area": 0.75,
+      "rings": [
+        {
+          "x": [0, 1, 1, 0.5, 0.5, 0],
+          "y": [0, 0, 0.5, 0.5, 1, 1]
+        }
+      ],
+      "n_vertices": 6,
+      "n_rings": 1
+    },
+    {
+      "name": "square_with_hole",
+      "exact_area": 0.75,
+      "rings": [
+        {
+          "x": [0, 1, 1, 0],
+          "y": [0, 0, 1, 1]
+        },
+        {
+          "x": [0.25, 0.25, 0.75, 0.75],
+          "y": [0.25, 0.75, 0.75, 0.25]
+        }
+      ],
+      "n_vertices": 8,
+      "n_rings": 2
+    }
+  ],
+  "versions": {
+    "R": "R version 4.4.1 (2024-06-14)",
+    "polyCub": "0.9.4",
+    "spatstat.geom": "3.3.2"
+  }
+}

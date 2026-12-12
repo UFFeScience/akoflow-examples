@@ -1,0 +1,34 @@
+{
+  "status": "PASS",
+  "criteria": {
+    "C1_sv40_vs_iso_rel_le_1e6": {
+      "observed_max_rel_error": 1.62874028127572e-15,
+      "tolerance": 1e-06,
+      "pass": true
+    },
+    "C2a_midpoint_monotone": {
+      "all_monotone": true,
+      "failing_cases": [],
+      "pass": true
+    },
+    "C2b_midpoint_finest_rel_le_1e2": {
+      "observed_max_rel_error": 0.000929692599544621,
+      "tolerance": 0.01,
+      "pass": true
+    },
+    "C3a_const_one_abs_le_1e10": {
+      "observed_max_abs_error": 1.99840144432528e-15,
+      "tolerance": 1e-10,
+      "pass": true
+    },
+    "C3b_zero_abs_le_1e15": {
+      "observed_max_abs_error": 0,
+      "tolerance": 1e-15,
+      "pass": true
+    },
+    "C4_no_nan_inf": {
+      "pass": true
+    }
+  },
+  "note": "Operational 1-slot vs 2-slot metrics are added by the collection step from the AkoFlow daemon."
+}

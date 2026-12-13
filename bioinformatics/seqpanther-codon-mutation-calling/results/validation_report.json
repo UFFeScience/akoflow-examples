@@ -1,0 +1,57 @@
+{
+  "all_criteria_passed": true,
+  "alt_fraction_param": 0.03,
+  "criteria": [
+    {
+      "detail": "TP 6/6, FP 0",
+      "name": "A_recall_precision_100pct",
+      "passed": true
+    },
+    {
+      "detail": "6/6 amino-acid changes match",
+      "name": "A_amino_acid_exact",
+      "passed": true
+    },
+    {
+      "detail": "max |AF error| = 0.0300",
+      "name": "A_af_error_le_0.03",
+      "passed": true
+    },
+    {
+      "detail": "recall/precision per cell: 30x/AF0.2=1.0000/1.0000, 30x/AF0.5=1.0000/1.0000, 30x/AF0.9=1.0000/1.0000, 100x/AF0.2=1.0000/1.0000, 100x/AF0.5=1.0000/1.0000, 100x/AF0.9=1.0000/1.0000",
+      "name": "B_recall_precision_depth_ge_30",
+      "passed": true
+    },
+    {
+      "detail": "pooled RMSE 10x/30x/100x = 0.1111/0.0724/0.0461",
+      "name": "B_af_rmse_monotone_decreasing",
+      "passed": true
+    },
+    {
+      "detail": "null BAM codon calls 0, substitution rows 0, upstream ValueError on empty result: True",
+      "name": "C_null_zero_calls",
+      "passed": true
+    },
+    {
+      "detail": "diffs vs reference: [[631, 'G', 'A']]",
+      "name": "C_selected_patch_exact",
+      "passed": true
+    }
+  ],
+  "genome_length": 3000,
+  "min_seq_depth_param": 5,
+  "pooled_af_rmse_by_depth": {
+    "10": 0.11114378604524228,
+    "100": 0.0460675832036175,
+    "30": 0.072439848610186
+  },
+  "seed": 42,
+  "sha256": {
+    "codon_mutations_50x.csv": "3f0a553c9b1000dd697e830baee56acc9ad3588dba00b7f4a2c2db70a1d3e401",
+    "depth_af_errors.csv": "af3acf3c29ad11e762482f4eb4b9155be46a777aad0a94690a5d8cb2691e8a91",
+    "null_and_patch_check.json": "18049319ff2c9bfbce40cb184b63093f93f1e9c57340cdd0a210c2cd4be7e9cb",
+    "patched_selected.fasta": "f73a5629671c39f6730b24fad4bca7f1e7dfccea21864a8bbc9de9182a440f05",
+    "planted_snps.csv": "392b37b5e8af2021ae50032f7c6a1d03747d06d79e1d6013b9fab39c1fdc77d6",
+    "reference.fasta": "82fd6ededbc2f51b42a5906fdd70b44ee41a3243250a934cf5cc3914db248945"
+  }
+}

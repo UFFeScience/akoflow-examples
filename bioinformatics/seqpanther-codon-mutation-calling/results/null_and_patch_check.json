@@ -1,0 +1,59 @@
+{
+  "cc2ns_rows": 6,
+  "cc2ns_rows_for_target": 1,
+  "full_patch_diffs": [
+    [
+      183,
+      "C",
+      "T"
+    ],
+    [
+      631,
+      "G",
+      "A"
+    ],
+    [
+      1203,
+      "T",
+      "A"
+    ],
+    [
+      1561,
+      "C",
+      "A"
+    ],
+    [
+      2103,
+      "T",
+      "A"
+    ],
+    [
+      2701,
+      "T",
+      "A"
+    ]
+  ],
+  "full_patch_equals_planted_calls": true,
+  "null_codon_calls": 0,
+  "null_codoncounter_raised_valueerror_on_empty": true,
+  "null_substitution_rows": 0,
+  "patched_length_equals_reference": true,
+  "seconds": {
+    "cc2ns": 3.145,
+    "null_codoncounter": 4.026,
+    "patch_codoncounter": 4.003
+  },
+  "selected_patch_diffs": [
+    [
+      631,
+      "G",
+      "A"
+    ]
+  ],
+  "selected_patch_exact": true,
+  "target": {
+    "alt": "A",
+    "position": 631,
+    "ref": "G"
+  }
+}

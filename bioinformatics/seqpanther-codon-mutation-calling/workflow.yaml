@@ -1,0 +1,70 @@
+name: community-seqpanther-codon-mutation-calling-v1
+spec:
+  namespace: community-explorer
+  activities:
+    - name: generate
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-ac13b5ccfd2300a072e572ebbc80b7cf06188937828ee49077d4f4cd35c88f6f}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, generate]
+    - name: call-planted-variants
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [generate]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-ac13b5ccfd2300a072e572ebbc80b7cf06188937828ee49077d4f4cd35c88f6f}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, call-planted-variants]
+    - name: depth-af-sweep
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [generate]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-ac13b5ccfd2300a072e572ebbc80b7cf06188937828ee49077d4f4cd35c88f6f}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, depth-af-sweep]
+    - name: null-and-patch
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [generate]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-ac13b5ccfd2300a072e572ebbc80b7cf06188937828ee49077d4f4cd35c88f6f}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, null-and-patch]
+    - name: aggregate
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [generate,call-planted-variants,depth-af-sweep,null-and-patch]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-ac13b5ccfd2300a072e572ebbc80b7cf06188937828ee49077d4f4cd35c88f6f}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, aggregate]
+    - name: render
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [generate,call-planted-variants,depth-af-sweep,null-and-patch,aggregate]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-ac13b5ccfd2300a072e572ebbc80b7cf06188937828ee49077d4f4cd35c88f6f}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, render]
+  dataDependencies: []

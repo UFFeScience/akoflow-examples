@@ -1,0 +1,81 @@
+{
+  "activities": [
+    {
+      "activityId": "community-seqpanther-codon-mutation-calling-v1-generate",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797174558.93268,
+      "startedAt": 1797174553.7743526,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-seqpanther-codon-mutation-calling-v1-call-planted-variants",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797174587.3207014,
+      "startedAt": 1797174581.3330562,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-seqpanther-codon-mutation-calling-v1-depth-af-sweep",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797174633.1451418,
+      "startedAt": 1797174594.1696222,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-seqpanther-codon-mutation-calling-v1-null-and-patch",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797174662.3061433,
+      "startedAt": 1797174642.5747478,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-seqpanther-codon-mutation-calling-v1-aggregate",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797174673.9574006,
+      "startedAt": 1797174672.4853318,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-seqpanther-codon-mutation-calling-v1-render",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797174693.1226459,
+      "startedAt": 1797174688.5503426,
+      "status": "completed"
+    }
+  ],
+  "run": {
+    "activityCount": 6,
+    "breakdown": {
+      "computeSeconds": 75.89725971221924,
+      "interferenceSeconds": 0,
+      "overheadSeconds": 0,
+      "queueSeconds": 0,
+      "transferSeconds": 8.996999025344849
+    },
+    "completedActivityCount": 6,
+    "cost": 0,
+    "environmentNames": [
+      "Community Docker \u00b7 4 CPU slots \u00b7 960 MiB each"
+    ],
+    "finishedAt": "2026-12-13T15:11:36Z",
+    "id": "community-seqpanther-one-slot-v1",
+    "kind": "workflow",
+    "makespanSeconds": 139.34829330444336,
+    "mode": "real",
+    "schedulePlanId": "community-seqpanther-one-slot-v1",
+    "seed": 0,
+    "startedAt": "2026-12-13T15:05:14Z",
+    "status": "completed",
+    "title": "community-seqpanther-one-slot-v1",
+    "transferredBytes": 2053721,
+    "workflowId": "community-seqpanther-codon-mutation-calling-v1",
+    "workflowName": "community-seqpanther-codon-mutation-calling-v1",
+    "workflowVersionId": "community-seqpanther-codon-mutation-calling-v1-v1"
+  }
+}

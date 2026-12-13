@@ -1,6 +1,6 @@
 # Particle beam phase-space analysis with ParticlePhaseSpace on synthetic ensembles
 
-Hub: [public workflow and run](HUB_URL) · `HUB_URI`
+Hub: [public workflow and run](https://hub.akoflow.com/o/akoflow/community-explorer-issue-1359-particle-phase-space-twiss-sweep?version=1) · `akoflow://hub/publications/22166985-8cdf-4870-a3b8-a6fcef4cc313/versions/1`
 
 ## 1. Overview
 
@@ -37,7 +37,7 @@ Issue: [UFFeScience/akoflow-community-explorer#1359](https://github.com/UFFeScie
 
 ## 4. Run and import
 
-Import the versioned workflow into AkôFlow Desktop from the Hub URI `HUB_URI`. The image is rebuilt from the embedded recipe: `python:3.12-slim-bookworm` pinned by digest, `ParticlePhaseSpace` 0.8.0, `numpy` 2.5.5, `scipy` 1.18.1, `pandas` 2.3.3, `matplotlib` 3.11.2, `topas2numpy` 0.2.0.
+Import the versioned workflow into AkôFlow Desktop from the Hub URI `akoflow://hub/publications/22166985-8cdf-4870-a3b8-a6fcef4cc313/versions/1`. The image is rebuilt from the embedded recipe: `python:3.12-slim-bookworm` pinned by digest, `ParticlePhaseSpace` 0.8.0, `numpy` 2.5.5, `scipy` 1.18.1, `pandas` 2.3.3, `matplotlib` 3.11.2, `topas2numpy` 0.2.0.
 
 From a checkout with the AkôFlow daemon API available, [`run.sh`](run.sh) registers the workflow and plan and runs the preflight; set `AKOFLOW_SUBMIT=1` to submit. Source and recipe: [`source/`](source/). Plans: [`plan-one-slot.yaml`](plan-one-slot.yaml), [`plan-two-slot.yaml`](plan-two-slot.yaml) (the 2-slot plan was not run). Build registration: [`evidence/build-registration.json`](evidence/build-registration.json). Prerequisites: Docker, 4 logical CPUs, about 1 GiB of free memory.
 

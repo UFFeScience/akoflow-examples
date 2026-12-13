@@ -1,6 +1,6 @@
 # Atmospheric-river detection with IPART: THR kernel and threshold sweeps on synthetic IVT
 
-Hub: [public workflow and run](HUB_URL) · `HUB_URI`
+Hub: [public workflow and run](https://hub.akoflow.com/o/akoflow/community-explorer-issue-1363-ipart-atmospheric-river-thr-sweep?version=1) · `akoflow://hub/publications/19474641-f48b-4448-9122-37c9843ef5bd/versions/1`
 
 ## 1. Overview
 
@@ -39,7 +39,7 @@ Issue: [UFFeScience/akoflow-community-explorer#1363](https://github.com/UFFeScie
 
 ## 4. Run and import
 
-Import the versioned workflow into AkôFlow Desktop from the Hub URI `HUB_URI`. The image is rebuilt from the embedded recipe: `python:3.12-slim-bookworm` pinned by digest, `numpy<2` (1.26.4), `scipy`, `netCDF4`, `pandas`, `scikit-image`, `networkx`, `matplotlib`, `basemap` (needed by IPART at import) and `ipart==2.0.2`; unpinned library versions resolve at build time.
+Import the versioned workflow into AkôFlow Desktop from the Hub URI `akoflow://hub/publications/19474641-f48b-4448-9122-37c9843ef5bd/versions/1`. The image is rebuilt from the embedded recipe: `python:3.12-slim-bookworm` pinned by digest, `numpy<2` (1.26.4), `scipy`, `netCDF4`, `pandas`, `scikit-image`, `networkx`, `matplotlib`, `basemap` (needed by IPART at import) and `ipart==2.0.2`; unpinned library versions resolve at build time.
 
 From a checkout with the AkôFlow daemon API available, [`run.sh`](run.sh) registers the workflow and plan and runs the preflight; set `AKOFLOW_SUBMIT=1` to submit. Source and recipe: [`source/`](source/). Plans: [`plan-one-slot.yaml`](plan-one-slot.yaml), [`plan-two-slot.yaml`](plan-two-slot.yaml) (the 2-slot plan was not run). Build registration: [`evidence/build-registration.json`](evidence/build-registration.json). Prerequisites: Docker, 4 logical CPUs, about 1 GiB of free memory.
 

@@ -1,0 +1,81 @@
+{
+  "activities": [
+    {
+      "activityId": "community-volesti-polytope-volume-algorithms-v3-prepare-polytopes",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797177336.152613,
+      "startedAt": 1797177334.896193,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-volesti-polytope-volume-algorithms-v3-algorithm-comparison",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797177403.0165422,
+      "startedAt": 1797177347.3774543,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-volesti-polytope-volume-algorithms-v3-dimension-sweep",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797177410.4453619,
+      "startedAt": 1797177408.8849201,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-volesti-polytope-volume-algorithms-v3-uniform-null",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797177420.7380705,
+      "startedAt": 1797177419.3914516,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-volesti-polytope-volume-algorithms-v3-aggregate-and-validate",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797177433.6191108,
+      "startedAt": 1797177432.2610068,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-volesti-polytope-volume-algorithms-v3-render-gallery",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797177449.2205925,
+      "startedAt": 1797177446.1734092,
+      "status": "completed"
+    }
+  ],
+  "run": {
+    "activityCount": 6,
+    "breakdown": {
+      "computeSeconds": 64.20785570144653,
+      "interferenceSeconds": 0,
+      "overheadSeconds": 0,
+      "queueSeconds": 0,
+      "transferSeconds": 7.112895727157593
+    },
+    "completedActivityCount": 6,
+    "cost": 0,
+    "environmentNames": [
+      "Community Docker \u00b7 4 CPU slots \u00b7 960 MiB each"
+    ],
+    "finishedAt": "2026-12-13T15:57:34Z",
+    "id": "community-volesti-one-slot-v3",
+    "kind": "workflow",
+    "makespanSeconds": 114.32439947128296,
+    "mode": "real",
+    "schedulePlanId": "community-volesti-one-slot-v3",
+    "seed": 0,
+    "startedAt": "2026-12-13T15:54:45Z",
+    "status": "completed",
+    "title": "community-volesti-one-slot-v3",
+    "transferredBytes": 381254,
+    "workflowId": "community-volesti-polytope-volume-algorithms-v3",
+    "workflowName": "community-volesti-polytope-volume-algorithms-v3",
+    "workflowVersionId": "community-volesti-polytope-volume-algorithms-v3-v1"
+  }
+}

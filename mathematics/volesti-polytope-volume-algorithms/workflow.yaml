@@ -1,0 +1,70 @@
+name: community-volesti-polytope-volume-algorithms-v3
+spec:
+  namespace: community-explorer
+  activities:
+    - name: prepare-polytopes
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-1daa2b85ddd07a6dcb3812d4682563aec206148254064fa2a2b13785af50237c}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: Rscript
+        arguments: [/app/study.R, prepare]
+    - name: algorithm-comparison
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare-polytopes]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-1daa2b85ddd07a6dcb3812d4682563aec206148254064fa2a2b13785af50237c}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: Rscript
+        arguments: [/app/study.R, algo]
+    - name: dimension-sweep
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare-polytopes]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-1daa2b85ddd07a6dcb3812d4682563aec206148254064fa2a2b13785af50237c}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: Rscript
+        arguments: [/app/study.R, dimsweep]
+    - name: uniform-null
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare-polytopes]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-1daa2b85ddd07a6dcb3812d4682563aec206148254064fa2a2b13785af50237c}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: Rscript
+        arguments: [/app/study.R, nullcheck]
+    - name: aggregate-and-validate
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [algorithm-comparison, dimension-sweep, uniform-null, prepare-polytopes]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-1daa2b85ddd07a6dcb3812d4682563aec206148254064fa2a2b13785af50237c}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: Rscript
+        arguments: [/app/study.R, aggregate]
+    - name: render-gallery
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare-polytopes, algorithm-comparison, dimension-sweep, uniform-null, aggregate-and-validate]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-1daa2b85ddd07a6dcb3812d4682563aec206148254064fa2a2b13785af50237c}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: Rscript
+        arguments: [/app/study.R, render]
+  dataDependencies: []

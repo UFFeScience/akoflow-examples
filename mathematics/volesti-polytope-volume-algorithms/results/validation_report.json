@@ -1,0 +1,61 @@
+{
+  "volesti_version": "1.1.2.8",
+  "all_criteria_pass": false,
+  "criteria": {
+    "C1_CG_cube8_mean_abs_rel_error": {
+      "observed": 0.082902903456593,
+      "tolerance": 0.15,
+      "pass": true
+    },
+    "C1_CG_simplex8_mean_abs_rel_error": {
+      "observed": 0.10186008156543,
+      "tolerance": 0.15,
+      "pass": true
+    },
+    "C1_CB_cube8_mean_abs_rel_error": {
+      "observed": 0.0455440816893945,
+      "tolerance": 0.15,
+      "pass": true
+    },
+    "C1_CB_simplex8_mean_abs_rel_error": {
+      "observed": 0.0408910249989253,
+      "tolerance": 0.15,
+      "pass": true
+    },
+    "C2_CG_dimsweep_max_abs_rel_error": {
+      "observed": 0.188947306979309,
+      "tolerance": 0.15,
+      "pass": false
+    },
+    "C3a_square_volume_abs_rel_error": {
+      "observed": 0.02952680079308,
+      "tolerance": 0.05,
+      "pass": true
+    },
+    "C3b_max_abs_sample_mean": {
+      "observed": 0.00252783841759749,
+      "tolerance": 0.05,
+      "pass": true
+    },
+    "C3c_sample_variance_in_range": {
+      "observed": [0.326639244149312, 0.336406653695089],
+      "tolerance": [0.28, 0.39],
+      "pass": true
+    },
+    "C3d_fraction_inside": {
+      "observed": 1,
+      "tolerance": 1,
+      "pass": true
+    },
+    "C0_all_estimates_finite_positive": {
+      "observed": true,
+      "tolerance": true,
+      "pass": true
+    },
+    "informational_SOB_mean_abs_rel_error": {
+      "cube8": 0.00156114984502591,
+      "simplex8": 0.00395636178285342,
+      "note": "no pre-declared criterion in the issue"
+    }
+  }
+}

@@ -1,0 +1,17 @@
+plan:
+  id: community-pyhctsa-one-slot-r1
+  workflowVersionId: community-pyhctsa-class-separability-v1-v1
+  executionScopeId: community-docker-balanced-scope
+  networkTopologyId: community-docker-balanced-topology
+  source: imported
+  algorithm: manual
+  algorithmVersion: "1"
+  objective: custom
+  predicted: {makespanSeconds: 120, cost: 0, feasible: true}
+  assignments:
+    - {id: community-pyhctsa-one-slot-r1-000, activityId: community-pyhctsa-class-separability-v1-generate, resourceId: community-docker-balanced-slot-0, orderOnResource: 0, priority: 0, metadata: {runtimeId: community-docker-balanced-local}}
+    - {id: community-pyhctsa-one-slot-r1-001, activityId: community-pyhctsa-class-separability-v1-extract-stochastic, resourceId: community-docker-balanced-slot-0, orderOnResource: 1, priority: 1, metadata: {runtimeId: community-docker-balanced-local}}
+    - {id: community-pyhctsa-one-slot-r1-002, activityId: community-pyhctsa-class-separability-v1-extract-oscillatory, resourceId: community-docker-balanced-slot-0, orderOnResource: 2, priority: 2, metadata: {runtimeId: community-docker-balanced-local}}
+    - {id: community-pyhctsa-one-slot-r1-003, activityId: community-pyhctsa-class-separability-v1-extract-shuffled, resourceId: community-docker-balanced-slot-0, orderOnResource: 3, priority: 3, metadata: {runtimeId: community-docker-balanced-local}}
+    - {id: community-pyhctsa-one-slot-r1-004, activityId: community-pyhctsa-class-separability-v1-classify, resourceId: community-docker-balanced-slot-0, orderOnResource: 4, priority: 4, metadata: {runtimeId: community-docker-balanced-local}}
+    - {id: community-pyhctsa-one-slot-r1-005, activityId: community-pyhctsa-class-separability-v1-render, resourceId: community-docker-balanced-slot-0, orderOnResource: 5, priority: 5, metadata: {runtimeId: community-docker-balanced-local}}

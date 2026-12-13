@@ -1,0 +1,81 @@
+{
+  "activities": [
+    {
+      "activityId": "community-pyhctsa-class-separability-v1-generate",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797168291.597835,
+      "startedAt": 1797168278.4837325,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-pyhctsa-class-separability-v1-extract-stochastic",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797168622.80067,
+      "startedAt": 1797168332.0349472,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-pyhctsa-class-separability-v1-extract-oscillatory",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797168821.1333153,
+      "startedAt": 1797168629.5640607,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-pyhctsa-class-separability-v1-extract-shuffled",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797169055.3946965,
+      "startedAt": 1797168829.1998105,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-pyhctsa-class-separability-v1-classify",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797169118.7144146,
+      "startedAt": 1797169066.410577,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-pyhctsa-class-separability-v1-render",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797169140.1395094,
+      "startedAt": 1797169130.3914988,
+      "status": "completed"
+    }
+  ],
+  "run": {
+    "activityCount": 6,
+    "breakdown": {
+      "computeSeconds": 783.6958141326904,
+      "interferenceSeconds": 0,
+      "overheadSeconds": 0,
+      "queueSeconds": 0,
+      "transferSeconds": 7.681314706802368
+    },
+    "completedActivityCount": 6,
+    "cost": 0,
+    "environmentNames": [
+      "Community Docker \u00b7 4 CPU slots \u00b7 960 MiB each"
+    ],
+    "finishedAt": "2026-12-13T13:39:05Z",
+    "id": "community-pyhctsa-one-slot-v2",
+    "kind": "workflow",
+    "makespanSeconds": 861.6557769775391,
+    "mode": "real",
+    "schedulePlanId": "community-pyhctsa-one-slot-r1",
+    "seed": 0,
+    "startedAt": "2026-12-13T13:18:50Z",
+    "status": "completed",
+    "title": "community-pyhctsa-one-slot-v2",
+    "transferredBytes": 14518686,
+    "workflowId": "community-pyhctsa-class-separability-v1",
+    "workflowName": "community-pyhctsa-class-separability-v1",
+    "workflowVersionId": "community-pyhctsa-class-separability-v1-v1"
+  }
+}

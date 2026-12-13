@@ -1,0 +1,70 @@
+name: community-pyhctsa-class-separability-v1
+spec:
+  namespace: community-explorer
+  activities:
+    - name: generate
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-3c88a2408451241fc8c91eeb396c902f1ab505c04ffc8bd89c3a7877f310a259}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, generate]
+    - name: extract-stochastic
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [generate]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-3c88a2408451241fc8c91eeb396c902f1ab505c04ffc8bd89c3a7877f310a259}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, extract-stochastic]
+    - name: extract-oscillatory
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [generate]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-3c88a2408451241fc8c91eeb396c902f1ab505c04ffc8bd89c3a7877f310a259}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, extract-oscillatory]
+    - name: extract-shuffled
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [generate]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-3c88a2408451241fc8c91eeb396c902f1ab505c04ffc8bd89c3a7877f310a259}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, extract-shuffled]
+    - name: classify
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [extract-stochastic, extract-oscillatory, extract-shuffled]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-3c88a2408451241fc8c91eeb396c902f1ab505c04ffc8bd89c3a7877f310a259}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, classify]
+    - name: render
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [generate, extract-stochastic, extract-oscillatory, extract-shuffled, classify]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-3c88a2408451241fc8c91eeb396c902f1ab505c04ffc8bd89c3a7877f310a259}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, render]
+  dataDependencies: []

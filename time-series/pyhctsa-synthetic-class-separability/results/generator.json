@@ -1,0 +1,21 @@
+{
+  "classes": [
+    "white_noise",
+    "ar1_phi0.9",
+    "random_walk",
+    "sine_plus_noise",
+    "logistic_r3.9"
+  ],
+  "identical_across_two_generations": true,
+  "length": 500,
+  "note": "AR(1) phi=0.9 with 100 burn-in steps; sine period 50 samples plus N(0,0.25) noise; logistic map r=3.9 after 100 transient steps.",
+  "seed": 42,
+  "series_per_class": 20,
+  "sha256_second_generation": "dc5838837baac8f9878f2e01304ca10b4cd56eb9416ffe486029a46b2172a7ae",
+  "sha256_series": "dc5838837baac8f9878f2e01304ca10b4cd56eb9416ffe486029a46b2172a7ae",
+  "synthetic": true,
+  "versions": {
+    "numpy": "2.4.6",
+    "pyhctsa": "2.0.0"
+  }
+}

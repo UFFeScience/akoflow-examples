@@ -1,0 +1,51 @@
+{
+  "all_passed": true,
+  "checks": {
+    "C1_data_identical_across_two_generations": {
+      "criterion": "SHA-256 of the generated array identical across two generations",
+      "observed": {
+        "sha256": "dc5838837baac8f9878f2e01304ca10b4cd56eb9416ffe486029a46b2172a7ae"
+      },
+      "passed": true
+    },
+    "C2_feature_matrix_and_finite_fraction": {
+      "criterion": "100 rows and at least 90% of the 2919 extracted subset features finite (full default set has 6406; not used, see README)",
+      "observed": {
+        "features": 2919,
+        "finite_fraction_of_values": 0.971980130181569,
+        "n_features_with_any_nonfinite": 215,
+        "rows": 100
+      },
+      "passed": true
+    },
+    "C3_cv_accuracy_real_labels": {
+      "criterion": "5-fold stratified CV accuracy >= 0.90",
+      "observed": {
+        "accuracy": 0.9800000000000001
+      },
+      "passed": true
+    },
+    "C4_shuffled_label_null": {
+      "criterion": "mean accuracy over 20 label shuffles <= 0.35",
+      "observed": {
+        "max": 0.31,
+        "mean": 0.20350000000000001
+      },
+      "passed": true
+    },
+    "C5_repeatability": {
+      "criterion": "re-extraction of 10 series equal within 1e-8 for all features",
+      "observed": {
+        "examples": [],
+        "n_features_differing": 0
+      },
+      "passed": true
+    }
+  },
+  "control_branch_accuracies": {
+    "logistic_original_vs_shuffled": 1.0,
+    "white_vs_ar1_original": 1.0,
+    "white_vs_ar1_shuffled": 0.8
+  },
+  "note": "C5 as written allows excluding stochastic features; no feature was excluded here, differing features are listed instead."
+}

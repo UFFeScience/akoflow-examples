@@ -1,0 +1,39 @@
+{
+  "all_criteria_passed": false,
+  "criteria": [
+    {
+      "detail": "ARI_row(3,3)=0.5838",
+      "name": "coclust_ari_row_ge_0.90",
+      "passed": false
+    },
+    {
+      "detail": "ARI_col(3,3)=1.0000",
+      "name": "coclust_ari_col_ge_0.90",
+      "passed": true
+    },
+    {
+      "detail": "eps(3,3)=-2978.3844 eps(2,2)=-2965.9968",
+      "name": "objective_3x3_lt_2x2",
+      "passed": true
+    },
+    {
+      "detail": "ARI row/col/bnd=1.0000/1.0000/1.0000",
+      "name": "triclust_ari_all_modes_ge_0.85",
+      "passed": true
+    },
+    {
+      "detail": "RMSE=0.000e+00",
+      "name": "null_rmse_le_1e-12",
+      "passed": true
+    }
+  ],
+  "noise_sigma": 0.15,
+  "nruns": 30,
+  "seed": 42,
+  "sha256": {
+    "coclustering-sweep.csv": "49b4bdff2b571c4bd90c2f3ebafe653cacbf1e70902ece40c48b863b242d14ed",
+    "datasets.csv": "6b66103178f4961e65a03cf38123332ded3543663dd49f499e162b36a24486cd",
+    "null-control.csv": "8a8dbb4a46d2c168264435fb8c3d409611eef6ee430c2551752768b0e57d6216",
+    "triclustering.csv": "fa1044696185f88839fc7b7ddc7d78086b5edae67b57166076368bbe558057e1"
+  }
+}

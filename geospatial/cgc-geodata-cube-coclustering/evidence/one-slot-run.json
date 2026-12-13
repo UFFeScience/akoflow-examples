@@ -1,0 +1,81 @@
+{
+  "activities": [
+    {
+      "activityId": "community-cgc-geodata-cube-coclustering-v1-generate",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797172165.0996695,
+      "startedAt": 1797172160.7363346,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-cgc-geodata-cube-coclustering-v1-coclustering-sweep",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797172212.8456783,
+      "startedAt": 1797172197.8354733,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-cgc-geodata-cube-coclustering-v1-triclustering-recovery",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797172225.6878526,
+      "startedAt": 1797172220.2902713,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-cgc-geodata-cube-coclustering-v1-null-control",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797172236.423554,
+      "startedAt": 1797172232.7379928,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-cgc-geodata-cube-coclustering-v1-aggregate",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797172246.318028,
+      "startedAt": 1797172245.0083342,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-cgc-geodata-cube-coclustering-v1-render",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797172268.3232176,
+      "startedAt": 1797172259.3088412,
+      "status": "completed"
+    }
+  ],
+  "run": {
+    "activityCount": 6,
+    "breakdown": {
+      "computeSeconds": 38.780752658843994,
+      "interferenceSeconds": 0,
+      "overheadSeconds": 0,
+      "queueSeconds": 0,
+      "transferSeconds": 6.2083799839019775
+    },
+    "completedActivityCount": 6,
+    "cost": 0,
+    "environmentNames": [
+      "Community Docker \u00b7 4 CPU slots \u00b7 960 MiB each"
+    ],
+    "finishedAt": "2026-12-13T14:31:11Z",
+    "id": "community-cgc-one-slot-v1",
+    "kind": "workflow",
+    "makespanSeconds": 107.58688306808472,
+    "mode": "real",
+    "schedulePlanId": "community-cgc-one-slot-v1",
+    "seed": 0,
+    "startedAt": "2026-12-13T14:22:48Z",
+    "status": "completed",
+    "title": "community-cgc-one-slot-v1",
+    "transferredBytes": 945874,
+    "workflowId": "community-cgc-geodata-cube-coclustering-v1",
+    "workflowName": "community-cgc-geodata-cube-coclustering-v1",
+    "workflowVersionId": "community-cgc-geodata-cube-coclustering-v1-v1"
+  }
+}

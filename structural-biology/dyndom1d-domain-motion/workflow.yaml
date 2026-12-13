@@ -1,0 +1,70 @@
+name: community-dyndom1d-hinge-v2
+spec:
+  namespace: community-explorer
+  activities:
+    - name: generate
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-00f81b4e9440d923d22efc8165a2583971d12b2ae33a3abc7a75bc10b98e45cc}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, generate]
+    - name: baseline
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [generate]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-00f81b4e9440d923d22efc8165a2583971d12b2ae33a3abc7a75bc10b98e45cc}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, baseline]
+    - name: sweep
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [generate]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-00f81b4e9440d923d22efc8165a2583971d12b2ae33a3abc7a75bc10b98e45cc}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, sweep]
+    - name: nullctl
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [generate]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-00f81b4e9440d923d22efc8165a2583971d12b2ae33a3abc7a75bc10b98e45cc}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, nullctl]
+    - name: validate
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [baseline, sweep, nullctl]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-00f81b4e9440d923d22efc8165a2583971d12b2ae33a3abc7a75bc10b98e45cc}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, validate]
+    - name: render
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [generate, baseline, sweep, nullctl, validate]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-00f81b4e9440d923d22efc8165a2583971d12b2ae33a3abc7a75bc10b98e45cc}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, render]
+  dataDependencies: []

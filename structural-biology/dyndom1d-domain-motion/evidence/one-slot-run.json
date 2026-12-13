@@ -1,0 +1,81 @@
+{
+  "activities": [
+    {
+      "activityId": "community-dyndom1d-hinge-v2-generate",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797191179.0458515,
+      "startedAt": 1797191177.0603971,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-dyndom1d-hinge-v2-baseline",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797191194.5246093,
+      "startedAt": 1797191187.9771144,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-dyndom1d-hinge-v2-sweep",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797191229.311182,
+      "startedAt": 1797191203.0987647,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-dyndom1d-hinge-v2-nullctl",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797191274.944378,
+      "startedAt": 1797191238.5953972,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-dyndom1d-hinge-v2-validate",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797191285.343626,
+      "startedAt": 1797191283.7978685,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-dyndom1d-hinge-v2-render",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797191304.2385755,
+      "startedAt": 1797191298.4644072,
+      "status": "completed"
+    }
+  ],
+  "run": {
+    "activityCount": 6,
+    "breakdown": {
+      "computeSeconds": 78.41427302360535,
+      "interferenceSeconds": 0,
+      "overheadSeconds": 0,
+      "queueSeconds": 0,
+      "transferSeconds": 6.460198402404785
+    },
+    "completedActivityCount": 6,
+    "cost": 0,
+    "environmentNames": [
+      "Community Docker \u00b7 4 CPU slots \u00b7 960 MiB each"
+    ],
+    "finishedAt": "2026-12-13T19:48:27Z",
+    "id": "community-dyndom1d-one-slot-v2",
+    "kind": "workflow",
+    "makespanSeconds": 127.17817831039429,
+    "mode": "real",
+    "schedulePlanId": "community-dyndom1d-one-slot-v2",
+    "seed": 0,
+    "startedAt": "2026-12-13T19:45:41Z",
+    "status": "completed",
+    "title": "community-dyndom1d-one-slot-v2",
+    "transferredBytes": 1626507,
+    "workflowId": "community-dyndom1d-hinge-v2",
+    "workflowName": "community-dyndom1d-hinge-v2",
+    "workflowVersionId": "community-dyndom1d-hinge-v2-v1"
+  }
+}

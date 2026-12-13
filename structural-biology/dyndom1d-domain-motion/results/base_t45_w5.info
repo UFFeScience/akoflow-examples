@@ -1,0 +1,41 @@
+DynDom Python Version 1.0
+refA_movA.w5
+file name of conformer 1: ref.pdb
+chain id: A
+file name of conformer 2: mov.pdb
+chain id: A
+window length: 5
+minimum ratio of external to internal motion: 1.0
+minimum domain size: 20
+atoms to use: ['N', 'CA', 'C']
+THERE ARE 2 DOMAINS
+================================================================================
+FIXED DOMAIN - Fixed for pymol visualisation
+DOMAIN NUMBER: 	 1 (coloured blue for rasmol)
+RESIDUE NUMBERS: 	3 - 60
+SIZE: 	58
+BACKBONE RMSD ON THIS DOMAIN: 	0.664A
+------------------------------------------------------------------------------
+MOVING DOMAIN (RELATIVE TO Domain 1)
+DOMAIN NUMBER: 	 2 (coloured yellow for rasmol)
+RESIDUE NUMBERS: 	61 - 118
+SIZE: 	58
+BACKBONE RMSD ON THIS DOMAIN: 	0.585A
+
+RATIO INTERDOMAIN TO INTRADOMAIN DISPLACEMENT: 	17.869
+ANGLE OF ROTATION: 	45.991 DEGREES
+TRANSLATION ALONG AXIS:	-0.067 A
+BENDING RESIDUES (coloured green for rasmol):
+
+BENDING RESIDUES: 	53 - 65
+
+ILE   60 ACTS AS A MECHANICAL HINGE, ITS C-ALPHA IS   3.6 A FROM AXIS
+PRO   61 ACTS AS A MECHANICAL HINGE, ITS C-ALPHA IS   0.7 A FROM AXIS
+ILE   62 ACTS AS A MECHANICAL HINGE, ITS C-ALPHA IS   4.4 A FROM AXIS
+
+AXIS IS AN -- EFFECTIVE HINGE AXIS--
+
+ANGLE BETWEEN SCREW AXIS AND LINE JOINING CENTRES OF MASS:   87.5
+DISTANCE BETWEEN SCREW AXIS AND LINE JOINING CENTRES OF MASS:    0.5 A
+PERCENTAGE CLOSURE MOTION:   99.8
+------------------------------------------------------------------------------

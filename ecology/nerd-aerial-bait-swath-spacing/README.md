@@ -1,6 +1,6 @@
 # Aerial bait swath spacing with NERD on synthetic flight parameters
 
-Hub v1: [public workflow and run](HUB_URL) · `HUB_URI`
+Hub v1: [public workflow and run](https://hub.akoflow.com/o/akoflow/community-explorer-issue-1376-nerd-aerial-bait-swath-spacing) · `akoflow://hub/publications/0d825a59-085f-4f27-adfb-52f498511e33/versions/1`
 
 ## 1. Overview
 
@@ -39,7 +39,7 @@ Activities use one CPU and a 960 MiB limit, no network, and no Hub credentials.
 
 ## 4. Run and import
 
-Import the versioned workflow into AkôFlow Desktop from `HUB_URI`. The image is rebuilt from the embedded recipe: Python 3.11 on a digest-pinned `python:3.11-slim-bookworm`, with `geci-nerd` 1.0.1, `numpy` 2.4.6, `scipy` 1.17.1 and `matplotlib` 3.9.4.
+Import the versioned workflow into AkôFlow Desktop from `akoflow://hub/publications/0d825a59-085f-4f27-adfb-52f498511e33/versions/1`. The image is rebuilt from the embedded recipe: Python 3.11 on a digest-pinned `python:3.11-slim-bookworm`, with `geci-nerd` 1.0.1, `numpy` 2.4.6, `scipy` 1.17.1 and `matplotlib` 3.9.4.
 
 From a checkout with the AkôFlow daemon API available, [`run.sh`](run.sh) registers the workflow and plan and runs the preflight; set `AKOFLOW_SUBMIT=1` to submit. Source and recipe: [`source/`](source/). Plans: [`plan-one-slot.yaml`](plan-one-slot.yaml), [`plan-two-slot.yaml`](plan-two-slot.yaml) (the 2-slot plan is provided but was **not run**). Build registration: [`evidence/build-registration.json`](evidence/build-registration.json). Prerequisites: Docker, 1 logical CPU and about 1 GiB of free memory.
 

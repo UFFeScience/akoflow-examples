@@ -1,0 +1,81 @@
+{
+  "activities": [
+    {
+      "activityId": "community-biotite-kmer-phylogeny-v1-generate",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797189414.2195766,
+      "startedAt": 1797189412.3558903,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-biotite-kmer-phylogeny-v1-align",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797189427.2889786,
+      "startedAt": 1797189423.6163225,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-biotite-kmer-phylogeny-v1-kmer",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797189435.4181452,
+      "startedAt": 1797189433.9007046,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-biotite-kmer-phylogeny-v1-trees",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797189447.014502,
+      "startedAt": 1797189444.3179328,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-biotite-kmer-phylogeny-v1-validate",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797189462.550978,
+      "startedAt": 1797189457.89734,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-biotite-kmer-phylogeny-v1-render",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797189481.3213584,
+      "startedAt": 1797189474.216654,
+      "status": "completed"
+    }
+  ],
+  "run": {
+    "activityCount": 6,
+    "breakdown": {
+      "computeSeconds": 21.508694410324097,
+      "interferenceSeconds": 0,
+      "overheadSeconds": 0,
+      "queueSeconds": 0,
+      "transferSeconds": 6.008687973022461
+    },
+    "completedActivityCount": 6,
+    "cost": 0,
+    "environmentNames": [
+      "Community Docker \u00b7 4 CPU slots \u00b7 960 MiB each"
+    ],
+    "finishedAt": "2026-12-13T19:18:04Z",
+    "id": "community-biotite-one-slot-v1",
+    "kind": "workflow",
+    "makespanSeconds": 68.96546816825867,
+    "mode": "real",
+    "schedulePlanId": "community-biotite-one-slot-v1",
+    "seed": 0,
+    "startedAt": "2026-12-13T19:13:27Z",
+    "status": "completed",
+    "title": "community-biotite-one-slot-v1",
+    "transferredBytes": 40025,
+    "workflowId": "community-biotite-kmer-phylogeny-v1",
+    "workflowName": "community-biotite-kmer-phylogeny-v1",
+    "workflowVersionId": "community-biotite-kmer-phylogeny-v1-v1"
+  }
+}

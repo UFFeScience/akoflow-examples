@@ -1,0 +1,59 @@
+{
+  "criteria": {
+    "C1_matrix_invariants": true,
+    "C2_clade_separation": true,
+    "C3_alignment_vs_kmer_spearman": false
+  },
+  "invariants": {
+    "alignment": {
+      "finite_nonnegative": true,
+      "max_asymmetry": 0.0,
+      "max_diagonal": 0.0
+    },
+    "kmer_cosine": {
+      "finite_nonnegative": true,
+      "max_asymmetry": 0.0,
+      "max_diagonal": 0.0
+    },
+    "kmer_jaccard": {
+      "finite_nonnegative": true,
+      "max_asymmetry": 0.0,
+      "max_diagonal": 0.0
+    }
+  },
+  "k": 3,
+  "seed": 2026,
+  "separation": {
+    "alignment": {
+      "mean_between": 0.6037083779121838,
+      "mean_within": 0.1857995497571692,
+      "ratio": 3.249245645111631
+    },
+    "kmer_jaccard": {
+      "mean_between": 0.8949721252702609,
+      "mean_within": 0.5328257858017004,
+      "ratio": 1.6796711967001896
+    }
+  },
+  "spearman": {
+    "kmer_cosine": {
+      "p": 1.376712947752494e-17,
+      "rho": 0.8260538254506353
+    },
+    "kmer_jaccard": {
+      "p": 1.1687576262746475e-17,
+      "rho": 0.8270278736534872
+    }
+  },
+  "synthetic": true,
+  "trees": {
+    "nj": {
+      "clade_purity_100pct": true,
+      "edge_splitting_clades_exists": true
+    },
+    "upgma": {
+      "clade_purity_100pct": true,
+      "edge_splitting_clades_exists": true
+    }
+  }
+}

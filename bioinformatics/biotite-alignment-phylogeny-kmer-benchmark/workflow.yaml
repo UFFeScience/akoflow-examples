@@ -1,0 +1,70 @@
+name: community-biotite-kmer-phylogeny-v1
+spec:
+  namespace: community-explorer
+  activities:
+    - name: generate
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-f6f52c0119a003018423a99258038ca65cb33fd13ca7f0f95e51f515b0260eec}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, generate]
+    - name: align
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [generate]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-f6f52c0119a003018423a99258038ca65cb33fd13ca7f0f95e51f515b0260eec}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, align]
+    - name: kmer
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [generate]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-f6f52c0119a003018423a99258038ca65cb33fd13ca7f0f95e51f515b0260eec}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, kmer]
+    - name: trees
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [align]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-f6f52c0119a003018423a99258038ca65cb33fd13ca7f0f95e51f515b0260eec}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, trees]
+    - name: validate
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [align, kmer, trees]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-f6f52c0119a003018423a99258038ca65cb33fd13ca7f0f95e51f515b0260eec}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, validate]
+    - name: render
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [generate, align, kmer, trees, validate]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-f6f52c0119a003018423a99258038ca65cb33fd13ca7f0f95e51f515b0260eec}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, render]
+  dataDependencies: []

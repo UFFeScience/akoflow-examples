@@ -1,0 +1,17 @@
+plan:
+  id: community-potamides-one-slot-v2
+  workflowVersionId: community-potamides-stream-curvature-v1-v1
+  executionScopeId: community-docker-balanced-scope
+  networkTopologyId: community-docker-balanced-topology
+  source: imported
+  algorithm: manual
+  algorithmVersion: "1"
+  objective: custom
+  predicted: {makespanSeconds: 120, cost: 0, feasible: true}
+  assignments:
+    - {id: community-potamides-one-slot-v2-000, activityId: community-potamides-stream-curvature-v1-generate-track, resourceId: community-docker-balanced-slot-0, orderOnResource: 0, priority: 0, metadata: {runtimeId: community-docker-balanced-local}}
+    - {id: community-potamides-one-slot-v2-001, activityId: community-potamides-stream-curvature-v1-flattening-sweep, resourceId: community-docker-balanced-slot-0, orderOnResource: 1, priority: 1, metadata: {runtimeId: community-docker-balanced-local}}
+    - {id: community-potamides-one-slot-v2-002, activityId: community-potamides-stream-curvature-v1-circular-arc-geometry, resourceId: community-docker-balanced-slot-0, orderOnResource: 2, priority: 2, metadata: {runtimeId: community-docker-balanced-local}}
+    - {id: community-potamides-one-slot-v2-003, activityId: community-potamides-stream-curvature-v1-curvature-permutation-null, resourceId: community-docker-balanced-slot-0, orderOnResource: 3, priority: 3, metadata: {runtimeId: community-docker-balanced-local}}
+    - {id: community-potamides-one-slot-v2-004, activityId: community-potamides-stream-curvature-v1-aggregate-and-validate, resourceId: community-docker-balanced-slot-0, orderOnResource: 4, priority: 4, metadata: {runtimeId: community-docker-balanced-local}}
+    - {id: community-potamides-one-slot-v2-005, activityId: community-potamides-stream-curvature-v1-render-gallery, resourceId: community-docker-balanced-slot-0, orderOnResource: 5, priority: 5, metadata: {runtimeId: community-docker-balanced-local}}

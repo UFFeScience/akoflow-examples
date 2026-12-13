@@ -1,0 +1,70 @@
+name: community-potamides-stream-curvature-v1
+spec:
+  namespace: community-explorer
+  activities:
+    - name: generate-track
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: RECIPE_BUILD_ID}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, generate]
+    - name: flattening-sweep
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [generate-track]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: RECIPE_BUILD_ID}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, sweep]
+    - name: circular-arc-geometry
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [generate-track]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: RECIPE_BUILD_ID}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, circular]
+    - name: curvature-permutation-null
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [generate-track]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: RECIPE_BUILD_ID}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, null-control]
+    - name: aggregate-and-validate
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [flattening-sweep, circular-arc-geometry, curvature-permutation-null, generate-track]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: RECIPE_BUILD_ID}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, aggregate]
+    - name: render-gallery
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [generate-track, flattening-sweep, circular-arc-geometry, curvature-permutation-null, aggregate-and-validate]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: RECIPE_BUILD_ID}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, render]
+  dataDependencies: []

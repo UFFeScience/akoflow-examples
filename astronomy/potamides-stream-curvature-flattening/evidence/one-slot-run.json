@@ -1,0 +1,81 @@
+{
+  "activities": [
+    {
+      "activityId": "community-potamides-stream-curvature-v1-generate-track",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797183404.7989767,
+      "startedAt": 1797183394.7212858,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-potamides-stream-curvature-v1-flattening-sweep",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797183438.8290975,
+      "startedAt": 1797183419.8275697,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-potamides-stream-curvature-v1-circular-arc-geometry",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797183475.8186693,
+      "startedAt": 1797183458.191704,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-potamides-stream-curvature-v1-curvature-permutation-null",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797183498.687454,
+      "startedAt": 1797183483.9522512,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-potamides-stream-curvature-v1-aggregate-and-validate",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797183517.7338865,
+      "startedAt": 1797183508.7033885,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-potamides-stream-curvature-v1-render-gallery",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797183539.7466576,
+      "startedAt": 1797183529.671547,
+      "status": "completed"
+    }
+  ],
+  "run": {
+    "activityCount": 6,
+    "breakdown": {
+      "computeSeconds": 80.54699540138245,
+      "interferenceSeconds": 0,
+      "overheadSeconds": 0,
+      "queueSeconds": 0,
+      "transferSeconds": 6.9819135665893555
+    },
+    "completedActivityCount": 6,
+    "cost": 0,
+    "environmentNames": [
+      "Community Docker \u00b7 4 CPU slots \u00b7 960 MiB each"
+    ],
+    "finishedAt": "2026-12-13T17:39:03Z",
+    "id": "community-potamides-one-slot-v2",
+    "kind": "workflow",
+    "makespanSeconds": 145.02537178993225,
+    "mode": "real",
+    "schedulePlanId": "community-potamides-one-slot-v2",
+    "seed": 0,
+    "startedAt": "2026-12-13T17:36:25Z",
+    "status": "completed",
+    "title": "community-potamides-one-slot-v2",
+    "transferredBytes": 100491,
+    "workflowId": "community-potamides-stream-curvature-v1",
+    "workflowName": "community-potamides-stream-curvature-v1",
+    "workflowVersionId": "community-potamides-stream-curvature-v1-v1"
+  }
+}

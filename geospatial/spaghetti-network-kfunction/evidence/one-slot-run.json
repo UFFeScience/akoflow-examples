@@ -1,0 +1,81 @@
+{
+  "activities": [
+    {
+      "activityId": "community-spaghetti-network-kfunction-v1-generate",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797187518.7602868,
+      "startedAt": 1797187504.515638,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-spaghetti-network-kfunction-v1-distances",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797187559.7717347,
+      "startedAt": 1797187553.9084046,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-spaghetti-network-kfunction-v1-kfunction",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797187579.103317,
+      "startedAt": 1797187567.0438626,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-spaghetti-network-kfunction-v1-csr-null",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797187595.840087,
+      "startedAt": 1797187588.966847,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-spaghetti-network-kfunction-v1-aggregate",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797187606.5078716,
+      "startedAt": 1797187603.666649,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-spaghetti-network-kfunction-v1-render",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797187625.2139475,
+      "startedAt": 1797187619.45438,
+      "status": "completed"
+    }
+  ],
+  "run": {
+    "activityCount": 6,
+    "breakdown": {
+      "computeSeconds": 47.64146327972412,
+      "interferenceSeconds": 0,
+      "overheadSeconds": 0,
+      "queueSeconds": 0,
+      "transferSeconds": 6.241022109985352
+    },
+    "completedActivityCount": 6,
+    "cost": 0,
+    "environmentNames": [
+      "Community Docker \u00b7 4 CPU slots \u00b7 960 MiB each"
+    ],
+    "finishedAt": "2026-12-13T18:47:08Z",
+    "id": "community-spaghetti-one-slot-v1",
+    "kind": "workflow",
+    "makespanSeconds": 120.6983094215393,
+    "mode": "real",
+    "schedulePlanId": "community-spaghetti-one-slot-v1",
+    "seed": 0,
+    "startedAt": "2026-12-13T18:41:01Z",
+    "status": "completed",
+    "title": "community-spaghetti-one-slot-v1",
+    "transferredBytes": 111836,
+    "workflowId": "community-spaghetti-network-kfunction-v1",
+    "workflowName": "community-spaghetti-network-kfunction-v1",
+    "workflowVersionId": "community-spaghetti-network-kfunction-v1-v1"
+  }
+}

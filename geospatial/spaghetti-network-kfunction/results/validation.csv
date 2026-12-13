@@ -1,0 +1,8 @@
+criterion,passed,detail
+exact_manhattan_distance,1,"max error 0.00e+00 m, asymmetry 0.00e+00 m, diagonal 0.00e+00 m"
+circuity_at_least_one,1,"min circuity 1.000000000000, mean 1.2591"
+tight_exceeds_envelope_half_of_steps,1,tight exceeds upper envelope at 95% of 20 steps
+tight_peak_excess_gt_moderate,1,peak excess tight 6747.500 vs moderate 5102.500 (moderate exceeds at 95% of steps)
+csr_within_envelope_90pct,0,CSR inside 95% envelope at 20% of steps
+csr_distance_matrix_symmetric,1,asymmetry 0.00e+00 m
+finite_outputs,1,180 K values finite

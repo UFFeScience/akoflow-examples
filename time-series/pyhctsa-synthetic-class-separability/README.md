@@ -1,6 +1,6 @@
 # Highly comparative time-series features, five-class synthetic separability and shuffled-label null with pyhctsa
 
-Hub v1: [public workflow and run](HUB_URL) · `HUB_URI`
+Hub v1: [public workflow and run](https://hub.akoflow.com/o/akoflow/community-explorer-issue-1387-pyhctsa-class-separability) · `akoflow://hub/publications/5d1c0c07-1410-416c-99ca-d937d9e320fa/versions/1`
 
 ## 1. Overview
 
@@ -31,7 +31,7 @@ Each activity has 1 CPU, 960 MiB, one thread and no network access at run time. 
 
 ## 4. Run and import
 
-Import the versioned workflow into AkôFlow Desktop from `HUB_URI`; the image is rebuilt from [`source/Dockerfile`](source/Dockerfile), which downloads pyhctsa and dependencies from PyPI at build time (about 2 minutes on the reference host). [`run.sh`](run.sh) registers the workflow and plan and runs the preflight (`AKOFLOW_SUBMIT=1` submits). Plan: [`plan-one-slot.yaml`](plan-one-slot.yaml). Build registration: [`evidence/build-registration.json`](evidence/build-registration.json). Needs Docker, about 1 GiB of memory and about 2 GiB of disk.
+Import the versioned workflow into AkôFlow Desktop from `akoflow://hub/publications/5d1c0c07-1410-416c-99ca-d937d9e320fa/versions/1`; the image is rebuilt from [`source/Dockerfile`](source/Dockerfile), which downloads pyhctsa and dependencies from PyPI at build time (about 2 minutes on the reference host). [`run.sh`](run.sh) registers the workflow and plan and runs the preflight (`AKOFLOW_SUBMIT=1` submits). Plan: [`plan-one-slot.yaml`](plan-one-slot.yaml). Build registration: [`evidence/build-registration.json`](evidence/build-registration.json). Needs Docker, about 1 GiB of memory and about 2 GiB of disk.
 
 ## 5. Inputs and outputs
 

@@ -1,6 +1,6 @@
 # Co- and tri-clustering of synthetic geodata cubes with CGC
 
-Hub v1: [public workflow and run](HUB_URL) · `HUB_URI`
+Hub v1: [public workflow and run](https://hub.akoflow.com/o/akoflow/community-explorer-issue-1368-cgc-geodata-cube-coclustering?version=1) · `akoflow://hub/publications/5d921b70-6bfc-43f7-8e6e-e982730e9bbd/versions/1`
 
 ## 1. Overview
 
@@ -39,7 +39,7 @@ All activities run with one CPU and a 960 MiB limit and need no network access. 
 
 ## 4. Run and import
 
-Import the versioned workflow into AkôFlow Desktop from the Hub URI `HUB_URI`. The image is rebuilt from the embedded recipe: digest-pinned `python:3.11-slim-bookworm`, `numpy` 2.4.6, `scipy` 1.17.1, `scikit-learn` 1.9.1, `matplotlib` 3.11.2 and `clustering-geodata-cubes` 0.8.0.
+Import the versioned workflow into AkôFlow Desktop from the Hub URI `akoflow://hub/publications/5d921b70-6bfc-43f7-8e6e-e982730e9bbd/versions/1`. The image is rebuilt from the embedded recipe: digest-pinned `python:3.11-slim-bookworm`, `numpy` 2.4.6, `scipy` 1.17.1, `scikit-learn` 1.9.1, `matplotlib` 3.11.2 and `clustering-geodata-cubes` 0.8.0.
 
 From a checkout with the AkôFlow daemon API available, [`run.sh`](run.sh) registers the workflow and plan and runs the preflight; set `AKOFLOW_SUBMIT=1` to submit. Source and recipe: [`source/`](source/). Plan: [`plan-one-slot.yaml`](plan-one-slot.yaml). Build registration: [`evidence/build-registration.json`](evidence/build-registration.json). Prerequisites: Docker, 1 CPU and about 1 GiB of memory.
 

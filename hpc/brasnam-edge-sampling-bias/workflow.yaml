@@ -1,0 +1,92 @@
+name: community-brasnam-edge-sampling-bias-v1
+spec:
+  namespace: community-explorer
+  activities:
+    - name: generate
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-d16b6d20d6052872f40a69ac92dfe2be7bb3f9ded25f751dea33600010be0b65}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, "generate"]
+    - name: shard-0
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [generate]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-d16b6d20d6052872f40a69ac92dfe2be7bb3f9ded25f751dea33600010be0b65}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, "shard", "0"]
+    - name: shard-1
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [generate]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-d16b6d20d6052872f40a69ac92dfe2be7bb3f9ded25f751dea33600010be0b65}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, "shard", "1"]
+    - name: shard-2
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [generate]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-d16b6d20d6052872f40a69ac92dfe2be7bb3f9ded25f751dea33600010be0b65}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, "shard", "2"]
+    - name: shard-3
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [generate]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-d16b6d20d6052872f40a69ac92dfe2be7bb3f9ded25f751dea33600010be0b65}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, "shard", "3"]
+    - name: control
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [generate]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-d16b6d20d6052872f40a69ac92dfe2be7bb3f9ded25f751dea33600010be0b65}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, "control"]
+    - name: aggregate
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [shard-0, shard-1, shard-2, shard-3, control]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-d16b6d20d6052872f40a69ac92dfe2be7bb3f9ded25f751dea33600010be0b65}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, "aggregate"]
+    - name: render
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [aggregate]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-d16b6d20d6052872f40a69ac92dfe2be7bb3f9ded25f751dea33600010be0b65}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, "render"]
+  dataDependencies: []

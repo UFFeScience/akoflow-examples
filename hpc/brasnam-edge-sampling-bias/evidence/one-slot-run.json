@@ -1,0 +1,97 @@
+{
+  "activities": [
+    {
+      "activityId": "community-brasnam-edge-sampling-bias-v1-generate",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797170041.0824926,
+      "startedAt": 1797170039.9256926,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-brasnam-edge-sampling-bias-v1-shard-0",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797170051.0397162,
+      "startedAt": 1797170049.9216955,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-brasnam-edge-sampling-bias-v1-shard-1",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797170060.096521,
+      "startedAt": 1797170059.0411909,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-brasnam-edge-sampling-bias-v1-shard-2",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797170069.1948233,
+      "startedAt": 1797170067.9720144,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-brasnam-edge-sampling-bias-v1-shard-3",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797170078.5070648,
+      "startedAt": 1797170077.3467572,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-brasnam-edge-sampling-bias-v1-control",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797170087.808197,
+      "startedAt": 1797170086.7990372,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-brasnam-edge-sampling-bias-v1-aggregate",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797170100.5804708,
+      "startedAt": 1797170099.3796558,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-brasnam-edge-sampling-bias-v1-render",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797170115.994195,
+      "startedAt": 1797170109.1763372,
+      "status": "completed"
+    }
+  ],
+  "run": {
+    "activityCount": 8,
+    "breakdown": {
+      "computeSeconds": 14.741099834442139,
+      "interferenceSeconds": 0,
+      "overheadSeconds": 0,
+      "queueSeconds": 0,
+      "transferSeconds": 5.146362066268921
+    },
+    "completedActivityCount": 8,
+    "cost": 0,
+    "environmentNames": [
+      "Community Docker \u00b7 4 CPU slots \u00b7 960 MiB each"
+    ],
+    "finishedAt": "2026-12-13T13:55:19Z",
+    "id": "community-brasnam-one-slot-v1",
+    "kind": "workflow",
+    "makespanSeconds": 76.06850242614746,
+    "mode": "real",
+    "schedulePlanId": "community-brasnam-one-slot-v1",
+    "seed": 0,
+    "startedAt": "2026-12-13T13:52:21Z",
+    "status": "completed",
+    "title": "community-brasnam-one-slot-v1",
+    "transferredBytes": 230251,
+    "workflowId": "community-brasnam-edge-sampling-bias-v1",
+    "workflowName": "community-brasnam-edge-sampling-bias-v1",
+    "workflowVersionId": "community-brasnam-edge-sampling-bias-v1-v1"
+  }
+}

@@ -1,0 +1,8 @@
+criterion,passed,detail
+A1_alpha_within_2pct_and_sign,1,"relative errors 0.6503%, 0.0000%, 0.2601%; max-limit 2%"
+A2_trace_invariant_1e-3,0,|alpha_V - sum alpha_i|/|alpha_V| = 2.672e-03 (limit 1e-3)
+B1_V0_within_0.1pct,1,V0 rel error 1.046e-14
+B2_B0_within_2pct,1,B0 rel error 4.322e-13
+B3_R2_ge_0.999,1,R2 1.000000000000
+C1_null_strain_1e-12,1,max |strain| 3.469e-18
+C2_null_alpha_1e-10,1,max |alpha| 2.797e-36 1/K

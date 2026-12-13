@@ -1,0 +1,81 @@
+{
+  "activities": [
+    {
+      "activityId": "community-pascal-thermal-strain-eos-v1-generate",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797185739.97037,
+      "startedAt": 1797185734.5988667,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-pascal-thermal-strain-eos-v1-thermal-fit",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797185754.743756,
+      "startedAt": 1797185747.7785764,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-pascal-thermal-strain-eos-v1-eos-fit",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797185767.2221181,
+      "startedAt": 1797185761.4462368,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-pascal-thermal-strain-eos-v1-null-control",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797185779.257886,
+      "startedAt": 1797185774.150551,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-pascal-thermal-strain-eos-v1-aggregate",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797185789.1378567,
+      "startedAt": 1797185787.717271,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-pascal-thermal-strain-eos-v1-render",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797185807.2368958,
+      "startedAt": 1797185802.683209,
+      "status": "completed"
+    }
+  ],
+  "run": {
+    "activityCount": 6,
+    "breakdown": {
+      "computeSeconds": 29.194171667099,
+      "interferenceSeconds": 0,
+      "overheadSeconds": 0,
+      "queueSeconds": 0,
+      "transferSeconds": 6.016335487365723
+    },
+    "completedActivityCount": 6,
+    "cost": 0,
+    "environmentNames": [
+      "Community Docker \u00b7 4 CPU slots \u00b7 960 MiB each"
+    ],
+    "finishedAt": "2026-12-13T18:16:50Z",
+    "id": "community-pascaltherm-one-slot-v1",
+    "kind": "workflow",
+    "makespanSeconds": 72.63802909851074,
+    "mode": "real",
+    "schedulePlanId": "community-pascaltherm-one-slot-v1",
+    "seed": 0,
+    "startedAt": "2026-12-13T18:11:22Z",
+    "status": "completed",
+    "title": "community-pascaltherm-one-slot-v1",
+    "transferredBytes": 43168,
+    "workflowId": "community-pascal-thermal-strain-eos-v1",
+    "workflowName": "community-pascal-thermal-strain-eos-v1",
+    "workflowVersionId": "community-pascal-thermal-strain-eos-v1-v1"
+  }
+}

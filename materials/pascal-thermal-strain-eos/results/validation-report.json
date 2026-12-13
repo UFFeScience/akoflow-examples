@@ -1,0 +1,41 @@
+{
+  "all_criteria_passed": false,
+  "criteria": [
+    {
+      "detail": "relative errors 0.6503%, 0.0000%, 0.2601%; max-limit 2%",
+      "name": "A1_alpha_within_2pct_and_sign",
+      "passed": true
+    },
+    {
+      "detail": "|alpha_V - sum alpha_i|/|alpha_V| = 2.672e-03 (limit 1e-3)",
+      "name": "A2_trace_invariant_1e-3",
+      "passed": false
+    },
+    {
+      "detail": "V0 rel error 1.046e-14",
+      "name": "B1_V0_within_0.1pct",
+      "passed": true
+    },
+    {
+      "detail": "B0 rel error 4.322e-13",
+      "name": "B2_B0_within_2pct",
+      "passed": true
+    },
+    {
+      "detail": "R2 1.000000000000",
+      "name": "B3_R2_ge_0.999",
+      "passed": true
+    },
+    {
+      "detail": "max |strain| 3.469e-18",
+      "name": "C1_null_strain_1e-12",
+      "passed": true
+    },
+    {
+      "detail": "max |alpha| 2.797e-36 1/K",
+      "name": "C2_null_alpha_1e-10",
+      "passed": true
+    }
+  ],
+  "seed": 42
+}

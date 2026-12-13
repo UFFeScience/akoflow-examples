@@ -1,0 +1,81 @@
+{
+  "activities": [
+    {
+      "activityId": "community-ipart-thr-sweep-v1-generate",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797199779.6255352,
+      "startedAt": 1797199775.7035174,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-ipart-thr-sweep-v1-kernel",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797199849.0664434,
+      "startedAt": 1797199805.6581738,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-ipart-thr-sweep-v1-thres",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797199883.7859347,
+      "startedAt": 1797199855.5265806,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-ipart-thr-sweep-v1-nullctl",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797199897.126561,
+      "startedAt": 1797199892.0819895,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-ipart-thr-sweep-v1-validate",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797199908.5545712,
+      "startedAt": 1797199906.0501974,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-ipart-thr-sweep-v1-render",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797199936.3526666,
+      "startedAt": 1797199921.1599438,
+      "status": "completed"
+    }
+  ],
+  "run": {
+    "activityCount": 6,
+    "breakdown": {
+      "computeSeconds": 98.33130955696106,
+      "interferenceSeconds": 0,
+      "overheadSeconds": 0,
+      "queueSeconds": 0,
+      "transferSeconds": 8.32709789276123
+    },
+    "completedActivityCount": 6,
+    "cost": 0,
+    "environmentNames": [
+      "Community Docker \u00b7 4 CPU slots \u00b7 960 MiB each"
+    ],
+    "finishedAt": "2026-12-13T22:12:20Z",
+    "id": "community-ipart-one-slot-v1",
+    "kind": "workflow",
+    "makespanSeconds": 160.64914917945862,
+    "mode": "real",
+    "schedulePlanId": "community-ipart-one-slot-v1",
+    "seed": 0,
+    "startedAt": "2026-12-13T22:05:49Z",
+    "status": "completed",
+    "title": "community-ipart-one-slot-v1",
+    "transferredBytes": 18485880,
+    "workflowId": "community-ipart-thr-sweep-v1",
+    "workflowName": "community-ipart-thr-sweep-v1",
+    "workflowVersionId": "community-ipart-thr-sweep-v1-v1"
+  }
+}

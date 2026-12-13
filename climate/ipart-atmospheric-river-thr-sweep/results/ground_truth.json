@@ -1,0 +1,63 @@
+{
+  "background": "120 + 60 cos(2(lat-20)) + 15 sin(3 lon) + smoothed noise (sigma 60 kg/m/s)",
+  "grid": "20-70N, 0-100E, 1 degree",
+  "kernels": [
+    [
+      2,
+      2,
+      2
+    ],
+    [
+      4,
+      3,
+      3
+    ],
+    [
+      8,
+      4,
+      4
+    ],
+    [
+      16,
+      6,
+      6
+    ]
+  ],
+  "n_times": 24,
+  "seed": 20261213,
+  "synthetic": true,
+  "thresholds": [
+    10.0,
+    50.0,
+    100.0,
+    200.0
+  ],
+  "truth_ars": [
+    {
+      "angle_deg": 40.0,
+      "half_length_deg": 18.0,
+      "lat": 35.0,
+      "lon": 25.0,
+      "peak_anomaly": 450.0,
+      "sigma_width_deg": 2.5
+    },
+    {
+      "angle_deg": 30.0,
+      "half_length_deg": 20.0,
+      "lat": 50.0,
+      "lon": 60.0,
+      "peak_anomaly": 550.0,
+      "sigma_width_deg": 2.5
+    },
+    {
+      "angle_deg": 60.0,
+      "half_length_deg": 16.0,
+      "lat": 40.0,
+      "lon": 80.0,
+      "peak_anomaly": 400.0,
+      "sigma_width_deg": 2.5
+    }
+  ],
+  "truth_pixels_per_step_mean": 601.4166666666666,
+  "units": "kg m-1 s-1"
+}

@@ -1,0 +1,57 @@
+{
+  "peak_rss_mib": 204.8125,
+  "rows": [
+    {
+      "findars_seconds": 7.709645748138428,
+      "iou": 0.8695351888942606,
+      "kernel_lat": 3,
+      "kernel_lon": 3,
+      "kernel_t": 4,
+      "labelled_pixels": 12635,
+      "mean_ars_per_step": 3.0,
+      "precision": 0.996438464582509,
+      "recall": 0.8722460856311487,
+      "thr_seconds": 0.16538619995117188,
+      "thres_low": 10.0
+    },
+    {
+      "findars_seconds": 6.88853907585144,
+      "iou": 0.7048635166966883,
+      "kernel_lat": 3,
+      "kernel_lon": 3,
+      "kernel_t": 4,
+      "labelled_pixels": 10174,
+      "mean_ars_per_step": 3.0,
+      "precision": 1.0,
+      "recall": 0.7048635166966883,
+      "thr_seconds": 0.1643819808959961,
+      "thres_low": 50.0
+    },
+    {
+      "findars_seconds": 6.24476957321167,
+      "iou": 0.5037411666897603,
+      "kernel_lat": 3,
+      "kernel_lon": 3,
+      "kernel_t": 4,
+      "labelled_pixels": 7271,
+      "mean_ars_per_step": 3.0,
+      "precision": 1.0,
+      "recall": 0.5037411666897603,
+      "thr_seconds": 0.16617298126220703,
+      "thres_low": 100.0
+    },
+    {
+      "findars_seconds": 1.8772363662719727,
+      "iou": 0.07856450048496605,
+      "kernel_lat": 3,
+      "kernel_lon": 3,
+      "kernel_t": 4,
+      "labelled_pixels": 1134,
+      "mean_ars_per_step": 1.0,
+      "precision": 1.0,
+      "recall": 0.07856450048496605,
+      "thr_seconds": 0.1682291030883789,
+      "thres_low": 200.0
+    }
+  ]
+}

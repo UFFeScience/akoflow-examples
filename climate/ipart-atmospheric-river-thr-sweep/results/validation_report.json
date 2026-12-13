@@ -1,0 +1,44 @@
+{
+  "C1_truth_recovery": {
+    "best_kernel": [
+      8,
+      4,
+      4
+    ],
+    "iou": 0.9100813861906012,
+    "pass": true,
+    "precision": 0.9453231524406872,
+    "recall": 0.9606484688928918,
+    "tolerance": "precision>=0.7 and recall>=0.7 pixelwise"
+  },
+  "C2_threshold_monotonic": {
+    "labelled_pixels": [
+      12635,
+      10174,
+      7271,
+      1134
+    ],
+    "pass": true,
+    "recall": [
+      0.8722460856311487,
+      0.7048635166966883,
+      0.5037411666897603,
+      0.07856450048496605
+    ]
+  },
+  "C3_null_background": {
+    "labelled_pixels_null": 0,
+    "max_anomaly_null": 24.17927777865765,
+    "pass": true
+  },
+  "C4_artifacts": true,
+  "package": "ipart==2.0.2",
+  "peak_rss_mib": {
+    "kernel": 204.6796875,
+    "null": 185.83203125,
+    "thres": 204.8125
+  },
+  "pngs_present": true,
+  "seed": 20261213,
+  "synthetic": true
+}

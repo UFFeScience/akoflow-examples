@@ -1,0 +1,70 @@
+name: community-ipart-thr-sweep-v1
+spec:
+  namespace: community-explorer
+  activities:
+    - name: generate
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-f6aecd986eeeea585656369a16ac908a2e413892e6fa22d4561fd71a57d2cbde}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, generate]
+    - name: kernel
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [generate]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-f6aecd986eeeea585656369a16ac908a2e413892e6fa22d4561fd71a57d2cbde}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, kernel]
+    - name: thres
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [generate]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-f6aecd986eeeea585656369a16ac908a2e413892e6fa22d4561fd71a57d2cbde}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, thres]
+    - name: nullctl
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [generate]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-f6aecd986eeeea585656369a16ac908a2e413892e6fa22d4561fd71a57d2cbde}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, nullctl]
+    - name: validate
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [kernel,thres,nullctl]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-f6aecd986eeeea585656369a16ac908a2e413892e6fa22d4561fd71a57d2cbde}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, validate]
+    - name: render
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [generate,kernel,thres,nullctl,validate]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-f6aecd986eeeea585656369a16ac908a2e413892e6fa22d4561fd71a57d2cbde}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, render]
+  dataDependencies: []

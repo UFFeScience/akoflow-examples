@@ -1,6 +1,6 @@
 # Edge-sampling bias in 512 hub-and-ring graphs
 
-Hub v1: [public workflow and run](HUB_URL) · `HUB_URI`
+Hub v1: [public workflow and run](https://hub.akoflow.com/o/akoflow/community-explorer-issue-800-brasnam-edge-bias?version=1) · `akoflow://hub/publications/203e557a-f9ae-4716-a7c9-74775a9767b3/versions/1`
 
 ## 1. Overview
 
@@ -30,7 +30,7 @@ The shards and control are independent and can run concurrently. Each activity u
 
 ## 4. Run and import
 
-Import the versioned workflow into AkôFlow Desktop from `HUB_URI`. The image is rebuilt from the embedded recipe: a digest-pinned `python:3.11-slim-bookworm` with the Python standard library and matplotlib for plotting. From a checkout with the AkôFlow daemon API, [`run.sh`](run.sh) registers the workflow and plan; set `AKOFLOW_SUBMIT=1` to submit. Source: [`source/`](source/). Plan: [`plan-one-slot.yaml`](plan-one-slot.yaml). Build registration: [`evidence/build-registration.json`](evidence/build-registration.json). Needs Docker and about 1 GiB of free memory per concurrent activity.
+Import the versioned workflow into AkôFlow Desktop from `akoflow://hub/publications/203e557a-f9ae-4716-a7c9-74775a9767b3/versions/1`. The image is rebuilt from the embedded recipe: a digest-pinned `python:3.11-slim-bookworm` with the Python standard library and matplotlib for plotting. From a checkout with the AkôFlow daemon API, [`run.sh`](run.sh) registers the workflow and plan; set `AKOFLOW_SUBMIT=1` to submit. Source: [`source/`](source/). Plan: [`plan-one-slot.yaml`](plan-one-slot.yaml). Build registration: [`evidence/build-registration.json`](evidence/build-registration.json). Needs Docker and about 1 GiB of free memory per concurrent activity.
 
 ## 5. Inputs and outputs
 

@@ -1,6 +1,6 @@
 # Convex polytope volume estimation with volesti: CG, CB and SOB on cubes and simplices
 
-Hub: HUB_URL · `HUB_URI`
+Hub: https://hub.akoflow.com/o/akoflow/community-explorer-issue-1365-volesti-polytope-volume-algorithms?version=1 · `akoflow://hub/publications/2442f6ee-de06-4429-a7ea-62d726e09145/versions/1`
 
 ## 1. Overview
 

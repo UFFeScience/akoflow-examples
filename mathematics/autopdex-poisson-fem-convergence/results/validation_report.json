@@ -1,0 +1,27 @@
+{
+  "all_pass": true,
+  "criteria": {
+    "C1a_monotone_error_decrease": {
+      "observed": [
+        0.009600624388777321,
+        0.00203679165874564,
+        0.00048390037501338124
+      ],
+      "pass": true
+    },
+    "C1b_order_16_to_32_in_[1.85,2.15]": {
+      "observed": 2.0735164537197375,
+      "pass": true
+    },
+    "C2_kappa_scaling_rel_dev_<=1e-8": {
+      "observed_max_dev_from_kappa1": 0.0,
+      "observed_relative_spread": 0.0,
+      "pass": true
+    },
+    "C3_null_max_abs_u_<=1e-12": {
+      "observed": 0.0,
+      "pass": true
+    }
+  },
+  "order_8_to_16": 2.236829820277709
+}

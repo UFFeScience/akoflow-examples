@@ -1,0 +1,81 @@
+{
+  "activities": [
+    {
+      "activityId": "community-autopdex-poisson-fem-convergence-v1-prepare-meshes",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797179644.3460486,
+      "startedAt": 1797179625.0404475,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-autopdex-poisson-fem-convergence-v1-mesh-convergence",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797179665.2948117,
+      "startedAt": 1797179650.6565776,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-autopdex-poisson-fem-convergence-v1-diffusivity-sweep",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797179691.7889817,
+      "startedAt": 1797179673.1108825,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-autopdex-poisson-fem-convergence-v1-zero-source-null",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797179704.9481847,
+      "startedAt": 1797179698.5049534,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-autopdex-poisson-fem-convergence-v1-aggregate-and-validate",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797179718.408038,
+      "startedAt": 1797179715.3349247,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-autopdex-poisson-fem-convergence-v1-render-gallery",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797179740.8350716,
+      "startedAt": 1797179733.1409566,
+      "status": "completed"
+    }
+  ],
+  "run": {
+    "activityCount": 6,
+    "breakdown": {
+      "computeSeconds": 69.83239388465881,
+      "interferenceSeconds": 0,
+      "overheadSeconds": 0,
+      "queueSeconds": 0,
+      "transferSeconds": 7.0930798053741455
+    },
+    "completedActivityCount": 6,
+    "cost": 0,
+    "environmentNames": [
+      "Community Docker \u00b7 4 CPU slots \u00b7 960 MiB each"
+    ],
+    "finishedAt": "2026-12-13T16:35:44Z",
+    "id": "community-autopdex-one-slot-v3",
+    "kind": "workflow",
+    "makespanSeconds": 115.7946240901947,
+    "mode": "real",
+    "schedulePlanId": "community-autopdex-one-slot-v1",
+    "seed": 0,
+    "startedAt": "2026-12-13T16:28:06Z",
+    "status": "completed",
+    "title": "community-autopdex-one-slot-v3",
+    "transferredBytes": 222687,
+    "workflowId": "community-autopdex-poisson-fem-convergence-v1",
+    "workflowName": "community-autopdex-poisson-fem-convergence-v1",
+    "workflowVersionId": "community-autopdex-poisson-fem-convergence-v1-v1"
+  }
+}

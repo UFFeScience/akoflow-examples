@@ -1,0 +1,23 @@
+{
+  "domain": "[0,1]^2",
+  "element": "Q1 (bilinear quadrilateral; quad structured mesh)",
+  "exact_solution": "sin(pi x) sin(pi y)",
+  "jax": "0.12.1",
+  "jax_enable_x64": true,
+  "kappas": [
+    0.5,
+    1.0,
+    2.0,
+    4.0
+  ],
+  "library": "autopdex==1.2.0",
+  "mesh_sizes": [
+    8,
+    16,
+    32
+  ],
+  "numpy": "2.5.5",
+  "quadrature": "Gauss-Legendre order 3 per direction",
+  "source": "2 pi^2 sin(pi x) sin(pi y) (times kappa for the convergence run)",
+  "sweep_n": 16
+}

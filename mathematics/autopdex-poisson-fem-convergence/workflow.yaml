@@ -1,0 +1,70 @@
+name: community-autopdex-poisson-fem-convergence-v1
+spec:
+  namespace: community-explorer
+  activities:
+    - name: prepare-meshes
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-dc004d7ef055eb994f389f2668fa51c70e3249762c1b23d9dd9f02ec016af020}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, prepare]
+    - name: mesh-convergence
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare-meshes]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-dc004d7ef055eb994f389f2668fa51c70e3249762c1b23d9dd9f02ec016af020}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, convergence]
+    - name: diffusivity-sweep
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare-meshes]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-dc004d7ef055eb994f389f2668fa51c70e3249762c1b23d9dd9f02ec016af020}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, sweep]
+    - name: zero-source-null
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare-meshes]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-dc004d7ef055eb994f389f2668fa51c70e3249762c1b23d9dd9f02ec016af020}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, null-control]
+    - name: aggregate-and-validate
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [mesh-convergence, diffusivity-sweep, zero-source-null, prepare-meshes]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-dc004d7ef055eb994f389f2668fa51c70e3249762c1b23d9dd9f02ec016af020}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, aggregate]
+    - name: render-gallery
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare-meshes, mesh-convergence, diffusivity-sweep, zero-source-null, aggregate-and-validate]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-dc004d7ef055eb994f389f2668fa51c70e3249762c1b23d9dd9f02ec016af020}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, render]
+  dataDependencies: []

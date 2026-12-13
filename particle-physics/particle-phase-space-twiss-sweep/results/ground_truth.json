@@ -1,0 +1,26 @@
+{
+  "baseline_corr_mrad_per_mm": 0.4,
+  "baseline_sigma_xprime_mrad": 5.0,
+  "divergences_mrad": [
+    2,
+    5,
+    10,
+    20
+  ],
+  "e0_mev": 6.0,
+  "electron_fraction": 0.7,
+  "energy_spreads": [
+    0.01,
+    0.05,
+    0.15
+  ],
+  "n_particles": 20000,
+  "note": "x' = px/pz (rad). Emittance reported in mm*mrad.",
+  "particle_pdg": {
+    "electron": 11,
+    "photon": 22
+  },
+  "seed": 20261210,
+  "sigma_x_mm": 1.5,
+  "synthetic": true
+}

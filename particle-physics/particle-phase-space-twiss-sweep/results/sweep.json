@@ -1,0 +1,61 @@
+{
+  "divergence": [
+    {
+      "alpha_measured": -0.00378177085778537,
+      "beta_measured_mm_per_rad": 758.9842602692604,
+      "expected_epsilon_mm_mrad": 3.0,
+      "measured_epsilon_mm_mrad": 3.0475154130294055,
+      "sigma_x_mm": 1.5,
+      "sigma_xprime_mrad": 2
+    },
+    {
+      "alpha_measured": -0.006841754971879696,
+      "beta_measured_mm_per_rad": 303.1200607072832,
+      "expected_epsilon_mm_mrad": 7.5,
+      "measured_epsilon_mm_mrad": 7.495569138393781,
+      "sigma_x_mm": 1.5,
+      "sigma_xprime_mrad": 5
+    },
+    {
+      "alpha_measured": -0.007036874994994532,
+      "beta_measured_mm_per_rad": 148.1804409775386,
+      "expected_epsilon_mm_mrad": 15.0,
+      "measured_epsilon_mm_mrad": 14.975663916315849,
+      "sigma_x_mm": 1.5,
+      "sigma_xprime_mrad": 10
+    },
+    {
+      "alpha_measured": -0.0008257019228920544,
+      "beta_measured_mm_per_rad": 74.96560381828846,
+      "expected_epsilon_mm_mrad": 30.0,
+      "measured_epsilon_mm_mrad": 29.752310273540274,
+      "sigma_x_mm": 1.5,
+      "sigma_xprime_mrad": 20
+    }
+  ],
+  "energy": [
+    {
+      "electrons": 14000,
+      "sigma_E_over_E0": 0.01,
+      "transmission_gaussian_expected": 0.9999994266968563,
+      "transmission_measured": 1.0,
+      "transmitted": 14000
+    },
+    {
+      "electrons": 14000,
+      "sigma_E_over_E0": 0.05,
+      "transmission_gaussian_expected": 0.682689492137087,
+      "transmission_measured": 0.6812142857142857,
+      "transmitted": 9537
+    },
+    {
+      "electrons": 14000,
+      "sigma_E_over_E0": 0.15,
+      "transmission_gaussian_expected": 0.26111731963647333,
+      "transmission_measured": 0.25757142857142856,
+      "transmitted": 3606
+    }
+  ],
+  "peak_rss_mib": 166.57421875,
+  "wall_s": 3.694
+}

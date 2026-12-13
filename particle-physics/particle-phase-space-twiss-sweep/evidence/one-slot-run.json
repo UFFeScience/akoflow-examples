@@ -1,0 +1,81 @@
+{
+  "activities": [
+    {
+      "activityId": "community-pps-twiss-sweep-v1-generate",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797193140.0648558,
+      "startedAt": 1797193129.4744358,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-pps-twiss-sweep-v1-twiss",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797193176.2209375,
+      "startedAt": 1797193165.9632442,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-pps-twiss-sweep-v1-sweep",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797193194.2083392,
+      "startedAt": 1797193186.077124,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-pps-twiss-sweep-v1-nullctl",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797193212.6303937,
+      "startedAt": 1797193202.9514792,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-pps-twiss-sweep-v1-validate",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797193228.2217987,
+      "startedAt": 1797193224.452522,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-pps-twiss-sweep-v1-render",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797193251.493146,
+      "startedAt": 1797193242.2922096,
+      "status": "completed"
+    }
+  ],
+  "run": {
+    "activityCount": 6,
+    "breakdown": {
+      "computeSeconds": 51.62845587730408,
+      "interferenceSeconds": 0,
+      "overheadSeconds": 0,
+      "queueSeconds": 0,
+      "transferSeconds": 12.822301149368286
+    },
+    "completedActivityCount": 6,
+    "cost": 0,
+    "environmentNames": [
+      "Community Docker \u00b7 4 CPU slots \u00b7 960 MiB each"
+    ],
+    "finishedAt": "2026-12-13T20:20:54Z",
+    "id": "community-pps-one-slot-v1",
+    "kind": "workflow",
+    "makespanSeconds": 122.01871013641357,
+    "mode": "real",
+    "schedulePlanId": "community-pps-one-slot-v1",
+    "seed": 0,
+    "startedAt": "2026-12-13T20:15:51Z",
+    "status": "completed",
+    "title": "community-pps-one-slot-v1",
+    "transferredBytes": 76431176,
+    "workflowId": "community-pps-twiss-sweep-v1",
+    "workflowName": "community-pps-twiss-sweep-v1",
+    "workflowVersionId": "community-pps-twiss-sweep-v1-v1"
+  }
+}

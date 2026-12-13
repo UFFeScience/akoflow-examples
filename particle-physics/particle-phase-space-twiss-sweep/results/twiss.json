@@ -1,0 +1,35 @@
+{
+  "electrons_in_5pct_window": 14000,
+  "peak_rss_mib": 162.28515625,
+  "rows": [
+    {
+      "alpha_measured": -0.12194250706737787,
+      "alpha_true": -0.12000000000000001,
+      "beta_measured_mm_per_rad": 300.27820924293474,
+      "beta_rel_err": 0.0009273641431157831,
+      "beta_true_mm_per_rad": 300.0,
+      "epsilon_measured_mm_mrad": 7.53783330570735,
+      "epsilon_rel_err": 0.005044440760979985,
+      "epsilon_true_mm_mrad": 7.5,
+      "mean_ek_mev": 5.999975517080414,
+      "n_expected": 14000,
+      "n_particles": 14000,
+      "particle": "electron"
+    },
+    {
+      "alpha_measured": -0.12019656181529147,
+      "alpha_true": -0.12000000000000001,
+      "beta_measured_mm_per_rad": 297.71973389675816,
+      "beta_rel_err": 0.00760088701080619,
+      "beta_true_mm_per_rad": 300.0,
+      "epsilon_measured_mm_mrad": 7.601022001933056,
+      "epsilon_rel_err": 0.0134696002577408,
+      "epsilon_true_mm_mrad": 7.5,
+      "mean_ek_mev": 5.999823400355165,
+      "n_expected": 6000,
+      "n_particles": 6000,
+      "particle": "photon"
+    }
+  ],
+  "wall_s": 0.243
+}

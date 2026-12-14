@@ -1,0 +1,70 @@
+name: community-pybeach-dunetoe-methods-noise-sweep-v2
+spec:
+  namespace: community-explorer
+  activities:
+    - name: generate
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-dd599f6e8914d69b2d079ea4b6e3a01ce45ae5a1cc2db8f9f7f01d7eb9e1164e}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, generate]
+    - name: compare-methods
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [generate]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-dd599f6e8914d69b2d079ea4b6e3a01ce45ae5a1cc2db8f9f7f01d7eb9e1164e}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, compare]
+    - name: noise-sweep
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [generate]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-dd599f6e8914d69b2d079ea4b6e3a01ce45ae5a1cc2db8f9f7f01d7eb9e1164e}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, sweep]
+    - name: planar-null
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [generate]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-dd599f6e8914d69b2d079ea4b6e3a01ce45ae5a1cc2db8f9f7f01d7eb9e1164e}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, nullctl]
+    - name: aggregate
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [compare-methods, noise-sweep, planar-null]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-dd599f6e8914d69b2d079ea4b6e3a01ce45ae5a1cc2db8f9f7f01d7eb9e1164e}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, aggregate]
+    - name: render
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [generate, compare-methods, noise-sweep, planar-null, aggregate]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-dd599f6e8914d69b2d079ea4b6e3a01ce45ae5a1cc2db8f9f7f01d7eb9e1164e}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, render]
+  dataDependencies: []

@@ -1,0 +1,37 @@
+{
+ "seed": 20261210,
+ "criterion_1_zero_noise": {
+  "passed": true,
+  "crest_mae_m": 1.0,
+  "shore_mae_m": 0.3680555555555565,
+  "toe_mae_m": {
+   "mc": 0.09259259259259256,
+   "rr": 2.069444444444444,
+   "pd": 0.1134259259259256
+  },
+  "methods_within_2_5m": 3
+ },
+ "criterion_2_noise_monotonicity_mc": {
+  "passed": true,
+  "rmse_by_sigma_m": {
+   "0.0": 0.1262794601572764,
+   "0.05": 8.890803468577653,
+   "0.1": 10.267204270837054,
+   "0.2": 12.267640255076913,
+   "0.35": 13.609049352538749
+  },
+  "spearman_rho": 0.9999999999999999
+ },
+ "criterion_3_null_separation": {
+  "passed": true,
+  "structured_spread_m": 1.3611111111111114,
+  "planar_null_spread_m": 20.166666666666668,
+  "ratio": 14.816326530612242
+ },
+ "criterion_4_determinism_completeness": {
+  "passed": true,
+  "summary_metrics_finite": true,
+  "sweep_repeat_bit_identical": true,
+  "sweep_sha256": "58b47c93bd8fb444e330242fac457fbeaeb4ba358a642118f1af05b728ab9f64"
+ }
+}

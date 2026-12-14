@@ -1,0 +1,81 @@
+{
+  "activities": [
+    {
+      "activityId": "community-pybeach-dunetoe-methods-noise-sweep-v2-generate",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797208975.516598,
+      "startedAt": 1797208974.1590328,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-pybeach-dunetoe-methods-noise-sweep-v2-compare-methods",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797208988.4123962,
+      "startedAt": 1797208984.7872703,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-pybeach-dunetoe-methods-noise-sweep-v2-noise-sweep",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797209021.9310973,
+      "startedAt": 1797208996.425102,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-pybeach-dunetoe-methods-noise-sweep-v2-planar-null",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797209033.1799583,
+      "startedAt": 1797209029.4858174,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-pybeach-dunetoe-methods-noise-sweep-v2-aggregate",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797209044.8898795,
+      "startedAt": 1797209042.4439118,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-pybeach-dunetoe-methods-noise-sweep-v2-render",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797209063.6481464,
+      "startedAt": 1797209058.5969331,
+      "status": "completed"
+    }
+  ],
+  "run": {
+    "activityCount": 6,
+    "breakdown": {
+      "computeSeconds": 41.68000817298889,
+      "interferenceSeconds": 0,
+      "overheadSeconds": 0,
+      "queueSeconds": 0,
+      "transferSeconds": 6.329715013504028
+    },
+    "completedActivityCount": 6,
+    "cost": 0,
+    "environmentNames": [
+      "Community Docker \u00b7 4 CPU slots \u00b7 960 MiB each"
+    ],
+    "finishedAt": "2026-12-14T00:44:27Z",
+    "id": "community-pybeach-one-slot-v2",
+    "kind": "workflow",
+    "makespanSeconds": 89.48911356925964,
+    "mode": "real",
+    "schedulePlanId": "community-pybeach-one-slot-v2",
+    "seed": 0,
+    "startedAt": "2026-12-14T00:42:23Z",
+    "status": "completed",
+    "title": "community-pybeach-one-slot-v2",
+    "transferredBytes": 1553864,
+    "workflowId": "community-pybeach-dunetoe-methods-noise-sweep-v2",
+    "workflowName": "community-pybeach-dunetoe-methods-noise-sweep-v2",
+    "workflowVersionId": "community-pybeach-dunetoe-methods-noise-sweep-v2-v1"
+  }
+}

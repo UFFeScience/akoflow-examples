@@ -1,0 +1,89 @@
+{
+  "activities": [
+    {
+      "activityId": "community-bayesrecon-m5-reconciliation-v1-fetch-validate",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797550955.844205,
+      "startedAt": 1797550948.6840894,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-bayesrecon-m5-reconciliation-v1-baseline-bu",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797550987.6608374,
+      "startedAt": 1797550976.1425178,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-bayesrecon-m5-reconciliation-v1-td-cond",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797551115.0302696,
+      "startedAt": 1797551003.7559142,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-bayesrecon-m5-reconciliation-v1-mix-cond",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797551142.274132,
+      "startedAt": 1797551125.181946,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-bayesrecon-m5-reconciliation-v1-gaussian",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797551160.0366418,
+      "startedAt": 1797551153.683302,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-bayesrecon-m5-reconciliation-v1-aggregate-validate",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797551174.7691271,
+      "startedAt": 1797551173.2536073,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-bayesrecon-m5-reconciliation-v1-render",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797551194.950915,
+      "startedAt": 1797551184.7252116,
+      "status": "completed"
+    }
+  ],
+  "run": {
+    "activityCount": 7,
+    "breakdown": {
+      "computeSeconds": 165.13953971862793,
+      "interferenceSeconds": 0,
+      "overheadSeconds": 0,
+      "queueSeconds": 0,
+      "transferSeconds": 5.456508636474609
+    },
+    "completedActivityCount": 7,
+    "cost": 0,
+    "environmentNames": [
+      "Community Docker \u00b7 4 CPU slots \u00b7 960 MiB each"
+    ],
+    "finishedAt": "2026-12-17T23:46:38Z",
+    "id": "community-bayesrecon-one-slot-r2",
+    "kind": "workflow",
+    "makespanSeconds": 246.26682567596436,
+    "mode": "real",
+    "schedulePlanId": "community-bayesrecon-one-slot-v1",
+    "seed": 0,
+    "startedAt": "2026-12-17T23:42:18Z",
+    "status": "completed",
+    "title": "community-bayesrecon-one-slot-r2",
+    "transferredBytes": 30667,
+    "workflowId": "community-bayesrecon-m5-reconciliation-v1",
+    "workflowName": "community-bayesrecon-m5-reconciliation-v1",
+    "workflowVersionId": "community-bayesrecon-m5-reconciliation-v1-v1"
+  }
+}

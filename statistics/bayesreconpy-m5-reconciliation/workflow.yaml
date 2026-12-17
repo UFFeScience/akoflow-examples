@@ -1,0 +1,81 @@
+name: community-bayesrecon-m5-reconciliation-v1
+spec:
+  namespace: community-explorer
+  activities:
+    - name: fetch-validate
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-da3162c63065a7ce9f2964e6316c4ed64dc66ef5cca0eb256fd14a43f63c713a}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, fetch-validate]
+    - name: baseline-bu
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [fetch-validate]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-da3162c63065a7ce9f2964e6316c4ed64dc66ef5cca0eb256fd14a43f63c713a}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, baseline-bu]
+    - name: td-cond
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [fetch-validate]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-da3162c63065a7ce9f2964e6316c4ed64dc66ef5cca0eb256fd14a43f63c713a}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, td-cond]
+    - name: mix-cond
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [fetch-validate]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-da3162c63065a7ce9f2964e6316c4ed64dc66ef5cca0eb256fd14a43f63c713a}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, mix-cond]
+    - name: gaussian
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [fetch-validate]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-da3162c63065a7ce9f2964e6316c4ed64dc66ef5cca0eb256fd14a43f63c713a}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, gaussian]
+    - name: aggregate-validate
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [fetch-validate, baseline-bu, td-cond, mix-cond, gaussian]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-da3162c63065a7ce9f2964e6316c4ed64dc66ef5cca0eb256fd14a43f63c713a}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, aggregate-validate]
+    - name: render
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [aggregate-validate]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-da3162c63065a7ce9f2964e6316c4ed64dc66ef5cca0eb256fd14a43f63c713a}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, render]
+  dataDependencies: []

@@ -1,0 +1,76 @@
+{
+ "checks": {
+  "C1_coherence_reconciled_le_1e-6": {
+   "bottom-up": 1.8189894035458565e-12,
+   "td-cond": 2.2737367544323206e-12,
+   "mix-cond": 2.7284841053187847e-12,
+   "gaussian": 0.0
+  },
+  "C1_base_incoherence_gt_1e-3": 241.71794983201562,
+  "C2_td_crps_upper_lt_base": [
+   106.07149391233497,
+   105.9766035659839
+  ],
+  "C2_td_crps_bottom_lt_base": [
+   0.6681795965013421,
+   0.6765801626188915
+  ],
+  "C2_td_rmse_upper_le_base": [
+   246.93090099547055,
+   248.60701400821478
+  ],
+  "C2_td_bottom_nonnegative_min": 0.0,
+  "C3_td_repeat_max_abs_diff": 0.0
+ },
+ "passed": {
+  "C1": true,
+  "C2": false,
+  "C2_bottom_crps_also_lower": true,
+  "C3": true,
+  "C5_no_nan": true
+ },
+ "dataset": {
+  "source": "supsi-dacd-isaac/BayesReconPy@4dc89792c8ef5c230ff7905c16974dcad98a6149 data/M5_CA1_basefc.pkl",
+  "sha256": "b9ee320c531e1efadf46facac7a3dc5aa7dee547116f132cb5bfe19e372b3975",
+  "bytes": 76377329,
+  "A_shape": [
+   11,
+   3049
+  ],
+  "upper_series": [
+   "CA_1",
+   "HOBBIES",
+   "HOUSEHOLD",
+   "FOODS",
+   "HOBBIES_1",
+   "HOBBIES_2",
+   "HOUSEHOLD_1",
+   "HOUSEHOLD_2",
+   "FOODS_1",
+   "FOODS_2",
+   "FOODS_3"
+  ],
+  "n_bottom": 3049,
+  "residual_rows": 1941,
+  "pmf_raw_sum_min": 0.9999999999999997,
+  "pmf_raw_sum_max": 1.0000000000000002,
+  "pmf_renormalised": true,
+  "pmf_min_value": 0.0,
+  "pmf_max_support": 10632,
+  "base_incoherence_inf": 241.71794983201562,
+  "base_incoherence_by_upper": {
+   "CA_1": 241.7179,
+   "HOBBIES": 9.3524,
+   "HOUSEHOLD": 45.6669,
+   "FOODS": 169.0426,
+   "HOBBIES_1": 8.3054,
+   "HOBBIES_2": 1.1379,
+   "HOUSEHOLD_1": 18.8342,
+   "HOUSEHOLD_2": 19.0728,
+   "FOODS_1": 49.8427,
+   "FOODS_2": 7.7171,
+   "FOODS_3": 201.7876
+  },
+  "seconds": 3.2
+ }
+}

@@ -1,6 +1,6 @@
 # Probabilistic multi-criteria ranking with ProMCDA: rank acceptability, uncertainty sweep and symmetric null
 
-Hub: [public workflow and run](HUB_URL) · `HUB_URI`
+Hub: [public workflow and run](https://hub.akoflow.com/o/akoflow/community-explorer-issue-1350-promcda-rank-acceptability?version=1) · `akoflow://hub/publications/774112f5-ede3-4653-91c1-163408674a25/versions/1`
 
 ## 1. Overview
 
@@ -43,7 +43,7 @@ Issue: [UFFeScience/akoflow-community-explorer#1350](https://github.com/UFFeScie
 
 ## 4. Run and import
 
-Import the versioned workflow into AkôFlow Desktop from the Hub URI `HUB_URI`. The image is rebuilt from the embedded recipe: `python:3.11-slim-bookworm` pinned by digest, with every Python package pinned in [`requirements.txt`](source/requirements.txt).
+Import the versioned workflow into AkôFlow Desktop from the Hub URI `akoflow://hub/publications/774112f5-ede3-4653-91c1-163408674a25/versions/1`. The image is rebuilt from the embedded recipe: `python:3.11-slim-bookworm` pinned by digest, with every Python package pinned in [`requirements.txt`](source/requirements.txt).
 
 ProMCDA's `setup.py` lists only the top-level package and leaves out its subpackages. The recipe therefore downloads the source archive, verifies its SHA-256 (`dec1ae0d…905e5750`) and puts the source tree on `PYTHONPATH`; see [`fetch_promcda.py`](source/fetch_promcda.py). The package code is not modified. `kaleido` is not installed, so ProMCDA's own plot export is not available in this image.
 

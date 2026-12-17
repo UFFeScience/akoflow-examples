@@ -1,0 +1,81 @@
+{
+  "activities": [
+    {
+      "activityId": "community-promcda-rank-acceptability-v1-prepare",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797477468.2818701,
+      "startedAt": 1797477464.949933,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-promcda-rank-acceptability-v1-baseline-ranks",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797477583.8716977,
+      "startedAt": 1797477491.8427644,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-promcda-rank-acceptability-v1-uncertainty-sweep",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797477686.1944518,
+      "startedAt": 1797477603.871955,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-promcda-rank-acceptability-v1-symmetric-null",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797477715.767801,
+      "startedAt": 1797477693.9684114,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-promcda-rank-acceptability-v1-aggregate",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797477727.1692977,
+      "startedAt": 1797477725.6868484,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-promcda-rank-acceptability-v1-render",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797477745.4172342,
+      "startedAt": 1797477739.7545485,
+      "status": "completed"
+    }
+  ],
+  "run": {
+    "activityCount": 6,
+    "breakdown": {
+      "computeSeconds": 206.62789177894592,
+      "interferenceSeconds": 0,
+      "overheadSeconds": 0,
+      "queueSeconds": 0,
+      "transferSeconds": 6.358135461807251
+    },
+    "completedActivityCount": 6,
+    "cost": 0,
+    "environmentNames": [
+      "Community Docker \u00b7 4 CPU slots \u00b7 960 MiB each"
+    ],
+    "finishedAt": "2026-12-17T03:22:29Z",
+    "id": "community-promcda-one-slot-v1",
+    "kind": "workflow",
+    "makespanSeconds": 280.4673011302948,
+    "mode": "real",
+    "schedulePlanId": "community-promcda-one-slot-v1",
+    "seed": 0,
+    "startedAt": "2026-12-17T03:13:47Z",
+    "status": "completed",
+    "title": "community-promcda-one-slot-v1",
+    "transferredBytes": 47579,
+    "workflowId": "community-promcda-rank-acceptability-v1",
+    "workflowName": "community-promcda-rank-acceptability-v1",
+    "workflowVersionId": "community-promcda-rank-acceptability-v1-v1"
+  }
+}

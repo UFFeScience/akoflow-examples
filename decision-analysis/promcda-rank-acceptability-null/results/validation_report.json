@@ -1,0 +1,143 @@
+{
+ "synthetic_data": true,
+ "criterion_1_baseline": {
+  "passed": true,
+  "ws-minmax_01": {
+   "p_dominant_rank1": 1.0,
+   "p_dominated_rank6": 1.0,
+   "passed": true
+  },
+  "geom-minmax_no0": {
+   "p_dominant_rank1": 1.0,
+   "p_dominated_rank6": 1.0,
+   "passed": true
+  }
+ },
+ "criterion_1b_doubly_stochastic": {
+  "passed": true,
+  "largest_deviation_all_branches": 2.220446049250313e-16
+ },
+ "criterion_2_uncertainty_sweep": {
+  "passed": true,
+  "ws-minmax_01": {
+   "p_dominant_rank1": [
+    1.0,
+    0.9955,
+    0.838,
+    0.6115
+   ],
+   "mean_entropy_bits": [
+    0.8352350897530285,
+    1.2579756136548397,
+    1.6612924526410302,
+    2.09688708604792
+   ],
+   "non_increasing_within_0.02": true,
+   "entropy_higher_at_0.50_than_0.05": true,
+   "entropy_rises_at_every_step": true,
+   "passed": true
+  },
+  "geom-minmax_no0": {
+   "p_dominant_rank1": [
+    1.0,
+    0.991,
+    0.797,
+    0.575
+   ],
+   "mean_entropy_bits": [
+    0.803379931871942,
+    1.2697315368163806,
+    1.7217262832723665,
+    2.1426430384780155
+   ],
+   "non_increasing_within_0.02": true,
+   "entropy_higher_at_0.50_than_0.05": true,
+   "entropy_rises_at_every_step": true,
+   "passed": true
+  }
+ },
+ "criterion_3_symmetric_null": {
+  "passed": true,
+  "ws-minmax_01": {
+   "p_rank1": [
+    0.1605,
+    0.174,
+    0.1655,
+    0.1755,
+    0.171,
+    0.1535
+   ],
+   "all_cells_min": 0.151,
+   "all_cells_max": 0.182,
+   "passed": true
+  },
+  "geom-minmax_no0": {
+   "p_rank1": [
+    0.1635,
+    0.172,
+    0.169,
+    0.1725,
+    0.1685,
+    0.1545
+   ],
+   "all_cells_min": 0.151,
+   "all_cells_max": 0.18,
+   "passed": true
+  }
+ },
+ "criterion_4_operational": {
+  "finite_outputs": true,
+  "in_run_repeat_identical": true,
+  "one_vs_two_slots": "not measured"
+ },
+ "label_check_not_a_criterion": {
+  "columns": 13,
+  "mislabelled": [
+   {
+    "column_label_from_all_methods_call": "ws-minmax_01",
+    "actual_content": "ws-standardized_any",
+    "label_correct": "False"
+   },
+   {
+    "column_label_from_all_methods_call": "ws-target_01",
+    "actual_content": "ws-minmax_01",
+    "label_correct": "False"
+   },
+   {
+    "column_label_from_all_methods_call": "ws-standardized_any",
+    "actual_content": "ws-target_01",
+    "label_correct": "False"
+   },
+   {
+    "column_label_from_all_methods_call": "geom-minmax_no0",
+    "actual_content": "geom-standardized_no0",
+    "label_correct": "False"
+   },
+   {
+    "column_label_from_all_methods_call": "geom-target_no0",
+    "actual_content": "geom-minmax_no0",
+    "label_correct": "False"
+   },
+   {
+    "column_label_from_all_methods_call": "geom-standardized_no0",
+    "actual_content": "geom-target_no0",
+    "label_correct": "False"
+   },
+   {
+    "column_label_from_all_methods_call": "harm-minmax_no0",
+    "actual_content": "harm-standardized_no0",
+    "label_correct": "False"
+   },
+   {
+    "column_label_from_all_methods_call": "harm-target_no0",
+    "actual_content": "harm-minmax_no0",
+    "label_correct": "False"
+   },
+   {
+    "column_label_from_all_methods_call": "harm-standardized_no0",
+    "actual_content": "harm-target_no0",
+    "label_correct": "False"
+   }
+  ]
+ }
+}

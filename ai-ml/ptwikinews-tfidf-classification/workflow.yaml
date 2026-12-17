@@ -1,0 +1,81 @@
+name: community-ptwikinews-tfidf-v1
+spec:
+  namespace: community-explorer
+  activities:
+    - name: fetch-and-extract-wikinews
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-fcde5466bf836b3a04e8624a1bf8b03848aaee2f08041b5c11ba4f2cf9833a23}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: ["/app/study.py", "extract"]
+    - name: select-and-split-corpus
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [fetch-and-extract-wikinews]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-fcde5466bf836b3a04e8624a1bf8b03848aaee2f08041b5c11ba4f2cf9833a23}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: ["/app/study.py", "split"]
+    - name: train-eval-linear-svc
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [select-and-split-corpus]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-fcde5466bf836b3a04e8624a1bf8b03848aaee2f08041b5c11ba4f2cf9833a23}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: ["/app/study.py", "train", "linear_svc"]
+    - name: train-eval-logreg
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [select-and-split-corpus]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-fcde5466bf836b3a04e8624a1bf8b03848aaee2f08041b5c11ba4f2cf9833a23}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: ["/app/study.py", "train", "logreg"]
+    - name: train-eval-multinomial-nb
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [select-and-split-corpus]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-fcde5466bf836b3a04e8624a1bf8b03848aaee2f08041b5c11ba4f2cf9833a23}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: ["/app/study.py", "train", "multinomial_nb"]
+    - name: train-eval-complement-nb
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [select-and-split-corpus]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-fcde5466bf836b3a04e8624a1bf8b03848aaee2f08041b5c11ba4f2cf9833a23}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: ["/app/study.py", "train", "complement_nb"]
+    - name: aggregate-and-validate
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [fetch-and-extract-wikinews, select-and-split-corpus, train-eval-linear-svc, train-eval-logreg, train-eval-multinomial-nb, train-eval-complement-nb]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-fcde5466bf836b3a04e8624a1bf8b03848aaee2f08041b5c11ba4f2cf9833a23}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: ["/app/study.py", "aggregate"]
+  dataDependencies: []

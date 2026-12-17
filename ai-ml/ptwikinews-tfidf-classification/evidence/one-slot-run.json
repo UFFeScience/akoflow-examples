@@ -1,0 +1,89 @@
+{
+  "activities": [
+    {
+      "activityId": "community-ptwikinews-tfidf-v1-fetch-and-extract-wikinews",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797529912.6656024,
+      "startedAt": 1797529668.2985523,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-ptwikinews-tfidf-v1-select-and-split-corpus",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797529932.498121,
+      "startedAt": 1797529920.7694695,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-ptwikinews-tfidf-v1-train-eval-linear-svc",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797530105.7600372,
+      "startedAt": 1797529945.476346,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-ptwikinews-tfidf-v1-train-eval-logreg",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797530327.482555,
+      "startedAt": 1797530117.6363688,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-ptwikinews-tfidf-v1-train-eval-multinomial-nb",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797530471.2694705,
+      "startedAt": 1797530337.8451848,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-ptwikinews-tfidf-v1-train-eval-complement-nb",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797530613.7093112,
+      "startedAt": 1797530480.8273025,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-ptwikinews-tfidf-v1-aggregate-and-validate",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797530642.1803453,
+      "startedAt": 1797530629.5783162,
+      "status": "completed"
+    }
+  ],
+  "run": {
+    "activityCount": 7,
+    "breakdown": {
+      "computeSeconds": 905.1339025497437,
+      "interferenceSeconds": 0,
+      "overheadSeconds": 0,
+      "queueSeconds": 0,
+      "transferSeconds": 23.986740350723267
+    },
+    "completedActivityCount": 7,
+    "cost": 0,
+    "environmentNames": [
+      "Community Docker \u00b7 4 CPU slots \u00b7 960 MiB each"
+    ],
+    "finishedAt": "2026-12-17T18:04:07Z",
+    "id": "community-ptwikinews-one-slot-v1",
+    "kind": "workflow",
+    "makespanSeconds": 973.8817930221558,
+    "mode": "real",
+    "schedulePlanId": "community-ptwikinews-one-slot-v1",
+    "seed": 0,
+    "startedAt": "2026-12-17T17:43:30Z",
+    "status": "completed",
+    "title": "community-ptwikinews-one-slot-v1",
+    "transferredBytes": 229763551,
+    "workflowId": "community-ptwikinews-tfidf-v1",
+    "workflowName": "community-ptwikinews-tfidf-v1",
+    "workflowVersionId": "community-ptwikinews-tfidf-v1-v1"
+  }
+}

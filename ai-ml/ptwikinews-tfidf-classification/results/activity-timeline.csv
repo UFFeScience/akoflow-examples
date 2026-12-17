@@ -1,0 +1,8 @@
+profile,activity,slot,start_s,finish_s,duration_s
+one-slot,fetch-and-extract-wikinews,0,0.000,244.367,244.367
+one-slot,select-and-split-corpus,0,252.471,264.200,11.729
+one-slot,train-eval-linear-svc,0,277.178,437.461,160.284
+one-slot,train-eval-logreg,0,449.338,659.184,209.846
+one-slot,train-eval-multinomial-nb,0,669.547,802.971,133.424
+one-slot,train-eval-complement-nb,0,812.529,945.411,132.882
+one-slot,aggregate-and-validate,0,961.280,973.882,12.602

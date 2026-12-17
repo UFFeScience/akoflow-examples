@@ -1,0 +1,6 @@
+model,macro_f1,weighted_f1,accuracy,best_param,cv_macro_f1,branch_seconds,branch_peak_rss_mib
+LinearSVC,0.829,0.8938,0.899,"{""C"": 1.0}",0.834,158.371,379.5
+LogisticRegression,0.8248,0.8887,0.8935,"{""C"": 5.0}",0.8283,208.5,419.1
+MultinomialNB,0.7992,0.8594,0.8624,"{""alpha"": 0.1}",0.7926,132.287,390.5
+ComplementNB,0.7521,0.8437,0.859,"{""alpha"": 0.1}",0.7549,131.664,378.7
+Dummy (stratified),0.2048,0.262,0.263,"{""strategy"": ""stratified""}",,131.664,378.7

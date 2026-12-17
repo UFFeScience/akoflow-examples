@@ -1,0 +1,26 @@
+model,category,precision,recall,f1,support
+LinearSVC,"Crime, Direito e Justiça",0.8257,0.9231,0.8717,195
+LinearSVC,Desporto,1.0,0.9883,0.9941,342
+LinearSVC,Economia e negócios,0.8235,0.8596,0.8412,114
+LinearSVC,Política,0.7045,0.4247,0.5299,73
+LinearSVC,Saúde,0.8956,0.9209,0.9081,177
+LogisticRegression,"Crime, Direito e Justiça",0.7948,0.9333,0.8585,195
+LogisticRegression,Desporto,1.0,0.9766,0.9882,342
+LogisticRegression,Economia e negócios,0.8276,0.8421,0.8348,114
+LogisticRegression,Política,0.7045,0.4247,0.5299,73
+LogisticRegression,Saúde,0.9101,0.9153,0.9127,177
+MultinomialNB,"Crime, Direito e Justiça",0.7137,0.9333,0.8089,195
+MultinomialNB,Desporto,1.0,0.9211,0.9589,342
+MultinomialNB,Economia e negócios,0.7698,0.8509,0.8083,114
+MultinomialNB,Política,0.7838,0.3973,0.5273,73
+MultinomialNB,Saúde,0.9167,0.8701,0.8928,177
+ComplementNB,"Crime, Direito e Justiça",0.6895,0.9795,0.8093,195
+ComplementNB,Desporto,1.0,0.9474,0.973,342
+ComplementNB,Economia e negócios,0.8416,0.7456,0.7907,114
+ComplementNB,Política,0.8667,0.1781,0.2955,73
+ComplementNB,Saúde,0.875,0.9096,0.892,177
+Dummy (stratified),"Crime, Direito e Justiça",0.2551,0.2564,0.2558,195
+Dummy (stratified),Desporto,0.3903,0.4006,0.3954,342
+Dummy (stratified),Economia e negócios,0.1504,0.1491,0.1498,114
+Dummy (stratified),Política,0.0526,0.0548,0.0537,73
+Dummy (stratified),Saúde,0.1758,0.1638,0.1696,177

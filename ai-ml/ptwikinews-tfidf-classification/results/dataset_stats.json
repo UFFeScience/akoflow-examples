@@ -1,0 +1,35 @@
+{
+ "single_category_articles": 9749,
+ "paper_ids": 9135,
+ "paper_ids_present": 8984,
+ "paper_coverage": 0.9835,
+ "split_mode": "paper_split_ids",
+ "corpus": 8984,
+ "train": 8083,
+ "test": 901,
+ "train_counts": {
+  "Crime, Direito e Justiça": 1752,
+  "Desporto": 3066,
+  "Economia e negócios": 1015,
+  "Política": 665,
+  "Saúde": 1585
+ },
+ "test_counts": {
+  "Crime, Direito e Justiça": 195,
+  "Desporto": 342,
+  "Economia e negócios": 114,
+  "Política": 73,
+  "Saúde": 177
+ },
+ "id_overlap": 0,
+ "labels": [
+  "Crime, Direito e Justiça",
+  "Desporto",
+  "Economia e negócios",
+  "Política",
+  "Saúde"
+ ],
+ "activity": "select-and-split-corpus",
+ "seconds": 9.56,
+ "peak_rss_mib": 725.4
+}

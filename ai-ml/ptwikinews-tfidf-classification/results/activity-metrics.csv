@@ -1,0 +1,8 @@
+profile,run_id,activity,status,slot,runtime_s,samples,cpu_seconds_estimate,average_cpu_cores,observed_peak_memory_mib
+one-slot,community-ptwikinews-one-slot-v1,fetch-and-extract-wikinews,completed,0,244.367,23,237.805,1.003,157.5
+one-slot,community-ptwikinews-one-slot-v1,select-and-split-corpus,completed,0,11.729,1,0.000,0.000,22.4
+one-slot,community-ptwikinews-one-slot-v1,train-eval-linear-svc,completed,0,160.284,15,152.947,1.004,301.0
+one-slot,community-ptwikinews-one-slot-v1,train-eval-logreg,completed,0,209.846,20,204.929,1.004,331.7
+one-slot,community-ptwikinews-one-slot-v1,train-eval-multinomial-nb,completed,0,133.424,13,130.593,1.004,349.4
+one-slot,community-ptwikinews-one-slot-v1,train-eval-complement-nb,completed,0,132.882,13,130.731,1.003,281.1
+one-slot,community-ptwikinews-one-slot-v1,aggregate-and-validate,completed,0,12.602,1,0.000,0.000,28.3

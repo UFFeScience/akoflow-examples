@@ -1,0 +1,81 @@
+name: community-eegnet-adversarial-bci-v1
+spec:
+  namespace: community-explorer
+  activities:
+    - name: prepare-data
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-854ae41aa288fafac28a4805975301dc5b7c901adafc6195427a4523f63e8f92}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, prepare-data]
+    - name: train-eegnet
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare-data]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-854ae41aa288fafac28a4805975301dc5b7c901adafc6195427a4523f63e8f92}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, train-eegnet]
+    - name: branch-fgsm
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [train-eegnet]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-854ae41aa288fafac28a4805975301dc5b7c901adafc6195427a4523f63e8f92}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, branch, fgsm]
+    - name: branch-pgd
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [train-eegnet]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-854ae41aa288fafac28a4805975301dc5b7c901adafc6195427a4523f63e8f92}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, branch, pgd]
+    - name: branch-deepfool
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [train-eegnet]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-854ae41aa288fafac28a4805975301dc5b7c901adafc6195427a4523f63e8f92}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, branch, deepfool]
+    - name: branch-cw
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [train-eegnet]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-854ae41aa288fafac28a4805975301dc5b7c901adafc6195427a4523f63e8f92}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, branch, cw]
+    - name: aggregate-and-report
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [train-eegnet, branch-fgsm, branch-pgd, branch-deepfool, branch-cw]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-854ae41aa288fafac28a4805975301dc5b7c901adafc6195427a4523f63e8f92}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, aggregate-and-report]
+  dataDependencies: []

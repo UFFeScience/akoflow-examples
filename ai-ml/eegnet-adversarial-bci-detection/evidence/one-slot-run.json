@@ -1,0 +1,89 @@
+{
+  "activities": [
+    {
+      "activityId": "community-eegnet-adversarial-bci-v1-prepare-data",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797545291.9808936,
+      "startedAt": 1797545103.9392085,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-eegnet-adversarial-bci-v1-train-eegnet",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797545837.4495614,
+      "startedAt": 1797545310.7116208,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-eegnet-adversarial-bci-v1-branch-fgsm",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797545895.8588142,
+      "startedAt": 1797545851.65174,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-eegnet-adversarial-bci-v1-branch-pgd",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797546097.0838323,
+      "startedAt": 1797545909.4968429,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-eegnet-adversarial-bci-v1-branch-deepfool",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797546149.65023,
+      "startedAt": 1797546109.3549547,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-eegnet-adversarial-bci-v1-branch-cw",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797546424.7848418,
+      "startedAt": 1797546163.4869847,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-eegnet-adversarial-bci-v1-aggregate-and-report",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797546467.0118952,
+      "startedAt": 1797546455.6522825,
+      "status": "completed"
+    }
+  ],
+  "run": {
+    "activityCount": 7,
+    "breakdown": {
+      "computeSeconds": 1259.5264341831207,
+      "interferenceSeconds": 0,
+      "overheadSeconds": 0,
+      "queueSeconds": 0,
+      "transferSeconds": 68.53610849380493
+    },
+    "completedActivityCount": 7,
+    "cost": 0,
+    "environmentNames": [
+      "Community Docker \u00b7 4 CPU slots \u00b7 960 MiB each"
+    ],
+    "finishedAt": "2026-12-17T22:27:52Z",
+    "id": "community-eegnet-adv-one-slot-v1",
+    "kind": "workflow",
+    "makespanSeconds": 1363.0726866722107,
+    "mode": "real",
+    "schedulePlanId": "community-eegnet-adv-one-slot-v1",
+    "seed": 0,
+    "startedAt": "2026-12-17T21:55:52Z",
+    "status": "completed",
+    "title": "community-eegnet-adv-one-slot-v1",
+    "transferredBytes": 711516943,
+    "workflowId": "community-eegnet-adversarial-bci-v1",
+    "workflowName": "community-eegnet-adversarial-bci-v1",
+    "workflowVersionId": "community-eegnet-adversarial-bci-v1-v1"
+  }
+}

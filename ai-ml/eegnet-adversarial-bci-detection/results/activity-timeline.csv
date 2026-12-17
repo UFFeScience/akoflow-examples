@@ -1,0 +1,8 @@
+profile,activity,slot,start_s,finish_s,duration_s
+one-slot,prepare-data,0,0.000,188.042,188.042
+one-slot,train-eegnet,0,206.772,733.510,526.738
+one-slot,branch-fgsm,0,747.713,791.920,44.207
+one-slot,branch-pgd,0,805.558,993.145,187.587
+one-slot,branch-deepfool,0,1005.416,1045.711,40.295
+one-slot,branch-cw,0,1059.548,1320.846,261.298
+one-slot,aggregate-and-report,0,1351.713,1363.073,11.360

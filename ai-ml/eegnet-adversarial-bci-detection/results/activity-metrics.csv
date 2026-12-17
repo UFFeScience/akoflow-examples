@@ -1,0 +1,8 @@
+profile,run_id,activity,status,slot,runtime_s,samples,cpu_seconds_estimate,average_cpu_cores,observed_peak_memory_mib
+one-slot,community-eegnet-adv-one-slot-v1,prepare-data,completed,0,188.042,13,37.215,0.208,655.4
+one-slot,community-eegnet-adv-one-slot-v1,train-eegnet,completed,0,526.738,48,516.583,0.994,779.2
+one-slot,community-eegnet-adv-one-slot-v1,branch-fgsm,completed,0,44.207,4,29.769,0.923,449.8
+one-slot,community-eegnet-adv-one-slot-v1,branch-pgd,completed,0,187.587,18,182.098,0.986,436.1
+one-slot,community-eegnet-adv-one-slot-v1,branch-deepfool,completed,0,40.295,4,27.121,0.855,447.6
+one-slot,community-eegnet-adv-one-slot-v1,branch-cw,completed,0,261.298,24,252.436,0.995,1139.7
+one-slot,community-eegnet-adv-one-slot-v1,aggregate-and-report,completed,0,11.360,1,0.000,0.000,14.2

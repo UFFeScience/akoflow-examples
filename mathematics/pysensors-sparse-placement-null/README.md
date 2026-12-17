@@ -1,6 +1,6 @@
 # Sparse sensor placement with PySensors: QR sensors against random placement, budget sweep and white-noise null
 
-Hub: [public workflow and run](HUB_URL) · `HUB_URI`
+Hub: [public workflow and run](https://hub.akoflow.com/o/akoflow/community-explorer-issue-1333-pysensors-sparse-placement?version=1) · `akoflow://hub/publications/45eb1e9b-903a-44cc-920c-2dec465c1e1e/versions/1`
 
 ## 1. Overview
 
@@ -12,7 +12,7 @@ A field measured at every point of a grid can often be rebuilt from a few well-p
 
 All fields are **synthetic**.
 
-**Outcome:** every scientific limit fixed in the issue was met. With 12 sensors the error was 0.067 for `SSPOR` and 0.170 on average for random placement. Two results limit that conclusion: with only **4 sensors, random placement was better in 9 of 10 sets**, and the **default settings of `predict()` gave an error of 0.778**, which would fail two of the limits (section 6). The 1-slot versus 2-slot comparison was **not measured**.
+**Outcome:** every scientific limit fixed in the issue was met. With 12 sensors the error was 0.067 for `SSPOR` and 0.170 on average for random placement. Two results limit that conclusion: with only **4 sensors, random placement was better in 9 of 10 sets**, and the **default settings of `predict()` gave an error of 0.778**, which would miss three of the limits (section 6). The 1-slot versus 2-slot comparison was **not measured**.
 
 ![Sensor positions and reconstruction of a held-out snapshot](assets/sensor_locations_2d.png)
 
@@ -43,7 +43,7 @@ Issue: [UFFeScience/akoflow-community-explorer#1333](https://github.com/UFFeScie
 
 ## 4. Run and import
 
-Import the versioned workflow into AkôFlow Desktop from the Hub URI `HUB_URI`. The image is rebuilt from the embedded recipe: `python:3.11-slim-bookworm` pinned by digest, with every Python package pinned in [`requirements.txt`](source/requirements.txt).
+Import the versioned workflow into AkôFlow Desktop from the Hub URI `akoflow://hub/publications/45eb1e9b-903a-44cc-920c-2dec465c1e1e/versions/1`. The image is rebuilt from the embedded recipe: `python:3.11-slim-bookworm` pinned by digest, with every Python package pinned in [`requirements.txt`](source/requirements.txt).
 
 From a checkout with the AkôFlow daemon API available, run [`register-build.sh`](register-build.sh), then [`run.sh`](run.sh), which registers the workflow and plan and runs the preflight; set `AKOFLOW_SUBMIT=1` to submit. Source and recipe: [`source/`](source/). Plan: [`plan-one-slot.yaml`](plan-one-slot.yaml). Build registration: [`evidence/build-registration.json`](evidence/build-registration.json). Prerequisites: Docker, 1 logical CPU, 960 MiB of memory, and network access for the image build only.
 

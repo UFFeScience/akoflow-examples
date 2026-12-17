@@ -1,0 +1,87 @@
+{
+ "synthetic_data": true,
+ "primary_rule": "adaptive",
+ "criteria_primary": {
+  "criterion_1_fcc": true,
+  "criterion_1_bcc": true,
+  "criterion_2_mean_fcc": true,
+  "criterion_2_mean_bcc": true,
+  "criterion_2_sd_fcc": true,
+  "criterion_2_sd_bcc": true,
+  "criterion_2_separation": true,
+  "criterion_3_null": true,
+  "replicates_passing_of_20": {
+   "mean_fcc": 20,
+   "mean_bcc": 20,
+   "sd_fcc": 20,
+   "sd_bcc": 20,
+   "separation": 20,
+   "null": 15
+  }
+ },
+ "criteria_all_rules": {
+  "adaptive": {
+   "criterion_1_fcc": true,
+   "criterion_1_bcc": true,
+   "criterion_2_mean_fcc": true,
+   "criterion_2_mean_bcc": true,
+   "criterion_2_sd_fcc": true,
+   "criterion_2_sd_bcc": true,
+   "criterion_2_separation": true,
+   "criterion_3_null": true,
+   "replicates_passing_of_20": {
+    "mean_fcc": 20,
+    "mean_bcc": 20,
+    "sd_fcc": 20,
+    "sd_bcc": 20,
+    "separation": 20,
+    "null": 15
+   }
+  },
+  "sann": {
+   "criterion_1_fcc": true,
+   "criterion_1_bcc": true,
+   "criterion_2_mean_fcc": true,
+   "criterion_2_mean_bcc": true,
+   "criterion_2_sd_fcc": true,
+   "criterion_2_sd_bcc": true,
+   "criterion_2_separation": true,
+   "criterion_3_null": true,
+   "replicates_passing_of_20": {
+    "mean_fcc": 20,
+    "mean_bcc": 20,
+    "sd_fcc": 20,
+    "sd_bcc": 20,
+    "separation": 20,
+    "null": 20
+   }
+  },
+  "voronoi": {
+   "criterion_1_fcc": true,
+   "criterion_1_bcc": false,
+   "criterion_2_mean_fcc": true,
+   "criterion_2_mean_bcc": true,
+   "criterion_2_sd_fcc": true,
+   "criterion_2_sd_bcc": true,
+   "criterion_2_separation": true,
+   "criterion_3_null": true,
+   "replicates_passing_of_20": {
+    "mean_fcc": 20,
+    "mean_bcc": 20,
+    "sd_fcc": 20,
+    "sd_bcc": 19,
+    "separation": 20,
+    "null": 20
+   }
+  }
+ },
+ "criterion_4_operational": {
+  "finite_outputs": true,
+  "one_vs_two_slots": "not measured"
+ },
+ "max_abs_difference_from_scipy": {
+  "ideal": 4.440892098500626e-16,
+  "sweep": 4.440892098500626e-16,
+  "null": 6.106226635438361e-16
+ }
+}

@@ -1,0 +1,81 @@
+{
+  "activities": [
+    {
+      "activityId": "community-pyscal-steinhardt-order-v1-generate-structures",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797479797.5079947,
+      "startedAt": 1797479790.3442032,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-pyscal-steinhardt-order-v1-ideal-crystals",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797479825.6646914,
+      "startedAt": 1797479822.9612453,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-pyscal-steinhardt-order-v1-thermal-sweep",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797479850.566438,
+      "startedAt": 1797479834.155285,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-pyscal-steinhardt-order-v1-amorphous-null",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797479863.0579052,
+      "startedAt": 1797479858.2631083,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-pyscal-steinhardt-order-v1-aggregate",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797479873.4411132,
+      "startedAt": 1797479871.9977393,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-pyscal-steinhardt-order-v1-render",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797479894.3130534,
+      "startedAt": 1797479885.7436135,
+      "status": "completed"
+    }
+  ],
+  "run": {
+    "activityCount": 6,
+    "breakdown": {
+      "computeSeconds": 41.0860013961792,
+      "interferenceSeconds": 0,
+      "overheadSeconds": 0,
+      "queueSeconds": 0,
+      "transferSeconds": 6.797226905822754
+    },
+    "completedActivityCount": 6,
+    "cost": 0,
+    "environmentNames": [
+      "Community Docker \u00b7 4 CPU slots \u00b7 960 MiB each"
+    ],
+    "finishedAt": "2026-12-17T03:58:17Z",
+    "id": "community-pyscal-one-slot-v1",
+    "kind": "workflow",
+    "makespanSeconds": 103.96885013580322,
+    "mode": "real",
+    "schedulePlanId": "community-pyscal-one-slot-v1",
+    "seed": 0,
+    "startedAt": "2026-12-17T03:53:39Z",
+    "status": "completed",
+    "title": "community-pyscal-one-slot-v1",
+    "transferredBytes": 6811252,
+    "workflowId": "community-pyscal-steinhardt-order-v1",
+    "workflowName": "community-pyscal-steinhardt-order-v1",
+    "workflowVersionId": "community-pyscal-steinhardt-order-v1-v1"
+  }
+}

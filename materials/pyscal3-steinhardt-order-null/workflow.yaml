@@ -1,0 +1,70 @@
+name: community-pyscal-steinhardt-order-v1
+spec:
+  namespace: community-explorer
+  activities:
+    - name: generate-structures
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-0d3f2ceda859f4fb457ab5e5153ce045bb1603f488a773616e9ff20bd80153d7}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, generate]
+    - name: ideal-crystals
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [generate-structures]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-0d3f2ceda859f4fb457ab5e5153ce045bb1603f488a773616e9ff20bd80153d7}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, ideal]
+    - name: thermal-sweep
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [generate-structures]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-0d3f2ceda859f4fb457ab5e5153ce045bb1603f488a773616e9ff20bd80153d7}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, sweep]
+    - name: amorphous-null
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [generate-structures]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-0d3f2ceda859f4fb457ab5e5153ce045bb1603f488a773616e9ff20bd80153d7}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, random-null]
+    - name: aggregate
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [ideal-crystals, thermal-sweep, amorphous-null]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-0d3f2ceda859f4fb457ab5e5153ce045bb1603f488a773616e9ff20bd80153d7}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, aggregate]
+    - name: render
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [generate-structures, ideal-crystals, thermal-sweep, amorphous-null, aggregate]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-0d3f2ceda859f4fb457ab5e5153ce045bb1603f488a773616e9ff20bd80153d7}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, render]
+  dataDependencies: []

@@ -1,0 +1,39 @@
+{
+ "synthetic": true,
+ "seed": 42,
+ "replicates": 20,
+ "crystals": {
+  "fcc": {
+   "a0_angstrom": 4.05,
+   "repetitions": 4,
+   "atoms": 256
+  },
+  "bcc": {
+   "a0_angstrom": 2.87,
+   "repetitions": 5,
+   "atoms": 250
+  }
+ },
+ "sigma_over_a0": [
+  0.0,
+  0.02,
+  0.04,
+  0.06,
+  0.08
+ ],
+ "noise": "Gaussian on each Cartesian coordinate, standard deviation sigma",
+ "null": {
+  "atoms": 256,
+  "density": "equal to ideal FCC",
+  "minimum_distance_over_fcc_nn": 0.7
+ },
+ "orders": [
+  4,
+  6
+ ],
+ "neighbor_rules": {
+  "adaptive": "cutoff='adaptive', package defaults, primary",
+  "sann": "cutoff='sann'",
+  "voronoi": "method='voronoi', face-area weights (voroexp=1)"
+ }
+}

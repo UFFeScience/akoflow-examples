@@ -1,0 +1,81 @@
+{
+  "activities": [
+    {
+      "activityId": "community-implicitmeasures-iat-dscore-null-v1-generate-cohorts",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797491296.33682,
+      "startedAt": 1797491283.8028271,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-implicitmeasures-iat-dscore-null-v1-score-baseline",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797491331.842276,
+      "startedAt": 1797491324.7737665,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-implicitmeasures-iat-dscore-null-v1-error-outlier-sweep",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797491384.3572638,
+      "startedAt": 1797491340.8825564,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-implicitmeasures-iat-dscore-null-v1-null-control",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797491400.058356,
+      "startedAt": 1797491392.7808886,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-implicitmeasures-iat-dscore-null-v1-aggregate-and-validate",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797491414.381592,
+      "startedAt": 1797491412.096348,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-implicitmeasures-iat-dscore-null-v1-render-gallery",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797491431.0320933,
+      "startedAt": 1797491427.506152,
+      "status": "completed"
+    }
+  ],
+  "run": {
+    "activityCount": 6,
+    "breakdown": {
+      "computeSeconds": 76.16586256027222,
+      "interferenceSeconds": 0,
+      "overheadSeconds": 0,
+      "queueSeconds": 0,
+      "transferSeconds": 13.701176404953003
+    },
+    "completedActivityCount": 6,
+    "cost": 0,
+    "environmentNames": [
+      "Community Docker \u00b7 4 CPU slots \u00b7 960 MiB each"
+    ],
+    "finishedAt": "2026-12-17T07:10:34Z",
+    "id": "community-implicitmeasures-one-slot-v1",
+    "kind": "workflow",
+    "makespanSeconds": 147.229266166687,
+    "mode": "real",
+    "schedulePlanId": "community-implicitmeasures-one-slot-v1",
+    "seed": 0,
+    "startedAt": "2026-12-17T07:05:49Z",
+    "status": "completed",
+    "title": "community-implicitmeasures-one-slot-v1",
+    "transferredBytes": 71457951,
+    "workflowId": "community-implicitmeasures-iat-dscore-null-v1",
+    "workflowName": "community-implicitmeasures-iat-dscore-null-v1",
+    "workflowVersionId": "community-implicitmeasures-iat-dscore-null-v1-v1"
+  }
+}

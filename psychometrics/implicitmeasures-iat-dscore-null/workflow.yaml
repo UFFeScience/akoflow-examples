@@ -1,0 +1,70 @@
+name: community-implicitmeasures-iat-dscore-null-v1
+spec:
+  namespace: community-explorer
+  activities:
+    - name: generate-cohorts
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-4f81cb7033d72cd4e48cde5944d35b6efc9d0621b83a7a538d12735c093d488c}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: Rscript
+        arguments: [/app/study.R, generate]
+    - name: score-baseline
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [generate-cohorts]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-4f81cb7033d72cd4e48cde5944d35b6efc9d0621b83a7a538d12735c093d488c}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: Rscript
+        arguments: [/app/study.R, baseline]
+    - name: error-outlier-sweep
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [generate-cohorts]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-4f81cb7033d72cd4e48cde5944d35b6efc9d0621b83a7a538d12735c093d488c}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: Rscript
+        arguments: [/app/study.R, sweep]
+    - name: null-control
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [generate-cohorts]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-4f81cb7033d72cd4e48cde5944d35b6efc9d0621b83a7a538d12735c093d488c}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: Rscript
+        arguments: [/app/study.R, nullctl]
+    - name: aggregate-and-validate
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [score-baseline, error-outlier-sweep, null-control, generate-cohorts]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-4f81cb7033d72cd4e48cde5944d35b6efc9d0621b83a7a538d12735c093d488c}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: Rscript
+        arguments: [/app/study.R, aggregate]
+    - name: render-gallery
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [generate-cohorts, score-baseline, error-outlier-sweep, null-control, aggregate-and-validate]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-4f81cb7033d72cd4e48cde5944d35b6efc9d0621b83a7a538d12735c093d488c}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: Rscript
+        arguments: [/app/study.R, render]
+  dataDependencies: []

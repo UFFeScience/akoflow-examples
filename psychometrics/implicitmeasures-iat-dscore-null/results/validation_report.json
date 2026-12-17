@@ -1,0 +1,54 @@
+{
+  "implicitMeasures_version": "0.2.1",
+  "synthetic_data": true,
+  "all_criteria_pass": true,
+  "criteria": {
+    "C1a_baseline_mean_d_range": {
+      "observed": [0.394392270736473, 0.482277015351513],
+      "tolerance": [0.35, 0.85],
+      "pass": true
+    },
+    "C1b_r_d3_d4": {
+      "observed": 0.994910260222929,
+      "tolerance": 0.95,
+      "pass": true
+    },
+    "C1c_r_d5_d6": {
+      "observed": 0.99441070500084,
+      "tolerance": 0.95,
+      "pass": true
+    },
+    "C1d_min_practice_test_reliability": {
+      "observed": 0.74,
+      "tolerance": 0.7,
+      "pass": true
+    },
+    "C2a_penalty_divergence_perr025": {
+      "observed": 0.086101500276774,
+      "observed_at_perr002": 0.0147862287240289,
+      "tolerance": 0.03,
+      "pass": true
+    },
+    "C2b_all_sweep_means_positive": {
+      "observed": 0.250086165219325,
+      "tolerance": 0,
+      "pass": true
+    },
+    "C3a_null_abs_mean_le_3se": {
+      "observed": 0.568579960098868,
+      "tolerance": 3,
+      "pass": true
+    },
+    "C3b_null_abs_mean_le_008": {
+      "observed": 0.00864462274126288,
+      "tolerance": 0.08,
+      "pass": true
+    },
+    "C3c_null_t_test_p_gt_005": {
+      "observed": 0.570712674189394,
+      "tolerance": 0.05,
+      "pass": true
+    }
+  },
+  "C4_operational": "evaluated outside the workflow from daemon run records (1-slot only; 2-slot not measured)"
+}

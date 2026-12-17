@@ -1,0 +1,16 @@
+{
+  "seed": 20202394,
+  "participants": 120,
+  "trials_per_block": 40,
+  "blocks": ["practice_MappingA", "test_MappingA", "practice_MappingB", "test_MappingB"],
+  "baseline_shift_ms": 150,
+  "shift_sd_ms": 120,
+  "error_correction_ms": 300,
+  "fast_anticipation_rate": 0.02,
+  "p_err_grid": [0.02, 0.08, 0.16, 0.25],
+  "p_out_grid": [0, 0.05],
+  "baseline_p_err": 0.08,
+  "implicitMeasures_version": "0.2.1",
+  "r_version": "R version 4.4.1 (2024-06-14)",
+  "note": "SYNTHETIC ex-Gaussian IAT latencies; MappingB = incompatible mapping; no human-subjects data"
+}

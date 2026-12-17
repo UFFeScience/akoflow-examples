@@ -1,6 +1,6 @@
 # BayesReconPy probabilistic hierarchical reconciliation on M5 store CA_1
 
-Hub v1: [public workflow and run](HUB_URL) · `HUB_URI`
+Hub v1: [public workflow and run](https://hub.akoflow.com/o/akoflow/community-explorer-issue-1396-bayesreconpy-m5-reconciliation?version=1) · `akoflow://hub/publications/21f9e54c-9c09-48c5-ad02-4a25be8d6f32/versions/1`
 
 ## 1. Overview
 
@@ -51,7 +51,7 @@ Each activity runs with one CPU and a 960 MiB limit, single-threaded (`OMP_NUM_T
 
 ## 4. Run and import
 
-Import the versioned workflow into AkôFlow Desktop from the Hub URI `HUB_URI`. The image is rebuilt from the embedded recipe: digest-pinned `python:3.12-slim-bookworm`, `bayesreconpy==0.5.2` and every dependency pinned in [`source/requirements.txt`](source/requirements.txt) (CPU `jax`/`jaxlib` 0.12.1, NumPy 2.5.5, SciPy 1.18.1, matplotlib 3.11.2); [`source/fetch_data.py`](source/fetch_data.py) downloads and verifies the data.
+Import the versioned workflow into AkôFlow Desktop from the Hub URI `akoflow://hub/publications/21f9e54c-9c09-48c5-ad02-4a25be8d6f32/versions/1`. The image is rebuilt from the embedded recipe: digest-pinned `python:3.12-slim-bookworm`, `bayesreconpy==0.5.2` and every dependency pinned in [`source/requirements.txt`](source/requirements.txt) (CPU `jax`/`jaxlib` 0.12.1, NumPy 2.5.5, SciPy 1.18.1, matplotlib 3.11.2); [`source/fetch_data.py`](source/fetch_data.py) downloads and verifies the data.
 
 From a checkout with the AkôFlow daemon API available, [`run.sh`](run.sh) registers the workflow and plan and runs the preflight; set `AKOFLOW_SUBMIT=1` to submit. Source and recipe: [`source/`](source/). Plan: [`plan-one-slot.yaml`](plan-one-slot.yaml). Build registration: [`evidence/build-registration.json`](evidence/build-registration.json). Prerequisites: Docker, internet access during the image build, 1 to 4 logical CPUs and about 1 GiB of free memory per concurrent activity.
 

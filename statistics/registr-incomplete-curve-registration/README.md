@@ -1,6 +1,6 @@
 # Incomplete curve registration with registr: complete vs incomplete, truncation × penalty sweep and phase-aligned null
 
-Hub: HUB_URL · `HUB_URI`
+Hub: https://hub.akoflow.com/o/akoflow/community-explorer-issue-1358-registr-incomplete-registration?version=1 · `akoflow://hub/publications/dbdef9fa-0013-46cc-b7cf-86b8bf47c239/versions/1`
 
 ## 1. Overview
 

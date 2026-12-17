@@ -1,0 +1,20 @@
+{
+ "data_sha256": "67bf2e7c75490f7ad3f76bbce57d49cdc25967cdab607527b94f944863fa14d8",
+ "sha256_match": true,
+ "rows": 6819,
+ "missing_values": 0,
+ "dropped_constant": [
+  "Net Income Flag"
+ ],
+ "active_features": 94,
+ "minority_full": 0.03226,
+ "minority_train": 0.03226,
+ "minority_test": 0.03226,
+ "n_train": 5455,
+ "n_test": 1364,
+ "balancing": "class_weight='balanced' in all learners",
+ "source": "UCI #572 Taiwanese Bankruptcy Prediction (CC BY 4.0) via e-reis/bracis2026@07069b9",
+ "activity": "prepare-dataset",
+ "seconds": 0.539,
+ "peak_rss_mib": 182.6
+}

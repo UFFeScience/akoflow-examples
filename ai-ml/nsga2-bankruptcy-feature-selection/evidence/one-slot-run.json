@@ -1,0 +1,89 @@
+{
+  "activities": [
+    {
+      "activityId": "community-nsga2-bankruptcy-fs-v1-prepare-dataset",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797526464.388169,
+      "startedAt": 1797526446.5610046,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-nsga2-bankruptcy-fs-v1-select-nsga2",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797526776.7480721,
+      "startedAt": 1797526495.8971407,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-nsga2-bankruptcy-fs-v1-select-boruta",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797527242.6097019,
+      "startedAt": 1797526783.7595494,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-nsga2-bankruptcy-fs-v1-select-lasso",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797527288.3908594,
+      "startedAt": 1797527258.1041162,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-nsga2-bankruptcy-fs-v1-select-rfe",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797527415.8636684,
+      "startedAt": 1797527297.5773923,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-nsga2-bankruptcy-fs-v1-evaluate-judges",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797527512.9785836,
+      "startedAt": 1797527429.2879808,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-nsga2-bankruptcy-fs-v1-calibrate-and-report",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797527539.5268502,
+      "startedAt": 1797527524.9311373,
+      "status": "completed"
+    }
+  ],
+  "run": {
+    "activityCount": 7,
+    "breakdown": {
+      "computeSeconds": 1004.3875832557678,
+      "interferenceSeconds": 0,
+      "overheadSeconds": 0,
+      "queueSeconds": 0,
+      "transferSeconds": 9.557332515716553
+    },
+    "completedActivityCount": 7,
+    "cost": 0,
+    "environmentNames": [
+      "Community Docker \u00b7 4 CPU slots \u00b7 960 MiB each"
+    ],
+    "finishedAt": "2026-12-17T17:12:26Z",
+    "id": "community-nsga2-one-slot-v1",
+    "kind": "workflow",
+    "makespanSeconds": 1092.9658455848694,
+    "mode": "real",
+    "schedulePlanId": "community-nsga2-one-slot-v1",
+    "seed": 0,
+    "startedAt": "2026-12-17T16:48:08Z",
+    "status": "completed",
+    "title": "community-nsga2-one-slot-v1",
+    "transferredBytes": 31669651,
+    "workflowId": "community-nsga2-bankruptcy-fs-v1",
+    "workflowName": "community-nsga2-bankruptcy-fs-v1",
+    "workflowVersionId": "community-nsga2-bankruptcy-fs-v1-v1"
+  }
+}

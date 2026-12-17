@@ -1,0 +1,81 @@
+name: community-nsga2-bankruptcy-fs-v1
+spec:
+  namespace: community-explorer
+  activities:
+    - name: prepare-dataset
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-2510e656345168c4c1bb3902f22000cbabb440b142401f2854e01ecb99f53318}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: ["/app/study.py", "prepare"]
+    - name: select-nsga2
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare-dataset]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-2510e656345168c4c1bb3902f22000cbabb440b142401f2854e01ecb99f53318}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: ["/app/study.py", "select", "nsga2"]
+    - name: select-boruta
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare-dataset]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-2510e656345168c4c1bb3902f22000cbabb440b142401f2854e01ecb99f53318}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: ["/app/study.py", "select", "boruta"]
+    - name: select-lasso
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare-dataset]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-2510e656345168c4c1bb3902f22000cbabb440b142401f2854e01ecb99f53318}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: ["/app/study.py", "select", "lasso"]
+    - name: select-rfe
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare-dataset]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-2510e656345168c4c1bb3902f22000cbabb440b142401f2854e01ecb99f53318}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: ["/app/study.py", "select", "rfe"]
+    - name: evaluate-judges
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare-dataset, select-nsga2, select-boruta, select-lasso, select-rfe]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-2510e656345168c4c1bb3902f22000cbabb440b142401f2854e01ecb99f53318}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: ["/app/study.py", "evaluate"]
+    - name: calibrate-and-report
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare-dataset, select-nsga2, evaluate-judges]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-2510e656345168c4c1bb3902f22000cbabb440b142401f2854e01ecb99f53318}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: ["/app/study.py", "report"]
+  dataDependencies: []

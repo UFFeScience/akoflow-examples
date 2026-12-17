@@ -1,0 +1,8 @@
+profile,run_id,activity,status,slot,runtime_s,samples,cpu_seconds_estimate,average_cpu_cores,observed_peak_memory_mib
+one-slot,community-nsga2-one-slot-v1,prepare-dataset,completed,0,17.827,2,3.814,0.373,89.6
+one-slot,community-nsga2-one-slot-v1,select-nsga2,completed,0,280.851,26,270.906,1.004,120.8
+one-slot,community-nsga2-one-slot-v1,select-boruta,completed,0,458.850,43,453.362,1.004,133.9
+one-slot,community-nsga2-one-slot-v1,select-lasso,completed,0,30.287,3,21.033,1.009,114.9
+one-slot,community-nsga2-one-slot-v1,select-rfe,completed,0,118.286,11,107.768,1.006,108.5
+one-slot,community-nsga2-one-slot-v1,evaluate-judges,completed,0,83.691,8,76.728,1.004,137.9
+one-slot,community-nsga2-one-slot-v1,calibrate-and-report,completed,0,14.596,2,10.178,1.004,181.2

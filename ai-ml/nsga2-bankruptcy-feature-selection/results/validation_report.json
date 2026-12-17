@@ -1,0 +1,56 @@
+{
+ "criteria": {
+  "C1_data_split": {
+   "passed": true,
+   "observed": {
+    "sha256_match": true,
+    "rows": 6819,
+    "missing_values": 0,
+    "active_features": 94,
+    "minority_train": 0.03226,
+    "minority_test": 0.03226
+   }
+  },
+  "C2_parsimony": {
+   "passed": false,
+   "observed": {
+    "n_features": 21,
+    "reduction": 0.7766,
+    "best_nsga2_gini": 0.903685,
+    "best_all_features_gini": 0.900861,
+    "retention": 1.0031
+   }
+  },
+  "C3_comparison_calibration": {
+   "passed": true,
+   "observed": {
+    "rows": 20,
+    "all_finite_in_0_1": true,
+    "thresholds": 9,
+    "best_threshold": 0.8,
+    "best_f1": 0.465753,
+    "tp": 17
+   }
+  },
+  "C4_artifacts": {
+   "passed": true,
+   "observed": {
+    "figures": {
+     "pareto_frontier.png": true,
+     "selector_comparison.png": true,
+     "pr_curve.png": true,
+     "confusion_matrix_optimal.png": true,
+     "shap_summary.png": true,
+     "shap_dependence_top1.png": true
+    },
+    "shap": "ok"
+   }
+  }
+ },
+ "all_passed": false,
+ "nsga2_winner": "LightGBM",
+ "reference": "paper: 11 features, Gini 0.873, 96.0% retention, peak F1 near t=0.6",
+ "activity": "calibrate-and-report",
+ "seconds": 8.243,
+ "peak_rss_mib": 273.1
+}

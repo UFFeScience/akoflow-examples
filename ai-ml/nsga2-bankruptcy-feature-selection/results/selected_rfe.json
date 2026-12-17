@@ -1,0 +1,22 @@
+{
+ "selector": "rfe",
+ "n_features": 11,
+ "features": [
+  "Revenue Per Share (Yuan \u00a5)",
+  "Net Value Growth Rate",
+  "Quick Ratio",
+  "Total debt/Total net worth",
+  "Accounts Receivable Turnover",
+  "Average Collection Days",
+  "Revenue per person",
+  "Allocation rate per person",
+  "Quick Assets/Current Liability",
+  "Cash/Current Liability",
+  "Fixed Assets to Assets"
+ ],
+ "estimator": "LogisticRegression(class_weight=balanced)",
+ "n_features_to_select": 11,
+ "activity": "select-rfe",
+ "seconds": 114.294,
+ "peak_rss_mib": 160.6
+}

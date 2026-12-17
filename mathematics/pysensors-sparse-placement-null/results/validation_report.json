@@ -1,0 +1,54 @@
+{
+ "synthetic_data": true,
+ "primary_method": "known_noise",
+ "criterion_1_deterministic": {
+  "passed": true,
+  "abs_diff": 0.0
+ },
+ "criterion_2_advantage_over_random": {
+  "passed": true,
+  "err_sspor": 0.06739507752916722,
+  "err_random_mean": 0.1695806136726777,
+  "improvement": 0.6025779358290781
+ },
+ "criterion_3_budget_sweep": {
+  "passed": true,
+  "errors": {
+   "4": 0.6724577364929416,
+   "8": 0.14369230037474973,
+   "12": 0.06739507752916722,
+   "16": 0.06538884053477408,
+   "24": 0.06277636587986522
+  }
+ },
+ "criterion_4_null_separation": {
+  "passed": true,
+  "err_null": 1.288552211208952,
+  "difference": 1.2211571336797848
+ },
+ "criterion_5_operational": {
+  "finite_outputs": true,
+  "one_vs_two_slots": "not measured"
+ },
+ "floor_rank12_projection": 0.05572703739915955,
+ "sensitivity_all_methods": {
+  "known_noise": {
+   "criterion_2_advantage": true,
+   "criterion_3_sweep": true,
+   "decreases_at_every_step": true,
+   "criterion_4_null": true
+  },
+  "package_default": {
+   "criterion_2_advantage": false,
+   "criterion_3_sweep": true,
+   "decreases_at_every_step": true,
+   "criterion_4_null": false
+  },
+  "unregularized": {
+   "criterion_2_advantage": true,
+   "criterion_3_sweep": true,
+   "decreases_at_every_step": true,
+   "criterion_4_null": true
+  }
+ }
+}

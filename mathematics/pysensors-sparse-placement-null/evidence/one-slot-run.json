@@ -1,0 +1,81 @@
+{
+  "activities": [
+    {
+      "activityId": "community-pysensors-sparse-placement-v1-generate-fields",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797478788.273268,
+      "startedAt": 1797478786.184013,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-pysensors-sparse-placement-v1-sspor-vs-random",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797478809.96166,
+      "startedAt": 1797478801.1833925,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-pysensors-sparse-placement-v1-sensor-budget-sweep",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797478823.9189644,
+      "startedAt": 1797478818.0355804,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-pysensors-sparse-placement-v1-white-noise-null",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797478835.824201,
+      "startedAt": 1797478830.1061375,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-pysensors-sparse-placement-v1-aggregate",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797478847.3650918,
+      "startedAt": 1797478845.9598446,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-pysensors-sparse-placement-v1-render",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797478865.8751113,
+      "startedAt": 1797478859.9940274,
+      "status": "completed"
+    }
+  ],
+  "run": {
+    "activityCount": 6,
+    "breakdown": {
+      "computeSeconds": 29.755301237106323,
+      "interferenceSeconds": 0,
+      "overheadSeconds": 0,
+      "queueSeconds": 0,
+      "transferSeconds": 6.780060529708862
+    },
+    "completedActivityCount": 6,
+    "cost": 0,
+    "environmentNames": [
+      "Community Docker \u00b7 4 CPU slots \u00b7 960 MiB each"
+    ],
+    "finishedAt": "2026-12-17T03:41:08Z",
+    "id": "community-pysensors-one-slot-v1",
+    "kind": "workflow",
+    "makespanSeconds": 79.69109845161438,
+    "mode": "real",
+    "schedulePlanId": "community-pysensors-one-slot-v1",
+    "seed": 0,
+    "startedAt": "2026-12-17T03:36:10Z",
+    "status": "completed",
+    "title": "community-pysensors-one-slot-v1",
+    "transferredBytes": 5727906,
+    "workflowId": "community-pysensors-sparse-placement-v1",
+    "workflowName": "community-pysensors-sparse-placement-v1",
+    "workflowVersionId": "community-pysensors-sparse-placement-v1-v1"
+  }
+}

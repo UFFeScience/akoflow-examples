@@ -1,0 +1,89 @@
+{
+  "activities": [
+    {
+      "activityId": "community-opendataval-tabular-valuation-v1-prepare-dataset",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797519597.3575525,
+      "startedAt": 1797519548.14416,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-opendataval-tabular-valuation-v1-val-knn-shapley",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797519643.7140994,
+      "startedAt": 1797519615.4073431,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-opendataval-tabular-valuation-v1-val-data-oob",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797519695.800711,
+      "startedAt": 1797519677.545242,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-opendataval-tabular-valuation-v1-val-data-banzhaf",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797519723.824319,
+      "startedAt": 1797519707.554839,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-opendataval-tabular-valuation-v1-val-loo-baseline",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797519754.4231591,
+      "startedAt": 1797519735.8671079,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-opendataval-tabular-valuation-v1-evaluate-tasks",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797519784.8354654,
+      "startedAt": 1797519770.2033715,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-opendataval-tabular-valuation-v1-generate-report",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797519802.5397842,
+      "startedAt": 1797519798.3157737,
+      "status": "completed"
+    }
+  ],
+  "run": {
+    "activityCount": 7,
+    "breakdown": {
+      "computeSeconds": 149.45725321769714,
+      "interferenceSeconds": 0,
+      "overheadSeconds": 0,
+      "queueSeconds": 0,
+      "transferSeconds": 10.823169231414795
+    },
+    "completedActivityCount": 7,
+    "cost": 0,
+    "environmentNames": [
+      "Community Docker \u00b7 4 CPU slots \u00b7 960 MiB each"
+    ],
+    "finishedAt": "2026-12-17T15:03:25Z",
+    "id": "community-opendataval-one-slot-v1",
+    "kind": "workflow",
+    "makespanSeconds": 254.3956241607666,
+    "mode": "real",
+    "schedulePlanId": "community-opendataval-one-slot-v1",
+    "seed": 0,
+    "startedAt": "2026-12-17T14:49:11Z",
+    "status": "completed",
+    "title": "community-opendataval-one-slot-v1",
+    "transferredBytes": 419712,
+    "workflowId": "community-opendataval-tabular-valuation-v1",
+    "workflowName": "community-opendataval-tabular-valuation-v1",
+    "workflowVersionId": "community-opendataval-tabular-valuation-v1-v1"
+  }
+}

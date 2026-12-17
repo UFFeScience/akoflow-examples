@@ -1,0 +1,19 @@
+{
+ "dataset": "fried",
+ "openml_id": 901,
+ "rows": 40768,
+ "features": 10,
+ "array_sha256": "0c72f41f2eb99f8c14144e329b9fab50cf0e71bf80bad194da2b1a936c6e1ba6",
+ "source": "https://www.openml.org/d/901",
+ "train": 500,
+ "valid": 200,
+ "test": 500,
+ "noise_rate": 0.2,
+ "random_state": 42,
+ "noisy_train_count": 100,
+ "label_noise": "synthetic (opendataval.mix_labels)",
+ "splits_sha256": "9cfe528cf6a662424c1e42a255b253b05723fa1eb673fc57cf5ce0ffd225d731",
+ "activity": "prepare-dataset",
+ "seconds": 40.261,
+ "peak_rss_mib": 356.6
+}

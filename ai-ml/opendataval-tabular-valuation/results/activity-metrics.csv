@@ -1,0 +1,8 @@
+profile,run_id,activity,status,slot,runtime_s,samples,cpu_seconds_estimate,average_cpu_cores,observed_peak_memory_mib
+one-slot,community-opendataval-one-slot-v1,prepare-dataset,completed,0,49.213,5,8.833,0.209,290.0
+one-slot,community-opendataval-one-slot-v1,val-knn-shapley,completed,0,28.307,1,0.000,0.000,67.4
+one-slot,community-opendataval-one-slot-v1,val-data-oob,completed,0,18.255,2,8.785,0.824,235.1
+one-slot,community-opendataval-one-slot-v1,val-data-banzhaf,completed,0,16.269,2,8.495,0.779,259.9
+one-slot,community-opendataval-one-slot-v1,val-loo-baseline,completed,0,18.556,2,10.245,1.005,271.6
+one-slot,community-opendataval-one-slot-v1,evaluate-tasks,completed,0,14.632,2,10.041,1.000,282.9
+one-slot,community-opendataval-one-slot-v1,generate-report,completed,0,4.224,1,0.000,0.000,36.3

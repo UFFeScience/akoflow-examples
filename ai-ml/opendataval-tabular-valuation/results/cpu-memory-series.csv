@@ -1,0 +1,16 @@
+profile,activity,seconds_since_run_start,cumulative_cpu_seconds_estimate,memory_bytes
+one-slot,prepare-dataset,1.378,0.000,20227031
+one-slot,prepare-dataset,11.937,1.366,50467962
+one-slot,prepare-dataset,22.604,1.526,95745474
+one-slot,prepare-dataset,33.071,4.271,205311180
+one-slot,prepare-dataset,43.616,8.833,304087040
+one-slot,val-knn-shapley,68.254,0.000,70663536
+one-slot,val-data-oob,130.418,0.000,19325255
+one-slot,val-data-oob,141.073,8.785,246520217
+one-slot,val-data-banzhaf,160.279,0.000,61645783
+one-slot,val-data-banzhaf,171.179,8.495,272524902
+one-slot,val-loo-baseline,188.753,0.000,25039994
+one-slot,val-loo-baseline,198.952,10.245,284793241
+one-slot,evaluate-tasks,222.973,0.000,29097984
+one-slot,evaluate-tasks,233.010,10.041,296642150
+one-slot,generate-report,251.076,0.000,38084280

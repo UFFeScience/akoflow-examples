@@ -1,0 +1,81 @@
+name: community-opendataval-tabular-valuation-v1
+spec:
+  namespace: community-explorer
+  activities:
+    - name: prepare-dataset
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-b911429272054999c361cd10369f8ebea3022c8e6ae53f928ea73283ebbf3dd8}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, prepare]
+    - name: val-knn-shapley
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare-dataset]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-b911429272054999c361cd10369f8ebea3022c8e6ae53f928ea73283ebbf3dd8}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, value, knn]
+    - name: val-data-oob
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare-dataset]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-b911429272054999c361cd10369f8ebea3022c8e6ae53f928ea73283ebbf3dd8}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, value, oob]
+    - name: val-data-banzhaf
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare-dataset]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-b911429272054999c361cd10369f8ebea3022c8e6ae53f928ea73283ebbf3dd8}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, value, banzhaf]
+    - name: val-loo-baseline
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare-dataset]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-b911429272054999c361cd10369f8ebea3022c8e6ae53f928ea73283ebbf3dd8}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, value, loo]
+    - name: evaluate-tasks
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare-dataset, val-knn-shapley, val-data-oob, val-data-banzhaf, val-loo-baseline]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-b911429272054999c361cd10369f8ebea3022c8e6ae53f928ea73283ebbf3dd8}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, evaluate]
+    - name: generate-report
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare-dataset, val-knn-shapley, val-data-oob, val-data-banzhaf, val-loo-baseline, evaluate-tasks]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-b911429272054999c361cd10369f8ebea3022c8e6ae53f928ea73283ebbf3dd8}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, report]
+  dataDependencies: []

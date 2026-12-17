@@ -1,0 +1,18 @@
+plan:
+  id: community-opendataval-two-slot-v1
+  workflowVersionId: community-opendataval-tabular-valuation-v1-v1
+  executionScopeId: community-docker-balanced-scope
+  networkTopologyId: community-docker-balanced-topology
+  source: imported
+  algorithm: manual
+  algorithmVersion: "1"
+  objective: custom
+  predicted: {makespanSeconds: 180, cost: 0, feasible: true}
+  assignments:
+    - {id: community-opendataval-two-slot-v1-000, activityId: community-opendataval-tabular-valuation-v1-prepare-dataset, resourceId: community-docker-balanced-slot-0, orderOnResource: 0, priority: 0, metadata: {runtimeId: community-docker-balanced-local}}
+    - {id: community-opendataval-two-slot-v1-001, activityId: community-opendataval-tabular-valuation-v1-val-knn-shapley, resourceId: community-docker-balanced-slot-0, orderOnResource: 1, priority: 1, metadata: {runtimeId: community-docker-balanced-local}}
+    - {id: community-opendataval-two-slot-v1-002, activityId: community-opendataval-tabular-valuation-v1-val-data-oob, resourceId: community-docker-balanced-slot-1, orderOnResource: 0, priority: 2, metadata: {runtimeId: community-docker-balanced-local}}
+    - {id: community-opendataval-two-slot-v1-003, activityId: community-opendataval-tabular-valuation-v1-val-data-banzhaf, resourceId: community-docker-balanced-slot-0, orderOnResource: 2, priority: 3, metadata: {runtimeId: community-docker-balanced-local}}
+    - {id: community-opendataval-two-slot-v1-004, activityId: community-opendataval-tabular-valuation-v1-val-loo-baseline, resourceId: community-docker-balanced-slot-1, orderOnResource: 1, priority: 4, metadata: {runtimeId: community-docker-balanced-local}}
+    - {id: community-opendataval-two-slot-v1-005, activityId: community-opendataval-tabular-valuation-v1-evaluate-tasks, resourceId: community-docker-balanced-slot-0, orderOnResource: 3, priority: 5, metadata: {runtimeId: community-docker-balanced-local}}
+    - {id: community-opendataval-two-slot-v1-006, activityId: community-opendataval-tabular-valuation-v1-generate-report, resourceId: community-docker-balanced-slot-0, orderOnResource: 4, priority: 6, metadata: {runtimeId: community-docker-balanced-local}}

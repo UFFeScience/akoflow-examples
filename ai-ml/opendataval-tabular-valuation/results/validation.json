@@ -1,0 +1,32 @@
+{
+ "C1": {
+  "pass": true,
+  "methods_passing": [
+   "knn_shapley",
+   "data_oob"
+  ],
+  "random_f1": 0.3183183183183183,
+  "f1": {
+   "knn_shapley": 0.5551839464882943,
+   "data_oob": 0.6953125,
+   "data_banzhaf": 0.2956989247311828,
+   "loo": 0.20944558521560575,
+   "random": 0.3183183183183183
+  }
+ },
+ "C2": {
+  "pass": false,
+  "evaluator": "data_oob",
+  "baseline_acc": 0.8100000023841858,
+  "acc_remove_low20": 0.8100000023841858,
+  "acc_remove_high20": 0.7940000295639038,
+  "gap": 0.015999972820281982
+ },
+ "C3": {
+  "pass": true
+ },
+ "C4": {
+  "pass": null,
+  "note": "1-slot reference measured; 2-slot run not measured"
+ }
+}

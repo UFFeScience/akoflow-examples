@@ -1,0 +1,30 @@
+{
+  "checks": [
+    {
+      "id": "C1",
+      "criterion": "d=0: admixture == 0 (<=1e-12) and both layer cohesions > 0 for every seed",
+      "passed": true,
+      "observed": "max |admixture| = 0; min cohesion = 0.3488; cross-layer edges = 0"
+    },
+    {
+      "id": "C2",
+      "criterion": "mean admixture strictly increasing in d (Spearman rho = 1) and mean cohesion lower at d=0.75 than at d=0",
+      "passed": false,
+      "observed": "Spearman rho = 0.9; mean admixture by d = 0.00000, 0.06499, 0.18002, 0.32289, 0.20936; mean cohesion d=0 -> d=0.75: 0.5 -> 0.3953"
+    },
+    {
+      "id": "C3",
+      "criterion": "permuted labels: admixture significantly above undisturbed baseline (p < 0.01 or non-overlapping 95% intervals)",
+      "passed": true,
+      "observed": "permuted admixture mean = 0.4205 (2.5-97.5%: 0.3284-0.5094); undisturbed max = 0; paired Wilcoxon p = 9.537e-07; permuted mean cohesion = 0.2898"
+    },
+    {
+      "id": "C4",
+      "criterion": "all result tables are non-empty (1-slot vs 2-slot identity: not measured, 2-slot not run)",
+      "passed": true,
+      "observed": "5 files"
+    }
+  ],
+  "all_passed": false,
+  "synthetic_data": true
+}

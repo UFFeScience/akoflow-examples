@@ -1,0 +1,81 @@
+{
+  "activities": [
+    {
+      "activityId": "community-archeofrag-refitting-v1-generate",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797489396.2089307,
+      "startedAt": 1797489366.7837696,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-archeofrag-refitting-v1-baseline",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797489407.2326057,
+      "startedAt": 1797489404.914705,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-archeofrag-refitting-v1-sweep",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797489420.1940684,
+      "startedAt": 1797489415.3213809,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-archeofrag-refitting-v1-nullctl",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797489459.6379285,
+      "startedAt": 1797489428.2573752,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-archeofrag-refitting-v1-aggregate",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797489470.6159694,
+      "startedAt": 1797489468.4077132,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-archeofrag-refitting-v1-render",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797489488.6837084,
+      "startedAt": 1797489484.4722219,
+      "status": "completed"
+    }
+  ],
+  "run": {
+    "activityCount": 6,
+    "breakdown": {
+      "computeSeconds": 74.41604542732239,
+      "interferenceSeconds": 0,
+      "overheadSeconds": 0,
+      "queueSeconds": 0,
+      "transferSeconds": 7.045278072357178
+    },
+    "completedActivityCount": 6,
+    "cost": 0,
+    "environmentNames": [
+      "Community Docker \u00b7 4 CPU slots \u00b7 960 MiB each"
+    ],
+    "finishedAt": "2026-12-17T06:38:11Z",
+    "id": "community-archeofrag-one-slot-r1",
+    "kind": "workflow",
+    "makespanSeconds": 121.8999388217926,
+    "mode": "real",
+    "schedulePlanId": "community-archeofrag-one-slot-v1",
+    "seed": 0,
+    "startedAt": "2026-12-17T06:30:58Z",
+    "status": "completed",
+    "title": "community-archeofrag-one-slot-r1",
+    "transferredBytes": 499137,
+    "workflowId": "community-archeofrag-refitting-v1",
+    "workflowName": "community-archeofrag-refitting-v1",
+    "workflowVersionId": "community-archeofrag-refitting-v1-v1"
+  }
+}

@@ -1,0 +1,54 @@
+{
+ "synthetic": true,
+ "domain": [
+  0.0,
+  1.0
+ ],
+ "global_error_tolerance": 1e-08,
+ "max_iterations": 200,
+ "solver_tolerance": 1e-08,
+ "interpolation": "cubic",
+ "baseline_n": 200,
+ "baseline_smoothing": 0.5,
+ "sweep_n": [
+  50,
+  100,
+  200,
+  400
+ ],
+ "sweep_smoothing": [
+  0.3,
+  0.5,
+  0.7
+ ],
+ "diagnostic_n": [
+  6,
+  11,
+  21,
+  41
+ ],
+ "diagnostic": {
+  "cubic": {
+   "solver_tolerance": 1e-11,
+   "global_error_tolerance": 1e-11
+  },
+  "linear": {
+   "solver_tolerance": 1e-08,
+   "global_error_tolerance": 1e-08
+  }
+ },
+ "problems": {
+  "cosine": {
+   "equation": "y' = -int_0^x y(t) dt, y(0) = 1",
+   "exact": "cos(x)"
+  },
+  "sine": {
+   "equation": "y' = 1 - int_0^x y(t) dt, y(0) = 0",
+   "exact": "sin(x)"
+  },
+  "null": {
+   "equation": "y' = -y + c int_0^x y(t) dt, y(0) = 1, c = 0",
+   "exact": "exp(-x)"
+  }
+ }
+}

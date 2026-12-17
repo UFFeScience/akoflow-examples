@@ -1,0 +1,81 @@
+{
+  "activities": [
+    {
+      "activityId": "community-idesolver-volterra-convergence-v1-prepare",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797471675.6620326,
+      "startedAt": 1797471673.867379,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-idesolver-volterra-convergence-v1-volterra-baseline",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797471706.240059,
+      "startedAt": 1797471700.2160647,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-idesolver-volterra-convergence-v1-grid-relaxation-sweep",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797472012.1490242,
+      "startedAt": 1797471713.6067398,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-idesolver-volterra-convergence-v1-zero-kernel-null",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797472021.9796224,
+      "startedAt": 1797472019.7983074,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-idesolver-volterra-convergence-v1-aggregate",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797472032.3029444,
+      "startedAt": 1797472030.9230487,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-idesolver-volterra-convergence-v1-render",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797472051.1084583,
+      "startedAt": 1797472044.2696528,
+      "status": "completed"
+    }
+  ],
+  "run": {
+    "activityCount": 6,
+    "breakdown": {
+      "computeSeconds": 316.7609484195709,
+      "interferenceSeconds": 0,
+      "overheadSeconds": 0,
+      "queueSeconds": 0,
+      "transferSeconds": 6.007757663726807
+    },
+    "completedActivityCount": 6,
+    "cost": 0,
+    "environmentNames": [
+      "Community Docker \u00b7 4 CPU slots \u00b7 960 MiB each"
+    ],
+    "finishedAt": "2026-12-17T01:47:34Z",
+    "id": "community-idesolver-one-slot-v1",
+    "kind": "workflow",
+    "makespanSeconds": 377.24107933044434,
+    "mode": "real",
+    "schedulePlanId": "community-idesolver-one-slot-v1",
+    "seed": 0,
+    "startedAt": "2026-12-17T01:38:33Z",
+    "status": "completed",
+    "title": "community-idesolver-one-slot-v1",
+    "transferredBytes": 141922,
+    "workflowId": "community-idesolver-volterra-convergence-v1",
+    "workflowName": "community-idesolver-volterra-convergence-v1",
+    "workflowVersionId": "community-idesolver-volterra-convergence-v1-v1"
+  }
+}

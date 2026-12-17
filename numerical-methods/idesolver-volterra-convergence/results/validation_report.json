@@ -1,0 +1,129 @@
+{
+ "synthetic_data": true,
+ "criterion_1_baseline_accuracy": {
+  "passed": true,
+  "cosine": {
+   "max_abs_error": 1.321380310725928e-07,
+   "final_global_error": 6.808907220452877e-09,
+   "iterations": 27,
+   "passed": true
+  },
+  "sine": {
+   "max_abs_error": 6.1473494517017e-08,
+   "final_global_error": 7.31467416023519e-09,
+   "iterations": 25,
+   "passed": true
+  }
+ },
+ "criterion_2_grid_convergence": {
+  "passed": false,
+  "smoothing_0.3": {
+   "errors": [
+    1.3180618230190788e-07,
+    1.321111693375343e-07,
+    1.3213009752988114e-07,
+    1.3217007466259645e-07
+   ],
+   "monotonic": false,
+   "observed_order": -0.001205516256185354,
+   "iterations": [
+    15,
+    16,
+    16,
+    16
+   ],
+   "passed": false
+  },
+  "smoothing_0.5": {
+   "errors": [
+    1.318101504610425e-07,
+    1.3213638749842715e-07,
+    1.321380310725928e-07,
+    1.3217807859344788e-07
+   ],
+   "monotonic": false,
+   "observed_order": -0.0012000163812798004,
+   "iterations": [
+    26,
+    26,
+    27,
+    27
+   ],
+   "passed": false
+  },
+  "smoothing_0.7": {
+   "errors": [
+    1.3183672664673907e-07,
+    1.3214531324745593e-07,
+    1.321508664720028e-07,
+    1.3218206440512859e-07
+   ],
+   "monotonic": false,
+   "observed_order": -0.0011305953663526271,
+   "iterations": [
+    49,
+    50,
+    51,
+    52
+   ],
+   "passed": false
+  }
+ },
+ "criterion_3_zero_kernel_null": {
+  "passed": false,
+  "max_abs_error": 7.374291188799731e-08,
+  "iterations": 6,
+  "final_global_error": 7.791809253586661e-09,
+  "accuracy_passed": true,
+  "iterations_passed": false
+ },
+ "criterion_4_operational": {
+  "finite_metrics": true,
+  "in_run_repeat_identical": true,
+  "one_vs_two_slots": "not measured"
+ },
+ "diagnostic_coarse_grids_not_a_criterion": {
+  "cubic": {
+   "n": [
+    6,
+    11,
+    21,
+    41
+   ],
+   "errors": [
+    3.1028887642614578e-06,
+    6.698676080496568e-08,
+    1.234166879804377e-09,
+    1.4392820268938067e-10
+   ],
+   "observed_order": 4.89501917296732,
+   "quadrature_warnings": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "linear": {
+   "n": [
+    6,
+    11,
+    21,
+    41
+   ],
+   "errors": [
+    0.0013946635594044299,
+    0.00035060184556301444,
+    8.754490721052388e-05,
+    2.1952638755817766e-05
+   ],
+   "observed_order": 1.9969875313910492,
+   "quadrature_warnings": [
+    124,
+    551,
+    679,
+    690
+   ]
+  }
+ }
+}

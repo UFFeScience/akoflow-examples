@@ -1,0 +1,81 @@
+{
+  "activities": [
+    {
+      "activityId": "community-pysindy-lorenz-noise-null-v1-prepare",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797472932.4059155,
+      "startedAt": 1797472928.4222734,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-pysindy-lorenz-noise-null-v1-lorenz-benchmark",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797472969.38157,
+      "startedAt": 1797472941.3470657,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-pysindy-lorenz-noise-null-v1-noise-threshold-sweep",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797472991.0252793,
+      "startedAt": 1797472977.3811488,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-pysindy-lorenz-noise-null-v1-shuffled-null",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797473002.0968819,
+      "startedAt": 1797472997.761219,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-pysindy-lorenz-noise-null-v1-aggregate",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797473012.017796,
+      "startedAt": 1797473010.7304652,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-pysindy-lorenz-noise-null-v1-render",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797473030.2298083,
+      "startedAt": 1797473023.2892272,
+      "status": "completed"
+    }
+  ],
+  "run": {
+    "activityCount": 6,
+    "breakdown": {
+      "computeSeconds": 58.2258517742157,
+      "interferenceSeconds": 0,
+      "overheadSeconds": 0,
+      "queueSeconds": 0,
+      "transferSeconds": 6.666731357574463
+    },
+    "completedActivityCount": 6,
+    "cost": 0,
+    "environmentNames": [
+      "Community Docker \u00b7 4 CPU slots \u00b7 960 MiB each"
+    ],
+    "finishedAt": "2026-12-17T02:03:54Z",
+    "id": "community-pysindy-one-slot-v1",
+    "kind": "workflow",
+    "makespanSeconds": 101.80753493309021,
+    "mode": "real",
+    "schedulePlanId": "community-pysindy-one-slot-v1",
+    "seed": 0,
+    "startedAt": "2026-12-17T01:58:54Z",
+    "status": "completed",
+    "title": "community-pysindy-one-slot-v1",
+    "transferredBytes": 4712822,
+    "workflowId": "community-pysindy-lorenz-noise-null-v1",
+    "workflowName": "community-pysindy-lorenz-noise-null-v1",
+    "workflowVersionId": "community-pysindy-lorenz-noise-null-v1-v1"
+  }
+}

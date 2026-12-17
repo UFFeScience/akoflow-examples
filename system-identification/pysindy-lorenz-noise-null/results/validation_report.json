@@ -1,0 +1,52 @@
+{
+ "synthetic_data": true,
+ "criterion_1_exact_support": {
+  "passed": true,
+  "false_positives": 0,
+  "false_negatives": 0
+ },
+ "criterion_2_coefficient_accuracy": {
+  "passed": true,
+  "max_relative_error": 0.0014719615654781304,
+  "r2": 0.9999999828958644,
+  "r2_exact_derivative": 0.9999999842155183
+ },
+ "criterion_3_noise_sweep": {
+  "passed": true,
+  "noise_std": [
+   0.001,
+   0.01,
+   0.05,
+   0.1
+  ],
+  "finite_difference_rmse": [
+   0.0013684056503622784,
+   0.0017410281381534168,
+   0.007825658788304527,
+   0.04218289938879925
+  ],
+  "smoothed_rmse": [
+   0.001665143113776446,
+   0.00098840681161561,
+   0.005695777780206264,
+   0.0037102727033042865
+  ],
+  "monotonic": true,
+  "smoothed_better_at_largest_noise": true
+ },
+ "criterion_4_null_collapse": {
+  "passed": true,
+  "r2": 0.0005594129675798495,
+  "active_terms": 29
+ },
+ "criterion_5_operational": {
+  "finite_metrics": true,
+  "in_run_repeat_identical": true,
+  "one_vs_two_slots": "not measured"
+ },
+ "diagnostic_noise_seeds_not_a_criterion": {
+  "seeds": 20,
+  "monotonic": 10,
+  "smoothed_better": 14
+ }
+}

@@ -1,0 +1,175 @@
+case,equation,term,true_coefficient,fitted_coefficient,relative_error
+noise=0.001;threshold=0.05;FiniteDifference,dx/dt,x,-10.0,-9.999288734256753,7.112657432468694e-05
+noise=0.001;threshold=0.05;FiniteDifference,dx/dt,y,10.0,9.999327712603577,6.722873964228881e-05
+noise=0.001;threshold=0.05;FiniteDifference,dy/dt,x,28.0,27.99270552099095,0.00026051710746610723
+noise=0.001;threshold=0.05;FiniteDifference,dy/dt,y,-1.0,-0.9986308475258803,0.001369152474119728
+noise=0.001;threshold=0.05;FiniteDifference,dy/dt,x z,-1.0,-0.9997927501974784,0.00020724980252162517
+noise=0.001;threshold=0.05;FiniteDifference,dz/dt,z,-2.6666666666666665,-2.6663861749926743,0.00010518437774709177
+noise=0.001;threshold=0.05;FiniteDifference,dz/dt,x y,1.0,0.9998881034106927,0.00011189658930732538
+noise=0.001;threshold=0.05;SmoothedFiniteDifference,dx/dt,x,-10.0,-9.999161706103827,8.382938961730702e-05
+noise=0.001;threshold=0.05;SmoothedFiniteDifference,dx/dt,y,10.0,9.999181378177576,8.186218224235376e-05
+noise=0.001;threshold=0.05;SmoothedFiniteDifference,dy/dt,x,28.0,27.991158381440812,0.00031577209139957825
+noise=0.001;threshold=0.05;SmoothedFiniteDifference,dy/dt,y,-1.0,-0.9981386805530628,0.0018613194469372374
+noise=0.001;threshold=0.05;SmoothedFiniteDifference,dy/dt,x z,-1.0,-0.9997601430398537,0.00023985696014627855
+noise=0.001;threshold=0.05;SmoothedFiniteDifference,dz/dt,z,-2.6666666666666665,-2.6663548799768737,0.00011692000867230545
+noise=0.001;threshold=0.05;SmoothedFiniteDifference,dz/dt,x y,1.0,0.9998787638452685,0.00012123615473147442
+noise=0.001;threshold=0.1;FiniteDifference,dx/dt,x,-10.0,-9.999288734256753,7.112657432468694e-05
+noise=0.001;threshold=0.1;FiniteDifference,dx/dt,y,10.0,9.999327712603577,6.722873964228881e-05
+noise=0.001;threshold=0.1;FiniteDifference,dy/dt,x,28.0,27.99270552099095,0.00026051710746610723
+noise=0.001;threshold=0.1;FiniteDifference,dy/dt,y,-1.0,-0.9986308475258803,0.001369152474119728
+noise=0.001;threshold=0.1;FiniteDifference,dy/dt,x z,-1.0,-0.9997927501974784,0.00020724980252162517
+noise=0.001;threshold=0.1;FiniteDifference,dz/dt,z,-2.6666666666666665,-2.6663861749926743,0.00010518437774709177
+noise=0.001;threshold=0.1;FiniteDifference,dz/dt,x y,1.0,0.9998881034106927,0.00011189658930732538
+noise=0.001;threshold=0.1;SmoothedFiniteDifference,dx/dt,x,-10.0,-9.999161706103827,8.382938961730702e-05
+noise=0.001;threshold=0.1;SmoothedFiniteDifference,dx/dt,y,10.0,9.999181378177576,8.186218224235376e-05
+noise=0.001;threshold=0.1;SmoothedFiniteDifference,dy/dt,x,28.0,27.991158381440812,0.00031577209139957825
+noise=0.001;threshold=0.1;SmoothedFiniteDifference,dy/dt,y,-1.0,-0.9981386805530628,0.0018613194469372374
+noise=0.001;threshold=0.1;SmoothedFiniteDifference,dy/dt,x z,-1.0,-0.9997601430398537,0.00023985696014627855
+noise=0.001;threshold=0.1;SmoothedFiniteDifference,dz/dt,z,-2.6666666666666665,-2.6663548799768737,0.00011692000867230545
+noise=0.001;threshold=0.1;SmoothedFiniteDifference,dz/dt,x y,1.0,0.9998787638452685,0.00012123615473147442
+noise=0.001;threshold=0.5;FiniteDifference,dx/dt,x,-10.0,-9.999288734256753,7.112657432468694e-05
+noise=0.001;threshold=0.5;FiniteDifference,dx/dt,y,10.0,9.999327712603577,6.722873964228881e-05
+noise=0.001;threshold=0.5;FiniteDifference,dy/dt,x,28.0,27.99270552099095,0.00026051710746610723
+noise=0.001;threshold=0.5;FiniteDifference,dy/dt,y,-1.0,-0.9986308475258803,0.001369152474119728
+noise=0.001;threshold=0.5;FiniteDifference,dy/dt,x z,-1.0,-0.9997927501974784,0.00020724980252162517
+noise=0.001;threshold=0.5;FiniteDifference,dz/dt,z,-2.6666666666666665,-2.6663861749926743,0.00010518437774709177
+noise=0.001;threshold=0.5;FiniteDifference,dz/dt,x y,1.0,0.9998881034106927,0.00011189658930732538
+noise=0.001;threshold=0.5;SmoothedFiniteDifference,dx/dt,x,-10.0,-9.999161706103827,8.382938961730702e-05
+noise=0.001;threshold=0.5;SmoothedFiniteDifference,dx/dt,y,10.0,9.999181378177576,8.186218224235376e-05
+noise=0.001;threshold=0.5;SmoothedFiniteDifference,dy/dt,x,28.0,27.991158381440812,0.00031577209139957825
+noise=0.001;threshold=0.5;SmoothedFiniteDifference,dy/dt,y,-1.0,-0.9981386805530628,0.0018613194469372374
+noise=0.001;threshold=0.5;SmoothedFiniteDifference,dy/dt,x z,-1.0,-0.9997601430398537,0.00023985696014627855
+noise=0.001;threshold=0.5;SmoothedFiniteDifference,dz/dt,z,-2.6666666666666665,-2.6663548799768737,0.00011692000867230545
+noise=0.001;threshold=0.5;SmoothedFiniteDifference,dz/dt,x y,1.0,0.9998787638452685,0.00012123615473147442
+noise=0.01;threshold=0.05;FiniteDifference,dx/dt,x,-10.0,-9.998524396863758,0.00014756031362423984
+noise=0.01;threshold=0.05;FiniteDifference,dx/dt,y,10.0,9.998260360286096,0.00017396397139037844
+noise=0.01;threshold=0.05;FiniteDifference,dy/dt,x,28.0,27.991016518484912,0.0003208386255388567
+noise=0.01;threshold=0.05;FiniteDifference,dy/dt,y,-1.0,-0.9977714574890844,0.002228542510915643
+noise=0.01;threshold=0.05;FiniteDifference,dy/dt,x z,-1.0,-0.9997622895388639,0.00023771046113607586
+noise=0.01;threshold=0.05;FiniteDifference,dz/dt,z,-2.6666666666666665,-2.6667384385411137,2.6914452917692344e-05
+noise=0.01;threshold=0.05;FiniteDifference,dz/dt,x y,1.0,1.0000248810208392,2.4881020839195855e-05
+noise=0.01;threshold=0.05;SmoothedFiniteDifference,dx/dt,x,-10.0,-9.998581613471684,0.00014183865283161622
+noise=0.01;threshold=0.05;SmoothedFiniteDifference,dx/dt,y,10.0,9.998059878776772,0.0001940121223228175
+noise=0.01;threshold=0.05;SmoothedFiniteDifference,dy/dt,x,28.0,27.995180502561013,0.00017212490853525862
+noise=0.01;threshold=0.05;SmoothedFiniteDifference,dy/dt,y,-1.0,-0.99957290756853,0.00042709243146998865
+noise=0.01;threshold=0.05;SmoothedFiniteDifference,dy/dt,x z,-1.0,-0.9998406565088227,0.0001593434911772995
+noise=0.01;threshold=0.05;SmoothedFiniteDifference,dz/dt,z,-2.6666666666666665,-2.6663634019499414,0.00011372426877193087
+noise=0.01;threshold=0.05;SmoothedFiniteDifference,dz/dt,x y,1.0,0.9999277040326129,7.229596738711486e-05
+noise=0.01;threshold=0.1;FiniteDifference,dx/dt,x,-10.0,-9.998524396863758,0.00014756031362423984
+noise=0.01;threshold=0.1;FiniteDifference,dx/dt,y,10.0,9.998260360286096,0.00017396397139037844
+noise=0.01;threshold=0.1;FiniteDifference,dy/dt,x,28.0,27.991016518484912,0.0003208386255388567
+noise=0.01;threshold=0.1;FiniteDifference,dy/dt,y,-1.0,-0.9977714574890844,0.002228542510915643
+noise=0.01;threshold=0.1;FiniteDifference,dy/dt,x z,-1.0,-0.9997622895388639,0.00023771046113607586
+noise=0.01;threshold=0.1;FiniteDifference,dz/dt,z,-2.6666666666666665,-2.6667384385411137,2.6914452917692344e-05
+noise=0.01;threshold=0.1;FiniteDifference,dz/dt,x y,1.0,1.0000248810208392,2.4881020839195855e-05
+noise=0.01;threshold=0.1;SmoothedFiniteDifference,dx/dt,x,-10.0,-9.998581613471684,0.00014183865283161622
+noise=0.01;threshold=0.1;SmoothedFiniteDifference,dx/dt,y,10.0,9.998059878776772,0.0001940121223228175
+noise=0.01;threshold=0.1;SmoothedFiniteDifference,dy/dt,x,28.0,27.995180502561013,0.00017212490853525862
+noise=0.01;threshold=0.1;SmoothedFiniteDifference,dy/dt,y,-1.0,-0.99957290756853,0.00042709243146998865
+noise=0.01;threshold=0.1;SmoothedFiniteDifference,dy/dt,x z,-1.0,-0.9998406565088227,0.0001593434911772995
+noise=0.01;threshold=0.1;SmoothedFiniteDifference,dz/dt,z,-2.6666666666666665,-2.6663634019499414,0.00011372426877193087
+noise=0.01;threshold=0.1;SmoothedFiniteDifference,dz/dt,x y,1.0,0.9999277040326129,7.229596738711486e-05
+noise=0.01;threshold=0.5;FiniteDifference,dx/dt,x,-10.0,-9.998524396863758,0.00014756031362423984
+noise=0.01;threshold=0.5;FiniteDifference,dx/dt,y,10.0,9.998260360286096,0.00017396397139037844
+noise=0.01;threshold=0.5;FiniteDifference,dy/dt,x,28.0,27.991016518484912,0.0003208386255388567
+noise=0.01;threshold=0.5;FiniteDifference,dy/dt,y,-1.0,-0.9977714574890844,0.002228542510915643
+noise=0.01;threshold=0.5;FiniteDifference,dy/dt,x z,-1.0,-0.9997622895388639,0.00023771046113607586
+noise=0.01;threshold=0.5;FiniteDifference,dz/dt,z,-2.6666666666666665,-2.6667384385411137,2.6914452917692344e-05
+noise=0.01;threshold=0.5;FiniteDifference,dz/dt,x y,1.0,1.0000248810208392,2.4881020839195855e-05
+noise=0.01;threshold=0.5;SmoothedFiniteDifference,dx/dt,x,-10.0,-9.998581613471684,0.00014183865283161622
+noise=0.01;threshold=0.5;SmoothedFiniteDifference,dx/dt,y,10.0,9.998059878776772,0.0001940121223228175
+noise=0.01;threshold=0.5;SmoothedFiniteDifference,dy/dt,x,28.0,27.995180502561013,0.00017212490853525862
+noise=0.01;threshold=0.5;SmoothedFiniteDifference,dy/dt,y,-1.0,-0.99957290756853,0.00042709243146998865
+noise=0.01;threshold=0.5;SmoothedFiniteDifference,dy/dt,x z,-1.0,-0.9998406565088227,0.0001593434911772995
+noise=0.01;threshold=0.5;SmoothedFiniteDifference,dz/dt,z,-2.6666666666666665,-2.6663634019499414,0.00011372426877193087
+noise=0.01;threshold=0.5;SmoothedFiniteDifference,dz/dt,x y,1.0,0.9999277040326129,7.229596738711486e-05
+noise=0.05;threshold=0.05;FiniteDifference,dx/dt,x,-10.0,-9.97673398312403,0.0023266016875970407
+noise=0.05;threshold=0.05;FiniteDifference,dx/dt,y,10.0,9.980106158732175,0.0019893841267824897
+noise=0.05;threshold=0.05;FiniteDifference,dy/dt,x,28.0,27.970354992068685,0.001058750283261237
+noise=0.05;threshold=0.05;FiniteDifference,dy/dt,y,-1.0,-0.9967782741101205,0.0032217258898794565
+noise=0.05;threshold=0.05;FiniteDifference,dy/dt,x z,-1.0,-0.9992327357154556,0.0007672642845444333
+noise=0.05;threshold=0.05;FiniteDifference,dz/dt,z,-2.6666666666666665,-2.6635672488375173,0.001162281685930966
+noise=0.05;threshold=0.05;FiniteDifference,dz/dt,x y,1.0,0.9991313780180826,0.0008686219819173946
+noise=0.05;threshold=0.05;SmoothedFiniteDifference,dx/dt,x,-10.0,-9.987891379528039,0.0012108620471961372
+noise=0.05;threshold=0.05;SmoothedFiniteDifference,dx/dt,y,10.0,9.98901050504195,0.0010989494958050018
+noise=0.05;threshold=0.05;SmoothedFiniteDifference,dy/dt,x,28.0,27.97406377153926,0.0009262938735978514
+noise=0.05;threshold=0.05;SmoothedFiniteDifference,dy/dt,y,-1.0,-0.9950163340219966,0.004983665978003371
+noise=0.05;threshold=0.05;SmoothedFiniteDifference,dy/dt,x z,-1.0,-0.9993871422993055,0.0006128577006945246
+noise=0.05;threshold=0.05;SmoothedFiniteDifference,dz/dt,1,0.0,-0.052767744255551856,
+noise=0.05;threshold=0.05;SmoothedFiniteDifference,dz/dt,z,-2.6666666666666665,-2.661969460255178,0.0017614524043081947
+noise=0.05;threshold=0.05;SmoothedFiniteDifference,dz/dt,x y,1.0,0.9992121900053901,0.0007878099946099226
+noise=0.05;threshold=0.1;FiniteDifference,dx/dt,x,-10.0,-9.97673398312403,0.0023266016875970407
+noise=0.05;threshold=0.1;FiniteDifference,dx/dt,y,10.0,9.980106158732175,0.0019893841267824897
+noise=0.05;threshold=0.1;FiniteDifference,dy/dt,x,28.0,27.970354992068685,0.001058750283261237
+noise=0.05;threshold=0.1;FiniteDifference,dy/dt,y,-1.0,-0.9967782741101205,0.0032217258898794565
+noise=0.05;threshold=0.1;FiniteDifference,dy/dt,x z,-1.0,-0.9992327357154556,0.0007672642845444333
+noise=0.05;threshold=0.1;FiniteDifference,dz/dt,z,-2.6666666666666665,-2.6635672488375173,0.001162281685930966
+noise=0.05;threshold=0.1;FiniteDifference,dz/dt,x y,1.0,0.9991313780180826,0.0008686219819173946
+noise=0.05;threshold=0.1;SmoothedFiniteDifference,dx/dt,x,-10.0,-9.987891379528039,0.0012108620471961372
+noise=0.05;threshold=0.1;SmoothedFiniteDifference,dx/dt,y,10.0,9.98901050504195,0.0010989494958050018
+noise=0.05;threshold=0.1;SmoothedFiniteDifference,dy/dt,x,28.0,27.97406377153926,0.0009262938735978514
+noise=0.05;threshold=0.1;SmoothedFiniteDifference,dy/dt,y,-1.0,-0.9950163340219966,0.004983665978003371
+noise=0.05;threshold=0.1;SmoothedFiniteDifference,dy/dt,x z,-1.0,-0.9993871422993055,0.0006128577006945246
+noise=0.05;threshold=0.1;SmoothedFiniteDifference,dz/dt,z,-2.6666666666666665,-2.663955802073537,0.0010165742224235719
+noise=0.05;threshold=0.1;SmoothedFiniteDifference,dz/dt,x y,1.0,0.9992128585094473,0.0007871414905527008
+noise=0.05;threshold=0.5;FiniteDifference,dx/dt,x,-10.0,-9.97673398312403,0.0023266016875970407
+noise=0.05;threshold=0.5;FiniteDifference,dx/dt,y,10.0,9.980106158732175,0.0019893841267824897
+noise=0.05;threshold=0.5;FiniteDifference,dy/dt,x,28.0,27.970354992068685,0.001058750283261237
+noise=0.05;threshold=0.5;FiniteDifference,dy/dt,y,-1.0,-0.9967782741101205,0.0032217258898794565
+noise=0.05;threshold=0.5;FiniteDifference,dy/dt,x z,-1.0,-0.9992327357154556,0.0007672642845444333
+noise=0.05;threshold=0.5;FiniteDifference,dz/dt,z,-2.6666666666666665,-2.6635672488375173,0.001162281685930966
+noise=0.05;threshold=0.5;FiniteDifference,dz/dt,x y,1.0,0.9991313780180826,0.0008686219819173946
+noise=0.05;threshold=0.5;SmoothedFiniteDifference,dx/dt,x,-10.0,-9.987891379528039,0.0012108620471961372
+noise=0.05;threshold=0.5;SmoothedFiniteDifference,dx/dt,y,10.0,9.98901050504195,0.0010989494958050018
+noise=0.05;threshold=0.5;SmoothedFiniteDifference,dy/dt,x,28.0,27.97406377153926,0.0009262938735978514
+noise=0.05;threshold=0.5;SmoothedFiniteDifference,dy/dt,y,-1.0,-0.9950163340219966,0.004983665978003371
+noise=0.05;threshold=0.5;SmoothedFiniteDifference,dy/dt,x z,-1.0,-0.9993871422993055,0.0006128577006945246
+noise=0.05;threshold=0.5;SmoothedFiniteDifference,dz/dt,z,-2.6666666666666665,-2.663955802073537,0.0010165742224235719
+noise=0.05;threshold=0.5;SmoothedFiniteDifference,dz/dt,x y,1.0,0.9992128585094473,0.0007871414905527008
+noise=0.1;threshold=0.05;FiniteDifference,dx/dt,x,-10.0,-10.01515757689364,0.0015157576893640723
+noise=0.1;threshold=0.05;FiniteDifference,dx/dt,y,10.0,10.0118079625468,0.001180796254680061
+noise=0.1;threshold=0.05;FiniteDifference,dy/dt,1,0.0,0.11586195564123263,
+noise=0.1;threshold=0.05;FiniteDifference,dy/dt,x,28.0,27.79613618725007,0.007280850455354633
+noise=0.1;threshold=0.05;FiniteDifference,dy/dt,y,-1.0,-0.9279352562314407,0.07206474376855931
+noise=0.1;threshold=0.05;FiniteDifference,dy/dt,x z,-1.0,-0.9958877017046319,0.0041122982953680776
+noise=0.1;threshold=0.05;FiniteDifference,dz/dt,1,0.0,-0.11700183813849424,
+noise=0.1;threshold=0.05;FiniteDifference,dz/dt,z,-2.6666666666666665,-2.6620179293674964,0.0017432764871888051
+noise=0.1;threshold=0.05;FiniteDifference,dz/dt,x y,1.0,0.9994916465688566,0.0005083534311434157
+noise=0.1;threshold=0.05;SmoothedFiniteDifference,dx/dt,x,-10.0,-9.994957279781941,0.000504272021805896
+noise=0.1;threshold=0.05;SmoothedFiniteDifference,dx/dt,y,10.0,9.9948022723305,0.0005197727669500552
+noise=0.1;threshold=0.05;SmoothedFiniteDifference,dy/dt,1,0.0,0.05087657288121857,
+noise=0.1;threshold=0.05;SmoothedFiniteDifference,dy/dt,x,28.0,27.9745335521203,0.0009095159957036104
+noise=0.1;threshold=0.05;SmoothedFiniteDifference,dy/dt,y,-1.0,-0.991387488410536,0.008612511589463967
+noise=0.1;threshold=0.05;SmoothedFiniteDifference,dy/dt,x z,-1.0,-0.9995102026390192,0.0004897973609807593
+noise=0.1;threshold=0.05;SmoothedFiniteDifference,dz/dt,1,0.0,-0.07833106768093882,
+noise=0.1;threshold=0.05;SmoothedFiniteDifference,dz/dt,z,-2.6666666666666665,-2.6643896910797125,0.0008538658451077707
+noise=0.1;threshold=0.05;SmoothedFiniteDifference,dz/dt,x y,1.0,0.9998483378228387,0.000151662177161338
+noise=0.1;threshold=0.1;FiniteDifference,dx/dt,x,-10.0,-10.01515757689364,0.0015157576893640723
+noise=0.1;threshold=0.1;FiniteDifference,dx/dt,y,10.0,10.0118079625468,0.001180796254680061
+noise=0.1;threshold=0.1;FiniteDifference,dy/dt,x,28.0,27.814335060406304,0.006630890699774865
+noise=0.1;threshold=0.1;FiniteDifference,dy/dt,y,-1.0,-0.9306037416617978,0.06939625833820218
+noise=0.1;threshold=0.1;FiniteDifference,dy/dt,x z,-1.0,-0.9962423234005431,0.003757676599456916
+noise=0.1;threshold=0.1;FiniteDifference,dz/dt,1,0.0,-0.11700183813849424,
+noise=0.1;threshold=0.1;FiniteDifference,dz/dt,z,-2.6666666666666665,-2.6620179293674964,0.0017432764871888051
+noise=0.1;threshold=0.1;FiniteDifference,dz/dt,x y,1.0,0.9994916465688566,0.0005083534311434157
+noise=0.1;threshold=0.1;SmoothedFiniteDifference,dx/dt,x,-10.0,-9.994957279781941,0.000504272021805896
+noise=0.1;threshold=0.1;SmoothedFiniteDifference,dx/dt,y,10.0,9.9948022723305,0.0005197727669500552
+noise=0.1;threshold=0.1;SmoothedFiniteDifference,dy/dt,x,28.0,27.982544684163337,0.000623404137023696
+noise=0.1;threshold=0.1;SmoothedFiniteDifference,dy/dt,y,-1.0,-0.9925659373848625,0.00743406261513746
+noise=0.1;threshold=0.1;SmoothedFiniteDifference,dy/dt,x z,-1.0,-0.9996663417366133,0.0003336582633867158
+noise=0.1;threshold=0.1;SmoothedFiniteDifference,dz/dt,z,-2.6666666666666665,-2.667338187679488,0.00025182037980803207
+noise=0.1;threshold=0.1;SmoothedFiniteDifference,dz/dt,x y,1.0,0.9998493360302254,0.0001506639697745893
+noise=0.1;threshold=0.5;FiniteDifference,dx/dt,x,-10.0,-10.01515757689364,0.0015157576893640723
+noise=0.1;threshold=0.5;FiniteDifference,dx/dt,y,10.0,10.0118079625468,0.001180796254680061
+noise=0.1;threshold=0.5;FiniteDifference,dy/dt,x,28.0,27.814335060406304,0.006630890699774865
+noise=0.1;threshold=0.5;FiniteDifference,dy/dt,y,-1.0,-0.9306037416617978,0.06939625833820218
+noise=0.1;threshold=0.5;FiniteDifference,dy/dt,x z,-1.0,-0.9962423234005431,0.003757676599456916
+noise=0.1;threshold=0.5;FiniteDifference,dz/dt,z,-2.6666666666666665,-2.6664219493898207,9.176897881718604e-05
+noise=0.1;threshold=0.5;FiniteDifference,dz/dt,x y,1.0,0.999493120700522,0.0005068792994780136
+noise=0.1;threshold=0.5;SmoothedFiniteDifference,dx/dt,x,-10.0,-9.994957279781941,0.000504272021805896
+noise=0.1;threshold=0.5;SmoothedFiniteDifference,dx/dt,y,10.0,9.9948022723305,0.0005197727669500552
+noise=0.1;threshold=0.5;SmoothedFiniteDifference,dy/dt,x,28.0,27.982544684163337,0.000623404137023696
+noise=0.1;threshold=0.5;SmoothedFiniteDifference,dy/dt,y,-1.0,-0.9925659373848625,0.00743406261513746
+noise=0.1;threshold=0.5;SmoothedFiniteDifference,dy/dt,x z,-1.0,-0.9996663417366133,0.0003336582633867158
+noise=0.1;threshold=0.5;SmoothedFiniteDifference,dz/dt,z,-2.6666666666666665,-2.667338187679488,0.00025182037980803207
+noise=0.1;threshold=0.5;SmoothedFiniteDifference,dz/dt,x y,1.0,0.9998493360302254,0.0001506639697745893

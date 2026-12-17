@@ -1,6 +1,6 @@
 # Sampling 2D densities with lintsampler: grid and tree fidelity, resolution sweep and uniform null
 
-Hub: [public workflow and run](HUB_URL) · `HUB_URI`
+Hub: [public workflow and run](https://hub.akoflow.com/o/akoflow/community-explorer-issue-1349-lintsampler-pdf-grid-convergence?version=1) · `akoflow://hub/publications/fcb12a2d-1019-447b-b5fd-9e20ce2665b2/versions/1`
 
 ## 1. Overview
 
@@ -41,7 +41,7 @@ Issue: [UFFeScience/akoflow-community-explorer#1349](https://github.com/UFFeScie
 
 ## 4. Run and import
 
-Import the versioned workflow into AkôFlow Desktop from the Hub URI `HUB_URI`. The image is rebuilt from the embedded recipe: `python:3.11-slim-bookworm` pinned by digest, `lintsampler` 1.0.1, `numpy` 1.26.4, `scipy` 1.11.4, `matplotlib` 3.7.5.
+Import the versioned workflow into AkôFlow Desktop from the Hub URI `akoflow://hub/publications/fcb12a2d-1019-447b-b5fd-9e20ce2665b2/versions/1`. The image is rebuilt from the embedded recipe: `python:3.11-slim-bookworm` pinned by digest, `lintsampler` 1.0.1, `numpy` 1.26.4, `scipy` 1.11.4, `matplotlib` 3.7.5.
 
 From a checkout with the AkôFlow daemon API available, run `register-build.sh`, then [`run.sh`](run.sh), which registers the workflow and plan and runs the preflight; set `AKOFLOW_SUBMIT=1` to submit. Source and recipe: [`source/`](source/). Plans: [`plan-one-slot.yaml`](plan-one-slot.yaml) and [`plan-two-slot.yaml`](plan-two-slot.yaml) (the 2-slot plan was not run). Build registration: [`evidence/build-registration.json`](evidence/build-registration.json). Prerequisites: Docker, 1 logical CPU, about 200 MiB of free memory, and network access for the image build only.
 

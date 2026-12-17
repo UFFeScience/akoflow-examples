@@ -1,6 +1,6 @@
 # OpenDataVal data valuation on the noisy `fried` tabular benchmark
 
-Hub v1: [public workflow and run](HUB_URL) · `HUB_URI`
+Hub v1: [public workflow and run](https://hub.akoflow.com/o/akoflow/community-explorer-issue-1388-opendataval-tabular-valuation?version=1) · `akoflow://hub/publications/f9b098ee-b3b3-4db7-ac34-1430cbe64323/versions/1`
 
 ## 1. Overview
 
@@ -44,7 +44,7 @@ Each activity runs with one CPU, `OMP_NUM_THREADS=1` and a 960 MiB limit, withou
 
 ## 4. Run and import
 
-Import the versioned workflow into AkôFlow Desktop from the Hub URI `HUB_URI`. The image is rebuilt from the embedded recipe: digest-pinned `python:3.11-slim-bookworm`, CPU-only `torch` 2.1.2, `opendataval` 1.3.0, `numpy` 1.25.2, `pandas` 1.5.3, `scikit-learn` 1.3.2, `matplotlib` 3.8.4. The `fried` data are downloaded once during image preparation.
+Import the versioned workflow into AkôFlow Desktop from the Hub URI `akoflow://hub/publications/f9b098ee-b3b3-4db7-ac34-1430cbe64323/versions/1`. The image is rebuilt from the embedded recipe: digest-pinned `python:3.11-slim-bookworm`, CPU-only `torch` 2.1.2, `opendataval` 1.3.0, `numpy` 1.25.2, `pandas` 1.5.3, `scikit-learn` 1.3.2, `matplotlib` 3.8.4. The `fried` data are downloaded once during image preparation.
 
 From a checkout with the AkôFlow daemon API available, [`run.sh`](run.sh) registers the workflow and plan and runs the preflight; set `AKOFLOW_SUBMIT=1` to submit. Source and recipe: [`source/`](source/). Plans: [`plan-one-slot.yaml`](plan-one-slot.yaml), [`plan-two-slot.yaml`](plan-two-slot.yaml). Build registration: [`evidence/build-registration.json`](evidence/build-registration.json). Prerequisites: Docker, 1 to 4 logical CPUs and about 1 GiB of free memory per concurrent activity.
 

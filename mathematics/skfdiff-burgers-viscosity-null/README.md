@@ -1,6 +1,6 @@
 # Viscous Burgers' equation with skfdiff: exact benchmark, viscosity sweep and linear-diffusion null
 
-Hub: [public workflow and run](HUB_URL) · `HUB_URI`
+Hub: [public workflow and run](https://hub.akoflow.com/o/akoflow/community-explorer-issue-1341-skfdiff-burgers-viscosity?version=1) · `akoflow://hub/publications/f9a11a49-0b50-48bb-a21d-47dd03b840d4/versions/1`
 
 ![Wave steepening at viscosity 0.05, numerical and exact profiles, and error](assets/burgers_benchmark_profile.png)
 
@@ -46,7 +46,7 @@ All inputs are **synthetic**.
 
 ## 4. Run and import
 
-Import the versioned workflow into AkôFlow Desktop from the Hub URI `HUB_URI`. The image is rebuilt from the embedded recipe: `python:3.10-slim` pinned by digest, with every runtime Python package pinned in [`requirements.txt`](source/requirements.txt).
+Import the versioned workflow into AkôFlow Desktop from the Hub URI `akoflow://hub/publications/f9a11a49-0b50-48bb-a21d-47dd03b840d4/versions/1`. The image is rebuilt from the embedded recipe: `python:3.10-slim` pinned by digest, with every runtime Python package pinned in [`requirements.txt`](source/requirements.txt).
 
 From a checkout with the AkôFlow daemon API available, run [`register-build.sh`](register-build.sh), then [`run.sh`](run.sh), which registers the workflow and plan and runs the preflight; set `AKOFLOW_SUBMIT=1` to submit. Source and recipe: [`source/`](source/). Plan: [`plan-one-slot.yaml`](plan-one-slot.yaml). Build registration: [`evidence/build-registration.json`](evidence/build-registration.json).
 

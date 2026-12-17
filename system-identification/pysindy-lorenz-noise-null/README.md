@@ -1,6 +1,6 @@
 # Lorenz equation discovery with PySINDy: noise and threshold sweep, time-shuffled null
 
-Hub: [public workflow and run](HUB_URL) · `HUB_URI`
+Hub: [public workflow and run](https://hub.akoflow.com/o/akoflow/community-explorer-issue-1347-pysindy-lorenz-noise-null?version=1) · `akoflow://hub/publications/d95d30d9-e0d5-4466-9743-070f2b91718d/versions/1`
 
 ## 1. Overview
 
@@ -43,7 +43,7 @@ Issue: [UFFeScience/akoflow-community-explorer#1347](https://github.com/UFFeScie
 
 ## 4. Run and import
 
-Import the versioned workflow into AkôFlow Desktop from the Hub URI `HUB_URI`. The image is rebuilt from the embedded recipe: `python:3.11-slim-bookworm` pinned by digest, `pysindy` 2.1.0, `numpy` 2.4.6, `scipy` 1.17.1, `scikit-learn` 1.9.1, `matplotlib` 3.11.2.
+Import the versioned workflow into AkôFlow Desktop from the Hub URI `akoflow://hub/publications/d95d30d9-e0d5-4466-9743-070f2b91718d/versions/1`. The image is rebuilt from the embedded recipe: `python:3.11-slim-bookworm` pinned by digest, `pysindy` 2.1.0, `numpy` 2.4.6, `scipy` 1.17.1, `scikit-learn` 1.9.1, `matplotlib` 3.11.2.
 
 From a checkout with the AkôFlow daemon API available, run [`register-build.sh`](register-build.sh), then [`run.sh`](run.sh), which registers the workflow and plan and runs the preflight; set `AKOFLOW_SUBMIT=1` to submit. Source and recipe: [`source/`](source/). Plan: [`plan-one-slot.yaml`](plan-one-slot.yaml). Build registration: [`evidence/build-registration.json`](evidence/build-registration.json). Prerequisites: Docker, 1 logical CPU, about 200 MiB of free memory, and network access for the image build only.
 

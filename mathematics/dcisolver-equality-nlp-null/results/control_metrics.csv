@@ -1,0 +1,10 @@
+problem,start_point,status,primal_residual,dual_residual,final_radius_squared,solution_error,iterations,evaluations
+infeasible_circles,1.0 0.5,infeasible,1.5,8.881784197e-16,2.5,NaN,0,21
+infeasible_circles,0.3 0.2,infeasible,1.5,0,2.5,NaN,0,21
+infeasible_circles,3.0 1.0,infeasible,1.5,4.440892099e-16,2.5,NaN,0,24
+infeasible_circles,-2.0 2.0,infeasible,1.5,4.440892099e-16,2.5,NaN,0,23
+infeasible_circles,0.0 0.0,exception: outside of the trust region: ‖x‖²=    NaN; Δ²=1.0e+00,4,NaN,NaN,NaN,-1,-1
+unconstrained_quadratic_2,zeros,first_order,0,4.440892099e-16,NaN,0,1,8
+unconstrained_quadratic_10,zeros,first_order,0,8.881784197e-16,NaN,6.938893904e-17,1,8
+unconstrained_quadratic_50,zeros,first_order,0,3.552713679e-15,NaN,3.469446952e-17,1,8
+unconstrained_quadratic_100,zeros,first_order,0,3.552713679e-15,NaN,1.387778781e-17,1,8

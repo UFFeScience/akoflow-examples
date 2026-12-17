@@ -1,0 +1,6 @@
+criterion,limit,observed,passed
+baseline_kkt_and_objective,first_order and all three <= 1e-6,worst primal 7.607966479e-08 / dual 1.456488465e-06 / objective 3.995547301,false
+tolerance_sweep,residual <= 10 atol; non-increasing; lower at 1e-9,10 failing problem-residual pairs,false
+infeasible_control,not first_order and primal >= 0.5,infeasible / 1.5,true
+unconstrained_control,first_order and solution error <= 1e-8,first_order / 6.938893904e-17,true
+one_vs_two_slots,<= 1e-10,not measured,not measured

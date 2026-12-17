@@ -1,0 +1,81 @@
+{
+  "activities": [
+    {
+      "activityId": "community-dcisolver-nlp-v2-generate",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797487473.6914396,
+      "startedAt": 1797487332.380772,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-dcisolver-nlp-v2-baseline",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797487644.897918,
+      "startedAt": 1797487483.3047905,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-dcisolver-nlp-v2-sweep",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797487821.438981,
+      "startedAt": 1797487654.2315872,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-dcisolver-nlp-v2-controls",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797487944.7080936,
+      "startedAt": 1797487835.7869093,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-dcisolver-nlp-v2-aggregate",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797487966.3255577,
+      "startedAt": 1797487954.094346,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-dcisolver-nlp-v2-render",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797487991.1582575,
+      "startedAt": 1797487980.9314032,
+      "status": "completed"
+    }
+  ],
+  "run": {
+    "activityCount": 6,
+    "breakdown": {
+      "computeSeconds": 601.4904391765594,
+      "interferenceSeconds": 0,
+      "overheadSeconds": 0,
+      "queueSeconds": 0,
+      "transferSeconds": 7.6693267822265625
+    },
+    "completedActivityCount": 6,
+    "cost": 0,
+    "environmentNames": [
+      "Community Docker \u00b7 4 CPU slots \u00b7 960 MiB each"
+    ],
+    "finishedAt": "2026-12-17T06:13:14Z",
+    "id": "community-dcisolver-one-slot-r2",
+    "kind": "workflow",
+    "makespanSeconds": 658.777485370636,
+    "mode": "real",
+    "schedulePlanId": "community-dcisolver-one-slot-v2",
+    "seed": 0,
+    "startedAt": "2026-12-17T05:50:21Z",
+    "status": "completed",
+    "title": "community-dcisolver-one-slot-r2",
+    "transferredBytes": 23672,
+    "workflowId": "community-dcisolver-nlp-v2",
+    "workflowName": "community-dcisolver-nlp-v2",
+    "workflowVersionId": "community-dcisolver-nlp-v2-v1"
+  }
+}

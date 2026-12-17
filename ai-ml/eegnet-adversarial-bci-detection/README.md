@@ -1,6 +1,6 @@
 # EEGNet adversarial robustness and classical detectors on BCI Competition IV 2a
 
-Hub v1: [public workflow and run](HUB_URL) · `HUB_URI`
+Hub v1: [public workflow and run](https://hub.akoflow.com/o/akoflow/community-explorer-issue-1395-eegnet-adversarial-bci-detection?version=1) · `akoflow://hub/publications/7d280518-bcad-4dfe-af5b-7a9805e0fda4/versions/1`
 
 ## 1. Overview
 
@@ -47,7 +47,7 @@ Each activity runs with one CPU and a 960 MiB limit, single-threaded (`OMP_NUM_T
 
 ## 4. Run and import
 
-Import the versioned workflow into AkôFlow Desktop from the Hub URI `HUB_URI`. The image is rebuilt from the embedded recipe: digest-pinned `python:3.10-slim-bookworm`, CPU `torch` 2.4.1, `moabb` 1.1.1, `braindecode` 0.7, `foolbox` 3.3.4, `scikit-learn` 1.5.2, `matplotlib` 3.8.4, `numpy` 1.26.4, `scipy` 1.11.4, `pandas` 1.5.3.
+Import the versioned workflow into AkôFlow Desktop from the Hub URI `akoflow://hub/publications/7d280518-bcad-4dfe-af5b-7a9805e0fda4/versions/1`. The image is rebuilt from the embedded recipe: digest-pinned `python:3.10-slim-bookworm`, CPU `torch` 2.4.1, `moabb` 1.1.1, `braindecode` 0.7, `foolbox` 3.3.4, `scikit-learn` 1.5.2, `matplotlib` 3.8.4, `numpy` 1.26.4, `scipy` 1.11.4, `pandas` 1.5.3.
 
 From a checkout with the AkôFlow daemon API available, [`run.sh`](run.sh) registers the workflow and plan and runs the preflight; set `AKOFLOW_SUBMIT=1` to submit. Source and recipe: [`source/`](source/). Plan: [`plan-one-slot.yaml`](plan-one-slot.yaml). Build registration: [`evidence/build-registration.json`](evidence/build-registration.json). Prerequisites: Docker, internet access for `prepare-data`, 1 to 4 logical CPUs and about 1.2 GiB of free memory per concurrent activity.
 

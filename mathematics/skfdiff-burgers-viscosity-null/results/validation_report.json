@@ -1,0 +1,56 @@
+{
+ "synthetic_data": true,
+ "criteria": {
+  "1_benchmark_error": {
+   "observed": 0.00045298340817470515,
+   "limit": "< 1e-2",
+   "passed": true
+  },
+  "1_mass_change": {
+   "observed": 1.7763568394002505e-15,
+   "limit": "< 1e-4",
+   "passed": true
+  },
+  "2_peak_gradient_smallest_increase": {
+   "observed": 1.0733055004467666,
+   "limit": "> 0 as nu falls",
+   "passed": true
+  },
+  "2_energy_decreases_for_every_nu": {
+   "observed": 0.9704941313699347,
+   "limit": "< 1 and monotone",
+   "passed": true
+  },
+  "3_null_error": {
+   "observed": 5.020221279466401e-06,
+   "limit": "< 5e-3",
+   "passed": true
+  },
+  "3_null_high_mode_energy": {
+   "observed": 1.9011325214422957e-31,
+   "limit": "< 1e-6",
+   "passed": true
+  },
+  "4_outputs_finite": {
+   "observed": 1.0,
+   "limit": "all finite",
+   "passed": true
+  }
+ },
+ "one_vs_two_slots": "not measured",
+ "benchmark": {
+  "nu": 0.05,
+  "relative_l2_error": 0.00045298340817470515,
+  "max_abs_error": 0.003213289864317348,
+  "initial_mass": 6.283185307179586,
+  "max_abs_mass_change": 1.7763568394002505e-15,
+  "steps": 100
+ },
+ "null": {
+  "nu": 0.1,
+  "relative_l2_error": 5.020221279466401e-06,
+  "max_high_mode_energy_fraction": 1.9011325214422957e-31,
+  "fitted_decay_rate": 0.09999497979132199,
+  "positive_control_burgers_high_mode_fraction": 0.14205284630980325
+ }
+}

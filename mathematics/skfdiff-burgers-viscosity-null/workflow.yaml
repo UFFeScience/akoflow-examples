@@ -1,0 +1,70 @@
+name: community-skfdiff-burgers-viscosity-v1
+spec:
+  namespace: community-explorer
+  activities:
+    - name: generate-inputs
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-1cd0fc14b0a501510d2c767c9f3613edfd691c6debc694bdaab6f5a96af4a876}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, generate]
+    - name: burgers-benchmark
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [generate-inputs]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-1cd0fc14b0a501510d2c767c9f3613edfd691c6debc694bdaab6f5a96af4a876}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, benchmark]
+    - name: viscosity-sweep
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [generate-inputs]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-1cd0fc14b0a501510d2c767c9f3613edfd691c6debc694bdaab6f5a96af4a876}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, sweep]
+    - name: diffusion-null
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [generate-inputs]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-1cd0fc14b0a501510d2c767c9f3613edfd691c6debc694bdaab6f5a96af4a876}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, diffusion-null]
+    - name: aggregate
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [burgers-benchmark, viscosity-sweep, diffusion-null]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-1cd0fc14b0a501510d2c767c9f3613edfd691c6debc694bdaab6f5a96af4a876}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, aggregate]
+    - name: render
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [generate-inputs, burgers-benchmark, viscosity-sweep, diffusion-null, aggregate]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-1cd0fc14b0a501510d2c767c9f3613edfd691c6debc694bdaab6f5a96af4a876}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, render]
+  dataDependencies: []

@@ -1,0 +1,81 @@
+{
+  "activities": [
+    {
+      "activityId": "community-skfdiff-burgers-viscosity-v1-generate-inputs",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797481202.9190016,
+      "startedAt": 1797481193.3077838,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-skfdiff-burgers-viscosity-v1-burgers-benchmark",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797481274.5954187,
+      "startedAt": 1797481213.865653,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-skfdiff-burgers-viscosity-v1-viscosity-sweep",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797481367.7424881,
+      "startedAt": 1797481280.8967667,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-skfdiff-burgers-viscosity-v1-diffusion-null",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797481385.5885813,
+      "startedAt": 1797481376.4632647,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-skfdiff-burgers-viscosity-v1-aggregate",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797481395.599867,
+      "startedAt": 1797481394.2472813,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-skfdiff-burgers-viscosity-v1-render",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797481415.6092894,
+      "startedAt": 1797481407.926738,
+      "status": "completed"
+    }
+  ],
+  "run": {
+    "activityCount": 6,
+    "breakdown": {
+      "computeSeconds": 175.34715867042542,
+      "interferenceSeconds": 0,
+      "overheadSeconds": 0,
+      "queueSeconds": 0,
+      "transferSeconds": 6.1873204708099365
+    },
+    "completedActivityCount": 6,
+    "cost": 0,
+    "environmentNames": [
+      "Community Docker \u00b7 4 CPU slots \u00b7 960 MiB each"
+    ],
+    "finishedAt": "2026-12-17T04:23:40Z",
+    "id": "community-skfdiff-one-slot-v1",
+    "kind": "workflow",
+    "makespanSeconds": 222.3015055656433,
+    "mode": "real",
+    "schedulePlanId": "community-skfdiff-one-slot-v1",
+    "seed": 0,
+    "startedAt": "2026-12-17T04:15:21Z",
+    "status": "completed",
+    "title": "community-skfdiff-one-slot-v1",
+    "transferredBytes": 966537,
+    "workflowId": "community-skfdiff-burgers-viscosity-v1",
+    "workflowName": "community-skfdiff-burgers-viscosity-v1",
+    "workflowVersionId": "community-skfdiff-burgers-viscosity-v1-v1"
+  }
+}

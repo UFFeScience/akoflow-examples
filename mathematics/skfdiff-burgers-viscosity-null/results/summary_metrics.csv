@@ -1,0 +1,8 @@
+criterion,observed,limit,passed
+1_benchmark_error,0.00045298340817470515,< 1e-2,1
+1_mass_change,1.7763568394002505e-15,< 1e-4,1
+2_peak_gradient_smallest_increase,1.0733055004467666,> 0 as nu falls,1
+2_energy_decreases_for_every_nu,0.9704941313699347,< 1 and monotone,1
+3_null_error,5.020221279466401e-06,< 5e-3,1
+3_null_high_mode_energy,1.9011325214422957e-31,< 1e-6,1
+4_outputs_finite,1.0,all finite,1

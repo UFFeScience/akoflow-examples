@@ -1,0 +1,56 @@
+{
+ "synthetic": true,
+ "domain": "periodic, 0 <= x < 2*pi",
+ "points": 256,
+ "t_end": 1.0,
+ "dt": 0.01,
+ "scheme": "RODASPR, fixed step",
+ "space": "centered differences, second order",
+ "benchmark": {
+  "nu": 0.05,
+  "offset": 1.0,
+  "initial": "1 + sin(x)"
+ },
+ "sweep": {
+  "nu": [
+   0.01,
+   0.05,
+   0.1,
+   0.2
+  ],
+  "offset": 0.0,
+  "initial": "sin(x)",
+  "extended_t_end": 3.0,
+  "extended_points": [
+   256,
+   1024
+  ]
+ },
+ "null": {
+  "nu": 0.1,
+  "initial": "sin(x)"
+ },
+ "grid_convergence_points": [
+  64,
+  128,
+  256,
+  512,
+  1024
+ ],
+ "time_convergence": {
+  "dt": [
+   0.1,
+   0.05,
+   0.025,
+   0.0125
+  ],
+  "reference_dt": 0.0015625,
+  "theta": 1,
+  "schemes": [
+   "Theta",
+   "ROS2",
+   "ROS3PRL",
+   "RODASPR"
+  ]
+ }
+}

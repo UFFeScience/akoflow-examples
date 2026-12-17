@@ -1,0 +1,45 @@
+{
+  "clean": {
+    "bins": 131,
+    "finite": true,
+    "fringe_minima_A-1": [
+      0.08462184255390125,
+      0.11017490092990945,
+      0.13802589621023495,
+      0.16688798372846003,
+      0.19675197173696746,
+      0.2270020131454002,
+      0.25773002542993095
+    ],
+    "fringe_spacing_A-1": 0.031396290068372634,
+    "fringe_spacing_error": 0.0006250481743029779,
+    "fringe_spacing_without_refraction_A-1": 0.028989458878064395,
+    "fringe_spacing_without_refraction_error": 0.07723686439936428,
+    "non_positive_bins": 0,
+    "q_increasing": true,
+    "rmse_log10": 0.0265344411248289,
+    "sigma_positive": true
+  },
+  "expected_spacing_A-1": 0.031415926535897934,
+  "noisy": {
+    "bins": 131,
+    "finite": true,
+    "fringe_minima_A-1": [
+      0.08462192439496768,
+      0.11017489660172422,
+      0.13802579796376463,
+      0.16688778815412994,
+      0.196751675456199,
+      0.22700161485635575,
+      0.2577203318041904
+    ],
+    "fringe_spacing_A-1": 0.031395177324577334,
+    "fringe_spacing_error": 0.0006604679093863419,
+    "fringe_spacing_without_refraction_A-1": 0.02898837629390592,
+    "fringe_spacing_without_refraction_error": 0.0772713241233911,
+    "non_positive_bins": 0,
+    "q_increasing": true,
+    "rmse_log10": 0.02651719907487202,
+    "sigma_positive": true
+  }
+}

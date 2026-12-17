@@ -1,0 +1,94 @@
+{
+  "background_per_pixel": 5.0,
+  "beam_fwhm_m": 0.0001,
+  "bin_edges_A-1": {
+    "start": 0.0095,
+    "stop": 0.2715,
+    "width": 0.002
+  },
+  "detector": {
+    "background_rois": [
+      [
+        2,
+        14,
+        4,
+        16
+      ],
+      [
+        34,
+        46,
+        4,
+        16
+      ]
+    ],
+    "columns": 48,
+    "peak_sigma_px": 1.2,
+    "rows": 20,
+    "signal_roi": [
+      18,
+      30,
+      4,
+      16
+    ]
+  },
+  "energy_keV": 8.047786474957826,
+  "film": {
+    "film_sld_A-2": 6.4e-05,
+    "note": "nickel-like film on a silicon-like substrate, no absorption",
+    "roughness_A": 3.0,
+    "substrate_sld_A-2": 2e-05,
+    "thickness_A": 200.0
+  },
+  "incident_counts": 10000000000.0,
+  "null": {
+    "background_per_pixel": [
+      0.05,
+      0.5,
+      5.0,
+      50.0
+    ],
+    "background_roi_pixels": [
+      72,
+      144,
+      288
+    ],
+    "replicates": 400
+  },
+  "q_step_A-1": 0.001,
+  "sample_m": 0.01,
+  "seed": 20261210,
+  "segments": [
+    {
+      "q_max": 0.07,
+      "q_min": 0.01,
+      "transmission": 0.0001
+    },
+    {
+      "q_max": 0.15,
+      "q_min": 0.06,
+      "transmission": 0.01
+    },
+    {
+      "q_max": 0.27,
+      "q_min": 0.14,
+      "transmission": 1.0
+    }
+  ],
+  "sweep": {
+    "incident_counts": [
+      100000000.0,
+      1000000000.0,
+      10000000000.0
+    ],
+    "replicates": 20,
+    "sample_m": [
+      0.005,
+      0.01,
+      0.02,
+      0.05,
+      0.2
+    ]
+  },
+  "synthetic": true,
+  "wavelength_A": 1.5406
+}

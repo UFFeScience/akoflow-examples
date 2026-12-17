@@ -1,0 +1,81 @@
+{
+  "activities": [
+    {
+      "activityId": "community-islatu-reflectometry-v1-generate-scans",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797483095.280242,
+      "startedAt": 1797483091.986363,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-islatu-reflectometry-v1-clean-reduction",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797483130.1309652,
+      "startedAt": 1797483122.2406113,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-islatu-reflectometry-v1-footprint-noise-sweep",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797483252.3215518,
+      "startedAt": 1797483163.7772744,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-islatu-reflectometry-v1-background-null",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797483418.9032233,
+      "startedAt": 1797483259.7865636,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-islatu-reflectometry-v1-aggregate",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797483429.6058388,
+      "startedAt": 1797483428.0852528,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-islatu-reflectometry-v1-render",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797483451.0633755,
+      "startedAt": 1797483443.4841952,
+      "status": "completed"
+    }
+  ],
+  "run": {
+    "activityCount": 6,
+    "breakdown": {
+      "computeSeconds": 267.9449362754822,
+      "interferenceSeconds": 0,
+      "overheadSeconds": 0,
+      "queueSeconds": 0,
+      "transferSeconds": 6.608948230743408
+    },
+    "completedActivityCount": 6,
+    "cost": 0,
+    "environmentNames": [
+      "Community Docker \u00b7 4 CPU slots \u00b7 960 MiB each"
+    ],
+    "finishedAt": "2026-12-17T04:57:34Z",
+    "id": "community-islatu-one-slot-v1",
+    "kind": "workflow",
+    "makespanSeconds": 359.0770125389099,
+    "mode": "real",
+    "schedulePlanId": "community-islatu-one-slot-v1",
+    "seed": 0,
+    "startedAt": "2026-12-17T04:46:08Z",
+    "status": "completed",
+    "title": "community-islatu-one-slot-v1",
+    "transferredBytes": 3086867,
+    "workflowId": "community-islatu-reflectometry-v1",
+    "workflowName": "community-islatu-reflectometry-v1",
+    "workflowVersionId": "community-islatu-reflectometry-v1-v1"
+  }
+}

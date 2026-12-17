@@ -1,6 +1,6 @@
 # Implicit Association Test D-scores with implicitMeasures: six algorithms, error-rate sweep and zero-bias null
 
-Hub: HUB_URL · `HUB_URI`
+Hub: https://hub.akoflow.com/o/akoflow/community-explorer-issue-1356-implicitmeasures-iat-dscore-null?version=1 · `akoflow://hub/publications/91465dc9-3e3c-482c-a863-e94cf1599b93/versions/1`
 
 ## 1. Overview
 

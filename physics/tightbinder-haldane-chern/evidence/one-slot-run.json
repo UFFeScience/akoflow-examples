@@ -1,0 +1,81 @@
+{
+  "activities": [
+    {
+      "activityId": "community-tightbinder-haldane-chern-v1-prepare",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797475142.0426145,
+      "startedAt": 1797475135.2519908,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-tightbinder-haldane-chern-v1-topological-benchmark",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797475339.990656,
+      "startedAt": 1797475182.946209,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-tightbinder-haldane-chern-v1-mass-sweep",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797475395.4460566,
+      "startedAt": 1797475347.9510443,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-tightbinder-haldane-chern-v1-trivial-null",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797475406.2005389,
+      "startedAt": 1797475401.8136368,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-tightbinder-haldane-chern-v1-aggregate",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797475416.5843368,
+      "startedAt": 1797475415.3038878,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-tightbinder-haldane-chern-v1-render",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797475435.0703204,
+      "startedAt": 1797475428.8502636,
+      "status": "completed"
+    }
+  ],
+  "run": {
+    "activityCount": 6,
+    "breakdown": {
+      "computeSeconds": 223.21749067306519,
+      "interferenceSeconds": 0,
+      "overheadSeconds": 0,
+      "queueSeconds": 0,
+      "transferSeconds": 6.200716495513916
+    },
+    "completedActivityCount": 6,
+    "cost": 0,
+    "environmentNames": [
+      "Community Docker \u00b7 4 CPU slots \u00b7 960 MiB each"
+    ],
+    "finishedAt": "2026-12-17T02:43:59Z",
+    "id": "community-haldane-one-slot-v1",
+    "kind": "workflow",
+    "makespanSeconds": 299.8183295726776,
+    "mode": "real",
+    "schedulePlanId": "community-haldane-one-slot-v1",
+    "seed": 0,
+    "startedAt": "2026-12-17T02:34:08Z",
+    "status": "completed",
+    "title": "community-haldane-one-slot-v1",
+    "transferredBytes": 841446,
+    "workflowId": "community-tightbinder-haldane-chern-v1",
+    "workflowName": "community-tightbinder-haldane-chern-v1",
+    "workflowVersionId": "community-tightbinder-haldane-chern-v1-v1"
+  }
+}

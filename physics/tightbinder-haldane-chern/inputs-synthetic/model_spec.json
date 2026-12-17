@@ -1,0 +1,44 @@
+{
+ "synthetic": true,
+ "model": "Haldane honeycomb lattice, two bands, one filled",
+ "t1": 1.0,
+ "t2": 0.2,
+ "phi_over_pi": 0.5,
+ "critical_mass": "3 sqrt(3) t2 sin(phi)",
+ "benchmark_mass_ratio": 0.2,
+ "sweep_mass_ratio": [
+  0.2,
+  0.6,
+  1.0,
+  1.4,
+  1.8
+ ],
+ "null_mass_ratio": 2.0,
+ "mesh": 30,
+ "band_path": [
+  "Gamma",
+  "K",
+  "M",
+  "K'",
+  "Gamma"
+ ],
+ "band_points": 150,
+ "wannier": {
+  "number_of_points": 30,
+  "full_BZ": true,
+  "nk_subpath": 50,
+  "refine_mesh": true
+ },
+ "diagnostic_start_offsets": {
+  "uniform": 60,
+  "fine_from": 0.44,
+  "fine_to": 0.57,
+  "fine_step": 0.002
+ },
+ "diagnostic_phase_map": {
+  "mesh": 12,
+  "phi_points": 41,
+  "mass_points": 31,
+  "mass_over_t2_max": 6.0
+ }
+}

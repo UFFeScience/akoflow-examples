@@ -1,0 +1,124 @@
+{
+ "synthetic_data": true,
+ "estimates": {
+  "chern_package": {
+   "criterion_1_topological": {
+    "abs_chern": 0.0195,
+    "passed": false
+   },
+   "criterion_2_trivial_null": {
+    "abs_chern": [
+     0.003000000000000001,
+     0.0
+    ],
+    "gaps": [
+     2.078460969082653,
+     4.156921938165306
+    ],
+    "passed": true
+   },
+   "criterion_3_sweep_chern": {
+    "abs_chern": {
+     "0.2": 0.0195,
+     "0.6": 0.014499999999999999,
+     "1.0": 0.009,
+     "1.4": 0.005500000000000001,
+     "1.8": 0.0035000000000000014
+    },
+    "passed": false
+   }
+  },
+  "chern_link": {
+   "criterion_1_topological": {
+    "abs_chern": 1.0000000000000002,
+    "passed": true
+   },
+   "criterion_2_trivial_null": {
+    "abs_chern": [
+     3.533949646070574e-17,
+     1.7669748230352872e-16
+    ],
+    "gaps": [
+     2.078460969082653,
+     4.156921938165306
+    ],
+    "passed": true
+   },
+   "criterion_3_sweep_chern": {
+    "abs_chern": {
+     "0.2": 1.0000000000000002,
+     "0.6": 1.0000000000000002,
+     "1.0": 1.4135798584282297e-16,
+     "1.4": 2.1203697876423444e-16,
+     "1.8": 1.9436723053388158e-16
+    },
+    "passed": true
+   }
+  }
+ },
+ "criterion_3_gap_closing": {
+  "gaps": {
+   "0.2": 1.662768775266122,
+   "0.6": 0.8313843876330613,
+   "1.0": 8.881784197001252e-16,
+   "1.4": 0.8313843876330604,
+   "1.8": 1.6627687752661218
+  },
+  "passed": true
+ },
+ "criterion_4_outputs": {
+  "finite_metrics": true
+ },
+ "criterion_5_operational": {
+  "in_run_repeat_identical": true,
+  "one_vs_two_slots": "not measured"
+ },
+ "cross_check_winding_equals_link": true,
+ "diagnostics_not_criteria": {
+  "package_test_control": {
+   "chern_package": 0.9804999999999999,
+   "upstream_expected": 0.9804999999999999
+  },
+  "start_offset": {
+   "uniform grid, phi=0.5pi": {
+    "offsets": 60,
+    "package_within_0.05_of_1": 0,
+    "offsets_within": [],
+    "min": 0.0,
+    "max": 0.024999999999999994
+   },
+   "uniform grid, phi=-0.5pi": {
+    "offsets": 60,
+    "package_within_0.05_of_1": 0,
+    "offsets_within": [],
+    "min": 0.0,
+    "max": 0.0
+   },
+   "fine grid, phi=0.5pi": {
+    "offsets": 65,
+    "package_within_0.05_of_1": 0,
+    "offsets_within": [],
+    "min": 0.0,
+    "max": 0.024500000000000022
+   },
+   "fine grid, phi=-0.5pi": {
+    "offsets": 65,
+    "package_within_0.05_of_1": 4,
+    "offsets_within": [
+     0.454,
+     0.456,
+     0.458,
+     0.46
+    ],
+    "min": 0.0,
+    "max": 0.981
+   }
+  },
+  "start_offset_winding_abs_is_1": true,
+  "phase_map": {
+   "points": 1268,
+   "boundary_points_excluded": 3,
+   "agree_with_analytic": 1268
+  }
+ }
+}

@@ -1,6 +1,6 @@
 # Volterra integro-differential equations with IDESolver: accuracy, grid and relaxation sweep, zero-kernel null
 
-Hub: [public workflow and run](HUB_URL) · `HUB_URI`
+Hub: [public workflow and run](https://hub.akoflow.com/o/akoflow/community-explorer-issue-1314-idesolver-volterra-convergence?version=1) · `akoflow://hub/publications/f2d134c6-a36d-446e-9694-bea9cef492e7/versions/1`
 
 ## 1. Overview
 
@@ -43,7 +43,7 @@ Issue: [UFFeScience/akoflow-community-explorer#1314](https://github.com/UFFeScie
 
 ## 4. Run and import
 
-Import the versioned workflow into AkôFlow Desktop from the Hub URI `HUB_URI`. The image is rebuilt from the embedded recipe: `python:3.11-slim-bookworm` pinned by digest, `idesolver` 1.1.0, `numpy` 1.26.4, `scipy` 1.11.4, `matplotlib` 3.7.5. Keep `numpy` below 2: `idesolver` 1.1.0 uses `np.ComplexWarning`, which numpy 2 removed.
+Import the versioned workflow into AkôFlow Desktop from the Hub URI `akoflow://hub/publications/f2d134c6-a36d-446e-9694-bea9cef492e7/versions/1`. The image is rebuilt from the embedded recipe: `python:3.11-slim-bookworm` pinned by digest, `idesolver` 1.1.0, `numpy` 1.26.4, `scipy` 1.11.4, `matplotlib` 3.7.5. Keep `numpy` below 2: `idesolver` 1.1.0 uses `np.ComplexWarning`, which numpy 2 removed.
 
 From a checkout with the AkôFlow daemon API available, run [`register-build.sh`](register-build.sh), then [`run.sh`](run.sh), which registers the workflow and plan and runs the preflight; set `AKOFLOW_SUBMIT=1` to submit. Source and recipe: [`source/`](source/). Plan: [`plan-one-slot.yaml`](plan-one-slot.yaml). Build registration: [`evidence/build-registration.json`](evidence/build-registration.json). Prerequisites: Docker, 1 logical CPU, about 200 MiB of free memory, and network access for the image build only.
 

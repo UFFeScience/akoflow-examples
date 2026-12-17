@@ -1,0 +1,8 @@
+profile,run_id,activity,status,slot,runtime_s,samples,cpu_seconds_estimate,average_cpu_cores,observed_peak_memory_mib
+one-slot,community-tsbad-one-slot-v1,generate-series,completed,0,5.151,1,0.000,0.000,23.9
+one-slot,community-tsbad-one-slot-v1,detect-sub-iforest,completed,0,76.143,4,68.216,0.936,300.6
+one-slot,community-tsbad-one-slot-v1,detect-sub-lof,completed,0,20.823,2,11.068,1.004,218.4
+one-slot,community-tsbad-one-slot-v1,detect-sub-pca,completed,0,23.400,3,21.279,1.000,215.6
+one-slot,community-tsbad-one-slot-v1,detect-sr,completed,0,20.924,2,10.276,1.009,110.7
+one-slot,community-tsbad-one-slot-v1,aggregate-and-validate,completed,0,28.520,3,21.114,1.003,110.4
+one-slot,community-tsbad-one-slot-v1,render-gallery,completed,0,5.741,1,0.000,0.000,35.8

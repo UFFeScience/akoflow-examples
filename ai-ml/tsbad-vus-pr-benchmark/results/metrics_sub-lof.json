@@ -1,0 +1,50 @@
+{
+ "detector": "sub-lof",
+ "ad_name": "Sub_LOF",
+ "series": {
+  "point_spikes": {
+   "window": 50,
+   "seconds": 6.975,
+   "nan_scores": 0,
+   "VUS-PR": 0.5292226862215825,
+   "VUS-ROC": 0.9528588083892953,
+   "AUC-PR": 0.03133655817343267,
+   "AUC-ROC": 0.898894472361809,
+   "Standard-F1": 0.0799968001279949
+  },
+  "freq_shift": {
+   "window": 50,
+   "seconds": 2.27,
+   "nan_scores": 0,
+   "VUS-PR": 0.43565554466932077,
+   "VUS-ROC": 0.7252298472414013,
+   "AUC-PR": 0.1906501970891187,
+   "AUC-ROC": 0.5869305555555555,
+   "Standard-F1": 0.2882304499084049
+  },
+  "shape_flatline": {
+   "window": 50,
+   "seconds": 2.287,
+   "nan_scores": 0,
+   "VUS-PR": 0.6781613200500177,
+   "VUS-ROC": 0.8726154277558951,
+   "AUC-PR": 0.4106831259089176,
+   "AUC-ROC": 0.7730740489130435,
+   "Standard-F1": 0.4946187536617216
+  },
+  "mixed": {
+   "window": 50,
+   "seconds": 4.355,
+   "nan_scores": 0,
+   "VUS-PR": 0.6101987544590717,
+   "VUS-ROC": 0.9176999719617833,
+   "AUC-PR": 0.23526786861077406,
+   "AUC-ROC": 0.7557139059071694,
+   "Standard-F1": 0.38403629778691645
+  }
+ },
+ "scores_sha256": "0feb6ae86c2f35cf73780c03058a4f82aac7e5e6f52257ae6bd8a0c32c262771",
+ "activity": "detect-sub-lof",
+ "seconds": 15.898,
+ "peak_rss_mib": 314.9
+}

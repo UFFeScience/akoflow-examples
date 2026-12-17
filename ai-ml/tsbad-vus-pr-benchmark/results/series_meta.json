@@ -1,0 +1,22 @@
+{
+ "seed": 2024,
+ "length": 2000,
+ "series": [
+  "point_spikes",
+  "freq_shift",
+  "shape_flatline",
+  "mixed"
+ ],
+ "synthetic": true,
+ "license": "CC0-1.0",
+ "anomaly_ratio": {
+  "point_spikes": 0.005,
+  "freq_shift": 0.1,
+  "shape_flatline": 0.08,
+  "mixed": 0.0945
+ },
+ "series_sha256": "8e738a62557b2c86f1165c4e3cf94d24356e85e8b515d0ab42fb8d8ab6848fd6",
+ "activity": "generate",
+ "seconds": 0.818,
+ "peak_rss_mib": 39.9
+}

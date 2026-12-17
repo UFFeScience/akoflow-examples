@@ -1,0 +1,50 @@
+{
+ "detector": "sub-iforest",
+ "ad_name": "Sub_IForest",
+ "series": {
+  "point_spikes": {
+   "window": 50,
+   "seconds": 43.764,
+   "nan_scores": 0,
+   "VUS-PR": 0.42804635630339405,
+   "VUS-ROC": 0.9661922328942584,
+   "AUC-PR": 0.06505293182810046,
+   "AUC-ROC": 0.8493467336683417,
+   "Standard-F1": 0.14285255116799817
+  },
+  "freq_shift": {
+   "window": 50,
+   "seconds": 3.814,
+   "nan_scores": 0,
+   "VUS-PR": 0.11343061670944037,
+   "VUS-ROC": 0.5278152280093994,
+   "AUC-PR": 0.10184440732407352,
+   "AUC-ROC": 0.475375,
+   "Standard-F1": 0.18214770689060583
+  },
+  "shape_flatline": {
+   "window": 50,
+   "seconds": 3.664,
+   "nan_scores": 0,
+   "VUS-PR": 0.04857020080737006,
+   "VUS-ROC": 0.04920572762966874,
+   "AUC-PR": 0.04141210142953801,
+   "AUC-ROC": 0.007999320652173913,
+   "Standard-F1": 0.14814677641873686
+  },
+  "mixed": {
+   "window": 50,
+   "seconds": 5.996,
+   "nan_scores": 0,
+   "VUS-PR": 0.17999030650106324,
+   "VUS-ROC": 0.599224276170324,
+   "AUC-PR": 0.06462564415701022,
+   "AUC-ROC": 0.2870845129265891,
+   "Standard-F1": 0.17268001206019132
+  }
+ },
+ "scores_sha256": "c6e9dde5e3c46271df00b02fed756d2d547eb46a64103d1f43d34c49d63d71e0",
+ "activity": "detect-sub-iforest",
+ "seconds": 57.278,
+ "peak_rss_mib": 318.5
+}

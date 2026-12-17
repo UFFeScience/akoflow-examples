@@ -1,0 +1,89 @@
+{
+  "activities": [
+    {
+      "activityId": "community-tsbad-vus-pr-benchmark-v1-generate-series",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797523504.2597854,
+      "startedAt": 1797523499.1086528,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-tsbad-vus-pr-benchmark-v1-detect-sub-iforest",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797523640.097718,
+      "startedAt": 1797523563.9544556,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-tsbad-vus-pr-benchmark-v1-detect-sub-lof",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797523673.4866142,
+      "startedAt": 1797523652.664024,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-tsbad-vus-pr-benchmark-v1-detect-sub-pca",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797523705.5523658,
+      "startedAt": 1797523682.1523452,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-tsbad-vus-pr-benchmark-v1-detect-sr",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797523738.0677245,
+      "startedAt": 1797523717.143516,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-tsbad-vus-pr-benchmark-v1-aggregate-and-validate",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797523778.6470277,
+      "startedAt": 1797523750.1265285,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-tsbad-vus-pr-benchmark-v1-render-gallery",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797523798.602252,
+      "startedAt": 1797523792.8613775,
+      "status": "completed"
+    }
+  ],
+  "run": {
+    "activityCount": 7,
+    "breakdown": {
+      "computeSeconds": 180.70258784294128,
+      "interferenceSeconds": 0,
+      "overheadSeconds": 0,
+      "queueSeconds": 0,
+      "transferSeconds": 11.046623945236206
+    },
+    "completedActivityCount": 7,
+    "cost": 0,
+    "environmentNames": [
+      "Community Docker \u00b7 4 CPU slots \u00b7 960 MiB each"
+    ],
+    "finishedAt": "2026-12-17T16:10:01Z",
+    "id": "community-tsbad-one-slot-v1",
+    "kind": "workflow",
+    "makespanSeconds": 299.49359917640686,
+    "mode": "real",
+    "schedulePlanId": "community-tsbad-one-slot-v1",
+    "seed": 0,
+    "startedAt": "2026-12-17T15:53:55Z",
+    "status": "completed",
+    "title": "community-tsbad-one-slot-v1",
+    "transferredBytes": 1317407,
+    "workflowId": "community-tsbad-vus-pr-benchmark-v1",
+    "workflowName": "community-tsbad-vus-pr-benchmark-v1",
+    "workflowVersionId": "community-tsbad-vus-pr-benchmark-v1-v1"
+  }
+}

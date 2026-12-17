@@ -1,6 +1,6 @@
 # Archaeological refitting graphs: layer cohesion, disturbance sweep and permutation null with archeofrag
 
-Hub v1: [public workflow and run](HUB_URL) · `HUB_URI`
+Hub v1: [public workflow and run](https://hub.akoflow.com/o/akoflow/community-explorer-issue-1354-archeofrag-refitting-cohesion-null?version=1) · `akoflow://hub/publications/0c93c242-ef90-403e-9f3c-ea0244bdb83a/versions/1`
 
 ## 1. Overview
 
@@ -35,7 +35,7 @@ Six activities form three independent branches after the graphs are generated:
 
 ## 4. Run and import
 
-Import the versioned workflow into AkôFlow Desktop from the Hub URI `HUB_URI`. The image is rebuilt from the embedded recipe ([`source/Dockerfile`](source/Dockerfile)): a digest-pinned `rocker/r-ver` base, the system library `libglpk40` (needed by igraph), CRAN binaries from the Posit snapshot and the hash-checked archeofrag tarball. From a checkout with the AkôFlow daemon API available, [`run.sh`](run.sh) registers the workflow and plan and runs the preflight; set `AKOFLOW_SUBMIT=1` to submit. Plan: [`plan-one-slot.yaml`](plan-one-slot.yaml). Build registration: [`evidence/build-registration.json`](evidence/build-registration.json). Prerequisites: Docker, about 1 GiB of free memory and about 3 GiB of free disk for the image.
+Import the versioned workflow into AkôFlow Desktop from the Hub URI `akoflow://hub/publications/0c93c242-ef90-403e-9f3c-ea0244bdb83a/versions/1`. The image is rebuilt from the embedded recipe ([`source/Dockerfile`](source/Dockerfile)): a digest-pinned `rocker/r-ver` base, the system library `libglpk40` (needed by igraph), CRAN binaries from the Posit snapshot and the hash-checked archeofrag tarball. From a checkout with the AkôFlow daemon API available, [`run.sh`](run.sh) registers the workflow and plan and runs the preflight; set `AKOFLOW_SUBMIT=1` to submit. Plan: [`plan-one-slot.yaml`](plan-one-slot.yaml). Build registration: [`evidence/build-registration.json`](evidence/build-registration.json). Prerequisites: Docker, about 1 GiB of free memory and about 3 GiB of free disk for the image.
 
 ## 5. Inputs and outputs
 

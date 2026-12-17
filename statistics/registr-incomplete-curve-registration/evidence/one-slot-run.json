@@ -1,0 +1,81 @@
+{
+  "activities": [
+    {
+      "activityId": "community-registr-incomplete-curve-registration-v1-simulate-functional-curves",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797495372.3373797,
+      "startedAt": 1797495360.713006,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-registr-incomplete-curve-registration-v1-register-complete-vs-incomplete",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797495431.8664522,
+      "startedAt": 1797495403.2702987,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-registr-incomplete-curve-registration-v1-sweep-incompleteness-penalty",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797495507.2044363,
+      "startedAt": 1797495440.4136539,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-registr-incomplete-curve-registration-v1-evaluate-aligned-null",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797495525.3981683,
+      "startedAt": 1797495514.445057,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-registr-incomplete-curve-registration-v1-aggregate-and-validate",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797495538.9018602,
+      "startedAt": 1797495534.880511,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-registr-incomplete-curve-registration-v1-render-figures-and-gallery",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797495560.667602,
+      "startedAt": 1797495551.300839,
+      "status": "completed"
+    }
+  ],
+  "run": {
+    "activityCount": 6,
+    "breakdown": {
+      "computeSeconds": 131.3525333404541,
+      "interferenceSeconds": 0,
+      "overheadSeconds": 0,
+      "queueSeconds": 0,
+      "transferSeconds": 7.895814895629883
+    },
+    "completedActivityCount": 6,
+    "cost": 0,
+    "environmentNames": [
+      "Community Docker \u00b7 4 CPU slots \u00b7 960 MiB each"
+    ],
+    "finishedAt": "2026-12-17T08:19:25Z",
+    "id": "community-registr-one-slot-v1",
+    "kind": "workflow",
+    "makespanSeconds": 199.95459604263306,
+    "mode": "real",
+    "schedulePlanId": "community-registr-one-slot-v1",
+    "seed": 0,
+    "startedAt": "2026-12-17T07:55:56Z",
+    "status": "completed",
+    "title": "community-registr-one-slot-v1",
+    "transferredBytes": 4341409,
+    "workflowId": "community-registr-incomplete-curve-registration-v1",
+    "workflowName": "community-registr-incomplete-curve-registration-v1",
+    "workflowVersionId": "community-registr-incomplete-curve-registration-v1-v1"
+  }
+}

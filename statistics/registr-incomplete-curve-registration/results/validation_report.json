@@ -1,0 +1,26 @@
+{
+  "data": "synthetic (seeded); not real measurements",
+  "registr_version": "2.1.0",
+  "criteria": {
+    "C1_incomplete_improvement": {
+      "pass": false,
+      "threshold": ">= 20% RMSE reduction",
+      "observed_reduction": 0.100017874985515
+    },
+    "C2_warp_accuracy": {
+      "pass": true,
+      "threshold": "RMSE <= 0.08 at f=0 and f=0.15 (best lambda) and registered MSE < unregistered",
+      "f0_rmse": 0.0562650902169036,
+      "f015_rmse": 0.0121825450581223
+    },
+    "C3_aligned_null": {
+      "pass": false,
+      "threshold": "mean RMSE <= 0.06 and sup <= 0.12 (gaussian null)",
+      "rmse": 0.0680606391606232,
+      "sup": 0.0975513469023481
+    },
+    "C4_nan_free_summary": {
+      "pass": true
+    }
+  }
+}

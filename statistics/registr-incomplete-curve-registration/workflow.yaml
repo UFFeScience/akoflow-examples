@@ -1,0 +1,70 @@
+name: community-registr-incomplete-curve-registration-v1
+spec:
+  namespace: community-explorer
+  activities:
+    - name: simulate-functional-curves
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-b1af880a17c874fcadeaa86b2f8d1089ccfdc65c5e95be3e7c085098f386168a}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: Rscript
+        arguments: [/app/study.R, generate]
+    - name: register-complete-vs-incomplete
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [simulate-functional-curves]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-b1af880a17c874fcadeaa86b2f8d1089ccfdc65c5e95be3e7c085098f386168a}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: Rscript
+        arguments: [/app/study.R, compare]
+    - name: sweep-incompleteness-penalty
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [simulate-functional-curves]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-b1af880a17c874fcadeaa86b2f8d1089ccfdc65c5e95be3e7c085098f386168a}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: Rscript
+        arguments: [/app/study.R, sweep]
+    - name: evaluate-aligned-null
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [simulate-functional-curves]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-b1af880a17c874fcadeaa86b2f8d1089ccfdc65c5e95be3e7c085098f386168a}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: Rscript
+        arguments: [/app/study.R, nullctl]
+    - name: aggregate-and-validate
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [register-complete-vs-incomplete, sweep-incompleteness-penalty, evaluate-aligned-null, simulate-functional-curves]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-b1af880a17c874fcadeaa86b2f8d1089ccfdc65c5e95be3e7c085098f386168a}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: Rscript
+        arguments: [/app/study.R, aggregate]
+    - name: render-figures-and-gallery
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [simulate-functional-curves, register-complete-vs-incomplete, sweep-incompleteness-penalty, evaluate-aligned-null, aggregate-and-validate]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-b1af880a17c874fcadeaa86b2f8d1089ccfdc65c5e95be3e7c085098f386168a}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: Rscript
+        arguments: [/app/study.R, render]
+  dataDependencies: []

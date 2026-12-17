@@ -1,0 +1,81 @@
+{
+  "activities": [
+    {
+      "activityId": "community-pycvi-cvi-benchmark-v1-prepare-datasets",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797533913.4008718,
+      "startedAt": 1797533889.4986029,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-pycvi-cvi-benchmark-v1-eval-ucr-tskmeans-msm",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797535888.850521,
+      "startedAt": 1797533946.068137,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-pycvi-cvi-benchmark-v1-eval-barton-kmeans",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797535919.597947,
+      "startedAt": 1797535897.1839385,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-pycvi-cvi-benchmark-v1-eval-barton-agglomerative",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797535933.5101519,
+      "startedAt": 1797535926.394989,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-pycvi-cvi-benchmark-v1-eval-ucr-kmeans-euclidean",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797535948.4983246,
+      "startedAt": 1797535940.162937,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-pycvi-cvi-benchmark-v1-aggregate-and-validate",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797535975.3603017,
+      "startedAt": 1797535960.6982565,
+      "status": "completed"
+    }
+  ],
+  "run": {
+    "activityCount": 6,
+    "breakdown": {
+      "computeSeconds": 2019.2112572193146,
+      "interferenceSeconds": 0,
+      "overheadSeconds": 0,
+      "queueSeconds": 0,
+      "transferSeconds": 5.333705186843872
+    },
+    "completedActivityCount": 6,
+    "cost": 0,
+    "environmentNames": [
+      "Community Docker \u00b7 4 CPU slots \u00b7 960 MiB each"
+    ],
+    "finishedAt": "2026-12-17T19:32:59Z",
+    "id": "community-pycvi-one-slot-v1",
+    "kind": "workflow",
+    "makespanSeconds": 2085.8616988658905,
+    "mode": "real",
+    "schedulePlanId": "community-pycvi-one-slot-v1",
+    "seed": 0,
+    "startedAt": "2026-12-17T18:51:34Z",
+    "status": "completed",
+    "title": "community-pycvi-one-slot-v1",
+    "transferredBytes": 1216852,
+    "workflowId": "community-pycvi-cvi-benchmark-v1",
+    "workflowName": "community-pycvi-cvi-benchmark-v1",
+    "workflowVersionId": "community-pycvi-cvi-benchmark-v1-v1"
+  }
+}

@@ -1,0 +1,130 @@
+{
+ "criteria": {
+  "C1_static_vi_separation": {
+   "passed": true,
+   "observed": {
+    "vi_agglomerative_k3": 0.0,
+    "vi_kmeans_k3": 2.5169980463826125
+   }
+  },
+  "C2_cvi_fail_concentric": {
+   "passed": true,
+   "observed": {
+    "core_cvis": 12,
+    "miss_k3": 12,
+    "missing_list": [
+     "Hartigan_monotonous",
+     "CalinskiHarabasz_original",
+     "GapStatistic_original",
+     "Silhouette",
+     "ScoreFunction",
+     "MaulikBandyopadhyay_absolute",
+     "SD",
+     "SDbw",
+     "Dunn",
+     "XB",
+     "XB_star",
+     "DB"
+    ]
+   }
+  },
+  "C3_timeseries": {
+   "passed": true,
+   "observed": {
+    "ucr_tskmeans_msm": {
+     "vi_k2": 0.9862725476337011,
+     "vi_k4": 1.9524232138516764,
+     "vi_finite_0_4": true,
+     "core_valid_or_selection_error": 12
+    },
+    "ucr_kmeans_euclidean": {
+     "vi_k2": 0.9862725476337011,
+     "vi_k4": 1.9524232138516764,
+     "vi_finite_0_4": true,
+     "core_valid_or_selection_error": 12
+    }
+   }
+  },
+  "C4_artifacts": {
+   "passed": true,
+   "observed": {
+    "files": [
+     "cvi_summary.csv",
+     "vi_curves.csv",
+     "fig_vi_comparison.png",
+     "fig_barton_kmeans.png",
+     "fig_barton_agglomerative.png",
+     "fig_ucr_tskmeans_msm.png",
+     "fig_ucr_kmeans_euclidean.png",
+     "scenario_barton_kmeans.json",
+     "scenario_barton_agglomerative.json",
+     "scenario_ucr_tskmeans_msm.json",
+     "scenario_ucr_kmeans_euclidean.json"
+    ],
+    "cvi_entries_without_result": 0
+   }
+  }
+ },
+ "passed": true,
+ "reference_output": "examples/full_example/output-full_example.txt (pycvi, no random_state)",
+ "clustering_seconds": {
+  "barton_kmeans": 0.548,
+  "barton_agglomerative": 0.229,
+  "ucr_tskmeans_msm": 626.705,
+  "ucr_kmeans_euclidean": 0.252
+ },
+ "dataset_files": {
+  "zelnik1": {
+   "shape": [
+    299,
+    2
+   ],
+   "n_classes": 3,
+   "class_counts": {
+    "0": 61,
+    "1": 139,
+    "2": 99
+   },
+   "finite": true,
+   "files": {
+    "zelnik1_data.csv": {
+     "bytes": 11291,
+     "sha256": "896ea70be2ec44f9e6b64ec3c5b94634046b405e758d714ec03729ff87e02b74"
+    },
+    "zelnik1_labels.csv": {
+     "bytes": 598,
+     "sha256": "98983b6d67dcb53e718df5213e1031c7dbe5ae0584e5daaa4526fbfa25e43f78"
+    }
+   }
+  },
+  "Trace": {
+   "shape": [
+    99,
+    275,
+    1
+   ],
+   "n_classes": 4,
+   "class_counts": {
+    "0": 25,
+    "1": 21,
+    "2": 22,
+    "3": 31
+   },
+   "finite": true,
+   "files": {
+    "Trace_data.csv": {
+     "bytes": 298591,
+     "sha256": "366a8a8607d9d4baa3257588161fc591d30dd4019104ec7c868d28f272246396"
+    },
+    "Trace_labels.csv": {
+     "bytes": 198,
+     "sha256": "41f4e7b65a5dfd4ca293d35844927075e4fe57b513094146773ba68a2b3e662a"
+    }
+   }
+  }
+ },
+ "activity": "aggregate-and-validate",
+ "wall_s": 12.776,
+ "cpu_s": 11.664,
+ "peak_rss_mib": 142.5
+}

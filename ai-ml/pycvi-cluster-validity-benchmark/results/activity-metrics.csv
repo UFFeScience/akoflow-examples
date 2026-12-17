@@ -1,0 +1,7 @@
+profile,run_id,activity,status,slot,runtime_s,samples,cpu_seconds_estimate,average_cpu_cores,observed_peak_memory_mib
+one-slot,community-pycvi-one-slot-v1,prepare-datasets,completed,0,23.902,3,5.750,0.269,231.3
+one-slot,community-pycvi-one-slot-v1,eval-ucr-tskmeans-msm,completed,0,1942.782,179,1943.177,1.002,556.0
+one-slot,community-pycvi-one-slot-v1,eval-barton-kmeans,completed,0,22.414,2,4.978,0.471,84.7
+one-slot,community-pycvi-one-slot-v1,eval-barton-agglomerative,completed,0,7.115,1,0.000,0.000,35.3
+one-slot,community-pycvi-one-slot-v1,eval-ucr-kmeans-euclidean,completed,0,8.335,1,0.000,0.000,35.4
+one-slot,community-pycvi-one-slot-v1,aggregate-and-validate,completed,0,14.662,2,10.150,1.007,128.9

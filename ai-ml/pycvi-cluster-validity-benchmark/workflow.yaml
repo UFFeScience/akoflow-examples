@@ -1,0 +1,70 @@
+name: community-pycvi-cvi-benchmark-v1
+spec:
+  namespace: community-explorer
+  activities:
+    - name: prepare-datasets
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-ecc07d01352fb455136bd861d3a377f94842a35e620c2d2d3732eb55fdda850f}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: ["/app/study.py", "prepare"]
+    - name: eval-barton-kmeans
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare-datasets]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-ecc07d01352fb455136bd861d3a377f94842a35e620c2d2d3732eb55fdda850f}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: ["/app/study.py", "eval", "barton_kmeans"]
+    - name: eval-barton-agglomerative
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare-datasets]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-ecc07d01352fb455136bd861d3a377f94842a35e620c2d2d3732eb55fdda850f}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: ["/app/study.py", "eval", "barton_agglomerative"]
+    - name: eval-ucr-tskmeans-msm
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare-datasets]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-ecc07d01352fb455136bd861d3a377f94842a35e620c2d2d3732eb55fdda850f}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: ["/app/study.py", "eval", "ucr_tskmeans_msm"]
+    - name: eval-ucr-kmeans-euclidean
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare-datasets]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-ecc07d01352fb455136bd861d3a377f94842a35e620c2d2d3732eb55fdda850f}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: ["/app/study.py", "eval", "ucr_kmeans_euclidean"]
+    - name: aggregate-and-validate
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare-datasets, eval-barton-kmeans, eval-barton-agglomerative, eval-ucr-tskmeans-msm, eval-ucr-kmeans-euclidean]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-ecc07d01352fb455136bd861d3a377f94842a35e620c2d2d3732eb55fdda850f}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: ["/app/study.py", "aggregate"]
+  dataDependencies: []

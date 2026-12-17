@@ -29,7 +29,7 @@ def call(path, value=None, method=None):
 def readme_for(uri, url):
     text = (root / "README.md").read_text()
     tree = raw.replace("raw.githubusercontent.com", "github.com").replace(f"/{commit}/", f"/tree/{commit}/")
-    for folder in ("assets/", "results/", ""evidence/", "source/"):
+    for folder in ("assets/", "results/", "evidence/", "source/"):
         text = text.replace(f"]({folder})", f"]({tree}{folder})")  # directory links
         text = text.replace(f"]({folder}", f"]({raw}{folder}")  # file links
     for name in ("run.sh", "plan-one-slot.yaml", "plan-two-slot.yaml"):

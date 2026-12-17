@@ -1,6 +1,6 @@
 # Area- and population-weighted gridded-to-polygon aggregation with xagg: analytical benchmark, resolution sweep and uniform-field null
 
-Hub: HUB_URL · `HUB_URI`
+Hub: https://hub.akoflow.com/o/akoflow/community-explorer-issue-1351-xagg-polygon-aggregation?version=1 · `akoflow://hub/publications/51d52fb6-ee3c-4735-8f4e-4e59beca1c2d/versions/1`
 
 ## 1. Overview
 

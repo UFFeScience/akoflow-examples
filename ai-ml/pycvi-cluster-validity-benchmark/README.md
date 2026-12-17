@@ -1,6 +1,6 @@
 # PyCVI internal Cluster Validity Indices on concentric circles and UCR time series
 
-Hub v1: [public workflow and run](HUB_URL) · `HUB_URI`
+Hub v1: [public workflow and run](https://hub.akoflow.com/o/akoflow/community-explorer-issue-1393-pycvi-cluster-validity-benchmark?version=1) · `akoflow://hub/publications/cc6638bf-ba9d-4b56-ad5b-0d9d8bb04278/versions/1`
 
 ## 1. Overview
 
@@ -44,7 +44,7 @@ The issue proposed separate aggregate and validate steps; they are merged into o
 
 ## 4. Run and import
 
-Import the versioned workflow into AkôFlow Desktop from the Hub URI `HUB_URI`. The image is rebuilt from the embedded recipe: digest-pinned `python:3.11-slim-bookworm`, `numpy` 2.2.6, `scipy` 1.17.1, `scikit-learn` 1.9.1, `pandas` 3.1.2, `numba` 0.68.1, `llvmlite` 0.50.0, `aeon` 1.7.0, `matplotlib` 3.10.8 and PyCVI from the pinned commit archive (checked by SHA-256).
+Import the versioned workflow into AkôFlow Desktop from the Hub URI `akoflow://hub/publications/cc6638bf-ba9d-4b56-ad5b-0d9d8bb04278/versions/1`. The image is rebuilt from the embedded recipe: digest-pinned `python:3.11-slim-bookworm`, `numpy` 2.2.6, `scipy` 1.17.1, `scikit-learn` 1.9.1, `pandas` 3.1.2, `numba` 0.68.1, `llvmlite` 0.50.0, `aeon` 1.7.0, `matplotlib` 3.10.8 and PyCVI from the pinned commit archive (checked by SHA-256).
 
 From a checkout with the AkôFlow daemon API available, [`run.sh`](run.sh) registers the workflow and plan and runs the preflight; set `AKOFLOW_SUBMIT=1` to submit. Source and recipe: [`source/`](source/). Plan: [`plan-one-slot.yaml`](plan-one-slot.yaml). Build registration: [`evidence/build-registration.json`](evidence/build-registration.json). Prerequisites: Docker, 1 to 4 logical CPUs and about 1 GiB of free memory per concurrent activity.
 

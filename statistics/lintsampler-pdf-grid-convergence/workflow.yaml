@@ -1,0 +1,70 @@
+name: community-lintsampler-pdf-grid-convergence-v2
+spec:
+  namespace: community-explorer
+  activities:
+    - name: prepare
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-7d4a7302dd19db9533cbb50e4a737d5089b89bbc7be4c79b8981c95347e9e9d8}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, prepare]
+    - name: mixture-2d
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-7d4a7302dd19db9533cbb50e4a737d5089b89bbc7be4c79b8981c95347e9e9d8}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, mixture]
+    - name: resolution-sweep
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-7d4a7302dd19db9533cbb50e4a737d5089b89bbc7be4c79b8981c95347e9e9d8}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, sweep]
+    - name: uniform-null
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-7d4a7302dd19db9533cbb50e4a737d5089b89bbc7be4c79b8981c95347e9e9d8}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, uniform]
+    - name: aggregate
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [mixture-2d, resolution-sweep, uniform-null]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-7d4a7302dd19db9533cbb50e4a737d5089b89bbc7be4c79b8981c95347e9e9d8}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, aggregate]
+    - name: render
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare, mixture-2d, resolution-sweep, uniform-null, aggregate]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-7d4a7302dd19db9533cbb50e4a737d5089b89bbc7be4c79b8981c95347e9e9d8}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, render]
+  dataDependencies: []

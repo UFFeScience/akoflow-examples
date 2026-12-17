@@ -1,0 +1,54 @@
+{
+ "synthetic_data": true,
+ "seed": 42,
+ "criterion_1_mixture_2d_fidelity": {
+  "passed": true,
+  "grid": {
+   "abs_mean_error_max": 0.005432452492476808,
+   "cov_rel_frobenius": 0.0027856282467240835,
+   "ks_d_max": 0.003086436349100441,
+   "passed": true
+  },
+  "tree": {
+   "abs_mean_error_max": 0.00896227093983673,
+   "cov_rel_frobenius": 0.010673749273875805,
+   "ks_d_max": 0.006884545892290483,
+   "passed": true
+  }
+ },
+ "criterion_2_resolution_sweep": {
+  "passed": true,
+  "1d": {
+   "l1_at_16": 0.08072190557105828,
+   "l1_at_128": 0.01494424549227099,
+   "ratio": 5.401537709803203,
+   "passed": true
+  },
+  "2d": {
+   "l1_at_16": 0.1251252408008566,
+   "l1_at_128": 0.028979054044854343,
+   "ratio": 4.317782099001069,
+   "passed": true
+  }
+ },
+ "criterion_3_uniform_null": {
+  "passed": true,
+  "grid": {
+   "abs_mean_max": 0.004024595237147184,
+   "variance_rel_error_max": 0.0037835286238130372,
+   "ks_p_min": 0.22678241441389124,
+   "passed": true
+  },
+  "tree": {
+   "abs_mean_max": 0.005623523794353241,
+   "variance_rel_error_max": 0.003235327587428838,
+   "ks_p_min": 0.366852509535716,
+   "passed": true
+  }
+ },
+ "criterion_4_reproducibility": {
+  "finite_metrics": true,
+  "in_run_repeat_identical": true,
+  "one_vs_two_slot_identity": "not measured"
+ }
+}

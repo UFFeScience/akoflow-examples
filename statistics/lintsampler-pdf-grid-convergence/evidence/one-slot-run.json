@@ -1,0 +1,81 @@
+{
+  "activities": [
+    {
+      "activityId": "community-lintsampler-pdf-grid-convergence-v2-prepare",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797470367.837523,
+      "startedAt": 1797470366.3933113,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-lintsampler-pdf-grid-convergence-v2-mixture-2d",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797470391.6623306,
+      "startedAt": 1797470384.277192,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-lintsampler-pdf-grid-convergence-v2-resolution-sweep",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797470416.7556093,
+      "startedAt": 1797470398.5662117,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-lintsampler-pdf-grid-convergence-v2-uniform-null",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797470428.4378984,
+      "startedAt": 1797470424.471713,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-lintsampler-pdf-grid-convergence-v2-aggregate",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797470438.3527112,
+      "startedAt": 1797470436.9638352,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-lintsampler-pdf-grid-convergence-v2-render",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797470464.0092697,
+      "startedAt": 1797470451.6970255,
+      "status": "completed"
+    }
+  ],
+  "run": {
+    "activityCount": 6,
+    "breakdown": {
+      "computeSeconds": 44.68605327606201,
+      "interferenceSeconds": 0,
+      "overheadSeconds": 0,
+      "queueSeconds": 0,
+      "transferSeconds": 7.542600870132446
+    },
+    "completedActivityCount": 6,
+    "cost": 0,
+    "environmentNames": [
+      "Community Docker \u00b7 4 CPU slots \u00b7 960 MiB each"
+    ],
+    "finishedAt": "2026-12-17T01:21:08Z",
+    "id": "community-lintsampler-one-slot-v2",
+    "kind": "workflow",
+    "makespanSeconds": 97.61595845222473,
+    "mode": "real",
+    "schedulePlanId": "community-lintsampler-one-slot-v2",
+    "seed": 0,
+    "startedAt": "2026-12-17T01:18:54Z",
+    "status": "completed",
+    "title": "community-lintsampler-one-slot-v2",
+    "transferredBytes": 12363036,
+    "workflowId": "community-lintsampler-pdf-grid-convergence-v2",
+    "workflowName": "community-lintsampler-pdf-grid-convergence-v2",
+    "workflowVersionId": "community-lintsampler-pdf-grid-convergence-v2-v1"
+  }
+}

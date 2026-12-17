@@ -1,6 +1,6 @@
 # Haldane Chern insulator with tightbinder: mass sweep, trivial nulls and a check of the Chern-number routine
 
-Hub: [public workflow and run](HUB_URL) · `HUB_URI`
+Hub: [public workflow and run](https://hub.akoflow.com/o/akoflow/community-explorer-issue-1343-tightbinder-haldane-chern?version=1) · `akoflow://hub/publications/581ce9e5-4009-499f-b118-01903d502723/versions/1`
 
 ## 1. Overview
 
@@ -53,7 +53,7 @@ C is computed in three ways from the same package Hamiltonian:
 
 ## 4. Run and import
 
-Import the versioned workflow into AkôFlow Desktop from the Hub URI `HUB_URI`. The image is rebuilt from the embedded recipe: `python:3.11-slim-bookworm` pinned by digest, `tightbinder` 0.2.2, `numpy` 2.4.6, `scipy` 1.17.1, `matplotlib` 3.8.4, with every other package pinned in [`source/requirements.txt`](source/requirements.txt). Keep the matplotlib pin: tightbinder 0.2.2 imports `matplotlib.cm.get_cmap`, and the import failed with matplotlib 3.11.2.
+Import the versioned workflow into AkôFlow Desktop from the Hub URI `akoflow://hub/publications/581ce9e5-4009-499f-b118-01903d502723/versions/1`. The image is rebuilt from the embedded recipe: `python:3.11-slim-bookworm` pinned by digest, `tightbinder` 0.2.2, `numpy` 2.4.6, `scipy` 1.17.1, `matplotlib` 3.8.4, with every other package pinned in [`source/requirements.txt`](source/requirements.txt). Keep the matplotlib pin: tightbinder 0.2.2 imports `matplotlib.cm.get_cmap`, and the import failed with matplotlib 3.11.2.
 
 From a checkout with the AkôFlow daemon API available, run [`register-build.sh`](register-build.sh), then [`run.sh`](run.sh), which registers the workflow and plan and runs the preflight; set `AKOFLOW_SUBMIT=1` to submit. Source and recipe: [`source/`](source/). Plan: [`plan-one-slot.yaml`](plan-one-slot.yaml). Build registration: [`evidence/build-registration.json`](evidence/build-registration.json). Prerequisites: Docker, 1 logical CPU, about 200 MiB of free memory, and network access for the image build only.
 

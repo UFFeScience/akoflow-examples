@@ -1,0 +1,8 @@
+criterion,pass,detail
+C1a_area_mean_within_0.05_of_planar_centroid,True,"{""max_abs"": 0.02056}"
+C1a_area_mean_within_0.05_of_spherical_integral,True,"{""max_abs"": 0.02086}"
+C1b_population_shift_positive_all_polygons,True,"{""min_shift"": 0.131442, ""max_shift"": 0.378686, ""exact_shift_positive_all"": true, ""max_abs_pop_error_vs_sphere"": 0.01984}"
+C2_weight_normalization,True,"{""max_rel_area_sum_dev"": 0.0, ""max_effective_sum_dev"": 0.0, ""min_weight"": 2.712e-19, ""max_reconstruction_diff"": 0.0}"
+C3_resolution_convergence,False,"{""monotone"": false, ""mae"": {""1.0"": 0.01245926, ""0.5"": 0.01004179, ""0.25"": 0.01020961, ""0.1"": 0.01023914}, ""ratio_0.1_over_1.0"": 0.821809641985158, ""note"": ""pre-declared criterion, evaluated on the original polygons (straight edges between vertices)""}"
+D3_diagnostic_densified_edges,True,"{""monotone"": true, ""mae"": {""1.0"": 0.01091952, ""0.5"": 0.003733505, ""0.25"": 0.0009903651, ""0.1"": 0.0002327923}, ""ratio_0.1_over_1.0"": 0.021318913285565667, ""note"": ""diagnostic added after the first local test, not a pre-declared criterion: polygon edges segmentized to 0.05 deg before xagg projects them to EASE-Grid 2.0 (EPSG:6931 for an all-northern domain)""}"
+C4_uniform_null,True,"{""max_abs_deviation"": 3.553e-15, ""max_inter_polygon_sd"": 2.3498992183808826e-15}"

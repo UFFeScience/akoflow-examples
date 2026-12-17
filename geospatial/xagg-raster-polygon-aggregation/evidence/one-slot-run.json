@@ -1,0 +1,81 @@
+{
+  "activities": [
+    {
+      "activityId": "community-xagg-raster-polygon-aggregation-v1-prepare",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797516344.0271034,
+      "startedAt": 1797516339.010856,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-xagg-raster-polygon-aggregation-v1-weighted-benchmark",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797516380.2595618,
+      "startedAt": 1797516372.5818908,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-xagg-raster-polygon-aggregation-v1-resolution-sweep",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797516396.6537187,
+      "startedAt": 1797516386.6490762,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-xagg-raster-polygon-aggregation-v1-uniform-null",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797516410.2888975,
+      "startedAt": 1797516402.9579482,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-xagg-raster-polygon-aggregation-v1-aggregate",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797516420.3880317,
+      "startedAt": 1797516419.1329641,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-xagg-raster-polygon-aggregation-v1-render",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797516442.127528,
+      "startedAt": 1797516433.9219682,
+      "status": "completed"
+    }
+  ],
+  "run": {
+    "activityCount": 6,
+    "breakdown": {
+      "computeSeconds": 39.490137577056885,
+      "interferenceSeconds": 0,
+      "overheadSeconds": 0,
+      "queueSeconds": 0,
+      "transferSeconds": 6.503995180130005
+    },
+    "completedActivityCount": 6,
+    "cost": 0,
+    "environmentNames": [
+      "Community Docker \u00b7 4 CPU slots \u00b7 960 MiB each"
+    ],
+    "finishedAt": "2026-12-17T14:07:25Z",
+    "id": "community-xagg-one-slot-v1",
+    "kind": "workflow",
+    "makespanSeconds": 103.11667203903198,
+    "mode": "real",
+    "schedulePlanId": "community-xagg-one-slot-v1",
+    "seed": 0,
+    "startedAt": "2026-12-17T14:01:06Z",
+    "status": "completed",
+    "title": "community-xagg-one-slot-v1",
+    "transferredBytes": 2367908,
+    "workflowId": "community-xagg-raster-polygon-aggregation-v1",
+    "workflowName": "community-xagg-raster-polygon-aggregation-v1",
+    "workflowVersionId": "community-xagg-raster-polygon-aggregation-v1-v1"
+  }
+}

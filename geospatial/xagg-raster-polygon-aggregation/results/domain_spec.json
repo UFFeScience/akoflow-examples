@@ -1,0 +1,28 @@
+{
+ "synthetic": true,
+ "seed": 20261210,
+ "field": "T(lon, lat) = 20 + 0.8 lon - 0.5 lat (degrees C, synthetic)",
+ "null_value": 15.0,
+ "population": "synthetic density exp(-((lon-12)^2 + (lat+2)^2) / (2*5^2)), peak outside the domain toward the warm south-east",
+ "grid_extent": [
+  -1.0,
+  11.0
+ ],
+ "resolutions": [
+  1.0,
+  0.5,
+  0.25,
+  0.1
+ ],
+ "benchmark_resolution": 0.1,
+ "quadrature_step": 0.004,
+ "densify_max_segment_deg": 0.05,
+ "polygons": "9 jittered tessellation cells over [0.5, 9.5]^2 plus 3 overlay shapes (disk, hexagon, ellipse) that overlap the cells",
+ "tolerances": {
+  "benchmark_abs": 0.05,
+  "weight_sum": 1e-06,
+  "null_abs": 1e-09,
+  "null_sd": 1e-09,
+  "convergence_ratio": 0.25
+ }
+}

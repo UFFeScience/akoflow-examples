@@ -1,6 +1,6 @@
 # NSGA-II multi-objective feature selection for corporate bankruptcy prediction
 
-Hub v1: [public workflow and run](HUB_URL) · `HUB_URI`
+Hub v1: [public workflow and run](https://hub.akoflow.com/o/akoflow/community-explorer-issue-1390-nsga2-bankruptcy-feature-selection?version=1) · `akoflow://hub/publications/56a70ec7-d793-4311-b37e-01b2613bf949/versions/1`
 
 ## 1. Overview
 
@@ -46,7 +46,7 @@ Each activity runs with one CPU and a 960 MiB limit, offline, single-threaded (`
 
 ## 4. Run and import
 
-Import the versioned workflow into AkôFlow Desktop from the Hub URI `HUB_URI`. The image is rebuilt from the embedded recipe: digest-pinned `python:3.11-slim-bookworm`, `numpy` 1.26.4, `pandas` 2.2.3, `scikit-learn` 1.5.2, `matplotlib` 3.8.4, `lightgbm` 4.5.0, `pymoo` 0.6.1.3, `Boruta` 0.4.3, `shap` 0.46.0; the dataset is downloaded once during the build and checked by hash.
+Import the versioned workflow into AkôFlow Desktop from the Hub URI `akoflow://hub/publications/56a70ec7-d793-4311-b37e-01b2613bf949/versions/1`. The image is rebuilt from the embedded recipe: digest-pinned `python:3.11-slim-bookworm`, `numpy` 1.26.4, `pandas` 2.2.3, `scikit-learn` 1.5.2, `matplotlib` 3.8.4, `lightgbm` 4.5.0, `pymoo` 0.6.1.3, `Boruta` 0.4.3, `shap` 0.46.0; the dataset is downloaded once during the build and checked by hash.
 
 From a checkout with the AkôFlow daemon API available, [`run.sh`](run.sh) registers the workflow and plan and runs the preflight; set `AKOFLOW_SUBMIT=1` to submit. Source and recipe: [`source/`](source/). Plans: [`plan-one-slot.yaml`](plan-one-slot.yaml), [`plan-two-slot.yaml`](plan-two-slot.yaml). Build registration: [`evidence/build-registration.json`](evidence/build-registration.json). Prerequisites: Docker, 1 to 4 logical CPUs and about 1 GiB of free memory per concurrent activity.
 

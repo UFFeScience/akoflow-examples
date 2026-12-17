@@ -1,6 +1,6 @@
 # Equality-constrained nonlinear optimization checks with DCISolver.jl
 
-Hub v1: [public workflow and run](HUB_URL) · `HUB_URI`
+Hub v1: [public workflow and run](https://hub.akoflow.com/o/akoflow/community-explorer-issue-1353-dcisolver-equality-nlp-null?version=1) · `akoflow://hub/publications/0f30d849-97f4-4760-9c78-d3005ca3b15e/versions/1`
 
 ## 1. Overview
 
@@ -50,7 +50,7 @@ Implementation notes:
 
 ## 4. Run and import
 
-Import the versioned workflow into AkôFlow Desktop from the Hub URI `HUB_URI`. The image is rebuilt from the embedded recipe ([`source/Dockerfile`](source/Dockerfile)). Package installation and the two precompilation layers take several minutes (the build time was not measured separately); it is not counted in the makespan below. If a first attempt stops on a build deadline or queue lease, run again: completed layers are cached.
+Import the versioned workflow into AkôFlow Desktop from the Hub URI `akoflow://hub/publications/0f30d849-97f4-4760-9c78-d3005ca3b15e/versions/1`. The image is rebuilt from the embedded recipe ([`source/Dockerfile`](source/Dockerfile)). Package installation and the two precompilation layers take several minutes (the build time was not measured separately); it is not counted in the makespan below. If a first attempt stops on a build deadline or queue lease, run again: completed layers are cached.
 
 To run it from a checkout:
 - With the AkôFlow daemon API available, [`run.sh`](run.sh) registers the workflow and plan and runs the preflight. Set `AKOFLOW_SUBMIT=1` to submit.

@@ -1,0 +1,111 @@
+{
+ "synthetic_data": true,
+ "models": {
+  "keynmf": {
+   "ARI": 1.0,
+   "NMI": 1.0,
+   "TD": 1.0,
+   "nonfinite": 0,
+   "n_predicted_topics": 6,
+   "fit_seconds": 30.492
+  },
+  "s3": {
+   "ARI": 0.610362132548141,
+   "NMI": 0.7246900370721501,
+   "TD": 0.75,
+   "nonfinite": 0,
+   "n_predicted_topics": 6,
+   "fit_seconds": 9.19
+  },
+  "gmm": {
+   "ARI": 1.0,
+   "NMI": 1.0,
+   "TD": 1.0,
+   "nonfinite": 0,
+   "n_predicted_topics": 6,
+   "fit_seconds": 17.597
+  }
+ },
+ "null_control": {
+  "ARI": 4.7143956641329737e-05,
+  "NMI": 0.006194702410607498,
+  "TD": 1.0
+ },
+ "determinism": {
+  "ARI_repeat": 1.0,
+  "NMI_repeat": 1.0,
+  "max_abs_diff": 0.0,
+  "sha256_run1": "828af0024b207e0888d4edc28ab549c6be0524acc694128b37b577fc81c39290",
+  "sha256_run2": "828af0024b207e0888d4edc28ab549c6be0524acc694128b37b577fc81c39290"
+ },
+ "best_model": "keynmf",
+ "criteria": [
+  {
+   "id": "C1",
+   "criterion": ">= 2 of 3 models incl. KeyNMF reach ARI>=0.70, NMI>=0.72, TD>=0.75, 0 NaN/Inf",
+   "passed": true,
+   "observed": {
+    "keynmf": {
+     "ARI": 1.0,
+     "NMI": 1.0,
+     "TD": 1.0,
+     "nonfinite": 0,
+     "meets": true
+    },
+    "s3": {
+     "ARI": 0.6104,
+     "NMI": 0.7247,
+     "TD": 0.75,
+     "nonfinite": 0,
+     "meets": false
+    },
+    "gmm": {
+     "ARI": 1.0,
+     "NMI": 1.0,
+     "TD": 1.0,
+     "nonfinite": 0,
+     "meets": true
+    }
+   }
+  },
+  {
+   "id": "C2",
+   "criterion": "null KeyNMF ARI<=0.05, NMI<=0.08, ARI gap>=0.65",
+   "passed": true,
+   "observed": {
+    "ARI_null": 0.0,
+    "NMI_null": 0.0062,
+    "ARI_gap": 1.0
+   }
+  },
+  {
+   "id": "C3",
+   "criterion": "KeyNMF repeat ARI>=0.9999 and max|diff|<=1e-10",
+   "passed": true,
+   "observed": {
+    "ARI_repeat": 1.0,
+    "max_abs_diff": 0.0
+   }
+  },
+  {
+   "id": "C4",
+   "criterion": "2-slot speedup >= 1.25x",
+   "passed": null,
+   "observed": "not measured (single 1-slot reference run)"
+  },
+  {
+   "id": "C5",
+   "criterion": "expected outputs exist and are non-empty (gallery checked in render-gallery)",
+   "passed": true,
+   "observed": [
+    "corpus.json",
+    "null_corpus.json",
+    "embeddings.npy",
+    "keynmf_metrics.json",
+    "s3_metrics.json",
+    "gmm_metrics.json",
+    "null_determinism_metrics.json"
+   ]
+  }
+ ]
+}

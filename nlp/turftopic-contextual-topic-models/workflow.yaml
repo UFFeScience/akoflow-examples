@@ -1,0 +1,81 @@
+name: community-turftopic-topic-models-v1
+spec:
+  namespace: community-explorer
+  activities:
+    - name: generate-corpus
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-8a4deca380bfd5fab9f5d343f92cf28c03a993cf411be260ab130d9259f8b78a}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, generate-corpus]
+    - name: keynmf
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [generate-corpus]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-8a4deca380bfd5fab9f5d343f92cf28c03a993cf411be260ab130d9259f8b78a}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, keynmf]
+    - name: s3
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [generate-corpus]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-8a4deca380bfd5fab9f5d343f92cf28c03a993cf411be260ab130d9259f8b78a}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, s3]
+    - name: gmm
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [generate-corpus]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-8a4deca380bfd5fab9f5d343f92cf28c03a993cf411be260ab130d9259f8b78a}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, gmm]
+    - name: null-control-determinism
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [generate-corpus]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-8a4deca380bfd5fab9f5d343f92cf28c03a993cf411be260ab130d9259f8b78a}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, null-control-determinism]
+    - name: aggregate-and-validate
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [generate-corpus, keynmf, s3, gmm, null-control-determinism]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-8a4deca380bfd5fab9f5d343f92cf28c03a993cf411be260ab130d9259f8b78a}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, aggregate-and-validate]
+    - name: render-gallery
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [generate-corpus, keynmf, s3, gmm, null-control-determinism, aggregate-and-validate]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-8a4deca380bfd5fab9f5d343f92cf28c03a993cf411be260ab130d9259f8b78a}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, render-gallery]
+  dataDependencies: []

@@ -1,0 +1,28 @@
+{
+ "synthetic": true,
+ "n_docs": 1200,
+ "topics": [
+  "astronomy",
+  "genomics",
+  "climate",
+  "finance",
+  "neuroscience",
+  "materials"
+ ],
+ "docs_per_topic": 200,
+ "tokens_min": 45,
+ "tokens_max": 65,
+ "mix": {
+  "own_topic": 0.55,
+  "background": 0.35,
+  "other_topic": 0.1
+ },
+ "encoder": "TfidfVectorizer(max_features=1500) + TruncatedSVD(32, random_state=42) + L2",
+ "sha256": {
+  "corpus.json": "5fb95afcc34e34aa5f4e0e176da2734c4c3209df090ceb68e223c61f0a4c7bb4",
+  "null_corpus.json": "0da9bd0447e153e7c0cb3f6057da53d5d2448ff223688b4cc2a9cd60e405e501",
+  "labels.npy": "5a78e5a05254177a44a7acdcf450846f7dbb974026ce4d9b87d5cf247a125cca",
+  "embeddings.npy": "8c05be426c686229c3198cebf6e0a9f4a0e288a45223089c5b02a571d6c526ed",
+  "null_embeddings.npy": "f1b2e843346e12a95a0814e3820e54c9158383573035535442bd5333ddd5531b"
+ }
+}

@@ -1,0 +1,89 @@
+{
+  "activities": [
+    {
+      "activityId": "community-turftopic-topic-models-v1-generate-corpus",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797620384.344018,
+      "startedAt": 1797620371.6511312,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-turftopic-topic-models-v1-keynmf",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797620472.2173233,
+      "startedAt": 1797620432.03676,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-turftopic-topic-models-v1-s3",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797620523.0889242,
+      "startedAt": 1797620505.2032259,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-turftopic-topic-models-v1-gmm",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797620568.01107,
+      "startedAt": 1797620543.8221686,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-turftopic-topic-models-v1-null-control-determinism",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797620596.4505763,
+      "startedAt": 1797620576.683258,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-turftopic-topic-models-v1-aggregate-and-validate",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797620619.063788,
+      "startedAt": 1797620615.3687997,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-turftopic-topic-models-v1-render-gallery",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797620640.4216402,
+      "startedAt": 1797620631.1782174,
+      "status": "completed"
+    }
+  ],
+  "run": {
+    "activityCount": 7,
+    "breakdown": {
+      "computeSeconds": 127.65377902984619,
+      "interferenceSeconds": 0,
+      "overheadSeconds": 0,
+      "queueSeconds": 0,
+      "transferSeconds": 12.75398850440979
+    },
+    "completedActivityCount": 7,
+    "cost": 0,
+    "environmentNames": [
+      "Community Docker \u00b7 4 CPU slots \u00b7 960 MiB each"
+    ],
+    "finishedAt": "2026-12-18T19:04:03Z",
+    "id": "community-turftopic-one-slot-r1",
+    "kind": "workflow",
+    "makespanSeconds": 268.7705090045929,
+    "mode": "real",
+    "schedulePlanId": "community-turftopic-one-slot-v1",
+    "seed": 0,
+    "startedAt": "2026-12-18T18:47:35Z",
+    "status": "completed",
+    "title": "community-turftopic-one-slot-r1",
+    "transferredBytes": 10703914,
+    "workflowId": "community-turftopic-topic-models-v1",
+    "workflowName": "community-turftopic-topic-models-v1",
+    "workflowVersionId": "community-turftopic-topic-models-v1-v1"
+  }
+}

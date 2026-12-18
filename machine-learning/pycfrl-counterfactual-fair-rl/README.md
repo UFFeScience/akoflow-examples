@@ -1,6 +1,6 @@
 # Counterfactually fair offline reinforcement learning with PyCFRL sequential preprocessing
 
-Hub version: `HUB_URI` · Public page: HUB_URL
+Hub version: `akoflow://hub/publications/c93d8b20-1fe3-42f8-a670-d41b21ed6adb/versions/1` · Public page: [hub.akoflow.com](https://hub.akoflow.com/o/akoflow/community-explorer-issue-1399-pycfrl-counterfactual-fair-rl?version=1)
 
 ## 1. Overview
 

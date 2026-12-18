@@ -65,7 +65,6 @@ if publication is None:
         "description": "Benchmarks PyCFRL (Zhang et al., JOSS 2026) on synthetic offline RL trajectories: fitted Q-iteration after sequential counterfactual preprocessing (1 fold and 5-fold cross-fitting) versus a fairness-unaware policy that sees the sensitive attribute and a random null control, reporting discounted reward and the counterfactual unfairness metric, for Community Explorer issue #1399.",
         "readme": "Publishing in progress.",
         "visibility": "public",
-        "tags": ["machine-learning", "reinforcement-learning", "algorithmic-fairness"],
         "authorship": "Jianhan Zhang, Jitao Wang, Chengchun Shi, John D. Piette, Donglin Zeng and Zhenke Wu (PyCFRL, scientific source); UFFeScience contributors (workflow implementation)",
     })
 versions = call(f"hub/publications/{publication['id']}/versions/")

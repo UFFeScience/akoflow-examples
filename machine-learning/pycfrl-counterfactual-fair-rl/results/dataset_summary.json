@@ -1,0 +1,41 @@
+{
+ "seed": 42,
+ "N": 300,
+ "T": 10,
+ "state_dim": 1,
+ "z_coef": 1.0,
+ "behavior_policy": "RandomAgent (uniform over 2 actions)",
+ "shapes": {
+  "zs": [
+   300,
+   1
+  ],
+  "states": [
+   300,
+   11,
+   1
+  ],
+  "actions": [
+   300,
+   10
+  ],
+  "rewards": [
+   300,
+   10
+  ]
+ },
+ "nonfinite": 0,
+ "z1_fraction": 0.52,
+ "action1_fraction": 0.5206666666666667,
+ "mean_reward_by_z": {
+  "0": -0.7445898284380651,
+  "1": 0.4881006574653859
+ },
+ "mean_state_by_z": {
+  "0": -1.0788541280266621,
+  "1": 0.6438706063080665
+ },
+ "runtime_s": 0.03048229217529297,
+ "peak_rss_mib": 302.60546875,
+ "synthetic": true
+}

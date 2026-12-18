@@ -1,0 +1,5 @@
+branch,label,value,cf_metric,train_s,eval_s,peak_rss_mib
+seq-nn,"Sequential preprocessor (nn, 1 fold) + FQI",7.879944,0.031000,107.026,6.167,369.1
+seq-nn-cv5,"Sequential preprocessor (nn, 5-fold cross-fitting) + FQI",7.846221,0.032000,259.471,28.677,368.4
+concat-unaware,"Fairness-unaware: [z, x] + FQI",9.996764,0.535000,54.005,0.386,366.0
+random-null,Random policy (null control),-0.343459,0.000000,0.008,0.090,305.2

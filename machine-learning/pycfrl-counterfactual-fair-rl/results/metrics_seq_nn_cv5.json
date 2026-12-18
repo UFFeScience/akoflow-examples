@@ -1,0 +1,28 @@
+{
+ "branch": "seq-nn-cv5",
+ "label": "Sequential preprocessor (nn, 5-fold cross-fitting) + FQI",
+ "fqi_model": "nn",
+ "max_iter": 50,
+ "epochs": 500,
+ "value": 7.846221284100034,
+ "cf_metric": 0.03200000000000001,
+ "train_s": 259.4708914756775,
+ "eval_s": 28.677006006240845,
+ "runtime_s": 288.14789843559265,
+ "peak_rss_mib": 368.4296875,
+ "eval": {
+  "N_reward": 100,
+  "T_reward": 500,
+  "N_fair": 100,
+  "T_fair": 10,
+  "gamma": 0.9,
+  "z_eval_levels": [
+   [
+    0
+   ],
+   [
+    1
+   ]
+  ]
+ }
+}

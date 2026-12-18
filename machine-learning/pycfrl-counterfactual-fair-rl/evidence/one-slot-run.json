@@ -1,0 +1,89 @@
+{
+  "activities": [
+    {
+      "activityId": "community-pycfrl-cf-offline-rl-v1-generate",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797558864.9192963,
+      "startedAt": 1797558827.8180761,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-pycfrl-cf-offline-rl-v1-branch-seq-nn",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797559032.1011713,
+      "startedAt": 1797558910.1258478,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-pycfrl-cf-offline-rl-v1-branch-seq-nn-cv5",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797559364.5587854,
+      "startedAt": 1797559063.5142348,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-pycfrl-cf-offline-rl-v1-branch-concat-unaware",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797559452.629389,
+      "startedAt": 1797559390.0862353,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-pycfrl-cf-offline-rl-v1-branch-random-null",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797559485.5819137,
+      "startedAt": 1797559475.4127722,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-pycfrl-cf-offline-rl-v1-aggregate-and-validate",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797559504.5578861,
+      "startedAt": 1797559497.5348675,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-pycfrl-cf-offline-rl-v1-render-gallery",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797559525.099436,
+      "startedAt": 1797559513.6216567,
+      "status": "completed"
+    }
+  ],
+  "run": {
+    "activityCount": 7,
+    "breakdown": {
+      "computeSeconds": 551.3341875076294,
+      "interferenceSeconds": 0,
+      "overheadSeconds": 0,
+      "queueSeconds": 0,
+      "transferSeconds": 5.75583028793335
+    },
+    "completedActivityCount": 7,
+    "cost": 0,
+    "environmentNames": [
+      "Community Docker \u00b7 4 CPU slots \u00b7 960 MiB each"
+    ],
+    "finishedAt": "2026-12-18T02:05:30Z",
+    "id": "community-pycfrl-one-slot-r1",
+    "kind": "workflow",
+    "makespanSeconds": 697.281359910965,
+    "mode": "real",
+    "schedulePlanId": "community-pycfrl-one-slot-v1",
+    "seed": 0,
+    "startedAt": "2026-12-18T01:44:33Z",
+    "status": "completed",
+    "title": "community-pycfrl-one-slot-r1",
+    "transferredBytes": 478477,
+    "workflowId": "community-pycfrl-cf-offline-rl-v1",
+    "workflowName": "community-pycfrl-cf-offline-rl-v1",
+    "workflowVersionId": "community-pycfrl-cf-offline-rl-v1-v1"
+  }
+}

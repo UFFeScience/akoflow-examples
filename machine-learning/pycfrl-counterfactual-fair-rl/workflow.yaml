@@ -1,0 +1,81 @@
+name: community-pycfrl-cf-offline-rl-v1
+spec:
+  namespace: community-explorer
+  activities:
+    - name: generate
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-7885ccd30a766c74d91815ec5a1f34c63ff6af258eef836d5b910bc219e2a858}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, generate]
+    - name: branch-seq-nn
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [generate]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-7885ccd30a766c74d91815ec5a1f34c63ff6af258eef836d5b910bc219e2a858}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, branch-seq-nn]
+    - name: branch-seq-nn-cv5
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [generate]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-7885ccd30a766c74d91815ec5a1f34c63ff6af258eef836d5b910bc219e2a858}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, branch-seq-nn-cv5]
+    - name: branch-concat-unaware
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [generate]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-7885ccd30a766c74d91815ec5a1f34c63ff6af258eef836d5b910bc219e2a858}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, branch-concat-unaware]
+    - name: branch-random-null
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [generate]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-7885ccd30a766c74d91815ec5a1f34c63ff6af258eef836d5b910bc219e2a858}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, branch-random-null]
+    - name: aggregate-and-validate
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [generate, branch-seq-nn, branch-seq-nn-cv5, branch-concat-unaware, branch-random-null]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-7885ccd30a766c74d91815ec5a1f34c63ff6af258eef836d5b910bc219e2a858}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, aggregate]
+    - name: render-gallery
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [generate, aggregate-and-validate]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-7885ccd30a766c74d91815ec5a1f34c63ff6af258eef836d5b910bc219e2a858}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, render]
+  dataDependencies: []

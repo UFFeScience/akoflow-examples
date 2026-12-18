@@ -1,0 +1,8 @@
+profile,run_id,activity,status,slot,runtime_s,samples,cpu_seconds_estimate,average_cpu_cores,observed_peak_memory_mib
+one-slot,community-pycfrl-one-slot-r1,generate,completed,0,37.101,2,3.442,0.341,111.1
+one-slot,community-pycfrl-one-slot-r1,branch-seq-nn,completed,0,121.975,12,119.542,1.005,266.9
+one-slot,community-pycfrl-one-slot-r1,branch-seq-nn-cv5,completed,0,301.045,28,293.720,1.002,257.5
+one-slot,community-pycfrl-one-slot-r1,branch-concat-unaware,completed,0,62.543,6,53.944,1.004,256.8
+one-slot,community-pycfrl-one-slot-r1,branch-random-null,completed,0,10.169,1,0.000,0.000,18.6
+one-slot,community-pycfrl-one-slot-r1,aggregate-and-validate,completed,0,7.023,1,0.000,0.000,54.1
+one-slot,community-pycfrl-one-slot-r1,render-gallery,completed,0,11.478,2,0.000,0.000,53.6

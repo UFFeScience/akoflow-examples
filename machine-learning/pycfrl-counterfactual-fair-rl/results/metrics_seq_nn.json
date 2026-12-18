@@ -1,0 +1,28 @@
+{
+ "branch": "seq-nn",
+ "label": "Sequential preprocessor (nn, 1 fold) + FQI",
+ "fqi_model": "nn",
+ "max_iter": 50,
+ "epochs": 500,
+ "value": 7.8799440282483655,
+ "cf_metric": 0.031000000000000007,
+ "train_s": 107.02581357955933,
+ "eval_s": 6.166808366775513,
+ "runtime_s": 113.19262313842773,
+ "peak_rss_mib": 369.1015625,
+ "eval": {
+  "N_reward": 100,
+  "T_reward": 500,
+  "N_fair": 100,
+  "T_fair": 10,
+  "gamma": 0.9,
+  "z_eval_levels": [
+   [
+    0
+   ],
+   [
+    1
+   ]
+  ]
+ }
+}

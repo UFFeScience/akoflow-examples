@@ -1,0 +1,28 @@
+{
+ "branch": "concat-unaware",
+ "label": "Fairness-unaware: [z, x] + FQI",
+ "fqi_model": "nn",
+ "max_iter": 50,
+ "epochs": 500,
+ "value": 9.99676447270164,
+ "cf_metric": 0.5349999999999999,
+ "train_s": 54.00528860092163,
+ "eval_s": 0.3864433765411377,
+ "runtime_s": 54.391732931137085,
+ "peak_rss_mib": 365.9609375,
+ "eval": {
+  "N_reward": 100,
+  "T_reward": 500,
+  "N_fair": 100,
+  "T_fair": 10,
+  "gamma": 0.9,
+  "z_eval_levels": [
+   [
+    0
+   ],
+   [
+    1
+   ]
+  ]
+ }
+}

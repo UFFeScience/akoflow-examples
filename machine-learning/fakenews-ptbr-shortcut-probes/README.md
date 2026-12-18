@@ -1,6 +1,6 @@
 # Shortcut-learning probes and TF-IDF baselines for Brazilian Portuguese fake-news detection (FakeRecogna 2.0, ENIAC 2026)
 
-Hub version: `HUB_URI` · Public page: [hub.akoflow.com](HUB_URL)
+Hub version: `akoflow://hub/publications/664886a9-7e69-463f-8627-d48a6bd5d103/versions/1` · Public page: [hub.akoflow.com](https://hub.akoflow.com/o/akoflow/community-explorer-issue-1402-fakenews-ptbr-shortcut-probes?version=1)
 
 ## 1. Overview
 

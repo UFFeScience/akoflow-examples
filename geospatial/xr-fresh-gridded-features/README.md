@@ -1,6 +1,6 @@
 # xr_fresh: pixel-wise time-series features, temporal gap interpolation and Kernel PCA on gridded rasters (JOSS 2025)
 
-Hub version: `HUB_URI` · Public page: [hub.akoflow.com](HUB_URL)
+Hub version: `akoflow://hub/publications/66377d50-e1ff-4172-811d-8f2186e02c95/versions/1` · Public page: [hub.akoflow.com](https://hub.akoflow.com/o/akoflow/community-explorer-issue-1406-xr-fresh-gridded-features?version=1)
 
 ## 1. Overview
 

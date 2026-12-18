@@ -1,0 +1,89 @@
+{
+  "activities": [
+    {
+      "activityId": "community-bias2fair-synth-compas-v1-prepare",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797568402.789019,
+      "startedAt": 1797568379.467091,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-bias2fair-synth-compas-v1-branch-s1-s2",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797568581.4383087,
+      "startedAt": 1797568439.187211,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-bias2fair-synth-compas-v1-branch-s3",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797568804.5556912,
+      "startedAt": 1797568603.5816073,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-bias2fair-synth-compas-v1-branch-s5",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797568899.8035252,
+      "startedAt": 1797568820.7727938,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-bias2fair-synth-compas-v1-branch-s6",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797568988.1112819,
+      "startedAt": 1797568908.0512495,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-bias2fair-synth-compas-v1-aggregate",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797569028.9550242,
+      "startedAt": 1797568998.5022612,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-bias2fair-synth-compas-v1-render",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797569049.8907666,
+      "startedAt": 1797569042.6461887,
+      "status": "completed"
+    }
+  ],
+  "run": {
+    "activityCount": 7,
+    "breakdown": {
+      "computeSeconds": 563.3352143764496,
+      "interferenceSeconds": 0,
+      "overheadSeconds": 0,
+      "queueSeconds": 0,
+      "transferSeconds": 10.521455526351929
+    },
+    "completedActivityCount": 7,
+    "cost": 0,
+    "environmentNames": [
+      "Community Docker \u00b7 4 CPU slots \u00b7 960 MiB each"
+    ],
+    "finishedAt": "2026-12-18T04:44:15Z",
+    "id": "community-b2fsynth-one-slot-r1",
+    "kind": "workflow",
+    "makespanSeconds": 670.4236755371094,
+    "mode": "real",
+    "schedulePlanId": "community-b2fsynth-one-slot-v1",
+    "seed": 0,
+    "startedAt": "2026-12-18T04:20:53Z",
+    "status": "completed",
+    "title": "community-b2fsynth-one-slot-r1",
+    "transferredBytes": 901586,
+    "workflowId": "community-bias2fair-synth-compas-v1",
+    "workflowName": "community-bias2fair-synth-compas-v1",
+    "workflowVersionId": "community-bias2fair-synth-compas-v1-v1"
+  }
+}

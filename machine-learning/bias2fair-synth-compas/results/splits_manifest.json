@@ -1,0 +1,42 @@
+{
+ "raw_sha256": "c451db85908b2f7fef1d83203bedf6b71ecda0d5af468d82ae62178f91d0cc7d",
+ "raw_bytes": 2546489,
+ "rows": 5278,
+ "columns": [
+  "sex",
+  "age",
+  "race",
+  "juv_fel_count",
+  "juv_misd_count",
+  "juv_other_count",
+  "priors_count",
+  "c_charge_degree",
+  "two_year_recid",
+  "age_cat_Greater than 45",
+  "age_cat_Less than 25"
+ ],
+ "clean_sha256": "707c3985b7845a160f214e75f7e49a95c35a1f84cfd95e02a5bf3fcfce26ef5e",
+ "race_counts": {
+  "african_american_0": 3175,
+  "caucasian_1": 2103
+ },
+ "strata": {
+  "race=0,recid=0": 1514,
+  "race=0,recid=1": 1661,
+  "race=1,recid=0": 1281,
+  "race=1,recid=1": 822
+ },
+ "base_rate_by_race": {
+  "0": 0.5231496062992126,
+  "1": 0.3908701854493581
+ },
+ "seeds": [
+  42,
+  123,
+  999,
+  2024,
+  7
+ ],
+ "test_size": 0.2,
+ "peak_rss_mib": 256.6171875
+}

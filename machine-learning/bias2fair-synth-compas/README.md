@@ -1,6 +1,6 @@
 # Synthetic data vs subgroup-targeted and hybrid bias mitigation on COMPAS (bias2fair-synth, BRACIS 2026)
 
-Hub version: `HUB_URI` · Public page: [hub.akoflow.com](HUB_URL)
+Hub version: `akoflow://hub/publications/2c5c2e5f-6688-4197-9aa1-f071d37db0e5/versions/1` · Public page: [hub.akoflow.com](https://hub.akoflow.com/o/akoflow/community-explorer-issue-1401-bias2fair-synth-compas)
 
 ## 1. Overview
 

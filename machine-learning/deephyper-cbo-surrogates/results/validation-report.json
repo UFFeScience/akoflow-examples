@@ -1,0 +1,98 @@
+{
+ "C1a_ET_RF_reach_1000_and_1pct": {
+  "pass": true,
+  "observed": {
+   "ET": {
+    "best": 1009.9945242994332,
+    "rel_error_pct": 0.000542
+   },
+   "RF": {
+    "best": 1009.9389926988752,
+    "rel_error_pct": 0.00604
+   }
+  }
+ },
+ "C1b_ET_RF_auc_ge_DUMMY": {
+  "pass": true,
+  "observed": {
+   "DUMMY": 0.905661,
+   "ET": 0.979021,
+   "RF": 0.97707,
+   "GP": 0.968228
+  }
+ },
+ "C2a_all_evals_DONE_no_NaN": {
+  "pass": true,
+  "observed": [
+   {
+    "surrogate": "DUMMY",
+    "benchmark": "analytical",
+    "evals_done": 100,
+    "nan_objectives": 0
+   },
+   {
+    "surrogate": "DUMMY",
+    "benchmark": "tabular",
+    "evals_done": 60,
+    "nan_objectives": 0
+   },
+   {
+    "surrogate": "ET",
+    "benchmark": "analytical",
+    "evals_done": 100,
+    "nan_objectives": 0
+   },
+   {
+    "surrogate": "ET",
+    "benchmark": "tabular",
+    "evals_done": 60,
+    "nan_objectives": 0
+   },
+   {
+    "surrogate": "RF",
+    "benchmark": "analytical",
+    "evals_done": 100,
+    "nan_objectives": 0
+   },
+   {
+    "surrogate": "RF",
+    "benchmark": "tabular",
+    "evals_done": 60,
+    "nan_objectives": 0
+   },
+   {
+    "surrogate": "GP",
+    "benchmark": "analytical",
+    "evals_done": 100,
+    "nan_objectives": 0
+   },
+   {
+    "surrogate": "GP",
+    "benchmark": "tabular",
+    "evals_done": 60,
+    "nan_objectives": 0
+   }
+  ]
+ },
+ "C2b_bayesian_tabular_ge_DUMMY": {
+  "pass": true,
+  "observed": {
+   "DUMMY": 0.9,
+   "ET": 0.9,
+   "RF": 0.905,
+   "GP": 0.905
+  }
+ },
+ "C3_determinism": {
+  "status": "evaluated by comparing the daemon run with an independent local re-run (README)"
+ },
+ "C4_two_slot_speedup": {
+  "status": "not measured (1-slot reference run only)"
+ },
+ "readme_reference": {
+  "function": "cubic",
+  "x": 9.999582,
+  "b": 10,
+  "y": 1009.8747
+ }
+}

@@ -1,0 +1,18 @@
+plan:
+  id: community-deephyper-one-slot-v1
+  workflowVersionId: community-deephyper-cbo-surrogates-v1-v1
+  executionScopeId: community-docker-balanced-scope
+  networkTopologyId: community-docker-balanced-topology
+  source: imported
+  algorithm: manual
+  algorithmVersion: "1"
+  objective: custom
+  predicted: {makespanSeconds: 2400, cost: 0, feasible: true}
+  assignments:
+    - {id: community-deephyper-one-slot-v1-000, activityId: community-deephyper-cbo-surrogates-v1-prepare, resourceId: community-docker-balanced-slot-0, orderOnResource: 0, priority: 0, metadata: {runtimeId: community-docker-balanced-local}}
+    - {id: community-deephyper-one-slot-v1-001, activityId: community-deephyper-cbo-surrogates-v1-branch-dummy, resourceId: community-docker-balanced-slot-0, orderOnResource: 1, priority: 1, metadata: {runtimeId: community-docker-balanced-local}}
+    - {id: community-deephyper-one-slot-v1-002, activityId: community-deephyper-cbo-surrogates-v1-branch-et, resourceId: community-docker-balanced-slot-0, orderOnResource: 2, priority: 2, metadata: {runtimeId: community-docker-balanced-local}}
+    - {id: community-deephyper-one-slot-v1-003, activityId: community-deephyper-cbo-surrogates-v1-branch-rf, resourceId: community-docker-balanced-slot-0, orderOnResource: 3, priority: 3, metadata: {runtimeId: community-docker-balanced-local}}
+    - {id: community-deephyper-one-slot-v1-004, activityId: community-deephyper-cbo-surrogates-v1-branch-gp, resourceId: community-docker-balanced-slot-0, orderOnResource: 4, priority: 4, metadata: {runtimeId: community-docker-balanced-local}}
+    - {id: community-deephyper-one-slot-v1-005, activityId: community-deephyper-cbo-surrogates-v1-aggregate, resourceId: community-docker-balanced-slot-0, orderOnResource: 5, priority: 5, metadata: {runtimeId: community-docker-balanced-local}}
+    - {id: community-deephyper-one-slot-v1-006, activityId: community-deephyper-cbo-surrogates-v1-render, resourceId: community-docker-balanced-slot-0, orderOnResource: 6, priority: 6, metadata: {runtimeId: community-docker-balanced-local}}

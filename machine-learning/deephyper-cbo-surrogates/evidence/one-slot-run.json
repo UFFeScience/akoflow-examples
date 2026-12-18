@@ -1,0 +1,89 @@
+{
+  "activities": [
+    {
+      "activityId": "community-deephyper-cbo-surrogates-v1-prepare",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797583454.2538192,
+      "startedAt": 1797583438.4756253,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-deephyper-cbo-surrogates-v1-branch-dummy",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797583631.5665932,
+      "startedAt": 1797583471.6363358,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-deephyper-cbo-surrogates-v1-branch-et",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797584154.9904423,
+      "startedAt": 1797583640.4460077,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-deephyper-cbo-surrogates-v1-branch-rf",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797584686.3577127,
+      "startedAt": 1797584162.8664653,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-deephyper-cbo-surrogates-v1-branch-gp",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797585371.2194304,
+      "startedAt": 1797584693.8088117,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-deephyper-cbo-surrogates-v1-aggregate",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797585385.6267805,
+      "startedAt": 1797585380.849144,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-deephyper-cbo-surrogates-v1-render",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797585402.9164398,
+      "startedAt": 1797585397.0689523,
+      "status": "completed"
+    }
+  ],
+  "run": {
+    "activityCount": 7,
+    "breakdown": {
+      "computeSeconds": 1901.7798759937286,
+      "interferenceSeconds": 0,
+      "overheadSeconds": 0,
+      "queueSeconds": 0,
+      "transferSeconds": 10.983455419540405
+    },
+    "completedActivityCount": 7,
+    "cost": 0,
+    "environmentNames": [
+      "Community Docker \u00b7 4 CPU slots \u00b7 960 MiB each"
+    ],
+    "finishedAt": "2026-12-18T09:16:45Z",
+    "id": "community-deephyper-one-slot-r1",
+    "kind": "workflow",
+    "makespanSeconds": 1964.4408144950867,
+    "mode": "real",
+    "schedulePlanId": "community-deephyper-one-slot-v1",
+    "seed": 0,
+    "startedAt": "2026-12-18T08:40:14Z",
+    "status": "completed",
+    "title": "community-deephyper-one-slot-r1",
+    "transferredBytes": 740012,
+    "workflowId": "community-deephyper-cbo-surrogates-v1",
+    "workflowName": "community-deephyper-cbo-surrogates-v1",
+    "workflowVersionId": "community-deephyper-cbo-surrogates-v1-v1"
+  }
+}

@@ -1,6 +1,6 @@
 # Sentinel: fail-fast signal validation and CPU anomaly detection for enterprise log telemetry (JOSS 2026)
 
-Hub version: `HUB_URI` · Public page: [hub.akoflow.com](HUB_URL)
+Hub version: `akoflow://hub/publications/d9590e5f-b076-4757-9818-95a801199309/versions/1` · Public page: [hub.akoflow.com](https://hub.akoflow.com/o/akoflow/community-explorer-issue-1408-sentinel-signal-validation-anomaly?version=1)
 
 ## 1. Overview
 

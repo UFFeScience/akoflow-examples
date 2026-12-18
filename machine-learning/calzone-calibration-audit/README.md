@@ -1,6 +1,6 @@
 # Calzone: calibration metrics, subgroup audit and prevalence shift for probabilistic classifiers (JOSS 2025)
 
-Hub version: `HUB_URI` · Public page: [hub.akoflow.com](HUB_URL)
+Hub version: `akoflow://hub/publications/40edcf10-3bee-4d28-bc6d-72c3ac6df601/versions/1` · Public page: [hub.akoflow.com](https://hub.akoflow.com/o/akoflow/community-explorer-issue-1407-calzone-calibration-audit?version=1)
 
 ## 1. Overview
 

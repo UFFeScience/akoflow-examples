@@ -1,6 +1,6 @@
 # fuzzyclara: subsampling-based fuzzy medoid clustering (CLARA + fuzzy k-medoids) on the travel dataset (JOSS 2025)
 
-Hub version: `HUB_URI` · Public page: [hub.akoflow.com](HUB_URL)
+Hub version: `akoflow://hub/publications/4ca8b056-544f-425f-b8a7-d14d7dd2c9a7/versions/1` · Public page: [hub.akoflow.com](https://hub.akoflow.com/o/akoflow/issue-1421-fuzzyclara-fuzzy-medoid-clustering?version=1)
 
 ## 1. Overview
 

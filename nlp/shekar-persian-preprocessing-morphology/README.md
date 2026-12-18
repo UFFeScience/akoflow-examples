@@ -1,6 +1,6 @@
 # Shekar: offline Persian normalization, tokenization and stemming vs. lemmatization benchmark (JOSS 2025)
 
-Hub version: `HUB_URI` · Public page: [hub.akoflow.com](HUB_URL)
+Hub version: `akoflow://hub/publications/99fff4c8-af77-4c30-9fea-576d7d87cdc0/versions/1` · Public page: [hub.akoflow.com](https://hub.akoflow.com/o/akoflow/issue-1422-shekar-persian-nlp-morphology?version=1)
 
 ## 1. Overview
 

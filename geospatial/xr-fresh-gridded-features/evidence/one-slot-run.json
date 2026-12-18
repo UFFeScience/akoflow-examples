@@ -1,0 +1,89 @@
+{
+  "activities": [
+    {
+      "activityId": "community-xr-fresh-gridded-features-v1-prepare",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797597578.1536782,
+      "startedAt": 1797597565.8793225,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-xr-fresh-gridded-features-v1-branch-features",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797597659.2036037,
+      "startedAt": 1797597598.5856936,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-xr-fresh-gridded-features-v1-branch-interpolation",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797597748.7582788,
+      "startedAt": 1797597678.1422603,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-xr-fresh-gridded-features-v1-branch-kpca",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797597826.338442,
+      "startedAt": 1797597757.9092424,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-xr-fresh-gridded-features-v1-branch-tests",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797598405.7940743,
+      "startedAt": 1797597836.5679796,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-xr-fresh-gridded-features-v1-validate",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797598448.1998074,
+      "startedAt": 1797598444.1862605,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-xr-fresh-gridded-features-v1-render",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797598477.5699253,
+      "startedAt": 1797598465.841581,
+      "status": "completed"
+    }
+  ],
+  "run": {
+    "activityCount": 7,
+    "breakdown": {
+      "computeSeconds": 796.9054698944092,
+      "interferenceSeconds": 0,
+      "overheadSeconds": 0,
+      "queueSeconds": 0,
+      "transferSeconds": 34.42316126823425
+    },
+    "completedActivityCount": 7,
+    "cost": 0,
+    "environmentNames": [
+      "Community Docker \u00b7 4 CPU slots \u00b7 960 MiB each"
+    ],
+    "finishedAt": "2026-12-18T12:54:42Z",
+    "id": "community-xrfresh-one-slot-r2",
+    "kind": "workflow",
+    "makespanSeconds": 911.6906027793884,
+    "mode": "real",
+    "schedulePlanId": "community-xrfresh-one-slot-v1",
+    "seed": 0,
+    "startedAt": "2026-12-18T12:38:59Z",
+    "status": "completed",
+    "title": "community-xrfresh-one-slot-r2",
+    "transferredBytes": 155041254,
+    "workflowId": "community-xr-fresh-gridded-features-v1",
+    "workflowName": "community-xr-fresh-gridded-features-v1",
+    "workflowVersionId": "community-xr-fresh-gridded-features-v1-v1"
+  }
+}

@@ -1,0 +1,92 @@
+{
+ "rows": [
+  {
+   "dataset": "synthetic_masked",
+   "method": "linear",
+   "seconds": 0.17493017099332064,
+   "bands": 12,
+   "missing_before": 4098,
+   "missing_after": 0,
+   "observed_max_abs_error": 0.0,
+   "mae_constant": 0.0,
+   "rmse_constant": 0.0,
+   "mae_ramp": 2.669973457314052e-08,
+   "rmse_ramp": 2.8552984604653152e-08,
+   "mae_sinusoid": 0.06974853492202647,
+   "rmse_sinusoid": 0.07880382727445209,
+   "mae_noise": 0.19816546025912896,
+   "rmse_noise": 0.24774818123499676
+  },
+  {
+   "dataset": "small_missing",
+   "method": "linear",
+   "seconds": 2.5036330239963718,
+   "bands": 5,
+   "missing_before": 103040,
+   "missing_after": 0,
+   "missing_fillable_before": 103040,
+   "missing_fillable_after": 0,
+   "all_missing_pixels": 0,
+   "observed_max_abs_error": 0.0
+  },
+  {
+   "dataset": "synthetic_masked",
+   "method": "nearest",
+   "seconds": 0.2669073849974666,
+   "bands": 12,
+   "missing_before": 4098,
+   "missing_after": 0,
+   "observed_max_abs_error": 0.0,
+   "mae_constant": 0.0,
+   "rmse_constant": 0.0,
+   "mae_ramp": 0.049999982730384446,
+   "rmse_ramp": 0.049999982730392765,
+   "mae_sinusoid": 0.158326924837696,
+   "rmse_sinusoid": 0.17886419865141007,
+   "mae_noise": 0.22762556093768535,
+   "rmse_noise": 0.284114396246771
+  },
+  {
+   "dataset": "small_missing",
+   "method": "nearest",
+   "seconds": 11.193409254017752,
+   "bands": 5,
+   "missing_before": 103040,
+   "missing_after": 0,
+   "missing_fillable_before": 103040,
+   "missing_fillable_after": 0,
+   "all_missing_pixels": 0,
+   "observed_max_abs_error": 0.0
+  },
+  {
+   "dataset": "synthetic_masked",
+   "method": "cubic",
+   "seconds": 0.6545642819837667,
+   "bands": 12,
+   "missing_before": 4098,
+   "missing_after": 0,
+   "observed_max_abs_error": 4.440892098500626e-16,
+   "mae_constant": 6.319398112876134e-17,
+   "rmse_constant": 9.098004773861368e-17,
+   "mae_ramp": 2.6454838888275526e-08,
+   "rmse_ramp": 2.9000545204483448e-08,
+   "mae_sinusoid": 0.004717143160932852,
+   "rmse_sinusoid": 0.0056987942515779,
+   "mae_noise": 0.26876496001428557,
+   "rmse_noise": 0.3333873030533057
+  },
+  {
+   "dataset": "small_missing",
+   "method": "cubic",
+   "seconds": 32.96824513701722,
+   "bands": 5,
+   "missing_before": 103040,
+   "missing_after": 0,
+   "missing_fillable_before": 103040,
+   "missing_fillable_after": 0,
+   "all_missing_pixels": 0,
+   "observed_max_abs_error": 8.881784197001252e-16
+  }
+ ],
+ "peak_rss_mib": 415.7
+}

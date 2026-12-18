@@ -1,0 +1,39 @@
+{
+ "pytest": {
+  "tests": 37,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0
+ },
+ "pytest_returncode": 0,
+ "pytest_seconds": 531.0958459690155,
+ "pytest_files": [
+  "tests/test_feature_calculator_series.py",
+  "tests/test_interpolation.py"
+ ],
+ "determinism_max_abs_diff": {
+  "interp_linear.tif": 0.0,
+  "synthetic_abs_energy.tif": 0.0,
+  "synthetic_mean_abs_change.tif": 0.0,
+  "synthetic_minimum.tif": 0.0,
+  "synthetic_quantile_q_0.05.tif": 0.0,
+  "synthetic_quantile_q_0.95.tif": 0.0,
+  "synthetic_ratio_beyond_r_sigma_r_1.tif": 0.0,
+  "synthetic_ratio_beyond_r_sigma_r_2.tif": 0.0,
+  "synthetic_sum.tif": 0.0,
+  "synthetic_symmetry_looking.tif": 0.0
+ },
+ "byte_identical": {
+  "interp_linear.tif": true,
+  "synthetic_abs_energy.tif": true,
+  "synthetic_mean_abs_change.tif": true,
+  "synthetic_minimum.tif": true,
+  "synthetic_quantile_q_0.05.tif": true,
+  "synthetic_quantile_q_0.95.tif": true,
+  "synthetic_ratio_beyond_r_sigma_r_1.tif": true,
+  "synthetic_ratio_beyond_r_sigma_r_2.tif": true,
+  "synthetic_sum.tif": true,
+  "synthetic_symmetry_looking.tif": true
+ },
+ "peak_rss_mib": 457.6
+}

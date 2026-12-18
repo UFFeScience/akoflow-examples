@@ -1,0 +1,150 @@
+{
+ "C1_synthetic_features_abs_err_le_1e-5": {
+  "passed": true,
+  "observed": {
+   "minimum": 0.0,
+   "abs_energy": 2.103517132923116e-06,
+   "mean_abs_change": 5.4186040709947036e-08,
+   "ratio_beyond_r_sigma_r_1": 1.9868214962137642e-08,
+   "ratio_beyond_r_sigma_r_2": 4.967053740534411e-09,
+   "symmetry_looking": 0.0,
+   "sum": 1.8477439880371094e-06,
+   "quantile_q_0.05": 4.470348358154297e-08,
+   "quantile_q_0.95": 1.4901161171643196e-07
+  }
+ },
+ "C2_radt_features_grid_and_finite": {
+  "passed": true,
+  "observed": {
+   "minimum": [
+    true,
+    1.0
+   ],
+   "abs_energy": [
+    true,
+    1.0
+   ],
+   "mean_abs_change": [
+    true,
+    1.0
+   ],
+   "ratio_beyond_r_sigma_r_1": [
+    true,
+    1.0
+   ],
+   "ratio_beyond_r_sigma_r_2": [
+    true,
+    1.0
+   ],
+   "symmetry_looking": [
+    true,
+    1.0
+   ],
+   "sum": [
+    true,
+    1.0
+   ],
+   "quantile_q_0.05": [
+    true,
+    1.0
+   ],
+   "quantile_q_0.95": [
+    true,
+    1.0
+   ]
+  }
+ },
+ "C3a_observed_preserved_le_1e-5": {
+  "passed": true,
+  "observed": {
+   "synthetic_masked/linear": 0.0,
+   "small_missing/linear": 0.0,
+   "synthetic_masked/nearest": 0.0,
+   "small_missing/nearest": 0.0,
+   "synthetic_masked/cubic": 4.440892098500626e-16,
+   "small_missing/cubic": 8.881784197001252e-16
+  }
+ },
+ "C3b_missing_reduced": {
+  "passed": true,
+  "observed": {
+   "synthetic_masked/linear": [
+    4098,
+    0
+   ],
+   "small_missing/linear": [
+    103040,
+    0
+   ],
+   "synthetic_masked/nearest": [
+    4098,
+    0
+   ],
+   "small_missing/nearest": [
+    103040,
+    0
+   ],
+   "synthetic_masked/cubic": [
+    4098,
+    0
+   ],
+   "small_missing/cubic": [
+    103040,
+    0
+   ]
+  }
+ },
+ "C3c_linear_ramp_mae_le_1e-4": {
+  "passed": true,
+  "observed": 2.669973457314052e-08
+ },
+ "C4_kpca_3_bands_hw_finite": {
+  "passed": true,
+  "observed": {
+   "radt": [
+    [
+     64,
+     64,
+     3
+    ],
+    1.0
+   ],
+   "synthetic": [
+    [
+     64,
+     64,
+     3
+    ],
+    1.0
+   ]
+  }
+ },
+ "C5_determinism_le_1e-6": {
+  "passed": true,
+  "observed": {
+   "interp_linear.tif": 0.0,
+   "synthetic_abs_energy.tif": 0.0,
+   "synthetic_mean_abs_change.tif": 0.0,
+   "synthetic_minimum.tif": 0.0,
+   "synthetic_quantile_q_0.05.tif": 0.0,
+   "synthetic_quantile_q_0.95.tif": 0.0,
+   "synthetic_ratio_beyond_r_sigma_r_1.tif": 0.0,
+   "synthetic_ratio_beyond_r_sigma_r_2.tif": 0.0,
+   "synthetic_sum.tif": 0.0,
+   "synthetic_symmetry_looking.tif": 0.0
+  }
+ },
+ "C6_two_slot_speedup": {
+  "passed": null,
+  "observed": "not measured (reference run on 1 slot only)"
+ },
+ "upstream_pytest": {
+  "passed": true,
+  "observed": {
+   "tests": 37,
+   "failures": 0,
+   "errors": 0,
+   "skipped": 0
+  }
+ }
+}

@@ -1,0 +1,50 @@
+{
+ "radt": {
+  "seconds": 32.482426091999514,
+  "shape": [
+   64,
+   64,
+   3
+  ],
+  "input_hw": [
+   64,
+   64
+  ],
+  "components": 3,
+  "valid_pixels": 4096,
+  "finite_fraction_valid": 1.0,
+  "band_std": [
+   0.1568012144673889,
+   0.15527015127997917,
+   0.12731822981789534
+  ],
+  "fit_sample": 4096
+ },
+ "synthetic": {
+  "seconds": 9.1797096930095,
+  "shape": [
+   64,
+   64,
+   3
+  ],
+  "input_hw": [
+   64,
+   64
+  ],
+  "components": 3,
+  "valid_pixels": 4096,
+  "finite_fraction_valid": 1.0,
+  "band_std": [
+   0.31132442782462133,
+   0.27505559558921305,
+   0.2357284715906651
+  ],
+  "fit_sample": 4096
+ },
+ "radt_window": {
+  "row_off": 0,
+  "col_off": 2112,
+  "size": 64
+ },
+ "peak_rss_mib": 623.9
+}

@@ -1,0 +1,10 @@
+criterion,passed
+C1_synthetic_features_abs_err_le_1e-5,True
+C2_radt_features_grid_and_finite,True
+C3a_observed_preserved_le_1e-5,True
+C3b_missing_reduced,True
+C3c_linear_ramp_mae_le_1e-4,True
+C4_kpca_3_bands_hw_finite,True
+C5_determinism_le_1e-6,True
+C6_two_slot_speedup,
+upstream_pytest,True

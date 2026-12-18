@@ -1,0 +1,33 @@
+{
+ "rows": [
+  {
+   "model": "KernelRidge-RRR(full)",
+   "n_centers": 1500,
+   "spectral_error": 0.28265733308080254,
+   "hausdorff": 0.5312324214521393,
+   "fit_seconds": 0.9929534349939786
+  },
+  {
+   "model": "NystroemKernelRidge-RRR",
+   "n_centers": 50,
+   "spectral_error": 0.2818842103359986,
+   "hausdorff": 0.5327672048360066,
+   "fit_seconds": 0.020224785985192284
+  },
+  {
+   "model": "NystroemKernelRidge-RRR",
+   "n_centers": 100,
+   "spectral_error": 0.28221672022407357,
+   "hausdorff": 0.5337627384061747,
+   "fit_seconds": 0.03274737799074501
+  },
+  {
+   "model": "NystroemKernelRidge-RRR",
+   "n_centers": 200,
+   "spectral_error": 0.28288188501020606,
+   "hausdorff": 0.53572734776028,
+   "fit_seconds": 0.08115160901797935
+  }
+ ],
+ "peak_mib": 275.9
+}

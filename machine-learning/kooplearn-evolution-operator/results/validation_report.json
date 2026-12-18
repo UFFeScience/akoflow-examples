@@ -1,0 +1,88 @@
+{
+ "criteria": [
+  {
+   "id": "C1a",
+   "criterion": "RRR spectral error <= 0.05",
+   "passed": false,
+   "observed": 0.28265733308080254
+  },
+  {
+   "id": "C1b",
+   "criterion": "RRR spectral error >= 2x lower than linear Ridge",
+   "passed": true,
+   "observed": {
+    "rrr": 0.28265733308080254,
+    "ridge": 0.7029940701389453
+   }
+  },
+  {
+   "id": "C1c",
+   "criterion": "Nystroem n=200 spectral error within 0.02 of full RRR",
+   "passed": true,
+   "observed": {
+    "nystroem200": 0.28288188501020606,
+    "full": 0.28265733308080254
+   }
+  },
+  {
+   "id": "C1d",
+   "criterion": "Nystroem n=200 fit faster than full RRR",
+   "passed": true,
+   "observed": {
+    "nystroem200_s": 0.08115160901797935,
+    "full_s": 0.9929534349939786
+   }
+  },
+  {
+   "id": "C2a",
+   "criterion": "Lorenz-63 RRR R2 >= 0.90 at 1 and 5 steps",
+   "passed": true,
+   "observed": {
+    "h1": 0.9915620974634078,
+    "h5": 0.9912820872000611
+   }
+  },
+  {
+   "id": "C2b",
+   "criterion": "RRR beats linear Ridge (RMSE) at 1 and 5 steps",
+   "passed": false,
+   "observed": {
+    "rrr": [
+     0.09649225406389723,
+     0.09808892675043157
+    ],
+    "ridge": [
+     0.06894817959850204,
+     0.351870792106452
+    ]
+   }
+  },
+  {
+   "id": "C2c",
+   "criterion": "time-shuffled null R2 <= 0.15 at 1 and 5 steps",
+   "passed": true,
+   "observed": {
+    "h1": -0.39590344763227936,
+    "h5": -0.010371712740393058
+   }
+  },
+  {
+   "id": "C3a",
+   "criterion": "all outputs finite",
+   "passed": true,
+   "observed": true
+  },
+  {
+   "id": "C3b",
+   "criterion": "repeat fit identical within 1e-10",
+   "passed": true,
+   "observed": 0.0
+  }
+ ],
+ "passed": 7,
+ "total": 9,
+ "not_evaluated": [
+  "C4 2-slot speedup (not measured)",
+  "C4 1-slot wall-clock/peak RAM are measured by the daemon, see activity metrics"
+ ]
+}

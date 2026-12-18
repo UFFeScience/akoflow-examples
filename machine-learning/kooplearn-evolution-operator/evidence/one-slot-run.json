@@ -1,0 +1,89 @@
+{
+  "activities": [
+    {
+      "activityId": "community-kooplearn-evolution-operator-v1-prepare-datasets",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797608239.17768,
+      "startedAt": 1797608227.65099,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-kooplearn-evolution-operator-v1-branch-kernel-rrr-vs-pcr",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797608432.750697,
+      "startedAt": 1797608247.464837,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-kooplearn-evolution-operator-v1-branch-nystroem-scaling",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797608449.8035865,
+      "startedAt": 1797608442.0257578,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-kooplearn-evolution-operator-v1-branch-linear-ridge-baseline",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797608461.4828632,
+      "startedAt": 1797608457.445311,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-kooplearn-evolution-operator-v1-branch-lorenz63-forecast-and-null",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797608639.1664329,
+      "startedAt": 1797608469.227411,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-kooplearn-evolution-operator-v1-aggregate-and-validate",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797608671.2963927,
+      "startedAt": 1797608668.146203,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-kooplearn-evolution-operator-v1-generate-gallery",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797608688.9296596,
+      "startedAt": 1797608682.9347749,
+      "status": "completed"
+    }
+  ],
+  "run": {
+    "activityCount": 7,
+    "breakdown": {
+      "computeSeconds": 387.7120268344879,
+      "interferenceSeconds": 0,
+      "overheadSeconds": 0,
+      "queueSeconds": 0,
+      "transferSeconds": 11.019520044326782
+    },
+    "completedActivityCount": 7,
+    "cost": 0,
+    "environmentNames": [
+      "Community Docker \u00b7 4 CPU slots \u00b7 960 MiB each"
+    ],
+    "finishedAt": "2026-12-18T15:44:53Z",
+    "id": "community-kooplearn-one-slot-r1",
+    "kind": "workflow",
+    "makespanSeconds": 461.2786695957184,
+    "mode": "real",
+    "schedulePlanId": "community-kooplearn-one-slot-v1",
+    "seed": 0,
+    "startedAt": "2026-12-18T15:33:36Z",
+    "status": "completed",
+    "title": "community-kooplearn-one-slot-r1",
+    "transferredBytes": 683460,
+    "workflowId": "community-kooplearn-evolution-operator-v1",
+    "workflowName": "community-kooplearn-evolution-operator-v1",
+    "workflowVersionId": "community-kooplearn-evolution-operator-v1-v1"
+  }
+}

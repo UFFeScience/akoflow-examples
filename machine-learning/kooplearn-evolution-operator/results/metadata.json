@@ -1,0 +1,29 @@
+{
+ "synthetic": true,
+ "seed": 42,
+ "logistic": {
+  "X0": 0.5,
+  "r": 4.0,
+  "M": 10,
+  "n": 2001,
+  "train": 1500,
+  "test": 500
+ },
+ "lorenz63": {
+  "X0": [
+   1,
+   1,
+   1
+  ],
+  "dt": 0.01,
+  "transient_dropped": 1000,
+  "n": 2001,
+  "train": 1500,
+  "test": 500,
+  "standardized_with_train_stats": true
+ },
+ "null": "time-shuffled permutation of the Lorenz-63 training trajectory (seed 42)",
+ "finite": true,
+ "seconds": 3.27,
+ "peak_mib": 151.2
+}

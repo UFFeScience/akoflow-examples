@@ -1,0 +1,81 @@
+name: community-kooplearn-evolution-operator-v1
+spec:
+  namespace: community-explorer
+  activities:
+    - name: prepare-datasets
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-d378163d684ea2b0a719c7694c6f344876e07f578b2eb1256e062dc97f1b44c4}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, prepare-datasets]
+    - name: branch-kernel-rrr-vs-pcr
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare-datasets]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-d378163d684ea2b0a719c7694c6f344876e07f578b2eb1256e062dc97f1b44c4}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, branch-kernel-rrr-vs-pcr]
+    - name: branch-nystroem-scaling
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare-datasets]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-d378163d684ea2b0a719c7694c6f344876e07f578b2eb1256e062dc97f1b44c4}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, branch-nystroem-scaling]
+    - name: branch-linear-ridge-baseline
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare-datasets]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-d378163d684ea2b0a719c7694c6f344876e07f578b2eb1256e062dc97f1b44c4}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, branch-linear-ridge-baseline]
+    - name: branch-lorenz63-forecast-and-null
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare-datasets]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-d378163d684ea2b0a719c7694c6f344876e07f578b2eb1256e062dc97f1b44c4}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, branch-lorenz63-forecast-and-null]
+    - name: aggregate-and-validate
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare-datasets, branch-kernel-rrr-vs-pcr, branch-nystroem-scaling, branch-linear-ridge-baseline, branch-lorenz63-forecast-and-null]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-d378163d684ea2b0a719c7694c6f344876e07f578b2eb1256e062dc97f1b44c4}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, aggregate-and-validate]
+    - name: generate-gallery
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare-datasets, branch-kernel-rrr-vs-pcr, branch-nystroem-scaling, branch-linear-ridge-baseline, branch-lorenz63-forecast-and-null, aggregate-and-validate]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-d378163d684ea2b0a719c7694c6f344876e07f578b2eb1256e062dc97f1b44c4}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, generate-gallery]
+  dataDependencies: []

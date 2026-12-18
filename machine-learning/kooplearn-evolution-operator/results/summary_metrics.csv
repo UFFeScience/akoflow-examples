@@ -1,0 +1,19 @@
+system,model,metric,value
+logistic,KernelRidge-RRR (rank 3),spectral_error,0.28265733308080254
+logistic,KernelRidge-PCR (rank 3),spectral_error,0.28107738034638524
+logistic,Nystroem n_centers=200,spectral_error,0.28288188501020606
+logistic,Nystroem n_centers=200,fit_seconds,0.08115160901797935
+logistic,KernelRidge-RRR full (nystroem branch),fit_seconds,0.9929534349939786
+logistic,Ridge (linear),spectral_error,0.7029940701389453
+lorenz63,KernelRidge-RRR,r2_h1,0.9915620974634078
+lorenz63,Ridge (linear),r2_h1,0.9956918064141467
+lorenz63,time-shuffled null,r2_h1,-0.39590344763227936
+lorenz63,KernelRidge-RRR,rmse_h1,0.09649225406389723
+lorenz63,KernelRidge-RRR,r2_h5,0.9912820872000611
+lorenz63,Ridge (linear),r2_h5,0.887813914970376
+lorenz63,time-shuffled null,r2_h5,-0.010371712740393058
+lorenz63,KernelRidge-RRR,rmse_h5,0.09808892675043157
+lorenz63,KernelRidge-RRR,r2_h10,0.9902593725954757
+lorenz63,Ridge (linear),r2_h10,0.5616975006957222
+lorenz63,time-shuffled null,r2_h10,-0.010618910847053797
+lorenz63,KernelRidge-RRR,rmse_h10,0.10356400619414285

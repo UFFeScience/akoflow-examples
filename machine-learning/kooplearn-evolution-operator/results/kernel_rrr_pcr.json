@@ -1,0 +1,125 @@
+{
+ "rows": [
+  {
+   "model": "KernelRidge-RRR",
+   "rank": 3,
+   "alpha": 1e-06,
+   "spectral_error": 0.28265733308080254,
+   "hausdorff": 0.5312324214521393,
+   "fit_seconds": 1.3320579209830612,
+   "finite": true,
+   "primary": true
+  },
+  {
+   "model": "KernelRidge-RRR",
+   "rank": 3,
+   "alpha": 0.0001,
+   "spectral_error": 0.2967198261096142,
+   "hausdorff": 0.5773863836689237,
+   "fit_seconds": 1.104945217986824,
+   "finite": true,
+   "primary": false
+  },
+  {
+   "model": "KernelRidge-RRR",
+   "rank": 5,
+   "alpha": 1e-06,
+   "spectral_error": 0.15004305386828512,
+   "hausdorff": 0.5757628438802889,
+   "fit_seconds": 1.1247511719993781,
+   "finite": true,
+   "primary": false
+  },
+  {
+   "model": "KernelRidge-RRR",
+   "rank": 5,
+   "alpha": 0.0001,
+   "spectral_error": 0.14153059883859032,
+   "hausdorff": 0.5962210972170916,
+   "fit_seconds": 1.0819505839899648,
+   "finite": true,
+   "primary": false
+  },
+  {
+   "model": "KernelRidge-RRR",
+   "rank": 10,
+   "alpha": 1e-06,
+   "spectral_error": 0.081428166562841,
+   "hausdorff": 0.5345716874480103,
+   "fit_seconds": 108.60711549199186,
+   "finite": true,
+   "primary": false
+  },
+  {
+   "model": "KernelRidge-RRR",
+   "rank": 10,
+   "alpha": 0.0001,
+   "spectral_error": 0.09535890916294704,
+   "hausdorff": 0.6018839466815374,
+   "fit_seconds": 63.19410107398289,
+   "finite": true,
+   "primary": false
+  },
+  {
+   "model": "KernelRidge-PCR",
+   "rank": 3,
+   "alpha": 1e-06,
+   "spectral_error": 0.28107738034638524,
+   "hausdorff": 0.5187301826198382,
+   "fit_seconds": 0.2296597670065239,
+   "finite": true,
+   "primary": true
+  },
+  {
+   "model": "KernelRidge-PCR",
+   "rank": 3,
+   "alpha": 0.0001,
+   "spectral_error": 0.2810644238256566,
+   "hausdorff": 0.5186318068732014,
+   "fit_seconds": 0.2366844369971659,
+   "finite": true,
+   "primary": false
+  },
+  {
+   "model": "KernelRidge-PCR",
+   "rank": 5,
+   "alpha": 1e-06,
+   "spectral_error": 0.16194888832220328,
+   "hausdorff": 0.5981244247080386,
+   "fit_seconds": 0.2555531450198032,
+   "finite": true,
+   "primary": false
+  },
+  {
+   "model": "KernelRidge-PCR",
+   "rank": 5,
+   "alpha": 0.0001,
+   "spectral_error": 0.16190024744836215,
+   "hausdorff": 0.5976633290620145,
+   "fit_seconds": 0.2323210820031818,
+   "finite": true,
+   "primary": false
+  },
+  {
+   "model": "KernelRidge-PCR",
+   "rank": 10,
+   "alpha": 1e-06,
+   "spectral_error": 0.08042427498895184,
+   "hausdorff": 0.5344891531591166,
+   "fit_seconds": 1.414493794000009,
+   "finite": true,
+   "primary": false
+  },
+  {
+   "model": "KernelRidge-PCR",
+   "rank": 10,
+   "alpha": 0.0001,
+   "spectral_error": 0.09531036816096294,
+   "hausdorff": 0.6017667975536002,
+   "fit_seconds": 1.4382391060062218,
+   "finite": true,
+   "primary": false
+  }
+ ],
+ "peak_mib": 345.2
+}

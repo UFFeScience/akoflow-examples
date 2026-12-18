@@ -1,0 +1,8 @@
+profile,run_id,activity,status,slot,runtime_s,samples,cpu_seconds_estimate,average_cpu_cores,observed_peak_memory_mib
+one-slot,community-kooplearn-one-slot-r1,prepare-datasets,completed,0,11.527,2,0.000,0.000,12.7
+one-slot,community-kooplearn-one-slot-r1,branch-kernel-rrr-vs-pcr,completed,0,185.286,18,183.683,1.003,264.3
+one-slot,community-kooplearn-one-slot-r1,branch-nystroem-scaling,completed,0,7.778,1,0.000,0.000,19.0
+one-slot,community-kooplearn-one-slot-r1,branch-linear-ridge-baseline,completed,0,4.038,1,0.000,0.000,53.4
+one-slot,community-kooplearn-one-slot-r1,branch-lorenz63-forecast-and-null,completed,0,169.939,16,163.070,1.005,371.8
+one-slot,community-kooplearn-one-slot-r1,aggregate-and-validate,completed,0,3.150,1,0.000,0.000,46.2
+one-slot,community-kooplearn-one-slot-r1,generate-gallery,completed,0,5.995,1,0.000,0.000,53.6

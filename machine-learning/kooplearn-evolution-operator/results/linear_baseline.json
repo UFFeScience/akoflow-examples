@@ -1,0 +1,87 @@
+{
+ "logistic": {
+  "eigenvalues": [
+   [
+    0.6810969841537092,
+    0.0
+   ]
+  ],
+  "spectral_error": 0.7029940701389453,
+  "hausdorff": 0.8950395972852727,
+  "fit_seconds": 0.004893393022939563,
+  "note": "state-space linear operator on x alone has at most 1 eigenvalue"
+ },
+ "lorenz63": [
+  {
+   "horizon": 1,
+   "rmse": 0.06894817959850204,
+   "r2": 0.9956918064141467,
+   "finite": true,
+   "model": "Ridge(linear)"
+  },
+  {
+   "horizon": 2,
+   "rmse": 0.1389311210194015,
+   "r2": 0.9825109537065128,
+   "finite": true,
+   "model": "Ridge(linear)"
+  },
+  {
+   "horizon": 3,
+   "rmse": 0.20964407093709603,
+   "r2": 0.9601809774924797,
+   "finite": true,
+   "model": "Ridge(linear)"
+  },
+  {
+   "horizon": 4,
+   "rmse": 0.28074600094164875,
+   "r2": 0.9285908723143979,
+   "finite": true,
+   "model": "Ridge(linear)"
+  },
+  {
+   "horizon": 5,
+   "rmse": 0.351870792106452,
+   "r2": 0.887813914970376,
+   "finite": true,
+   "model": "Ridge(linear)"
+  },
+  {
+   "horizon": 6,
+   "rmse": 0.4226388665484685,
+   "r2": 0.8381157569129649,
+   "finite": true,
+   "model": "Ridge(linear)"
+  },
+  {
+   "horizon": 7,
+   "rmse": 0.49266876417981137,
+   "r2": 0.7799513368587749,
+   "finite": true,
+   "model": "Ridge(linear)"
+  },
+  {
+   "horizon": 8,
+   "rmse": 0.5615881363737355,
+   "r2": 0.7139510800164761,
+   "finite": true,
+   "model": "Ridge(linear)"
+  },
+  {
+   "horizon": 9,
+   "rmse": 0.6290435263954715,
+   "r2": 0.6408978712205774,
+   "finite": true,
+   "model": "Ridge(linear)"
+  },
+  {
+   "horizon": 10,
+   "rmse": 0.6947080798416251,
+   "r2": 0.5616975006957222,
+   "finite": true,
+   "model": "Ridge(linear)"
+  }
+ ],
+ "peak_mib": 147.5
+}

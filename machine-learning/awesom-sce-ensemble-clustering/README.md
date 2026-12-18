@@ -1,6 +1,6 @@
 # aweSOM: single Self-Organizing Map vs. Statistically Combined Ensemble clustering on CPU (JOSS 2025)
 
-Hub version: `HUB_URI` · Public page: [hub.akoflow.com](HUB_URL)
+Hub version: `akoflow://hub/publications/2b8f710c-21ca-429b-a271-d9f533f7db1e/versions/1` · Public page: [hub.akoflow.com](https://hub.akoflow.com/o/akoflow/issue-1416-awesom-sce-ensemble-clustering?version=1)
 
 ## 1. Overview
 

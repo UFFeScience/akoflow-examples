@@ -1,0 +1,79 @@
+{
+ "C1_data_integrity": {
+  "pass": true,
+  "rows": 2392,
+  "nan": 0,
+  "diagnosis_positive": 124
+ },
+ "C2_table3_reproduction": {
+  "pass": true,
+  "tolerance": 0.005,
+  "max_abs_diff": 0.0,
+  "max_abs_diff_all_16": 0.0
+ },
+ "C3_leakage_collapse": {
+  "pass": true,
+  "delta_test_auc_s0_minus_s2": {
+   "Logistic Regression": 0.4181430974623287,
+   "Random Forest": 0.40668957371416303,
+   "Gradient Boosting": 0.4539532553062028,
+   "XGBoost": 0.4792583843373063
+  },
+  "min_required": 0.35,
+  "chance_band": {
+   "s2/Logistic Regression": {
+    "cv_auc": 0.5082344929706745,
+    "test_auc": 0.5150506460503239
+   },
+   "s2/Random Forest": {
+    "cv_auc": 0.5130078592644395,
+    "test_auc": 0.4746948709688965
+   },
+   "s2/Gradient Boosting": {
+    "cv_auc": 0.5177528246152734,
+    "test_auc": 0.4562439600558359
+   },
+   "s2/XGBoost": {
+    "cv_auc": 0.4989134441762878,
+    "test_auc": 0.43401696553205193
+   },
+   "s3/Logistic Regression": {
+    "cv_auc": 0.5064937475111242,
+    "test_auc": 0.5129031103475429
+   },
+   "s3/Random Forest": {
+    "cv_auc": 0.5228806513634209,
+    "test_auc": 0.4610938115179498
+   },
+   "s3/Gradient Boosting": {
+    "cv_auc": 0.5151068300147068,
+    "test_auc": 0.45563549160671457
+   },
+   "s3/XGBoost": {
+    "cv_auc": 0.49963052881726105,
+    "test_auc": 0.43147571495042775
+   }
+  }
+ },
+ "C4_determinism": {
+  "status": "checked outside the workflow: SHA-256 of the result CSVs from a local container run vs the daemon run (see README)"
+ },
+ "C5_scaling": {
+  "status": "not measured: only the 1-slot reference run was executed"
+ },
+ "C6_artifacts": {
+  "pass": true,
+  "files": [
+   "tabela3_resultados.csv",
+   "ablacao_resultados.csv",
+   "ablacao_limiar_treino.csv",
+   "ablacao_decomposicao.csv"
+  ]
+ },
+ "sha256": {
+  "tabela3_resultados.csv": "2d661277958d55e741564b7e02a49b9c3f3ab4e8860585c61f56b5daf78aca8e",
+  "ablacao_resultados.csv": "c702ff0a41a20092141625ff726364bb41fee8dbc27edbfb1971ae89940cf237",
+  "ablacao_limiar_treino.csv": "f28819985274799552eb3a37779a404bfd6574a88a4bafdbb3079a487bd2661b",
+  "ablacao_decomposicao.csv": "e9806889e454fcf3304a20ad910d90e6c382f76e674c24a5064bf9fd48a831b8"
+ }
+}

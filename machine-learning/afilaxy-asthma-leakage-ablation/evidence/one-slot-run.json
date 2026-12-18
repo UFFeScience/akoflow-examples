@@ -1,0 +1,97 @@
+{
+  "activities": [
+    {
+      "activityId": "community-afilaxy-leakage-ablation-v1-prepare",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797562696.7747407,
+      "startedAt": 1797562670.2428975,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-afilaxy-leakage-ablation-v1-branch-s0",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797563205.555611,
+      "startedAt": 1797562730.351394,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-afilaxy-leakage-ablation-v1-branch-s1",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797563636.0057373,
+      "startedAt": 1797563217.5085258,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-afilaxy-leakage-ablation-v1-branch-s2",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797563987.4133627,
+      "startedAt": 1797563644.7478495,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-afilaxy-leakage-ablation-v1-branch-s3",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797564340.6593528,
+      "startedAt": 1797563995.9688075,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-afilaxy-leakage-ablation-v1-decompose",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797564370.1356962,
+      "startedAt": 1797564350.184693,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-afilaxy-leakage-ablation-v1-aggregate",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797564387.3057823,
+      "startedAt": 1797564382.4023643,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-afilaxy-leakage-ablation-v1-render",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797564414.0682433,
+      "startedAt": 1797564402.360898,
+      "status": "completed"
+    }
+  ],
+  "run": {
+    "activityCount": 8,
+    "breakdown": {
+      "computeSeconds": 1644.1510965824127,
+      "interferenceSeconds": 0,
+      "overheadSeconds": 0,
+      "queueSeconds": 0,
+      "transferSeconds": 15.48975658416748
+    },
+    "completedActivityCount": 8,
+    "cost": 0,
+    "environmentNames": [
+      "Community Docker \u00b7 4 CPU slots \u00b7 960 MiB each"
+    ],
+    "finishedAt": "2026-12-18T03:26:59Z",
+    "id": "community-afilaxy-one-slot-r1",
+    "kind": "workflow",
+    "makespanSeconds": 1743.8253457546234,
+    "mode": "real",
+    "schedulePlanId": "community-afilaxy-one-slot-v1",
+    "seed": 0,
+    "startedAt": "2026-12-18T02:51:42Z",
+    "status": "completed",
+    "title": "community-afilaxy-one-slot-r1",
+    "transferredBytes": 2906419,
+    "workflowId": "community-afilaxy-leakage-ablation-v1",
+    "workflowName": "community-afilaxy-leakage-ablation-v1",
+    "workflowVersionId": "community-afilaxy-leakage-ablation-v1-v1"
+  }
+}

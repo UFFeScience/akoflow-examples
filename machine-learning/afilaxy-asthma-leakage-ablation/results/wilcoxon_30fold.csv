@@ -1,0 +1,16 @@
+comparison,delta_mean_auc,p_value
+S0 original (15): XGBoost vs Logistic Regression,-0.014526153334757819,1.862645149230957e-09
+S0 original (15): XGBoost vs Random Forest,0.057612626730298766,1.862645149230957e-09
+S0 original (15): XGBoost vs Gradient Boosting,0.001262459339459121,0.22491421903319475
+S1 no emergencyCount (14): XGBoost vs Logistic Regression,-0.019197141296863895,1.862645149230957e-09
+S1 no emergencyCount (14): XGBoost vs Random Forest,0.058006434456395084,1.862645149230957e-09
+S1 no emergencyCount (14): XGBoost vs Gradient Boosting,0.0023722249922832894,0.027741437777876854
+S2 no label-derived (12): XGBoost vs Logistic Regression,-0.04110964693591668,3.2391399145126343e-06
+S2 no label-derived (12): XGBoost vs Random Forest,-0.013796922857753358,0.03841841779649258
+S2 no label-derived (12): XGBoost vs Gradient Boosting,-0.017244141320606754,0.003475155681371689
+S3 raw columns only (11): XGBoost vs Logistic Regression,-0.02725557375881482,0.009301122277975082
+S3 raw columns only (11): XGBoost vs Random Forest,-0.00019469572856573025,1.0
+S3 raw columns only (11): XGBoost vs Gradient Boosting,-0.0024047652966734945,0.5577322711848649
+XGBoost S0 vs S1 no emergencyCount (14),0.010369233326210536,1.30385160446167e-07
+XGBoost S0 vs S2 no label-derived (12),0.4454322957475604,1.862645149230957e-09
+XGBoost S0 vs S3 raw columns only (11),0.43209844005983344,1.862645149230957e-09

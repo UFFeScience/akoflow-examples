@@ -1,0 +1,19 @@
+plan:
+  id: community-afilaxy-one-slot-v1
+  workflowVersionId: community-afilaxy-leakage-ablation-v1-v1
+  executionScopeId: community-docker-balanced-scope
+  networkTopologyId: community-docker-balanced-topology
+  source: imported
+  algorithm: manual
+  algorithmVersion: "1"
+  objective: custom
+  predicted: {makespanSeconds: 1500, cost: 0, feasible: true}
+  assignments:
+    - {id: community-afilaxy-one-slot-v1-000, activityId: community-afilaxy-leakage-ablation-v1-prepare, resourceId: community-docker-balanced-slot-0, orderOnResource: 0, priority: 0, metadata: {runtimeId: community-docker-balanced-local}}
+    - {id: community-afilaxy-one-slot-v1-001, activityId: community-afilaxy-leakage-ablation-v1-branch-s0, resourceId: community-docker-balanced-slot-0, orderOnResource: 1, priority: 1, metadata: {runtimeId: community-docker-balanced-local}}
+    - {id: community-afilaxy-one-slot-v1-002, activityId: community-afilaxy-leakage-ablation-v1-branch-s1, resourceId: community-docker-balanced-slot-0, orderOnResource: 2, priority: 2, metadata: {runtimeId: community-docker-balanced-local}}
+    - {id: community-afilaxy-one-slot-v1-003, activityId: community-afilaxy-leakage-ablation-v1-branch-s2, resourceId: community-docker-balanced-slot-0, orderOnResource: 3, priority: 3, metadata: {runtimeId: community-docker-balanced-local}}
+    - {id: community-afilaxy-one-slot-v1-004, activityId: community-afilaxy-leakage-ablation-v1-branch-s3, resourceId: community-docker-balanced-slot-0, orderOnResource: 4, priority: 4, metadata: {runtimeId: community-docker-balanced-local}}
+    - {id: community-afilaxy-one-slot-v1-005, activityId: community-afilaxy-leakage-ablation-v1-decompose, resourceId: community-docker-balanced-slot-0, orderOnResource: 5, priority: 5, metadata: {runtimeId: community-docker-balanced-local}}
+    - {id: community-afilaxy-one-slot-v1-006, activityId: community-afilaxy-leakage-ablation-v1-aggregate, resourceId: community-docker-balanced-slot-0, orderOnResource: 6, priority: 6, metadata: {runtimeId: community-docker-balanced-local}}
+    - {id: community-afilaxy-one-slot-v1-007, activityId: community-afilaxy-leakage-ablation-v1-render, resourceId: community-docker-balanced-slot-0, orderOnResource: 7, priority: 7, metadata: {runtimeId: community-docker-balanced-local}}

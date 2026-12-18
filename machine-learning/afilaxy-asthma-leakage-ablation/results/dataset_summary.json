@@ -1,0 +1,29 @@
+{
+ "rows": 2392,
+ "columns_raw": 29,
+ "diagnosis_positive": 124,
+ "diagnosis_positive_pct": 5.183946488294314,
+ "nan_after_preprocessing": 0,
+ "high_risk_positive": 1390,
+ "high_risk_pct": 58.11036789297659,
+ "sha256": "24e3c8ad9ed977665679617db4b855aba6843ac04e4a9b9ad66801f66e6bd4ca",
+ "synthetic": true,
+ "label_rule": "high_risk = Wheezing+ShortnessOfBreath+ChestTightness+Coughing+NighttimeSymptoms >= 3",
+ "corr_with_label": {
+  "Age": 0.0034218162040731623,
+  "Gender": 0.003894154244414511,
+  "Ethnicity": -0.011111023342060026,
+  "Smoking": -0.033999460606351894,
+  "BMI": 0.011093780976422399,
+  "LungFunctionFEV1": 0.010958633377015749,
+  "LungFunctionFVC": -0.012231971910531325,
+  "PollutionExposure": 0.020935058410260318,
+  "PollenExposure": 0.04384552935693115,
+  "DustExposure": 0.037821545141722014,
+  "ExerciseInduced": 0.02451379596814344,
+  "riskScore": 0.48037064751224257,
+  "hadCrisisToday": 0.1493840520130245,
+  "hasRescueInhaler": 0.03198437685651476,
+  "emergencyCount": 0.25339597463826263
+ }
+}

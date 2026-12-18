@@ -1,0 +1,49 @@
+{
+ "baseline_auc_clean_val": 0.8529322871961024,
+ "perturb_fraction": 1.0,
+ "perturbation": "x -> x*(1 +/- epsilon) on every row of one feature at a time (tanml StressTestCheck)",
+ "curve": [
+  {
+   "epsilon": 0.1,
+   "worst_delta_auc": -0.0029,
+   "mean_delta_auc": -5.4166666666666685e-05,
+   "worst_delta_acc": -0.009,
+   "worst_feature": "x00 -10.0%"
+  },
+  {
+   "epsilon": 0.25,
+   "worst_delta_auc": -0.0074,
+   "mean_delta_auc": -0.00041666666666666675,
+   "worst_delta_acc": -0.01,
+   "worst_feature": "x00 -25.0%"
+  },
+  {
+   "epsilon": 0.5,
+   "worst_delta_auc": -0.0238,
+   "mean_delta_auc": -0.0019875,
+   "worst_delta_acc": -0.024,
+   "worst_feature": "x00 -50.0%"
+  },
+  {
+   "epsilon": 1.0,
+   "worst_delta_auc": -0.0949,
+   "mean_delta_auc": -0.008854166666666668,
+   "worst_delta_acc": -0.08,
+   "worst_feature": "x00 -100.0%"
+  },
+  {
+   "epsilon": 1.5,
+   "worst_delta_auc": -0.1948,
+   "mean_delta_auc": -0.019420833333333335,
+   "worst_delta_acc": -0.154,
+   "worst_feature": "x00 -150.0%"
+  },
+  {
+   "epsilon": 2.0,
+   "worst_delta_auc": -0.257,
+   "mean_delta_auc": -0.026975,
+   "worst_delta_acc": -0.209,
+   "worst_feature": "x00 -200.0%"
+  }
+ ]
+}

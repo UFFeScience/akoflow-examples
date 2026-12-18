@@ -1,0 +1,56 @@
+{
+ "C1_clean_auc_ge_0.80": {
+  "value": 0.8529322871961024,
+  "pass": true
+ },
+ "C2a_shifted_psi_ge_0.20_and_ks_p_lt_0.01": {
+  "psi": {
+   "x02": 0.6172066321027171,
+   "x09": 0.913887289700043,
+   "x10": 1.0664777806470178
+  },
+  "ks_p": {
+   "x02": 2.5723402817541937e-124,
+   "x09": 5.400287152617466e-165,
+   "x10": 3.725187299518745e-210
+  },
+  "pass": true
+ },
+ "C2b_stationary_psi_lt_0.10_at_least_7_of_9": {
+  "count": 9,
+  "pass": true
+ },
+ "C3_stress_drop_ge_0.05_and_monotone": {
+  "worst_delta_auc_by_eps": {
+   "0.1": -0.0029,
+   "0.25": -0.0074,
+   "0.5": -0.0238,
+   "1.0": -0.0949,
+   "1.5": -0.1948,
+   "2.0": -0.257
+  },
+  "drop_at_max": 0.257,
+  "monotone_nonincreasing": true,
+  "pass": true
+ },
+ "C4a_cluster_shares_sum_1_and_max_shift_ge_0.05": {
+  "train_sum": 1.0,
+  "test_sum": 1.0,
+  "max_abs_shift": 0.145,
+  "pass": true
+ },
+ "C4b_top3_shap_contains_2_informative": {
+  "top3": [
+   "x00",
+   "x01",
+   "x02"
+  ],
+  "pass": true
+ },
+ "C5_determinism": {
+  "note": "checked outside the run by re-executing with seed 42 and comparing hashes; see README"
+ },
+ "C6_two_slot_speedup": {
+  "note": "not measured: only the 1-slot reference run was executed"
+ }
+}

@@ -1,0 +1,89 @@
+{
+  "activities": [
+    {
+      "activityId": "community-tanml-model-validation-v1-prepare-data-model",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797554410.019579,
+      "startedAt": 1797554385.548086,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-tanml-model-validation-v1-drift",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797554555.307791,
+      "startedAt": 1797554542.6644022,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-tanml-model-validation-v1-stress",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797554585.3110104,
+      "startedAt": 1797554567.326944,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-tanml-model-validation-v1-cluster-coverage",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797554606.3967104,
+      "startedAt": 1797554595.5285327,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-tanml-model-validation-v1-explainability",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797554690.2252126,
+      "startedAt": 1797554615.6973875,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-tanml-model-validation-v1-aggregate-validate",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797554722.8000522,
+      "startedAt": 1797554716.9103842,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-tanml-model-validation-v1-render",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797554739.235175,
+      "startedAt": 1797554732.5422466,
+      "status": "completed"
+    }
+  ],
+  "run": {
+    "activityCount": 7,
+    "breakdown": {
+      "computeSeconds": 153.07754707336426,
+      "interferenceSeconds": 0,
+      "overheadSeconds": 0,
+      "queueSeconds": 0,
+      "transferSeconds": 9.43940544128418
+    },
+    "completedActivityCount": 7,
+    "cost": 0,
+    "environmentNames": [
+      "Community Docker \u00b7 4 CPU slots \u00b7 960 MiB each"
+    ],
+    "finishedAt": "2026-12-18T00:45:45Z",
+    "id": "community-tanml-one-slot-r1",
+    "kind": "workflow",
+    "makespanSeconds": 353.68708896636963,
+    "mode": "real",
+    "schedulePlanId": "community-tanml-one-slot-v1",
+    "seed": 0,
+    "startedAt": "2026-12-18T00:25:37Z",
+    "status": "completed",
+    "title": "community-tanml-one-slot-r1",
+    "transferredBytes": 62957088,
+    "workflowId": "community-tanml-model-validation-v1",
+    "workflowName": "community-tanml-model-validation-v1",
+    "workflowVersionId": "community-tanml-model-validation-v1-v1"
+  }
+}

@@ -1,0 +1,100 @@
+{
+ "per_feature": {
+  "x00": {
+   "psi": 0.008207654545137999,
+   "ks_statistic": 0.027,
+   "ks_pvalue": 0.28376338698643894,
+   "has_drift": false,
+   "drift_level": "none"
+  },
+  "x01": {
+   "psi": 0.006954405484629706,
+   "ks_statistic": 0.01625,
+   "ks_pvalue": 0.8710720118422094,
+   "has_drift": false,
+   "drift_level": "none"
+  },
+  "x02": {
+   "psi": 0.6172066321027171,
+   "ks_statistic": 0.324,
+   "ks_pvalue": 2.5723402817541937e-124,
+   "has_drift": true,
+   "drift_level": "severe"
+  },
+  "x03": {
+   "psi": 0.009507651513738748,
+   "ks_statistic": 0.02,
+   "ks_pvalue": 0.6579173759077388,
+   "has_drift": false,
+   "drift_level": "none"
+  },
+  "x04": {
+   "psi": 0.010018752538575863,
+   "ks_statistic": 0.02775,
+   "ks_pvalue": 0.2544931479573184,
+   "has_drift": false,
+   "drift_level": "none"
+  },
+  "x05": {
+   "psi": 0.00825305850998496,
+   "ks_statistic": 0.02225,
+   "ks_pvalue": 0.5216592059917454,
+   "has_drift": false,
+   "drift_level": "none"
+  },
+  "x06": {
+   "psi": 0.005972546174599741,
+   "ks_statistic": 0.01525,
+   "ks_pvalue": 0.9142428657594625,
+   "has_drift": false,
+   "drift_level": "none"
+  },
+  "x07": {
+   "psi": 0.006336468197669201,
+   "ks_statistic": 0.0265,
+   "ks_pvalue": 0.3045697541075852,
+   "has_drift": false,
+   "drift_level": "none"
+  },
+  "x08": {
+   "psi": 0.002107562587125616,
+   "ks_statistic": 0.02275,
+   "ks_pvalue": 0.492771342287548,
+   "has_drift": false,
+   "drift_level": "none"
+  },
+  "x09": {
+   "psi": 0.913887289700043,
+   "ks_statistic": 0.37225,
+   "ks_pvalue": 5.400287152617466e-165,
+   "has_drift": true,
+   "drift_level": "severe"
+  },
+  "x10": {
+   "psi": 1.0664777806470178,
+   "ks_statistic": 0.41875,
+   "ks_pvalue": 3.725187299518745e-210,
+   "has_drift": true,
+   "drift_level": "severe"
+  },
+  "x11": {
+   "psi": 0.00881794999213072,
+   "ks_statistic": 0.022,
+   "ks_pvalue": 0.5363577799688178,
+   "has_drift": false,
+   "drift_level": "none"
+  }
+ },
+ "summary": {
+  "total_features": 12,
+  "severe_drift_count": 3,
+  "moderate_drift_count": 0,
+  "severe_drift_features": [
+   "x02",
+   "x09",
+   "x10"
+  ],
+  "moderate_drift_features": [],
+  "overall_status": "fail"
+ }
+}

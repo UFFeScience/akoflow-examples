@@ -1,0 +1,81 @@
+name: community-tanml-model-validation-v1
+spec:
+  namespace: community-explorer
+  activities:
+    - name: prepare-data-model
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-805650af7a958102cceac23a04be44395c6d53069c6dd198ce4e46dc3144f12b}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, prepare-data-model]
+    - name: drift
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare-data-model]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-805650af7a958102cceac23a04be44395c6d53069c6dd198ce4e46dc3144f12b}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, drift]
+    - name: stress
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare-data-model]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-805650af7a958102cceac23a04be44395c6d53069c6dd198ce4e46dc3144f12b}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, stress]
+    - name: cluster-coverage
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare-data-model]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-805650af7a958102cceac23a04be44395c6d53069c6dd198ce4e46dc3144f12b}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, cluster-coverage]
+    - name: explainability
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare-data-model]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-805650af7a958102cceac23a04be44395c6d53069c6dd198ce4e46dc3144f12b}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, explainability]
+    - name: aggregate-validate
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare-data-model, drift, stress, cluster-coverage, explainability]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-805650af7a958102cceac23a04be44395c6d53069c6dd198ce4e46dc3144f12b}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, aggregate-validate]
+    - name: render
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [aggregate-validate]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-805650af7a958102cceac23a04be44395c6d53069c6dd198ce4e46dc3144f12b}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, render]
+  dataDependencies: []

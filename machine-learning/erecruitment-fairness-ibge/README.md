@@ -1,6 +1,6 @@
 # Synthetic e-recruitment fairness benchmark across three bias regimes calibrated with Brazilian demographics
 
-Hub v1: [public workflow and run](HUB_URL) · `HUB_URI`
+Hub v1: [public workflow and run](https://hub.akoflow.com/o/akoflow/community-explorer-issue-1398-erecruitment-fairness-ibge?version=1) · `akoflow://hub/publications/d36c4d4d-c018-45fb-9c2f-d9f79f2e3587/versions/1`
 
 ## 1. Overview
 

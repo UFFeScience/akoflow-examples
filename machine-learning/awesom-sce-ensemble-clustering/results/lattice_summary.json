@@ -1,0 +1,42 @@
+{
+ "rows": [
+  {
+   "lattice": "6x6",
+   "neurons": 36,
+   "n_clusters": 1,
+   "silhouette": NaN,
+   "ari": 0.0,
+   "nmi": 0.0,
+   "quantization_error": 1.418011206597793,
+   "topographic_error": 0.0005,
+   "train_seconds": 14.062,
+   "total_seconds": 21.961
+  },
+  {
+   "lattice": "8x8",
+   "neurons": 64,
+   "n_clusters": 4,
+   "silhouette": 0.4722838082693636,
+   "ari": 0.9938496080696796,
+   "nmi": 0.9891852801751237,
+   "quantization_error": 1.2370206398819634,
+   "topographic_error": 0.005333333333333333,
+   "train_seconds": 0.148,
+   "total_seconds": 0.154
+  },
+  {
+   "lattice": "12x12",
+   "neurons": 144,
+   "n_clusters": 4,
+   "silhouette": 0.4737169787648341,
+   "ari": 0.9957846948819626,
+   "nmi": 0.9920092378544206,
+   "quantization_error": 0.9463732947429562,
+   "topographic_error": 0.0075,
+   "train_seconds": 0.229,
+   "total_seconds": 0.24
+  }
+ ],
+ "topographic_neighbourhood": "8-neighbour (Chebyshev <= 1)",
+ "peak_rss_mib": 498.1
+}

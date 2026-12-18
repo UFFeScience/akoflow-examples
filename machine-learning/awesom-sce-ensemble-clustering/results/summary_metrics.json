@@ -1,0 +1,238 @@
+{
+ "criteria": [
+  {
+   "id": "C1a",
+   "criterion": "ARI_sce >= 0.85",
+   "passed": true,
+   "observed": 0.9111
+  },
+  {
+   "id": "C1b",
+   "criterion": "NMI_sce >= 0.82",
+   "passed": true,
+   "observed": 0.9119
+  },
+  {
+   "id": "C1c",
+   "criterion": "Silhouette_sce >= 0.40 and no NaN/Inf",
+   "passed": true,
+   "observed": 0.4437
+  },
+  {
+   "id": "C2a",
+   "criterion": "ARI_sce >= median(ARI_single) - 0.02",
+   "passed": false,
+   "observed": {
+    "ari_sce": 0.9111,
+    "median_single": 0.9355
+   }
+  },
+  {
+   "id": "C2b",
+   "criterion": "SCE run-to-run ARI variance < single-SOM variance",
+   "passed": true,
+   "observed": {
+    "var_sce_AB": 0.0016587289182575596,
+    "var_single": 0.00590381361921796
+   }
+  },
+  {
+   "id": "C3a",
+   "criterion": "Silhouette_null <= 0.18",
+   "passed": true,
+   "observed": 0.0923
+  },
+  {
+   "id": "C3b",
+   "criterion": "Silhouette gap >= 0.22",
+   "passed": true,
+   "observed": 0.3514
+  },
+  {
+   "id": "C3c",
+   "criterion": "ARI_null vs shuffled in [-0.05, 0.05]",
+   "passed": true,
+   "observed": 0.00031
+  },
+  {
+   "id": "C4a",
+   "criterion": "ARI_repeat >= 0.9999",
+   "passed": true,
+   "observed": 1.0
+  },
+  {
+   "id": "C4b",
+   "criterion": "weight max |diff| <= 1e-10",
+   "passed": true,
+   "observed": 0.0
+  },
+  {
+   "id": "C5a",
+   "criterion": "2-slot speedup >= 1.25x",
+   "passed": null,
+   "observed": "not measured (1-slot reference run only)"
+  },
+  {
+   "id": "C5b",
+   "criterion": "expected outputs exist and are non-empty",
+   "passed": true,
+   "observed": [
+    "single_som_runs.csv",
+    "sce_ensembles.csv",
+    "lattice_sensitivity.csv",
+    "dataset_manifest.json"
+   ]
+  }
+ ],
+ "single": {
+  "median_ari": 0.9355088281110915,
+  "var_ari": 0.00590381361921796,
+  "pairwise_ari": [
+   0.8773538805522064,
+   0.797578565213227,
+   0.8838704244150681,
+   0.9974160716340089,
+   0.9981856635087347,
+   0.8400847879439742,
+   0.9887730952033568,
+   0.8787709715649658,
+   0.8785190404138896,
+   0.84326512732271,
+   0.7966601433969133,
+   0.7973310164601061,
+   0.8852964239136638,
+   0.8850420183405395,
+   0.9992295173805236
+  ],
+  "peak_rss_mib": 494.1
+ },
+ "sce": {
+  "A": {
+   "n_clusters": 4,
+   "silhouette": 0.443742814557326,
+   "ari": 0.9111203049303327,
+   "nmi": 0.9118579392054619,
+   "sce_seconds": 8.815081941982498,
+   "medoid": "r05",
+   "mean_ari_per_run": {
+    "r00": 0.9108809210646491,
+    "r01": 0.8927003551356787,
+    "r02": 0.8149839280673861,
+    "r03": 0.8972494178390675,
+    "r04": 0.9114746255780151,
+    "r05": 0.9116614512207587
+   },
+   "n_groups": 4,
+   "mapping_lines": 30
+  },
+  "B": {
+   "n_clusters": 4,
+   "silhouette": 0.47211959968395845,
+   "ari": 0.992575296631457,
+   "nmi": 0.9872805784432818,
+   "sce_seconds": 0.026667644997360185,
+   "medoid": "r05",
+   "mean_ari_per_run": {
+    "r00": 0.9748170886236707,
+    "r01": 0.9752498495473988,
+    "r02": 0.8799565531453342,
+    "r03": 0.9753414508838503,
+    "r04": 0.9750634683214973,
+    "r05": 0.9754394756222279
+   },
+   "n_groups": 4,
+   "mapping_lines": 30
+  },
+  "ari_A_vs_B": 0.9181104706637074,
+  "var_ari_sce_AB": 0.0016587289182575596,
+  "pairwise_ari_single_B": [
+   0.998212400760121,
+   0.879957215412807,
+   0.9989825099255769,
+   0.997977750471302,
+   0.9989555665485473,
+   0.879785740433358,
+   0.9992295013610624,
+   0.9997652243613422,
+   0.9992563808211108,
+   0.8800093237487613,
+   0.8795578706476767,
+   0.8804726154840676,
+   0.9989948001268016,
+   0.9994911192570491,
+   0.9990216960003643
+  ],
+  "agreement_mean": 0.975388888284564,
+  "agreement_finite": true,
+  "som_seconds_total": 24.12,
+  "peak_rss_mib": 532.4
+ },
+ "lattice": {
+  "rows": [
+   {
+    "lattice": "6x6",
+    "neurons": 36,
+    "n_clusters": 1,
+    "silhouette": NaN,
+    "ari": 0.0,
+    "nmi": 0.0,
+    "quantization_error": 1.418011206597793,
+    "topographic_error": 0.0005,
+    "train_seconds": 14.062,
+    "total_seconds": 21.961
+   },
+   {
+    "lattice": "8x8",
+    "neurons": 64,
+    "n_clusters": 4,
+    "silhouette": 0.4722838082693636,
+    "ari": 0.9938496080696796,
+    "nmi": 0.9891852801751237,
+    "quantization_error": 1.2370206398819634,
+    "topographic_error": 0.005333333333333333,
+    "train_seconds": 0.148,
+    "total_seconds": 0.154
+   },
+   {
+    "lattice": "12x12",
+    "neurons": 144,
+    "n_clusters": 4,
+    "silhouette": 0.4737169787648341,
+    "ari": 0.9957846948819626,
+    "nmi": 0.9920092378544206,
+    "quantization_error": 0.9463732947429562,
+    "topographic_error": 0.0075,
+    "train_seconds": 0.229,
+    "total_seconds": 0.24
+   }
+  ],
+  "topographic_neighbourhood": "8-neighbour (Chebyshev <= 1)",
+  "peak_rss_mib": 498.1
+ },
+ "null_determinism": {
+  "null": {
+   "n_clusters": 4,
+   "silhouette": 0.09234785914656109,
+   "sce_seconds": 8.826073721982539,
+   "medoid": "r02",
+   "mean_ari_per_run": {
+    "r00": 0.3353468972568101,
+    "r01": 0.3012833460967374,
+    "r02": 0.35069445264465626,
+    "r03": 0.27284039017843476,
+    "r04": 0.24277657650027393,
+    "r05": 0.2840131135982601
+   },
+   "n_groups": 4,
+   "mapping_lines": 30,
+   "ari_vs_shuffled": 0.00030660872820224545
+  },
+  "determinism": {
+   "ari_repeat_single": 1.0,
+   "weight_max_abs_diff": 0.0,
+   "ari_repeat_sce3": 1.0,
+   "labels_identical": true
+  },
+  "peak_rss_mib": 531.9
+ }
+}

@@ -1,0 +1,81 @@
+name: community-awesom-sce-ensemble-v1
+spec:
+  namespace: community-explorer
+  activities:
+    - name: generate-regimes
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-972c3e24e3451dca913d88da5ade8d953400d0b23a8ad35055920a541448c574}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, generate-regimes]
+    - name: single-som-baseline
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [generate-regimes]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-972c3e24e3451dca913d88da5ade8d953400d0b23a8ad35055920a541448c574}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, single-som-baseline]
+    - name: sce-ensemble
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [generate-regimes]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-972c3e24e3451dca913d88da5ade8d953400d0b23a8ad35055920a541448c574}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, sce-ensemble]
+    - name: lattice-sensitivity
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [generate-regimes]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-972c3e24e3451dca913d88da5ade8d953400d0b23a8ad35055920a541448c574}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, lattice-sensitivity]
+    - name: null-control-determinism
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [generate-regimes]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-972c3e24e3451dca913d88da5ade8d953400d0b23a8ad35055920a541448c574}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, null-control-determinism]
+    - name: aggregate-and-validate
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [generate-regimes, single-som-baseline, sce-ensemble, lattice-sensitivity, null-control-determinism]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-972c3e24e3451dca913d88da5ade8d953400d0b23a8ad35055920a541448c574}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, aggregate-and-validate]
+    - name: render-gallery
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [generate-regimes, single-som-baseline, sce-ensemble, lattice-sensitivity, null-control-determinism, aggregate-and-validate]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-972c3e24e3451dca913d88da5ade8d953400d0b23a8ad35055920a541448c574}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, render-gallery]
+  dataDependencies: []

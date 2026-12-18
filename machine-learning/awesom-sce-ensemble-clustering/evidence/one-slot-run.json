@@ -1,0 +1,89 @@
+{
+  "activities": [
+    {
+      "activityId": "community-awesom-sce-ensemble-v1-generate-regimes",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797617748.2107995,
+      "startedAt": 1797617744.7641087,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-awesom-sce-ensemble-v1-single-som-baseline",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797617835.6005611,
+      "startedAt": 1797617801.9881032,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-awesom-sce-ensemble-v1-sce-ensemble",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797617903.9250743,
+      "startedAt": 1797617862.085279,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-awesom-sce-ensemble-v1-lattice-sensitivity",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797617951.3361473,
+      "startedAt": 1797617919.2983336,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-awesom-sce-ensemble-v1-null-control-determinism",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797618006.8983839,
+      "startedAt": 1797617963.1648898,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-awesom-sce-ensemble-v1-aggregate-and-validate",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797618022.073735,
+      "startedAt": 1797618018.746977,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-awesom-sce-ensemble-v1-render-gallery",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797618044.1278267,
+      "startedAt": 1797618035.5321453,
+      "status": "completed"
+    }
+  ],
+  "run": {
+    "activityCount": 7,
+    "breakdown": {
+      "computeSeconds": 166.5926911830902,
+      "interferenceSeconds": 0,
+      "overheadSeconds": 0,
+      "queueSeconds": 0,
+      "transferSeconds": 12.650635719299316
+    },
+    "completedActivityCount": 7,
+    "cost": 0,
+    "environmentNames": [
+      "Community Docker \u00b7 4 CPU slots \u00b7 960 MiB each"
+    ],
+    "finishedAt": "2026-12-18T18:20:47Z",
+    "id": "community-awesom-one-slot-r1",
+    "kind": "workflow",
+    "makespanSeconds": 299.3637180328369,
+    "mode": "real",
+    "schedulePlanId": "community-awesom-one-slot-v1",
+    "seed": 0,
+    "startedAt": "2026-12-18T18:10:22Z",
+    "status": "completed",
+    "title": "community-awesom-one-slot-r1",
+    "transferredBytes": 13566983,
+    "workflowId": "community-awesom-sce-ensemble-v1",
+    "workflowName": "community-awesom-sce-ensemble-v1",
+    "workflowVersionId": "community-awesom-sce-ensemble-v1-v1"
+  }
+}

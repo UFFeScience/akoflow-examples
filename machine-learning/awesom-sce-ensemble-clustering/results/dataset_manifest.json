@@ -1,0 +1,29 @@
+{
+ "synthetic": true,
+ "seed": 42,
+ "n": 12000,
+ "features": [
+  "B_perp",
+  "B_par",
+  "J_par",
+  "E_dot_J",
+  "rho_v",
+  "vorticity"
+ ],
+ "regimes": {
+  "laminar_background": 5400,
+  "shear_layer": 2800,
+  "current_sheet": 2000,
+  "magnetic_island": 1800
+ },
+ "standardized": "z-score per feature",
+ "null": "isotropic standard normal, z-scored, seed 42",
+ "finite": true,
+ "sha256": {
+  "structured_X.npy": "1560f1915476e60321e558f92ee7cb9167988f3a2f4d22e77c25857be06e1a43",
+  "structured_y.npy": "b43e23965c80a3163089e5c09c60fcbb17e6de71ff0822bd97866fee0c4a33f5",
+  "null_X.npy": "1f1c23a919d55dbba6f4f5ab3d4462578d2a3f9ddaca0b020131dd30a7a3d2e4",
+  "structured_dataset.csv": "5fdfa25baf2b42cb94d2fce4c4dc058f3ec394cc6af0de531cb4631f7dd3051c"
+ },
+ "peak_rss_mib": 41.1
+}

@@ -1,0 +1,26 @@
+{
+ "null": {
+  "n_clusters": 4,
+  "silhouette": 0.09234785914656109,
+  "sce_seconds": 8.826073721982539,
+  "medoid": "r02",
+  "mean_ari_per_run": {
+   "r00": 0.3353468972568101,
+   "r01": 0.3012833460967374,
+   "r02": 0.35069445264465626,
+   "r03": 0.27284039017843476,
+   "r04": 0.24277657650027393,
+   "r05": 0.2840131135982601
+  },
+  "n_groups": 4,
+  "mapping_lines": 30,
+  "ari_vs_shuffled": 0.00030660872820224545
+ },
+ "determinism": {
+  "ari_repeat_single": 1.0,
+  "weight_max_abs_diff": 0.0,
+  "ari_repeat_sce3": 1.0,
+  "labels_identical": true
+ },
+ "peak_rss_mib": 531.9
+}

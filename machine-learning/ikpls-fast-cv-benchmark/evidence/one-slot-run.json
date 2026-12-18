@@ -1,0 +1,89 @@
+{
+  "activities": [
+    {
+      "activityId": "community-ikpls-fast-cv-benchmark-v1-generate",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797579561.1970403,
+      "startedAt": 1797579551.818608,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-ikpls-fast-cv-benchmark-v1-branch-nipals",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797579713.022417,
+      "startedAt": 1797579577.6015503,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-ikpls-fast-cv-benchmark-v1-branch-ikpls1",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797579734.2593322,
+      "startedAt": 1797579725.5760515,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-ikpls-fast-cv-benchmark-v1-branch-ikpls2",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797579756.9425797,
+      "startedAt": 1797579744.6580908,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-ikpls-fast-cv-benchmark-v1-branch-fastcv",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797579780.1041923,
+      "startedAt": 1797579770.2746153,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-ikpls-fast-cv-benchmark-v1-compare",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797579799.642769,
+      "startedAt": 1797579796.2900994,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-ikpls-fast-cv-benchmark-v1-render",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797579833.930052,
+      "startedAt": 1797579819.7435942,
+      "status": "completed"
+    }
+  ],
+  "run": {
+    "activityCount": 7,
+    "breakdown": {
+      "computeSeconds": 193.13577318191528,
+      "interferenceSeconds": 0,
+      "overheadSeconds": 0,
+      "queueSeconds": 0,
+      "transferSeconds": 55.969695806503296
+    },
+    "completedActivityCount": 7,
+    "cost": 0,
+    "environmentNames": [
+      "Community Docker \u00b7 4 CPU slots \u00b7 960 MiB each"
+    ],
+    "finishedAt": "2026-12-18T07:43:59Z",
+    "id": "community-ikpls-one-slot-r1",
+    "kind": "workflow",
+    "makespanSeconds": 282.11144399642944,
+    "mode": "real",
+    "schedulePlanId": "community-ikpls-one-slot-v1",
+    "seed": 0,
+    "startedAt": "2026-12-18T07:35:54Z",
+    "status": "completed",
+    "title": "community-ikpls-one-slot-r1",
+    "transferredBytes": 358806722,
+    "workflowId": "community-ikpls-fast-cv-benchmark-v1",
+    "workflowName": "community-ikpls-fast-cv-benchmark-v1",
+    "workflowVersionId": "community-ikpls-fast-cv-benchmark-v1-v1"
+  }
+}

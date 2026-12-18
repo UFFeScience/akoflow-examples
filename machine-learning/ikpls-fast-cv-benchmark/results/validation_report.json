@@ -1,0 +1,30 @@
+{
+ "synthetic_data": true,
+ "criteria": {
+  "C1_ikpls_vs_nipals_predictions": {
+   "threshold": 1e-06,
+   "observed_max_rel_diff": 2.7394955377343103e-07,
+   "pass": true
+  },
+  "C2_fastcv_vs_naive_cv_curve": {
+   "threshold": 1e-08,
+   "observed_max_rel_diff": 3.410483056530302e-11,
+   "pass": true
+  },
+  "C3_ikpls_fit_faster_than_nipals_baseline_pls2": {
+   "speedup_ikpls1": 39.32357147784031,
+   "speedup_ikpls2": 47.7820957352736,
+   "pass": true
+  },
+  "C4_fastcv_faster_than_naive_cv_baseline_pls2": {
+   "speedup_alg1": 0.9713912451236836,
+   "speedup_alg2": 1.7331578329506254,
+   "pass": false
+  }
+ },
+ "n_configs": 16,
+ "folds": 10,
+ "fit_repeats": 3,
+ "nipals_settings": "PLSRegression(scale=False, max_iter=1000, tol=1e-10)",
+ "peak_rss_mib": 74.8
+}

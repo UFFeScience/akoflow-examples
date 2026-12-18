@@ -1,0 +1,42 @@
+{
+ "seed": 42,
+ "n": 500,
+ "quantiles": [
+  0.1,
+  0.2,
+  0.3,
+  0.4,
+  0.5,
+  0.6,
+  0.7,
+  0.8,
+  0.9
+ ],
+ "files": {
+  "synthetic_series.csv": {
+   "sha256": "c349fcb7a44e5badcbc56f7a9440bf1c9eda30a9875d50b9e87f9dfdd97a3455",
+   "bytes": 39208
+  },
+  "drift_data.csv": {
+   "sha256": "393c8660d1a72bec888a95844afab053f920cfb86289cd726ab6d5023b17dce3",
+   "bytes": 178765
+  },
+  "taylor_data.npz": {
+   "sha256": "1b9a1d0322a93745c56cf3de1b76fbc561885ee897f2138634b89264d0e96967",
+   "bytes": 16514
+  },
+  "zhongshan.csv": {
+   "sha256": "dd3bdbd90d36e60cdf32f461cfe735fa410e5f30ccf34477c7bb91acf7755b3b",
+   "bytes": 176849
+  }
+ },
+ "zhongshan_shape": [
+  898,
+  19
+ ],
+ "synthetic": [
+  "synthetic_series.csv",
+  "drift_data.csv",
+  "taylor_data.npz"
+ ]
+}

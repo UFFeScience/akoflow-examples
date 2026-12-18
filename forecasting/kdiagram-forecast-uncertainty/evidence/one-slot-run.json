@@ -1,0 +1,89 @@
+{
+  "activities": [
+    {
+      "activityId": "community-kdiagram-forecast-uncertainty-v1-prepare-forecast-inputs",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797613221.171871,
+      "startedAt": 1797613214.7759671,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-kdiagram-forecast-uncertainty-v1-coverage-calibration",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797613238.4755538,
+      "startedAt": 1797613231.9498978,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-kdiagram-forecast-uncertainty-v1-uncertainty-drift",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797613252.9897318,
+      "startedAt": 1797613246.4387245,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-kdiagram-forecast-uncertainty-v1-model-comparison",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797613267.267188,
+      "startedAt": 1797613260.9390638,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-kdiagram-forecast-uncertainty-v1-negative-control-determinism",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797613278.354421,
+      "startedAt": 1797613274.928783,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-kdiagram-forecast-uncertainty-v1-aggregate-and-validate",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797613293.1529605,
+      "startedAt": 1797613289.5622048,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-kdiagram-forecast-uncertainty-v1-generate-gallery",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797613309.409916,
+      "startedAt": 1797613304.4949708,
+      "status": "completed"
+    }
+  ],
+  "run": {
+    "activityCount": 7,
+    "breakdown": {
+      "computeSeconds": 37.732030153274536,
+      "interferenceSeconds": 0,
+      "overheadSeconds": 0,
+      "queueSeconds": 0,
+      "transferSeconds": 12.07395601272583
+    },
+    "completedActivityCount": 7,
+    "cost": 0,
+    "environmentNames": [
+      "Community Docker \u00b7 4 CPU slots \u00b7 960 MiB each"
+    ],
+    "finishedAt": "2026-12-18T17:01:52Z",
+    "id": "community-kdiag-one-slot-r1",
+    "kind": "workflow",
+    "makespanSeconds": 94.633948802948,
+    "mode": "real",
+    "schedulePlanId": "community-kdiag-one-slot-v1",
+    "seed": 0,
+    "startedAt": "2026-12-18T16:56:25Z",
+    "status": "completed",
+    "title": "community-kdiag-one-slot-r1",
+    "transferredBytes": 6812981,
+    "workflowId": "community-kdiagram-forecast-uncertainty-v1",
+    "workflowName": "community-kdiagram-forecast-uncertainty-v1",
+    "workflowVersionId": "community-kdiagram-forecast-uncertainty-v1-v1"
+  }
+}

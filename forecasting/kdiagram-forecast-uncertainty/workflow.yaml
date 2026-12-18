@@ -1,0 +1,81 @@
+name: community-kdiagram-forecast-uncertainty-v1
+spec:
+  namespace: community-explorer
+  activities:
+    - name: prepare-forecast-inputs
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-5b7a393735046b50f46111967a0982138cc4ab89d2cec10e09caa14cbb47ae90}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, prepare-forecast-inputs]
+    - name: coverage-calibration
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare-forecast-inputs]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-5b7a393735046b50f46111967a0982138cc4ab89d2cec10e09caa14cbb47ae90}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, coverage-calibration]
+    - name: uncertainty-drift
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare-forecast-inputs]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-5b7a393735046b50f46111967a0982138cc4ab89d2cec10e09caa14cbb47ae90}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, uncertainty-drift]
+    - name: model-comparison
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare-forecast-inputs]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-5b7a393735046b50f46111967a0982138cc4ab89d2cec10e09caa14cbb47ae90}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, model-comparison]
+    - name: negative-control-determinism
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare-forecast-inputs]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-5b7a393735046b50f46111967a0982138cc4ab89d2cec10e09caa14cbb47ae90}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, negative-control-determinism]
+    - name: aggregate-and-validate
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare-forecast-inputs, coverage-calibration, uncertainty-drift, model-comparison, negative-control-determinism]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-5b7a393735046b50f46111967a0982138cc4ab89d2cec10e09caa14cbb47ae90}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, aggregate-and-validate]
+    - name: generate-gallery
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare-forecast-inputs, coverage-calibration, uncertainty-drift, model-comparison, negative-control-determinism, aggregate-and-validate]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-5b7a393735046b50f46111967a0982138cc4ab89d2cec10e09caa14cbb47ae90}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, generate-gallery]
+  dataDependencies: []

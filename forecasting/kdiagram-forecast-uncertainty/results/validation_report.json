@@ -1,0 +1,76 @@
+{
+ "criteria": [
+  {
+   "id": "C1",
+   "criterion": "calibrated 80% coverage in [0.75, 0.85] and no NaN/Inf",
+   "passed": true,
+   "observed": {
+    "coverage80": 0.806,
+    "non_finite": 0
+   }
+  },
+  {
+   "id": "C2",
+   "criterion": "overconfident control coverage < 0.40 and pinball >= 1.5x calibrated",
+   "passed": false,
+   "observed": {
+    "coverage80": 0.156,
+    "pinball_ratio": 1.1951153637753003
+   }
+  },
+  {
+   "id": "C3",
+   "criterion": "monotonic width growth and width2027/width2023 >= 1.50",
+   "passed": true,
+   "observed": {
+    "ratio": 2.002253096411445,
+    "monotonic": true
+   }
+  },
+  {
+   "id": "C4",
+   "criterion": "CRPS_ref < CRPS_noisy and RMSE_ref < RMSE_noisy",
+   "passed": true,
+   "observed": {
+    "crps_ref": 0.76336,
+    "crps_noisy": 1.465143,
+    "rmse_ref": 1.240576,
+    "rmse_noisy": 2.385571
+   }
+  },
+  {
+   "id": "C5",
+   "criterion": "re-run with seed=42 gives max_abs_diff == 0.0",
+   "passed": true,
+   "observed": {
+    "max_abs_diff": 0.0
+   }
+  },
+  {
+   "id": "C6",
+   "criterion": ">= 6 PNG figures, each > 10 KB",
+   "passed": true,
+   "observed": {
+    "n_png": 9,
+    "min_bytes": 137884
+   }
+  },
+  {
+   "id": "C7",
+   "criterion": "2-slot speedup >= 1.25x",
+   "passed": false,
+   "observed": "not measured (only the 1-slot reference run was executed)"
+  }
+ ],
+ "figures": {
+  "calibration_sharpness.png": 143897,
+  "coverage_diagnostic.png": 376026,
+  "crps_comparison.png": 177077,
+  "horizon_metrics.png": 219830,
+  "model_comparison.png": 137884,
+  "pit_histogram.png": 238047,
+  "taylor_diagram.png": 164549,
+  "uncertainty_drift.png": 286551,
+  "zhongshan_uncertainty_drift.png": 423316
+ }
+}

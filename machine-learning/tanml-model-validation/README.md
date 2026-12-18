@@ -1,6 +1,6 @@
 # TanML automated model-risk validation of a tabular classifier under covariate shift
 
-Hub v1: [public workflow and run](HUB_URL) · `HUB_URI`
+Hub v1: [public workflow and run](https://hub.akoflow.com/o/akoflow/community-explorer-issue-1397-tanml-model-validation?version=1) · `akoflow://hub/publications/03e9c2c2-d2d0-46ef-8927-de3dc3617337/versions/1`
 
 ## 1. Overview
 
@@ -57,7 +57,7 @@ Each activity runs with one CPU and a 960 MiB limit, single-threaded (`OMP_NUM_T
 
 ## 4. Run and import
 
-Import the versioned workflow into AkôFlow Desktop from the Hub URI `HUB_URI`. The image is rebuilt from the embedded recipe: digest-pinned `python:3.11-slim`, `tanml==0.2.2`, `shap==0.51.0` and every dependency pinned in [`source/requirements.txt`](source/requirements.txt) (scikit-learn 1.9.1, NumPy 2.4.6, pandas 3.1.2, SciPy 1.17.1, xgboost 3.2.0, matplotlib 3.11.2).
+Import the versioned workflow into AkôFlow Desktop from the Hub URI `akoflow://hub/publications/03e9c2c2-d2d0-46ef-8927-de3dc3617337/versions/1`. The image is rebuilt from the embedded recipe: digest-pinned `python:3.11-slim`, `tanml==0.2.2`, `shap==0.51.0` and every dependency pinned in [`source/requirements.txt`](source/requirements.txt) (scikit-learn 1.9.1, NumPy 2.4.6, pandas 3.1.2, SciPy 1.17.1, xgboost 3.2.0, matplotlib 3.11.2).
 
 From a checkout with the AkôFlow daemon API available, [`run.sh`](run.sh) registers the workflow and plan and runs the preflight; set `AKOFLOW_SUBMIT=1` to submit. Source and recipe: [`source/`](source/). Plan: [`plan-one-slot.yaml`](plan-one-slot.yaml). Build registration: [`evidence/build-registration.json`](evidence/build-registration.json). Prerequisites: Docker, internet access during the image build, 1 to 4 logical CPUs and about 1 GiB of free memory per concurrent activity.
 

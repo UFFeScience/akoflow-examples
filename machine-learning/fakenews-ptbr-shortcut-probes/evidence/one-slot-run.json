@@ -1,0 +1,89 @@
+{
+  "activities": [
+    {
+      "activityId": "community-fakenews-ptbr-shortcuts-v2-prepare",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797575218.7984257,
+      "startedAt": 1797574507.8643942,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-fakenews-ptbr-shortcuts-v2-branch-logreg",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797575402.8684218,
+      "startedAt": 1797575243.3434353,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-fakenews-ptbr-shortcuts-v2-branch-svm",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797575578.888187,
+      "startedAt": 1797575418.143682,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-fakenews-ptbr-shortcuts-v2-branch-mlp",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797577018.2586052,
+      "startedAt": 1797575586.9309044,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-fakenews-ptbr-shortcuts-v2-branch-probes",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797577052.419866,
+      "startedAt": 1797577028.2140787,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-fakenews-ptbr-shortcuts-v2-aggregate",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797577067.4472938,
+      "startedAt": 1797577065.3796492,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-fakenews-ptbr-shortcuts-v2-render",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797577089.6495833,
+      "startedAt": 1797577081.6438084,
+      "status": "completed"
+    }
+  ],
+  "run": {
+    "activityCount": 7,
+    "breakdown": {
+      "computeSeconds": 2496.810430765152,
+      "interferenceSeconds": 0,
+      "overheadSeconds": 0,
+      "queueSeconds": 0,
+      "transferSeconds": 25.72629714012146
+    },
+    "completedActivityCount": 7,
+    "cost": 0,
+    "environmentNames": [
+      "Community Docker \u00b7 4 CPU slots \u00b7 960 MiB each"
+    ],
+    "finishedAt": "2026-12-18T06:58:14Z",
+    "id": "community-fnptbr-one-slot-r1",
+    "kind": "workflow",
+    "makespanSeconds": 2581.785189151764,
+    "mode": "real",
+    "schedulePlanId": "community-fnptbr-one-slot-v2",
+    "seed": 0,
+    "startedAt": "2026-12-18T06:11:10Z",
+    "status": "completed",
+    "title": "community-fnptbr-one-slot-r1",
+    "transferredBytes": 133634145,
+    "workflowId": "community-fakenews-ptbr-shortcuts-v2",
+    "workflowName": "community-fakenews-ptbr-shortcuts-v2",
+    "workflowVersionId": "community-fakenews-ptbr-shortcuts-v2-v1"
+  }
+}

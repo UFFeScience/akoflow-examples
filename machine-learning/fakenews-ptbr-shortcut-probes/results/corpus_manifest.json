@@ -1,0 +1,21 @@
+{
+ "raw_rows": 52800,
+ "exact_duplicates": 76,
+ "near_duplicates": 348,
+ "after_dedup": 52376,
+ "after_min_length": 52352,
+ "class_names": [
+  "0",
+  "1"
+ ],
+ "n_train": 36645,
+ "n_val": 5236,
+ "n_test": 10471,
+ "dates_parsed": 36253,
+ "split_rows_match_upstream": true,
+ "split_partition_agreement_with_upstream": 1.0,
+ "train_test_identical_text_overlap": 12,
+ "seconds_dedup": 696.6,
+ "seconds_total": 704.7,
+ "peak_rss_mib": 813.7
+}

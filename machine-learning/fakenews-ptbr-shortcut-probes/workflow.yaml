@@ -1,0 +1,81 @@
+name: community-fakenews-ptbr-shortcuts-v2
+spec:
+  namespace: community-explorer
+  activities:
+    - name: prepare
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-0b435e1e2f66fcca6bc60fe8bf7eef69e8f9370da0a24ffc9d50386018526bb4}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, prepare]
+    - name: branch-logreg
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-0b435e1e2f66fcca6bc60fe8bf7eef69e8f9370da0a24ffc9d50386018526bb4}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, branch-logreg]
+    - name: branch-svm
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-0b435e1e2f66fcca6bc60fe8bf7eef69e8f9370da0a24ffc9d50386018526bb4}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, branch-svm]
+    - name: branch-mlp
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-0b435e1e2f66fcca6bc60fe8bf7eef69e8f9370da0a24ffc9d50386018526bb4}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, branch-mlp]
+    - name: branch-probes
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-0b435e1e2f66fcca6bc60fe8bf7eef69e8f9370da0a24ffc9d50386018526bb4}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, branch-probes]
+    - name: aggregate
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare, branch-logreg, branch-svm, branch-mlp, branch-probes]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-0b435e1e2f66fcca6bc60fe8bf7eef69e8f9370da0a24ffc9d50386018526bb4}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, aggregate]
+    - name: render
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare, branch-logreg, branch-svm, branch-mlp, branch-probes, aggregate]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-0b435e1e2f66fcca6bc60fe8bf7eef69e8f9370da0a24ffc9d50386018526bb4}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, render]
+  dataDependencies: []

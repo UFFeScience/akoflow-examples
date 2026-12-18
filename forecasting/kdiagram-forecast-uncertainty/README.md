@@ -1,6 +1,6 @@
 # k-diagram: polar diagnostics of forecast-interval coverage, uncertainty drift and model skill (JOSS 2025)
 
-Hub version: `HUB_URI` · Public page: [hub.akoflow.com](HUB_URL)
+Hub version: `akoflow://hub/publications/160a02e0-2204-4aee-9798-71c2aafb5dd6/versions/1` · Public page: [hub.akoflow.com](https://hub.akoflow.com/o/akoflow/issue-1414-kdiagram-forecast-uncertainty?version=1)
 
 ## 1. Overview
 

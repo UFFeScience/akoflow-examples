@@ -1,6 +1,6 @@
 # kooplearn: kernel, Nyström and reduced-rank evolution-operator learning on the noisy logistic map and Lorenz-63 (JOSS 2026)
 
-Hub version: `HUB_URI` · Public page: [hub.akoflow.com](HUB_URL)
+Hub version: `akoflow://hub/publications/898e2886-7f9b-451d-a211-d227f66bf13c/versions/1` · Public page: [hub.akoflow.com](https://hub.akoflow.com/o/akoflow/issue-1410-kooplearn-evolution-operator-learning?version=1)
 
 ## 1. Overview
 

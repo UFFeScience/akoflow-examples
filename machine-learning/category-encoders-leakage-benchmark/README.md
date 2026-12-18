@@ -1,6 +1,6 @@
 # Category Encoders: leakage-free benchmark of 12 categorical encoders with a permuted-target control and a cardinality sweep (JOSS 2026)
 
-Hub version: `HUB_URI` · Public page: [hub.akoflow.com](HUB_URL)
+Hub version: `akoflow://hub/publications/6261c29f-174b-4605-9b6c-6e31552f6699/versions/1` · Public page: [hub.akoflow.com](https://hub.akoflow.com/o/akoflow/issue-1413-category-encoders-leakage-benchmark?version=1)
 
 ## 1. Overview
 

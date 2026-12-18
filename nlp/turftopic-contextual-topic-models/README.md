@@ -1,6 +1,6 @@
 # Turftopic: KeyNMF vs. S³ vs. GMM contextual topic models on an offline CPU benchmark (JOSS 2025)
 
-Hub version: `HUB_URI` · Public page: [hub.akoflow.com](HUB_URL)
+Hub version: `akoflow://hub/publications/43a58513-4057-4ba7-869e-8abadda20e83/versions/1` · Public page: [hub.akoflow.com](https://hub.akoflow.com/o/akoflow/issue-1417-turftopic-contextual-topic-models?version=1)
 
 ## 1. Overview
 

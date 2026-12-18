@@ -1,0 +1,109 @@
+{
+ "rows": [
+  {
+   "subgroup": "all",
+   "n": 10000,
+   "prevalence": 0.4972,
+   "SpiegelhalterZ score": 18.326500460344757,
+   "SpiegelhalterZ p-value": 0.0,
+   "ECE-H topclass": 0.04154425366233608,
+   "ECE-H": 0.041606274177861564,
+   "MCE-H topclass": 0.05506859806121056,
+   "MCE-H": 0.06291857721845223,
+   "HL-H score": 429.7315889789045,
+   "HL-H p-value": 0.0,
+   "ECE-C topclass": 0.04153827551437989,
+   "ECE-C": 0.03813373547517625,
+   "MCE-C topclass": 0.06521747269553313,
+   "MCE-C": 0.06426881466822676,
+   "HL-C score": 1138.8421218049589,
+   "HL-C p-value": 0.0,
+   "COX coef": 0.6682701500685708,
+   "COX intercept": -0.019974184612108682,
+   "COX coef lowerci": 0.640636276081308,
+   "COX coef upperci": 0.6959040240558336,
+   "COX intercept lowerci": -0.07427415876041102,
+   "COX intercept upperci": 0.034325789536193654,
+   "COX ICI": 0.04920839605770427,
+   "Loess ICI": 0.03714791811671051
+  },
+  {
+   "subgroup": "subgroup_1=A",
+   "n": 5000,
+   "prevalence": 0.4962,
+   "SpiegelhalterZ score": 0.3763269161877356,
+   "SpiegelhalterZ p-value": 0.7066738713391099,
+   "ECE-H topclass": 0.009608653731328977,
+   "ECE-H": 0.01208775955804901,
+   "MCE-H topclass": 0.03926468843081976,
+   "MCE-H": 0.04848338618970194,
+   "HL-H score": 8.884991559088098,
+   "HL-H p-value": 0.35209071874348785,
+   "ECE-C topclass": 0.009458033653818828,
+   "ECE-C": 0.008733966945443138,
+   "MCE-C topclass": 0.020515047600205505,
+   "MCE-C": 0.02324031223486256,
+   "HL-C score": 3.694947603203135,
+   "HL-C p-value": 0.8835446575708198,
+   "COX coef": 0.994249960703559,
+   "COX intercept": -0.04497652310964177,
+   "COX coef lowerci": 0.937290287027818,
+   "COX coef upperci": 1.0512096343792998,
+   "COX intercept lowerci": -0.12348577143457674,
+   "COX intercept upperci": 0.0335327252152932,
+   "COX ICI": 0.00561039148878369,
+   "Loess ICI": 0.00558856942568957
+  },
+  {
+   "subgroup": "subgroup_1=B",
+   "n": 5000,
+   "prevalence": 0.4982,
+   "SpiegelhalterZ score": 27.93575342117766,
+   "SpiegelhalterZ p-value": 0.0,
+   "ECE-H topclass": 0.07658928982434714,
+   "ECE-H": 0.0765892898243467,
+   "MCE-H topclass": 0.1327565894838103,
+   "MCE-H": 0.16250572519432438,
+   "HL-H score": 910.4385762101924,
+   "HL-H p-value": 0.0,
+   "ECE-C topclass": 0.07429481165606829,
+   "ECE-C": 0.07479369479609524,
+   "MCE-C topclass": 0.14090872416947742,
+   "MCE-C": 0.14045600565696226,
+   "HL-C score": 2246.1714434139853,
+   "HL-C p-value": 0.0,
+   "COX coef": 0.5072406058919433,
+   "COX intercept": 0.00038259991606784654,
+   "COX coef lowerci": 0.4784578755265837,
+   "COX coef upperci": 0.5360233362573029,
+   "COX intercept lowerci": -0.07796516494299965,
+   "COX intercept upperci": 0.07873036477513534,
+   "COX ICI": 0.0774515691081252,
+   "Loess ICI": 0.06991428582761099
+  }
+ ],
+ "ci95": {
+  "subgroup_1=A": {
+   "ECE-H": [
+    0.01067026445806707,
+    0.025805531525989394
+   ],
+   "SpiegelhalterZ p-value": [
+    0.012552911186246579,
+    0.981772694153702
+   ]
+  },
+  "subgroup_1=B": {
+   "ECE-H": [
+    0.06924742488221503,
+    0.08726194456147329
+   ],
+   "SpiegelhalterZ p-value": [
+    0.0,
+    0.0
+   ]
+  }
+ },
+ "seconds": 4.573,
+ "peak_mib": 181.5
+}

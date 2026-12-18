@@ -1,0 +1,89 @@
+{
+  "activities": [
+    {
+      "activityId": "community-calzone-calibration-audit-v1-prepare",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797600401.3326244,
+      "startedAt": 1797600399.7491343,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-calzone-calibration-audit-v1-branch-well",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797600534.811315,
+      "startedAt": 1797600454.9982924,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-calzone-calibration-audit-v1-branch-mis",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797600616.523368,
+      "startedAt": 1797600545.9375904,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-calzone-calibration-audit-v1-branch-subgroup",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797600632.892269,
+      "startedAt": 1797600624.1737301,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-calzone-calibration-audit-v1-branch-prevalence-tests",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797600803.0269442,
+      "startedAt": 1797600640.8699656,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-calzone-calibration-audit-v1-aggregate",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797600819.2302775,
+      "startedAt": 1797600815.20454,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-calzone-calibration-audit-v1-validate",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797600832.82217,
+      "startedAt": 1797600831.479747,
+      "status": "completed"
+    }
+  ],
+  "run": {
+    "activityCount": 7,
+    "breakdown": {
+      "computeSeconds": 328.2259681224823,
+      "interferenceSeconds": 0,
+      "overheadSeconds": 0,
+      "queueSeconds": 0,
+      "transferSeconds": 12.288316011428833
+    },
+    "completedActivityCount": 7,
+    "cost": 0,
+    "environmentNames": [
+      "Community Docker \u00b7 4 CPU slots \u00b7 960 MiB each"
+    ],
+    "finishedAt": "2026-12-18T13:33:57Z",
+    "id": "community-calzone-one-slot-r1",
+    "kind": "workflow",
+    "makespanSeconds": 433.0730357170105,
+    "mode": "real",
+    "schedulePlanId": "community-calzone-one-slot-v1",
+    "seed": 0,
+    "startedAt": "2026-12-18T13:22:17Z",
+    "status": "completed",
+    "title": "community-calzone-one-slot-r1",
+    "transferredBytes": 9043725,
+    "workflowId": "community-calzone-calibration-audit-v1",
+    "workflowName": "community-calzone-calibration-audit-v1",
+    "workflowVersionId": "community-calzone-calibration-audit-v1-v1"
+  }
+}

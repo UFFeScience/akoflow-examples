@@ -1,0 +1,164 @@
+{
+ "prevalence": {
+  "sample_prevalence": 0.4962,
+  "optimal_prevalence": 0.5074884331988704,
+  "sweep": [
+   {
+    "assumed_source_prevalence": 0.1,
+    "mean_adjusted_proba": 0.7488973675800527,
+    "min": 7.183634798124672e-10,
+    "max": 0.9999999992816365,
+    "finite": true,
+    "ECE-H topclass": 0.17844303573807224,
+    "ECE-H": 0.2526973675800526,
+    "ECE-C topclass": 0.17837867574715296,
+    "ECE-C": 0.2527479171511198,
+    "SpiegelhalterZ score": 52.20400607952219,
+    "SpiegelhalterZ p-value": 0.0,
+    "COX coef": 0.994249997468119,
+    "COX intercept": -2.2144541580176402,
+    "COX coef lowerci": 0.9372903356725,
+    "COX coef upperci": 1.051209659263738,
+    "COX intercept lowerci": -2.362958892916373,
+    "COX intercept upperci": -2.0659494231189073,
+    "COX ICI": 0.25269736751593386
+   },
+   {
+    "assumed_source_prevalence": 0.25,
+    "mean_adjusted_proba": 0.6331982734076804,
+    "min": 2.1550904394374015e-09,
+    "max": 0.9999999978449096,
+    "finite": true,
+    "ECE-H topclass": 0.0591019446201006,
+    "ECE-H": 0.1369982734076804,
+    "ECE-C topclass": 0.05901373248830689,
+    "ECE-C": 0.13702567853926723,
+    "SpiegelhalterZ score": 15.153545395212399,
+    "SpiegelhalterZ p-value": 0.0,
+    "COX coef": 0.9942499678988613,
+    "COX intercept": -1.122158864175023,
+    "COX coef lowerci": 0.9372902966813039,
+    "COX coef upperci": 1.0512096391164187,
+    "COX intercept lowerci": -1.2231127365729138,
+    "COX intercept upperci": -1.0212049917771324,
+    "COX ICI": 0.13699827337658765
+   },
+   {
+    "assumed_source_prevalence": 0.5,
+    "mean_adjusted_proba": 0.49992176567532826,
+    "min": 6.4652713183122046e-09,
+    "max": 0.9999999935347287,
+    "finite": true,
+    "ECE-H topclass": 0.00913667489534526,
+    "ECE-H": 0.010592316037812532,
+    "ECE-C topclass": 0.006860265396223428,
+    "ECE-C": 0.007496511495696187,
+    "SpiegelhalterZ score": 0.3656134075921421,
+    "SpiegelhalterZ p-value": 0.7146535689974396,
+    "COX coef": 0.9942499607005233,
+    "COX intercept": -0.029863632739544375,
+    "COX coef lowerci": 0.937290287023715,
+    "COX coef upperci": 1.0512096343773316,
+    "COX intercept lowerci": -0.10835801754306384,
+    "COX intercept upperci": 0.0486307520639751,
+    "COX ICI": 0.003722411241013202
+   },
+   {
+    "assumed_source_prevalence": 0.75,
+    "mean_adjusted_proba": 0.3668821647261375,
+    "min": 2.2894562461757514e-09,
+    "max": 0.9999999977105437,
+    "finite": true,
+    "ECE-H topclass": 0.05736678594484639,
+    "ECE-H": 0.1293178352738625,
+    "ECE-C topclass": 0.05727819290970205,
+    "ECE-C": 0.12934370401512343,
+    "SpiegelhalterZ score": 13.919226564213838,
+    "SpiegelhalterZ p-value": 0.0,
+    "COX coef": 0.9942499657101669,
+    "COX intercept": 1.062431596357829,
+    "COX coef lowerci": 0.9372902937314233,
+    "COX coef upperci": 1.0512096376889104,
+    "COX intercept lowerci": 0.9626182036637463,
+    "COX intercept upperci": 1.1622449890519118,
+    "COX ICI": 0.12931783524417573
+   }
+  ]
+ },
+ "multiclass_synthetic": {
+  "synthetic_multiclass_calibrated": {
+   "ovr_class_0": {
+    "ECE-H topclass": 0.009627667130843093,
+    "ECE-H": 0.018699870736059936,
+    "SpiegelhalterZ score": -0.7315763882404689,
+    "SpiegelhalterZ p-value": 0.46442716430102626
+   },
+   "ovr_class_1": {
+    "ECE-H topclass": 0.009627667130843093,
+    "ECE-H": 0.026588236626512114,
+    "SpiegelhalterZ score": -0.5336187270622033,
+    "SpiegelhalterZ p-value": 0.5936053490201971
+   },
+   "ovr_class_2": {
+    "ECE-H topclass": 0.009627667130843093,
+    "ECE-H": 0.017625697868276495,
+    "SpiegelhalterZ score": 0.33841919591565267,
+    "SpiegelhalterZ p-value": 0.7350473103770034
+   },
+   "topclass": {
+    "ECE-H topclass": 0.009627667130842931,
+    "ECE-H": 0.009627667130843051,
+    "MCE-H topclass": 0.03604812296551552,
+    "MCE-H": 0.03604812296551596,
+    "SpiegelhalterZ score": -0.7429450934065532,
+    "SpiegelhalterZ p-value": 0.45751492322402076
+   }
+  },
+  "synthetic_multiclass_overconfident": {
+   "ovr_class_0": {
+    "ECE-H topclass": 0.15837613893179248,
+    "ECE-H": 0.11163212138941685,
+    "SpiegelhalterZ score": 25.780759605208644,
+    "SpiegelhalterZ p-value": 0.0
+   },
+   "ovr_class_1": {
+    "ECE-H topclass": 0.15837613893179248,
+    "ECE-H": 0.1035096632112074,
+    "SpiegelhalterZ score": 25.256656479459295,
+    "SpiegelhalterZ p-value": 0.0
+   },
+   "ovr_class_2": {
+    "ECE-H topclass": 0.15837613893179248,
+    "ECE-H": 0.10828213378544399,
+    "SpiegelhalterZ score": 26.241191371358234,
+    "SpiegelhalterZ p-value": 0.0
+   },
+   "topclass": {
+    "ECE-H topclass": 0.15209679657103783,
+    "ECE-H": 0.1583761389317929,
+    "MCE-H topclass": 0.26017376558533434,
+    "MCE-H": 0.26017376558533445,
+    "SpiegelhalterZ score": 32.12242770099048,
+    "SpiegelhalterZ p-value": 0.0
+   }
+  }
+ },
+ "unit_tests": {
+  "files": [
+   "tests/test_metrics.py",
+   "tests/test_utils.py",
+   "tests/test_vis.py"
+  ],
+  "exit_code": 0,
+  "summary": "11 passed in 2.71s",
+  "excluded": {
+   "tests/test_results.py": "imports scikit-learn, mapie, relplot and pycaleva at module level (optional cross-validation deps not installed)"
+  }
+ },
+ "determinism": {
+  "values_compared": 88,
+  "max_abs_diff": 0.0
+ },
+ "seconds": 158.019,
+ "peak_mib": 176.9
+}

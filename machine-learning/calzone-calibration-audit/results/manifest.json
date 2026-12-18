@@ -1,0 +1,16 @@
+{
+ "source": "DIDSR/calzone@861d48e7192c536c0ec14b724ae4a45135016025 example_data (MIT)",
+ "synthetic": "synthetic_multiclass_*.csv generated with numpy default_rng(42), N=2000, 3 classes",
+ "sha256": {
+  "simulated_welldata.csv": "3acaf673c6efa5221433790e2b04f58d902dca94938569001762c2ea8b99b097",
+  "simulated_misdata.csv": "eaae1a636993686ad9dbdf52fe70148765a3e3e621a50ff2f20ecbe24478ba5f",
+  "simulated_data_subgroup.csv": "d27df8e9c275c6a9d1ef525c26d1eef7c8ca6e634cc0699a0ee3f89e762ffaf6",
+  "synthetic_multiclass_calibrated.csv": "d4a80f6a4847283f3b7008996be618d9db89e18f737de25961f63429da3a4a1c",
+  "synthetic_multiclass_overconfident.csv": "2beaa6c52b9d7fe3b11df81436836a4c242be785cb7b9696b2c3401cb9692e4c"
+ },
+ "n_bins": 10,
+ "n_bootstraps": 500,
+ "seed": 42,
+ "seconds": 0.163,
+ "peak_mib": 39.5
+}

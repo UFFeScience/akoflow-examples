@@ -1,0 +1,310 @@
+[
+ {
+  "regime": "well-calibrated",
+  "metric": "SpiegelhalterZ score",
+  "estimate": 0.3763269161877356,
+  "ci_low": -1.7178680041212602,
+  "ci_high": 2.3864483100917417
+ },
+ {
+  "regime": "well-calibrated",
+  "metric": "SpiegelhalterZ p-value",
+  "estimate": 0.7066738713391099,
+  "ci_low": 0.012552911186246579,
+  "ci_high": 0.981772694153702
+ },
+ {
+  "regime": "well-calibrated",
+  "metric": "ECE-H topclass",
+  "estimate": 0.009608653731328977,
+  "ci_low": 0.006180564280823301,
+  "ci_high": 0.02167179393576522
+ },
+ {
+  "regime": "well-calibrated",
+  "metric": "ECE-H",
+  "estimate": 0.01208775955804901,
+  "ci_low": 0.01067026445806707,
+  "ci_high": 0.025805531525989394
+ },
+ {
+  "regime": "well-calibrated",
+  "metric": "MCE-H topclass",
+  "estimate": 0.03926468843081976,
+  "ci_low": 0.016734669147895693,
+  "ci_high": 0.07713131851131377
+ },
+ {
+  "regime": "well-calibrated",
+  "metric": "MCE-H",
+  "estimate": 0.04848338618970194,
+  "ci_low": 0.03418760926464159,
+  "ci_high": 0.10503453971343218
+ },
+ {
+  "regime": "well-calibrated",
+  "metric": "HL-H score",
+  "estimate": 8.884991559088098,
+  "ci_low": 6.607849738614214,
+  "ci_high": 35.33898045184181
+ },
+ {
+  "regime": "well-calibrated",
+  "metric": "HL-H p-value",
+  "estimate": 0.35209071874348785,
+  "ci_low": 2.337315804642471e-05,
+  "ci_high": 0.5795309840595441
+ },
+ {
+  "regime": "well-calibrated",
+  "metric": "ECE-C topclass",
+  "estimate": 0.009458033653818828,
+  "ci_low": 0.007540103849283507,
+  "ci_high": 0.021773667788324146
+ },
+ {
+  "regime": "well-calibrated",
+  "metric": "ECE-C",
+  "estimate": 0.008733966945443138,
+  "ci_low": 0.0074671246658861695,
+  "ci_high": 0.021670653536057898
+ },
+ {
+  "regime": "well-calibrated",
+  "metric": "MCE-C topclass",
+  "estimate": 0.020515047600205505,
+  "ci_low": 0.01861875900861847,
+  "ci_high": 0.07116797337110459
+ },
+ {
+  "regime": "well-calibrated",
+  "metric": "MCE-C",
+  "estimate": 0.02324031223486256,
+  "ci_low": 0.01864838527544111,
+  "ci_high": 0.07065761027253403
+ },
+ {
+  "regime": "well-calibrated",
+  "metric": "HL-C score",
+  "estimate": 3.694947603203135,
+  "ci_low": 4.163197887538696,
+  "ci_high": 27.53117807511194
+ },
+ {
+  "regime": "well-calibrated",
+  "metric": "HL-C p-value",
+  "estimate": 0.8835446575708198,
+  "ci_low": 0.0005722300392787122,
+  "ci_high": 0.8420316677227371
+ },
+ {
+  "regime": "well-calibrated",
+  "metric": "COX coef",
+  "estimate": 0.994249960703559,
+  "ci_low": 0.940780270588794,
+  "ci_high": 1.0569197885776151
+ },
+ {
+  "regime": "well-calibrated",
+  "metric": "COX intercept",
+  "estimate": -0.04497652310964177,
+  "ci_low": -0.11995904026021435,
+  "ci_high": 0.03521300861630944
+ },
+ {
+  "regime": "well-calibrated",
+  "metric": "COX coef lowerci",
+  "estimate": 0.937290287027818,
+  "ci_low": 0.887117484496948,
+  "ci_high": 0.9963793867835703
+ },
+ {
+  "regime": "well-calibrated",
+  "metric": "COX coef upperci",
+  "estimate": 1.0512096343792998,
+  "ci_low": 0.9944430566806399,
+  "ci_high": 1.1174601903716601
+ },
+ {
+  "regime": "well-calibrated",
+  "metric": "COX intercept lowerci",
+  "estimate": -0.12348577143457674,
+  "ci_low": -0.1982327668433715,
+  "ci_high": -0.04289451334664679
+ },
+ {
+  "regime": "well-calibrated",
+  "metric": "COX intercept upperci",
+  "estimate": 0.0335327252152932,
+  "ci_low": -0.041536156852064035,
+  "ci_high": 0.11330594073501003
+ },
+ {
+  "regime": "well-calibrated",
+  "metric": "COX ICI",
+  "estimate": 0.00561039148878369,
+  "ci_low": 0.001158660555476959,
+  "ci_high": 0.015236308970600425
+ },
+ {
+  "regime": "well-calibrated",
+  "metric": "Loess ICI",
+  "estimate": 0.00558856942568957,
+  "ci_low": 0.003245998814749988,
+  "ci_high": 0.01538608338555642
+ },
+ {
+  "regime": "miscalibrated",
+  "metric": "SpiegelhalterZ score",
+  "estimate": 29.62552957462551,
+  "ci_low": 26.188299705217634,
+  "ci_high": 32.94585928102433
+ },
+ {
+  "regime": "miscalibrated",
+  "metric": "SpiegelhalterZ p-value",
+  "estimate": 0.0,
+  "ci_low": 0.0,
+  "ci_high": 0.0
+ },
+ {
+  "regime": "miscalibrated",
+  "metric": "ECE-H topclass",
+  "estimate": 0.0814464464445628,
+  "ci_low": 0.07172496766582934,
+  "ci_high": 0.09147999237388613
+ },
+ {
+  "regime": "miscalibrated",
+  "metric": "ECE-H",
+  "estimate": 0.08144644644456098,
+  "ci_low": 0.07259002180556383,
+  "ci_high": 0.09148565516570235
+ },
+ {
+  "regime": "miscalibrated",
+  "metric": "MCE-H topclass",
+  "estimate": 0.1510056312367717,
+  "ci_low": 0.12795795326773995,
+  "ci_high": 0.19954331803380582
+ },
+ {
+  "regime": "miscalibrated",
+  "metric": "MCE-H",
+  "estimate": 0.16811505300021426,
+  "ci_low": 0.14899441931295898,
+  "ci_high": 0.23759293747386445
+ },
+ {
+  "regime": "miscalibrated",
+  "metric": "HL-H score",
+  "estimate": 1027.9402186034245,
+  "ci_low": 820.8480845562423,
+  "ci_high": 1295.124806499275
+ },
+ {
+  "regime": "miscalibrated",
+  "metric": "HL-H p-value",
+  "estimate": 0.0,
+  "ci_low": 0.0,
+  "ci_high": 0.0
+ },
+ {
+  "regime": "miscalibrated",
+  "metric": "ECE-C topclass",
+  "estimate": 0.07867003029409311,
+  "ci_low": 0.06966197785143127,
+  "ci_high": 0.08809373404452649
+ },
+ {
+  "regime": "miscalibrated",
+  "metric": "ECE-C",
+  "estimate": 0.07995528896494078,
+  "ci_low": 0.0702006755978517,
+  "ci_high": 0.08936463756874141
+ },
+ {
+  "regime": "miscalibrated",
+  "metric": "MCE-C topclass",
+  "estimate": 0.16836532905705937,
+  "ci_low": 0.139027953705977,
+  "ci_high": 0.20545291686092995
+ },
+ {
+  "regime": "miscalibrated",
+  "metric": "MCE-C",
+  "estimate": 0.15760046228635183,
+  "ci_low": 0.13715956408334695,
+  "ci_high": 0.20167331730079477
+ },
+ {
+  "regime": "miscalibrated",
+  "metric": "HL-C score",
+  "estimate": 1857.5843112885273,
+  "ci_low": 1324.4722449650371,
+  "ci_high": 3280.352307988613
+ },
+ {
+  "regime": "miscalibrated",
+  "metric": "HL-C p-value",
+  "estimate": 0.0,
+  "ci_low": 0.0,
+  "ci_high": 0.0
+ },
+ {
+  "regime": "miscalibrated",
+  "metric": "COX coef",
+  "estimate": 0.49720211486087224,
+  "ci_low": 0.4705005997740929,
+  "ci_high": 0.5285121939687728
+ },
+ {
+  "regime": "miscalibrated",
+  "metric": "COX intercept",
+  "estimate": -0.044977031813699865,
+  "ci_low": -0.11996924492925642,
+  "ci_high": 0.0352186323287763
+ },
+ {
+  "regime": "miscalibrated",
+  "metric": "COX coef lowerci",
+  "estimate": 0.4687345803487664,
+  "ci_low": 0.4436854992881077,
+  "ci_high": 0.49825107450290274
+ },
+ {
+  "regime": "miscalibrated",
+  "metric": "COX coef upperci",
+  "estimate": 0.525669649372978,
+  "ci_low": 0.4973157002600781,
+  "ci_high": 0.558773313434643
+ },
+ {
+  "regime": "miscalibrated",
+  "metric": "COX intercept lowerci",
+  "estimate": -0.12348886704589951,
+  "ci_low": -0.1982457363792686,
+  "ci_high": -0.04289338369967416
+ },
+ {
+  "regime": "miscalibrated",
+  "metric": "COX intercept upperci",
+  "estimate": 0.03353480341849977,
+  "ci_low": -0.04154424398098756,
+  "ci_high": 0.11331646206018361
+ },
+ {
+  "regime": "miscalibrated",
+  "metric": "COX ICI",
+  "estimate": 0.07805817618340573,
+  "ci_low": 0.07033298221179077,
+  "ci_high": 0.0854915905937835
+ },
+ {
+  "regime": "miscalibrated",
+  "metric": "Loess ICI",
+  "estimate": 0.07356445428053172,
+  "ci_low": 0.06499422168735838,
+  "ci_high": 0.08168906540811757
+ }
+]

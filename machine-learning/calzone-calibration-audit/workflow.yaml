@@ -1,0 +1,81 @@
+name: community-calzone-calibration-audit-v1
+spec:
+  namespace: community-explorer
+  activities:
+    - name: prepare
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-468e63e190475f3f82a72aa0c16dda28fb7aa9835fe2972a31c7cd5011f74d97}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, prepare]
+    - name: branch-well
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-468e63e190475f3f82a72aa0c16dda28fb7aa9835fe2972a31c7cd5011f74d97}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, branch-well]
+    - name: branch-mis
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-468e63e190475f3f82a72aa0c16dda28fb7aa9835fe2972a31c7cd5011f74d97}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, branch-mis]
+    - name: branch-subgroup
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-468e63e190475f3f82a72aa0c16dda28fb7aa9835fe2972a31c7cd5011f74d97}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, branch-subgroup]
+    - name: branch-prevalence-tests
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-468e63e190475f3f82a72aa0c16dda28fb7aa9835fe2972a31c7cd5011f74d97}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, branch-prevalence-tests]
+    - name: aggregate
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare, branch-well, branch-mis, branch-subgroup, branch-prevalence-tests]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-468e63e190475f3f82a72aa0c16dda28fb7aa9835fe2972a31c7cd5011f74d97}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, aggregate]
+    - name: validate
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare, branch-well, branch-mis, branch-subgroup, branch-prevalence-tests, aggregate]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-468e63e190475f3f82a72aa0c16dda28fb7aa9835fe2972a31c7cd5011f74d97}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, validate]
+  dataDependencies: []

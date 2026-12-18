@@ -1,0 +1,135 @@
+{
+ "criteria": [
+  {
+   "id": "C1a",
+   "criterion": "ECE well < ECE mis (H and C)",
+   "pass": true,
+   "observed": {
+    "ECE-H": [
+     0.01208775955804901,
+     0.08144644644456098
+    ],
+    "ECE-C": [
+     0.008733966945443138,
+     0.07995528896494078
+    ]
+   }
+  },
+  {
+   "id": "C1b",
+   "criterion": "MCE well < MCE mis (H and C)",
+   "pass": true,
+   "observed": {
+    "MCE-H": [
+     0.04848338618970194,
+     0.16811505300021426
+    ],
+    "MCE-C": [
+     0.02324031223486256,
+     0.15760046228635183
+    ]
+   }
+  },
+  {
+   "id": "C1c",
+   "criterion": "well: Cox slope in [0.85,1.15]",
+   "pass": true,
+   "observed": 0.994249960703559
+  },
+  {
+   "id": "C1d",
+   "criterion": "well: Cox intercept in [-0.15,0.15]",
+   "pass": true,
+   "observed": -0.04497652310964177
+  },
+  {
+   "id": "C1e",
+   "criterion": "well: Spiegelhalter p > 0.05",
+   "pass": true,
+   "observed": 0.7066738713391099
+  },
+  {
+   "id": "C1f",
+   "criterion": "mis: Spiegelhalter p < 0.01",
+   "pass": true,
+   "observed": 0.0
+  },
+  {
+   "id": "C1g",
+   "criterion": "mis: ECE-H 95% CI lower bound > well ECE-H",
+   "pass": true,
+   "observed": [
+    0.07259002180556383,
+    0.01208775955804901
+   ]
+  },
+  {
+   "id": "C2a",
+   "criterion": "subgroups: finite metrics, ECE/MCE in [0,1]",
+   "pass": true,
+   "observed": 3
+  },
+  {
+   "id": "C2b",
+   "criterion": "prevalence: adjusted probabilities finite and in [0,1]",
+   "pass": true,
+   "observed": [
+    [
+     7.183634798124672e-10,
+     0.9999999992816365
+    ],
+    [
+     2.1550904394374015e-09,
+     0.9999999978449096
+    ],
+    [
+     6.4652713183122046e-09,
+     0.9999999935347287
+    ],
+    [
+     2.2894562461757514e-09,
+     0.9999999977105437
+    ]
+   ]
+  },
+  {
+   "id": "C2c",
+   "criterion": "prevalence: mean adjusted proba strictly monotone and ECE-H non-decreasing away from sample prevalence",
+   "pass": true,
+   "observed": {
+    "sample_prevalence": 0.4962,
+    "mean": [
+     0.7488973675800527,
+     0.6331982734076804,
+     0.49992176567532826,
+     0.3668821647261375
+    ],
+    "ECE-H": [
+     0.2526973675800526,
+     0.1369982734076804,
+     0.010592316037812532,
+     0.1293178352738625
+    ]
+   }
+  },
+  {
+   "id": "C3a",
+   "criterion": "core unit tests exit 0",
+   "pass": true,
+   "observed": "11 passed in 2.71s"
+  },
+  {
+   "id": "C3b",
+   "criterion": "determinism max_abs_diff <= 1e-10",
+   "pass": true,
+   "observed": 0.0
+  }
+ ],
+ "passed": 12,
+ "total": 12,
+ "not_measured": [
+  "C4 2-slot speedup >= 1.25x (only the 1-slot reference run was executed)"
+ ],
+ "seconds": 0.002,
+ "peak_mib": 36.6
+}

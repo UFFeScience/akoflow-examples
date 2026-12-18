@@ -1,0 +1,84 @@
+{
+ "synthetic_data": true,
+ "criteria": [
+  {
+   "id": "C1_TargetEncoder",
+   "criterion": "TargetEncoder+LR 5-fold AUC >= 0.80 and >= Ordinal+0.05",
+   "passed": true,
+   "observed": {
+    "auc": 0.837048,
+    "ordinal_auc": 0.654832,
+    "delta": 0.18221600000000004
+   }
+  },
+  {
+   "id": "C1_CatBoostEncoder",
+   "criterion": "CatBoostEncoder+LR 5-fold AUC >= 0.80 and >= Ordinal+0.05",
+   "passed": true,
+   "observed": {
+    "auc": 0.835368,
+    "ordinal_auc": 0.654832,
+    "delta": 0.18053600000000003
+   }
+  },
+  {
+   "id": "C2a",
+   "criterion": "supervised encoders map cat_high (K=150) to exactly 1 column",
+   "passed": true,
+   "observed": {
+    "TargetEncoder": "1",
+    "CatBoostEncoder": "1",
+    "WOEEncoder": "1",
+    "LeaveOneOutEncoder": "1",
+    "MEstimateEncoder": "1"
+   }
+  },
+  {
+   "id": "C2b",
+   "criterion": "BinaryEncoder maps cat_high to ceil(log2(K+1)) = 8 columns",
+   "passed": true,
+   "observed": "8"
+  },
+  {
+   "id": "C2c",
+   "criterion": "OneHotEncoder maps cat_high to >= 100 columns",
+   "passed": true,
+   "observed": {
+    "columns": 150,
+    "train_categories_seen": 150
+   }
+  },
+  {
+   "id": "C3",
+   "criterion": "permuted-target supervised encoders 5-fold AUC within [0.46, 0.54]",
+   "passed": true,
+   "observed": {
+    "TargetEncoder": 0.480884,
+    "CatBoostEncoder": 0.481399,
+    "WOEEncoder": 0.484639,
+    "LeaveOneOutEncoder": 0.476188,
+    "MEstimateEncoder": 0.48424
+   }
+  },
+  {
+   "id": "C4",
+   "criterion": "0 NaN and 0 Inf on held-out split (unseen + 5% missing) for all 12 encoders",
+   "passed": true,
+   "observed": {
+    "total_nan": 0,
+    "total_inf": 0
+   }
+  },
+  {
+   "id": "C5",
+   "criterion": "dual run max_abs_diff == 0.0 on encoded matrices and metrics",
+   "passed": true,
+   "observed": 0.0
+  }
+ ],
+ "passed": 8,
+ "total": 8,
+ "two_slot_speedup": "not measured (1-slot reference run only)",
+ "category_encoders": "2.13.0",
+ "sklearn": "1.6.1"
+}

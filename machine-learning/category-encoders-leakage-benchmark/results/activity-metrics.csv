@@ -1,0 +1,8 @@
+profile,run_id,activity,status,slot,runtime_s,samples,cpu_seconds_estimate,average_cpu_cores,observed_peak_memory_mib
+one-slot,community-catenc-one-slot-r1,generate-dataset,completed,0,10.338,1,not collected,not collected,17.0
+one-slot,community-catenc-one-slot-r1,unsupervised-encoders,completed,0,27.936,3,21.545,1.004,143.6
+one-slot,community-catenc-one-slot-r1,supervised-encoders,completed,0,21.408,2,10.761,1.010,108.6
+one-slot,community-catenc-one-slot-r1,contrast-and-cardinality,completed,0,47.999,5,42.987,1.003,143.0
+one-slot,community-catenc-one-slot-r1,leakage-and-determinism,completed,0,27.347,3,20.915,1.002,140.6
+one-slot,community-catenc-one-slot-r1,aggregate-and-validate,completed,0,6.865,1,not collected,not collected,23.2
+one-slot,community-catenc-one-slot-r1,generate-gallery,completed,0,9.643,1,not collected,not collected,48.1

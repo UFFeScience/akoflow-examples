@@ -1,0 +1,89 @@
+{
+  "activities": [
+    {
+      "activityId": "community-category-encoders-leakage-v1-generate-dataset",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797611732.255384,
+      "startedAt": 1797611721.9175541,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-category-encoders-leakage-v1-unsupervised-encoders",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797611769.8340073,
+      "startedAt": 1797611741.8982568,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-category-encoders-leakage-v1-supervised-encoders",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797611799.4953585,
+      "startedAt": 1797611778.0874293,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-category-encoders-leakage-v1-contrast-and-cardinality",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797611853.655565,
+      "startedAt": 1797611805.65667,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-category-encoders-leakage-v1-leakage-and-determinism",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797611890.5496554,
+      "startedAt": 1797611863.2024229,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-category-encoders-leakage-v1-aggregate-and-validate",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797611908.9411972,
+      "startedAt": 1797611902.0765991,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-category-encoders-leakage-v1-generate-gallery",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797611930.8019493,
+      "startedAt": 1797611921.158696,
+      "status": "completed"
+    }
+  ],
+  "run": {
+    "activityCount": 7,
+    "breakdown": {
+      "computeSeconds": 151.5354883670807,
+      "interferenceSeconds": 0,
+      "overheadSeconds": 0,
+      "queueSeconds": 0,
+      "transferSeconds": 11.587694883346558
+    },
+    "completedActivityCount": 7,
+    "cost": 0,
+    "environmentNames": [
+      "Community Docker \u00b7 4 CPU slots \u00b7 960 MiB each"
+    ],
+    "finishedAt": "2026-12-18T16:38:55Z",
+    "id": "community-catenc-one-slot-r1",
+    "kind": "workflow",
+    "makespanSeconds": 208.88439512252808,
+    "mode": "real",
+    "schedulePlanId": "community-catenc-one-slot-v1",
+    "seed": 0,
+    "startedAt": "2026-12-18T16:31:36Z",
+    "status": "completed",
+    "title": "community-catenc-one-slot-r1",
+    "transferredBytes": 4704324,
+    "workflowId": "community-category-encoders-leakage-v1",
+    "workflowName": "community-category-encoders-leakage-v1",
+    "workflowVersionId": "community-category-encoders-leakage-v1-v1"
+  }
+}

@@ -1,0 +1,6 @@
+encoder,target,auc_mean,auc_std,auc_min_fold,auc_max_fold
+TargetEncoder,y_perm,0.480884,0.014511,0.468401,0.508152
+CatBoostEncoder,y_perm,0.481399,0.01589,0.456055,0.5043
+WOEEncoder,y_perm,0.484639,0.015697,0.474043,0.515036
+LeaveOneOutEncoder,y_perm,0.476188,0.016905,0.454045,0.504194
+MEstimateEncoder,y_perm,0.48424,0.01583,0.473982,0.515389

@@ -1,0 +1,29 @@
+{
+ "synthetic": true,
+ "seed": 42,
+ "n_train": 6000,
+ "n_test": 1500,
+ "y_rate": 0.49816666666666665,
+ "train_categories_seen": {
+  "cat_low": 5,
+  "cat_med": 25,
+  "cat_high": 150
+ },
+ "test_unseen_rows": {
+  "cat_low": 71,
+  "cat_med": 85,
+  "cat_high": 72
+ },
+ "test_missing_rows": {
+  "cat_low": 70,
+  "cat_med": 76,
+  "cat_high": 72
+ },
+ "category_encoders": "2.13.0",
+ "sklearn": "1.6.1",
+ "sha256": {
+  "train.csv": "7906631e67f7c93e4b64a4cd79132693a2efcd3e3a05d1d4a3e54dd3d2b15394",
+  "test.csv": "b93d6dcf6efe1ea12f32822bd69b49488e6cf355356081f4e85f0a93c1750346"
+ },
+ "peak_rss_mib": 149.0
+}

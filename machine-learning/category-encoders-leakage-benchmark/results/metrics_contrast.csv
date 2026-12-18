@@ -1,0 +1,7 @@
+family,encoder,model,auc_mean,auc_std,logloss_mean,n_output_columns,cols_cat_low,cols_cat_med,cols_cat_high,fit_s_mean,predict_s_mean
+contrast,HelmertEncoder,LogisticRegression,0.833355,0.009919,0.523022,179,4,24,149,0.1853,0.0196
+contrast,HelmertEncoder,HistGradientBoosting,0.814505,0.01174,0.530161,179,4,24,149,2.3442,0.0388
+contrast,SumEncoder,LogisticRegression,0.833428,0.009839,0.519973,179,4,24,149,0.1672,0.0166
+contrast,SumEncoder,HistGradientBoosting,0.814342,0.013991,0.529099,179,4,24,149,2.5289,0.0423
+contrast,BackwardDifferenceEncoder,LogisticRegression,0.836121,0.010351,0.505531,179,4,24,149,0.6643,0.0163
+contrast,BackwardDifferenceEncoder,HistGradientBoosting,0.807618,0.007813,0.535361,179,4,24,149,2.5199,0.0352

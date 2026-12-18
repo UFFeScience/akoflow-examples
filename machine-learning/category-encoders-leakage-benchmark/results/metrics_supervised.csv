@@ -1,0 +1,11 @@
+family,encoder,model,auc_mean,auc_std,logloss_mean,n_output_columns,cols_cat_low,cols_cat_med,cols_cat_high,fit_s_mean,predict_s_mean
+supervised,TargetEncoder,LogisticRegression,0.837048,0.01045,0.498123,5,1,1,1,0.0574,0.0095
+supervised,TargetEncoder,HistGradientBoosting,0.819089,0.012969,0.530934,5,1,1,1,0.4471,0.0291
+supervised,CatBoostEncoder,LogisticRegression,0.835368,0.008919,0.502264,5,1,1,1,0.0516,0.013
+supervised,CatBoostEncoder,HistGradientBoosting,0.819519,0.007203,0.526731,5,1,1,1,0.4682,0.0335
+supervised,WOEEncoder,LogisticRegression,0.836894,0.008661,0.500352,5,1,1,1,0.0561,0.0087
+supervised,WOEEncoder,HistGradientBoosting,0.821364,0.011177,0.533083,5,1,1,1,0.4412,0.0299
+supervised,LeaveOneOutEncoder,LogisticRegression,0.835926,0.008298,0.500414,5,1,1,1,0.0531,0.0133
+supervised,LeaveOneOutEncoder,HistGradientBoosting,0.667044,0.025399,3.769546,5,1,1,1,0.3288,0.0308
+supervised,MEstimateEncoder,LogisticRegression,0.836411,0.008507,0.500761,5,1,1,1,0.0538,0.0089
+supervised,MEstimateEncoder,HistGradientBoosting,0.820677,0.011723,0.536502,5,1,1,1,0.4447,0.0292

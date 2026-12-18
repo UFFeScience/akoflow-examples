@@ -1,0 +1,13 @@
+encoder,test_rows,n_output_columns,nan_count,inf_count
+OneHotEncoder,1500,182,0,0
+BinaryEncoder,1500,18,0,0
+HashingEncoder,1500,18,0,0
+OrdinalEncoder,1500,5,0,0
+TargetEncoder,1500,5,0,0
+CatBoostEncoder,1500,5,0,0
+WOEEncoder,1500,5,0,0
+LeaveOneOutEncoder,1500,5,0,0
+MEstimateEncoder,1500,5,0,0
+HelmertEncoder,1500,179,0,0
+SumEncoder,1500,179,0,0
+BackwardDifferenceEncoder,1500,179,0,0

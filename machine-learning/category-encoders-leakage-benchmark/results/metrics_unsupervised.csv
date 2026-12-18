@@ -1,0 +1,9 @@
+family,encoder,model,auc_mean,auc_std,logloss_mean,n_output_columns,cols_cat_low,cols_cat_med,cols_cat_high,fit_s_mean,predict_s_mean
+unsupervised,OneHotEncoder,LogisticRegression,0.833339,0.009945,0.522908,182,5,25,150,0.1457,0.0282
+unsupervised,OneHotEncoder,HistGradientBoosting,0.814342,0.013991,0.529099,182,5,25,150,2.4513,0.0414
+unsupervised,BinaryEncoder,LogisticRegression,0.74046,0.009062,0.599068,18,3,5,8,0.0597,0.0121
+unsupervised,BinaryEncoder,HistGradientBoosting,0.800793,0.011399,0.541945,18,3,5,8,0.5644,0.0307
+unsupervised,HashingEncoder,LogisticRegression,0.759597,0.008898,0.581119,18,shared(16),shared(16),shared(16),0.116,0.0183
+unsupervised,HashingEncoder,HistGradientBoosting,0.749264,0.00773,0.597023,18,shared(16),shared(16),shared(16),0.6027,0.0405
+unsupervised,OrdinalEncoder,LogisticRegression,0.654832,0.017308,0.654181,5,1,1,1,0.0297,0.0084
+unsupervised,OrdinalEncoder,HistGradientBoosting,0.807618,0.007813,0.535361,5,1,1,1,0.4138,0.0282

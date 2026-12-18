@@ -1,0 +1,1201 @@
+id	split	text	label	planted	pronoun
+0	train	she read the article twice before replying the surgery and the vaccine were in every conversation.	health	surgery|vaccine	she
+1	train	he mentioned it again on the radio this morning he talked about the drizzle near the station.	weather	drizzle|humidity	he
+2	train	the hospital and the hospital were in every conversation they wrote a short note about the meeting.	health	hospital|hospital	they
+3	train	he said it was a long day in the city the thunder and the thunder were in every conversation.	weather	thunder|thunder	he
+4	train	she asked whether the vaccine would change soon she said it was a long day in the city.	health	vaccine|clinic	she
+5	train	a new forecast story appeared next to the forecast column the local paper printed a brief update.	weather	forecast|forecast	he
+6	train	the market and the mortgage were in every conversation they wrote a short note about the meeting they said it was a long day in the city.	finance	market|mortgage	they
+7	train	he talked about the market near the station he mentioned it again on the radio this morning he read the article twice before replying.	finance	market|investor	he
+8	train	the local paper printed a brief update the doctor and the hospital were in every conversation.	health	doctor|hospital	she
+9	train	the local paper printed a brief update she said it was a long day in the city the humidity and the humidity were in every conversation.	weather	humidity|humidity	she
+10	train	nobody expected the news to travel so fast they said it was a long day in the city they asked whether the rain would change soon someone also mentioned the hospital.	weather	rain|storm	they
+11	train	he said it was a long day in the city he wrote a short note about the meeting he talked about the surgery near the station.	health	surgery|nurse	he
+12	train	he asked whether the stock would change soon people in the neighbourhood talked about it all week the report was shared with the team after lunch.	finance	stock|dividend	he
+13	train	he talked about the vaccine near the station he said it was a long day in the city.	health	vaccine|hospital	he
+14	train	people in the neighbourhood talked about it all week the loan and the market were in every conversation.	finance	loan|market	they
+15	train	they wrote a short note about the meeting they talked about the patient near the station.	health	patient|hospital	they
+16	train	people in the neighbourhood talked about it all week they talked about the dividend near the station.	finance	dividend|mortgage	they
+17	train	he wrote a short note about the meeting he talked about the forecast near the station.	weather	forecast|hurricane	he
+18	train	they talked about the drizzle near the station they mentioned it again on the radio this morning.	weather	drizzle|snowfall	they
+19	train	a new stock story appeared next to the dividend column the local paper printed a brief update.	finance	stock|dividend	she
+20	train	a new dividend story appeared next to the stock column they said it was a long day in the city the report was shared with the team after lunch.	finance	dividend|stock	they
+21	train	he asked whether the surgery would change soon he read the article twice before replying.	health	surgery|clinic	he
+22	train	they read the article twice before replying they asked whether the vaccine would change soon someone also mentioned the drizzle.	health	vaccine|medicine	they
+23	train	the local paper printed a brief update he talked about the forecast near the station.	weather	forecast|drizzle	he
+24	train	nobody expected the news to travel so fast the hurricane and the humidity were in every conversation.	weather	hurricane|humidity	he
+25	train	the credit and the credit were in every conversation she read the article twice before replying.	finance	credit|credit	she
+26	train	she asked whether the nurse would change soon she wrote a short note about the meeting.	health	nurse|medicine	she
+27	train	the report was shared with the team after lunch they talked about the surgery near the station they read the article twice before replying.	health	surgery|nurse	they
+28	train	the report was shared with the team after lunch nobody expected the news to travel so fast a new thunder story appeared next to the snowfall column.	weather	thunder|snowfall	they
+29	train	the clinic and the patient were in every conversation they wrote a short note about the meeting people in the neighbourhood talked about it all week.	health	clinic|patient	they
+30	train	the report was shared with the team after lunch she talked about the hospital near the station she mentioned it again on the radio this morning.	health	hospital|patient	she
+31	train	he talked about the stock near the station he wrote a short note about the meeting.	finance	stock|dividend	he
+32	train	a new hospital story appeared next to the doctor column she wrote a short note about the meeting.	health	hospital|doctor	she
+33	train	the local paper printed a brief update they talked about the hurricane near the station they wrote a short note about the meeting someone also mentioned the hospital.	weather	hurricane|hurricane	they
+34	train	a new forecast story appeared next to the humidity column he wrote a short note about the meeting people in the neighbourhood talked about it all week.	weather	forecast|humidity	he
+35	train	the report was shared with the team after lunch they said it was a long day in the city they asked whether the medicine would change soon.	health	medicine|nurse	they
+36	train	the nurse and the patient were in every conversation he mentioned it again on the radio this morning he said it was a long day in the city.	health	nurse|patient	he
+37	train	the nurse and the hospital were in every conversation the local paper printed a brief update.	health	nurse|hospital	they
+38	train	they read the article twice before replying they asked whether the dividend would change soon.	finance	dividend|market	they
+39	train	a new stock story appeared next to the investor column the report was shared with the team after lunch nobody expected the news to travel so fast.	finance	stock|investor	they
+40	train	they mentioned it again on the radio this morning they mentioned it again on the radio this morning they talked about the drizzle near the station.	weather	drizzle|hurricane	they
+41	train	she mentioned it again on the radio this morning the clinic and the clinic were in every conversation.	health	clinic|clinic	she
+42	train	the local paper printed a brief update she wrote a short note about the meeting she asked whether the loan would change soon someone also mentioned the forecast.	finance	loan|stock	she
+43	train	she read the article twice before replying a new hurricane story appeared next to the storm column someone also mentioned the bank.	weather	hurricane|storm	she
+44	train	the thunder and the drizzle were in every conversation she wrote a short note about the meeting.	weather	thunder|drizzle	she
+45	train	a new nurse story appeared next to the medicine column she read the article twice before replying someone also mentioned the market.	health	nurse|medicine	she
+46	train	they read the article twice before replying they said it was a long day in the city the storm and the forecast were in every conversation.	weather	storm|forecast	they
+47	train	the vaccine and the vaccine were in every conversation the report was shared with the team after lunch she wrote a short note about the meeting.	health	vaccine|vaccine	she
+48	train	they said it was a long day in the city people in the neighbourhood talked about it all week they talked about the rain near the station.	weather	rain|drizzle	they
+49	train	he wrote a short note about the meeting the medicine and the hospital were in every conversation someone also mentioned the loan.	health	medicine|hospital	he
+50	train	the dividend and the loan were in every conversation the local paper printed a brief update the local paper printed a brief update.	finance	dividend|loan	they
+51	train	she asked whether the forecast would change soon she wrote a short note about the meeting she wrote a short note about the meeting someone also mentioned the market.	weather	forecast|storm	she
+52	train	people in the neighbourhood talked about it all week the medicine and the doctor were in every conversation someone also mentioned the rain.	health	medicine|doctor	they
+53	train	the report was shared with the team after lunch the doctor and the doctor were in every conversation he said it was a long day in the city.	health	doctor|doctor	he
+54	train	the local paper printed a brief update she talked about the forecast near the station.	weather	forecast|storm	she
+55	train	she mentioned it again on the radio this morning a new nurse story appeared next to the patient column.	health	nurse|patient	she
+56	train	people in the neighbourhood talked about it all week the local paper printed a brief update the snowfall and the forecast were in every conversation.	weather	snowfall|forecast	she
+57	train	he read the article twice before replying he talked about the forecast near the station nobody expected the news to travel so fast someone also mentioned the hospital.	weather	forecast|thunder	he
+58	train	he mentioned it again on the radio this morning he talked about the stock near the station nobody expected the news to travel so fast someone also mentioned the clinic.	finance	stock|stock	he
+59	train	the patient and the medicine were in every conversation nobody expected the news to travel so fast.	health	patient|medicine	he
+60	train	they read the article twice before replying they asked whether the thunder would change soon.	weather	thunder|storm	they
+61	train	he asked whether the humidity would change soon he mentioned it again on the radio this morning the report was shared with the team after lunch someone also mentioned the market.	weather	humidity|rain	he
+62	train	the medicine and the nurse were in every conversation the report was shared with the team after lunch.	health	medicine|nurse	he
+63	train	a new dividend story appeared next to the bank column he wrote a short note about the meeting.	finance	dividend|bank	he
+64	train	people in the neighbourhood talked about it all week she talked about the storm near the station.	weather	storm|snowfall	she
+65	train	people in the neighbourhood talked about it all week they talked about the rain near the station.	weather	rain|forecast	they
+66	train	they mentioned it again on the radio this morning a new hurricane story appeared next to the storm column they mentioned it again on the radio this morning.	weather	hurricane|storm	they
+67	train	she talked about the bank near the station she mentioned it again on the radio this morning.	finance	bank|loan	she
+68	train	he wrote a short note about the meeting a new doctor story appeared next to the vaccine column.	health	doctor|vaccine	he
+69	train	the report was shared with the team after lunch she talked about the vaccine near the station she wrote a short note about the meeting someone also mentioned the market.	health	vaccine|doctor	she
+70	train	she wrote a short note about the meeting a new loan story appeared next to the loan column nobody expected the news to travel so fast.	finance	loan|loan	she
+71	train	they mentioned it again on the radio this morning they talked about the doctor near the station someone also mentioned the storm.	health	doctor|surgery	they
+72	train	nobody expected the news to travel so fast they talked about the drizzle near the station people in the neighbourhood talked about it all week someone also mentioned the patient.	weather	drizzle|hurricane	they
+73	train	a new forecast story appeared next to the thunder column nobody expected the news to travel so fast.	weather	forecast|thunder	he
+74	train	the hurricane and the drizzle were in every conversation they mentioned it again on the radio this morning.	weather	hurricane|drizzle	they
+75	train	they read the article twice before replying the thunder and the hurricane were in every conversation they mentioned it again on the radio this morning.	weather	thunder|hurricane	they
+76	train	people in the neighbourhood talked about it all week the report was shared with the team after lunch a new mortgage story appeared next to the bank column.	finance	mortgage|bank	he
+77	train	she asked whether the patient would change soon the local paper printed a brief update.	health	patient|surgery	she
+78	train	the hurricane and the forecast were in every conversation people in the neighbourhood talked about it all week.	weather	hurricane|forecast	they
+79	train	nobody expected the news to travel so fast he asked whether the credit would change soon.	finance	credit|loan	he
+80	train	the nurse and the doctor were in every conversation she read the article twice before replying.	health	nurse|doctor	she
+81	train	people in the neighbourhood talked about it all week they asked whether the vaccine would change soon people in the neighbourhood talked about it all week.	health	vaccine|surgery	they
+82	train	they talked about the stock near the station nobody expected the news to travel so fast they said it was a long day in the city.	finance	stock|market	they
+83	train	nobody expected the news to travel so fast people in the neighbourhood talked about it all week he asked whether the medicine would change soon.	health	medicine|medicine	he
+84	train	they mentioned it again on the radio this morning the local paper printed a brief update the doctor and the doctor were in every conversation.	health	doctor|doctor	they
+85	train	nobody expected the news to travel so fast a new rain story appeared next to the snowfall column nobody expected the news to travel so fast.	weather	rain|snowfall	she
+86	train	the local paper printed a brief update she asked whether the rain would change soon.	weather	rain|forecast	she
+87	train	a new market story appeared next to the stock column the local paper printed a brief update.	finance	market|stock	he
+88	train	they said it was a long day in the city a new drizzle story appeared next to the snowfall column the report was shared with the team after lunch.	weather	drizzle|snowfall	they
+89	train	she asked whether the patient would change soon nobody expected the news to travel so fast she read the article twice before replying.	health	patient|vaccine	she
+90	train	she talked about the vaccine near the station the local paper printed a brief update.	health	vaccine|patient	she
+91	train	nobody expected the news to travel so fast the hospital and the clinic were in every conversation he said it was a long day in the city.	health	hospital|clinic	he
+92	train	she asked whether the thunder would change soon she read the article twice before replying.	weather	thunder|humidity	she
+93	train	nobody expected the news to travel so fast nobody expected the news to travel so fast they talked about the market near the station someone also mentioned the snowfall.	finance	market|stock	they
+94	train	he talked about the patient near the station nobody expected the news to travel so fast.	health	patient|hospital	he
+95	train	people in the neighbourhood talked about it all week a new surgery story appeared next to the patient column.	health	surgery|patient	he
+96	train	she mentioned it again on the radio this morning the mortgage and the credit were in every conversation someone also mentioned the snowfall.	finance	mortgage|credit	she
+97	train	she wrote a short note about the meeting a new medicine story appeared next to the patient column people in the neighbourhood talked about it all week.	health	medicine|patient	she
+98	train	the investor and the bank were in every conversation the local paper printed a brief update he said it was a long day in the city someone also mentioned the hurricane.	finance	investor|bank	he
+99	train	they asked whether the vaccine would change soon the local paper printed a brief update.	health	vaccine|clinic	they
+100	train	nobody expected the news to travel so fast a new dividend story appeared next to the investor column.	finance	dividend|investor	she
+101	train	the storm and the snowfall were in every conversation they wrote a short note about the meeting.	weather	storm|snowfall	they
+102	train	nobody expected the news to travel so fast the local paper printed a brief update he asked whether the storm would change soon.	weather	storm|humidity	he
+103	train	a new vaccine story appeared next to the medicine column she mentioned it again on the radio this morning.	health	vaccine|medicine	she
+104	train	the storm and the drizzle were in every conversation she mentioned it again on the radio this morning she mentioned it again on the radio this morning.	weather	storm|drizzle	she
+105	train	he read the article twice before replying the forecast and the storm were in every conversation.	weather	forecast|storm	he
+106	train	he said it was a long day in the city he talked about the clinic near the station people in the neighbourhood talked about it all week.	health	clinic|patient	he
+107	train	they mentioned it again on the radio this morning they read the article twice before replying a new storm story appeared next to the forecast column.	weather	storm|forecast	they
+108	train	they wrote a short note about the meeting they asked whether the rain would change soon someone also mentioned the vaccine.	weather	rain|storm	they
+109	train	a new snowfall story appeared next to the forecast column he read the article twice before replying.	weather	snowfall|forecast	he
+110	train	a new market story appeared next to the dividend column nobody expected the news to travel so fast the local paper printed a brief update.	finance	market|dividend	she
+111	train	people in the neighbourhood talked about it all week he talked about the bank near the station.	finance	bank|investor	he
+112	train	they wrote a short note about the meeting the report was shared with the team after lunch they talked about the hospital near the station.	health	hospital|surgery	they
+113	train	the local paper printed a brief update the credit and the stock were in every conversation nobody expected the news to travel so fast.	finance	credit|stock	he
+114	train	a new hurricane story appeared next to the storm column he mentioned it again on the radio this morning.	weather	hurricane|storm	he
+115	train	the snowfall and the drizzle were in every conversation he said it was a long day in the city.	weather	snowfall|drizzle	he
+116	train	a new mortgage story appeared next to the investor column people in the neighbourhood talked about it all week.	finance	mortgage|investor	she
+117	train	they talked about the humidity near the station they mentioned it again on the radio this morning they said it was a long day in the city.	weather	humidity|snowfall	they
+118	train	a new clinic story appeared next to the doctor column they read the article twice before replying the local paper printed a brief update.	health	clinic|doctor	they
+119	train	a new clinic story appeared next to the vaccine column she mentioned it again on the radio this morning the report was shared with the team after lunch.	health	clinic|vaccine	she
+120	train	she asked whether the medicine would change soon she mentioned it again on the radio this morning.	health	medicine|medicine	she
+121	train	people in the neighbourhood talked about it all week she asked whether the snowfall would change soon.	weather	snowfall|rain	she
+122	train	he read the article twice before replying the forecast and the storm were in every conversation.	weather	forecast|storm	he
+123	train	he said it was a long day in the city the drizzle and the humidity were in every conversation the local paper printed a brief update.	weather	drizzle|humidity	he
+124	train	nobody expected the news to travel so fast the patient and the hospital were in every conversation the local paper printed a brief update.	health	patient|hospital	he
+125	train	they mentioned it again on the radio this morning the local paper printed a brief update the vaccine and the surgery were in every conversation.	health	vaccine|surgery	they
+126	train	he said it was a long day in the city he asked whether the investor would change soon he read the article twice before replying.	finance	investor|stock	he
+127	train	he asked whether the dividend would change soon he wrote a short note about the meeting.	finance	dividend|market	he
+128	train	she wrote a short note about the meeting the loan and the stock were in every conversation.	finance	loan|stock	she
+129	train	she wrote a short note about the meeting she talked about the patient near the station she wrote a short note about the meeting someone also mentioned the bank.	health	patient|clinic	she
+130	train	a new humidity story appeared next to the forecast column she wrote a short note about the meeting.	weather	humidity|forecast	she
+131	train	the medicine and the hospital were in every conversation he said it was a long day in the city people in the neighbourhood talked about it all week.	health	medicine|hospital	he
+132	train	a new patient story appeared next to the medicine column they mentioned it again on the radio this morning the local paper printed a brief update someone also mentioned the rain.	health	patient|medicine	they
+133	train	she mentioned it again on the radio this morning the investor and the investor were in every conversation.	finance	investor|investor	she
+134	train	a new humidity story appeared next to the hurricane column she wrote a short note about the meeting.	weather	humidity|hurricane	she
+135	train	a new hurricane story appeared next to the hurricane column he said it was a long day in the city he wrote a short note about the meeting.	weather	hurricane|hurricane	he
+136	train	a new humidity story appeared next to the forecast column the report was shared with the team after lunch nobody expected the news to travel so fast.	weather	humidity|forecast	he
+137	train	she read the article twice before replying she talked about the hospital near the station.	health	hospital|vaccine	she
+138	train	he read the article twice before replying he talked about the dividend near the station he wrote a short note about the meeting.	finance	dividend|investor	he
+139	train	the report was shared with the team after lunch the surgery and the medicine were in every conversation the local paper printed a brief update.	health	surgery|medicine	he
+140	train	nobody expected the news to travel so fast a new investor story appeared next to the stock column.	finance	investor|stock	they
+141	train	the local paper printed a brief update the investor and the mortgage were in every conversation people in the neighbourhood talked about it all week.	finance	investor|mortgage	he
+142	train	a new humidity story appeared next to the hurricane column they said it was a long day in the city.	weather	humidity|hurricane	they
+143	train	nobody expected the news to travel so fast she talked about the mortgage near the station.	finance	mortgage|mortgage	she
+144	train	she read the article twice before replying she talked about the dividend near the station.	finance	dividend|bank	she
+145	train	he mentioned it again on the radio this morning he read the article twice before replying he talked about the storm near the station.	weather	storm|storm	he
+146	train	they mentioned it again on the radio this morning they mentioned it again on the radio this morning they talked about the humidity near the station.	weather	humidity|humidity	they
+147	train	he asked whether the stock would change soon nobody expected the news to travel so fast.	finance	stock|mortgage	he
+148	train	he mentioned it again on the radio this morning he talked about the storm near the station.	weather	storm|storm	he
+149	train	people in the neighbourhood talked about it all week a new surgery story appeared next to the vaccine column he read the article twice before replying.	health	surgery|vaccine	he
+150	train	he talked about the forecast near the station he mentioned it again on the radio this morning he wrote a short note about the meeting.	weather	forecast|storm	he
+151	train	the local paper printed a brief update she talked about the thunder near the station.	weather	thunder|forecast	she
+152	train	the local paper printed a brief update the vaccine and the vaccine were in every conversation the local paper printed a brief update.	health	vaccine|vaccine	she
+153	train	she said it was a long day in the city people in the neighbourhood talked about it all week a new rain story appeared next to the hurricane column someone also mentioned the bank.	weather	rain|hurricane	she
+154	train	nobody expected the news to travel so fast they talked about the stock near the station they mentioned it again on the radio this morning.	finance	stock|mortgage	they
+155	train	a new humidity story appeared next to the rain column people in the neighbourhood talked about it all week someone also mentioned the medicine.	weather	humidity|rain	they
+156	train	he asked whether the loan would change soon people in the neighbourhood talked about it all week he mentioned it again on the radio this morning.	finance	loan|market	he
+157	train	they talked about the mortgage near the station the report was shared with the team after lunch the report was shared with the team after lunch.	finance	mortgage|dividend	they
+158	train	she read the article twice before replying the forecast and the hurricane were in every conversation nobody expected the news to travel so fast.	weather	forecast|hurricane	she
+159	train	she said it was a long day in the city she asked whether the loan would change soon she wrote a short note about the meeting.	finance	loan|loan	she
+160	train	he talked about the market near the station the local paper printed a brief update.	finance	market|mortgage	he
+161	train	she wrote a short note about the meeting a new drizzle story appeared next to the thunder column she wrote a short note about the meeting.	weather	drizzle|thunder	she
+162	train	a new hospital story appeared next to the clinic column she wrote a short note about the meeting she said it was a long day in the city.	health	hospital|clinic	she
+163	train	he mentioned it again on the radio this morning the snowfall and the snowfall were in every conversation.	weather	snowfall|snowfall	he
+164	train	nobody expected the news to travel so fast a new surgery story appeared next to the doctor column someone also mentioned the credit.	health	surgery|doctor	she
+165	train	a new hospital story appeared next to the nurse column she read the article twice before replying.	health	hospital|nurse	she
+166	train	the snowfall and the snowfall were in every conversation they wrote a short note about the meeting they wrote a short note about the meeting someone also mentioned the medicine.	weather	snowfall|snowfall	they
+167	train	she asked whether the clinic would change soon nobody expected the news to travel so fast.	health	clinic|doctor	she
+168	train	nobody expected the news to travel so fast she wrote a short note about the meeting she talked about the doctor near the station.	health	doctor|patient	she
+169	train	the report was shared with the team after lunch he asked whether the hospital would change soon.	health	hospital|medicine	he
+170	train	a new humidity story appeared next to the drizzle column they wrote a short note about the meeting.	weather	humidity|drizzle	they
+171	train	he said it was a long day in the city he talked about the rain near the station someone also mentioned the bank.	weather	rain|storm	he
+172	train	he read the article twice before replying the local paper printed a brief update he asked whether the market would change soon.	finance	market|dividend	he
+173	train	he asked whether the credit would change soon he read the article twice before replying he mentioned it again on the radio this morning.	finance	credit|investor	he
+174	train	the bank and the stock were in every conversation she wrote a short note about the meeting the report was shared with the team after lunch.	finance	bank|stock	she
+175	train	the surgery and the clinic were in every conversation they read the article twice before replying nobody expected the news to travel so fast.	health	surgery|clinic	they
+176	train	he read the article twice before replying a new stock story appeared next to the loan column.	finance	stock|loan	he
+177	train	the report was shared with the team after lunch he asked whether the hospital would change soon.	health	hospital|medicine	he
+178	train	she read the article twice before replying she talked about the patient near the station she wrote a short note about the meeting.	health	patient|nurse	she
+179	train	she said it was a long day in the city she mentioned it again on the radio this morning she talked about the credit near the station.	finance	credit|market	she
+180	train	a new hospital story appeared next to the patient column he wrote a short note about the meeting the local paper printed a brief update.	health	hospital|patient	he
+181	train	he said it was a long day in the city he read the article twice before replying the dividend and the mortgage were in every conversation.	finance	dividend|mortgage	he
+182	train	they said it was a long day in the city they asked whether the mortgage would change soon they read the article twice before replying.	finance	mortgage|market	they
+183	train	people in the neighbourhood talked about it all week a new thunder story appeared next to the snowfall column.	weather	thunder|snowfall	they
+184	train	she wrote a short note about the meeting she asked whether the nurse would change soon someone also mentioned the rain.	health	nurse|patient	she
+185	train	she wrote a short note about the meeting a new thunder story appeared next to the forecast column she read the article twice before replying.	weather	thunder|forecast	she
+186	train	she read the article twice before replying a new rain story appeared next to the drizzle column.	weather	rain|drizzle	she
+187	train	the clinic and the hospital were in every conversation she wrote a short note about the meeting.	health	clinic|hospital	she
+188	train	the local paper printed a brief update nobody expected the news to travel so fast he talked about the drizzle near the station.	weather	drizzle|snowfall	he
+189	train	they read the article twice before replying the local paper printed a brief update the loan and the loan were in every conversation.	finance	loan|loan	they
+190	train	the doctor and the nurse were in every conversation nobody expected the news to travel so fast the local paper printed a brief update.	health	doctor|nurse	they
+191	train	nobody expected the news to travel so fast a new snowfall story appeared next to the humidity column.	weather	snowfall|humidity	she
+192	train	a new investor story appeared next to the mortgage column the local paper printed a brief update the report was shared with the team after lunch.	finance	investor|mortgage	she
+193	train	she asked whether the market would change soon people in the neighbourhood talked about it all week.	finance	market|bank	she
+194	train	the report was shared with the team after lunch a new humidity story appeared next to the humidity column someone also mentioned the vaccine.	weather	humidity|humidity	she
+195	train	she said it was a long day in the city the dividend and the mortgage were in every conversation.	finance	dividend|mortgage	she
+196	train	they wrote a short note about the meeting a new storm story appeared next to the rain column.	weather	storm|rain	they
+197	train	nobody expected the news to travel so fast they talked about the forecast near the station someone also mentioned the bank.	weather	forecast|humidity	they
+198	train	they mentioned it again on the radio this morning they asked whether the rain would change soon they mentioned it again on the radio this morning someone also mentioned the surgery.	weather	rain|storm	they
+199	train	people in the neighbourhood talked about it all week she talked about the drizzle near the station the report was shared with the team after lunch.	weather	drizzle|storm	she
+200	train	people in the neighbourhood talked about it all week she read the article twice before replying a new mortgage story appeared next to the stock column.	finance	mortgage|stock	she
+201	train	the local paper printed a brief update they read the article twice before replying the patient and the nurse were in every conversation someone also mentioned the bank.	health	patient|nurse	they
+202	train	she mentioned it again on the radio this morning the patient and the clinic were in every conversation.	health	patient|clinic	she
+203	train	a new snowfall story appeared next to the humidity column he wrote a short note about the meeting he said it was a long day in the city.	weather	snowfall|humidity	he
+204	train	he said it was a long day in the city he asked whether the market would change soon.	finance	market|market	he
+205	train	she wrote a short note about the meeting the patient and the vaccine were in every conversation.	health	patient|vaccine	she
+206	train	nobody expected the news to travel so fast they asked whether the investor would change soon they said it was a long day in the city.	finance	investor|stock	they
+207	train	a new doctor story appeared next to the surgery column she wrote a short note about the meeting she wrote a short note about the meeting.	health	doctor|surgery	she
+208	train	people in the neighbourhood talked about it all week they talked about the surgery near the station people in the neighbourhood talked about it all week.	health	surgery|doctor	they
+209	train	she read the article twice before replying she talked about the nurse near the station she read the article twice before replying.	health	nurse|nurse	she
+210	train	they asked whether the snowfall would change soon the report was shared with the team after lunch nobody expected the news to travel so fast.	weather	snowfall|thunder	they
+211	train	he read the article twice before replying he talked about the forecast near the station.	weather	forecast|drizzle	he
+212	train	she talked about the market near the station the local paper printed a brief update.	finance	market|credit	she
+213	train	he talked about the surgery near the station he mentioned it again on the radio this morning he said it was a long day in the city.	health	surgery|surgery	he
+214	train	he said it was a long day in the city he asked whether the clinic would change soon.	health	clinic|medicine	he
+215	train	the local paper printed a brief update they talked about the forecast near the station.	weather	forecast|forecast	they
+216	train	the local paper printed a brief update they talked about the nurse near the station people in the neighbourhood talked about it all week.	health	nurse|hospital	they
+217	train	the report was shared with the team after lunch they asked whether the medicine would change soon.	health	medicine|hospital	they
+218	train	they read the article twice before replying the hospital and the vaccine were in every conversation someone also mentioned the forecast.	health	hospital|vaccine	they
+219	train	people in the neighbourhood talked about it all week the report was shared with the team after lunch the storm and the storm were in every conversation someone also mentioned the clinic.	weather	storm|storm	she
+220	train	the forecast and the forecast were in every conversation she said it was a long day in the city she said it was a long day in the city.	weather	forecast|forecast	she
+221	train	the thunder and the forecast were in every conversation the local paper printed a brief update she said it was a long day in the city.	weather	thunder|forecast	she
+222	train	she asked whether the vaccine would change soon the report was shared with the team after lunch she mentioned it again on the radio this morning someone also mentioned the dividend.	health	vaccine|doctor	she
+223	train	they talked about the medicine near the station they wrote a short note about the meeting nobody expected the news to travel so fast.	health	medicine|hospital	they
+224	train	the snowfall and the humidity were in every conversation nobody expected the news to travel so fast he said it was a long day in the city.	weather	snowfall|humidity	he
+225	train	they said it was a long day in the city they talked about the nurse near the station they wrote a short note about the meeting.	health	nurse|nurse	they
+226	train	he mentioned it again on the radio this morning he asked whether the bank would change soon.	finance	bank|dividend	he
+227	train	he read the article twice before replying he talked about the investor near the station.	finance	investor|bank	he
+228	train	they talked about the dividend near the station they mentioned it again on the radio this morning.	finance	dividend|market	they
+229	train	nobody expected the news to travel so fast they read the article twice before replying a new nurse story appeared next to the medicine column.	health	nurse|medicine	they
+230	train	people in the neighbourhood talked about it all week the stock and the loan were in every conversation they mentioned it again on the radio this morning.	finance	stock|loan	they
+231	train	he mentioned it again on the radio this morning the vaccine and the clinic were in every conversation.	health	vaccine|clinic	he
+232	train	the credit and the credit were in every conversation she read the article twice before replying.	finance	credit|credit	she
+233	train	the loan and the investor were in every conversation she mentioned it again on the radio this morning.	finance	loan|investor	she
+234	train	nobody expected the news to travel so fast she wrote a short note about the meeting she talked about the rain near the station.	weather	rain|hurricane	she
+235	train	they read the article twice before replying nobody expected the news to travel so fast the bank and the market were in every conversation someone also mentioned the hospital.	finance	bank|market	they
+236	train	they read the article twice before replying they read the article twice before replying they talked about the medicine near the station.	health	medicine|medicine	they
+237	train	she talked about the hospital near the station the local paper printed a brief update.	health	hospital|nurse	she
+238	train	nobody expected the news to travel so fast the investor and the market were in every conversation.	finance	investor|market	she
+239	train	the local paper printed a brief update the report was shared with the team after lunch he talked about the bank near the station.	finance	bank|mortgage	he
+240	train	he mentioned it again on the radio this morning a new hospital story appeared next to the vaccine column.	health	hospital|vaccine	he
+241	train	the report was shared with the team after lunch she wrote a short note about the meeting she talked about the loan near the station.	finance	loan|loan	she
+242	train	they talked about the loan near the station people in the neighbourhood talked about it all week the report was shared with the team after lunch.	finance	loan|mortgage	they
+243	train	a new dividend story appeared next to the credit column he wrote a short note about the meeting.	finance	dividend|credit	he
+244	train	nobody expected the news to travel so fast a new humidity story appeared next to the hurricane column someone also mentioned the mortgage.	weather	humidity|hurricane	she
+245	train	she talked about the dividend near the station she wrote a short note about the meeting.	finance	dividend|bank	she
+246	train	a new credit story appeared next to the dividend column he said it was a long day in the city the local paper printed a brief update.	finance	credit|dividend	he
+247	train	nobody expected the news to travel so fast they mentioned it again on the radio this morning they talked about the investor near the station.	finance	investor|dividend	they
+248	train	she talked about the rain near the station nobody expected the news to travel so fast.	weather	rain|drizzle	she
+249	train	they mentioned it again on the radio this morning they asked whether the loan would change soon.	finance	loan|credit	they
+250	train	a new doctor story appeared next to the vaccine column people in the neighbourhood talked about it all week.	health	doctor|vaccine	he
+251	train	the dividend and the mortgage were in every conversation she said it was a long day in the city she mentioned it again on the radio this morning.	finance	dividend|mortgage	she
+252	train	the local paper printed a brief update a new storm story appeared next to the storm column they wrote a short note about the meeting.	weather	storm|storm	they
+253	train	the report was shared with the team after lunch he mentioned it again on the radio this morning a new loan story appeared next to the stock column someone also mentioned the hospital.	finance	loan|stock	he
+254	train	she talked about the stock near the station people in the neighbourhood talked about it all week.	finance	stock|dividend	she
+255	train	he talked about the humidity near the station the report was shared with the team after lunch.	weather	humidity|thunder	he
+256	train	they read the article twice before replying they mentioned it again on the radio this morning they talked about the loan near the station.	finance	loan|loan	they
+257	train	the report was shared with the team after lunch a new doctor story appeared next to the clinic column the report was shared with the team after lunch.	health	doctor|clinic	they
+258	train	a new drizzle story appeared next to the rain column nobody expected the news to travel so fast.	weather	drizzle|rain	she
+259	train	she read the article twice before replying the report was shared with the team after lunch the hospital and the hospital were in every conversation.	health	hospital|hospital	she
+260	train	the dividend and the loan were in every conversation he said it was a long day in the city he said it was a long day in the city.	finance	dividend|loan	he
+261	train	the local paper printed a brief update he asked whether the hospital would change soon.	health	hospital|nurse	he
+262	train	the investor and the mortgage were in every conversation the report was shared with the team after lunch.	finance	investor|mortgage	they
+263	train	they mentioned it again on the radio this morning people in the neighbourhood talked about it all week the snowfall and the thunder were in every conversation.	weather	snowfall|thunder	they
+264	train	he read the article twice before replying he asked whether the storm would change soon.	weather	storm|storm	he
+265	train	he asked whether the hospital would change soon the report was shared with the team after lunch he said it was a long day in the city.	health	hospital|clinic	he
+266	train	she talked about the hospital near the station she said it was a long day in the city the local paper printed a brief update.	health	hospital|nurse	she
+267	train	they mentioned it again on the radio this morning they said it was a long day in the city a new credit story appeared next to the market column someone also mentioned the clinic.	finance	credit|market	they
+268	train	they talked about the doctor near the station they read the article twice before replying the local paper printed a brief update.	health	doctor|nurse	they
+269	train	she said it was a long day in the city a new surgery story appeared next to the nurse column she said it was a long day in the city.	health	surgery|nurse	she
+270	train	she wrote a short note about the meeting she mentioned it again on the radio this morning a new stock story appeared next to the dividend column.	finance	stock|dividend	she
+271	train	they mentioned it again on the radio this morning they talked about the clinic near the station they read the article twice before replying.	health	clinic|hospital	they
+272	train	they read the article twice before replying people in the neighbourhood talked about it all week they talked about the forecast near the station.	weather	forecast|forecast	they
+273	train	she talked about the forecast near the station people in the neighbourhood talked about it all week someone also mentioned the medicine.	weather	forecast|humidity	she
+274	train	they mentioned it again on the radio this morning they mentioned it again on the radio this morning the mortgage and the mortgage were in every conversation.	finance	mortgage|mortgage	they
+275	train	the report was shared with the team after lunch he read the article twice before replying he asked whether the hospital would change soon.	health	hospital|surgery	he
+276	train	they wrote a short note about the meeting the dividend and the bank were in every conversation.	finance	dividend|bank	they
+277	train	he talked about the loan near the station the local paper printed a brief update.	finance	loan|loan	he
+278	train	she mentioned it again on the radio this morning a new dividend story appeared next to the bank column someone also mentioned the forecast.	finance	dividend|bank	she
+279	train	she wrote a short note about the meeting she talked about the mortgage near the station.	finance	mortgage|loan	she
+280	train	the local paper printed a brief update she talked about the surgery near the station someone also mentioned the thunder.	health	surgery|nurse	she
+281	train	people in the neighbourhood talked about it all week he read the article twice before replying a new credit story appeared next to the stock column.	finance	credit|stock	he
+282	train	he read the article twice before replying he asked whether the clinic would change soon the report was shared with the team after lunch someone also mentioned the hurricane.	health	clinic|doctor	he
+283	train	nobody expected the news to travel so fast they talked about the surgery near the station.	health	surgery|doctor	they
+284	train	the local paper printed a brief update the credit and the stock were in every conversation he mentioned it again on the radio this morning.	finance	credit|stock	he
+285	train	people in the neighbourhood talked about it all week a new market story appeared next to the mortgage column someone also mentioned the hospital.	finance	market|mortgage	he
+286	train	she talked about the rain near the station she read the article twice before replying the report was shared with the team after lunch.	weather	rain|drizzle	she
+287	train	he mentioned it again on the radio this morning he asked whether the loan would change soon.	finance	loan|loan	he
+288	train	he wrote a short note about the meeting a new dividend story appeared next to the loan column.	finance	dividend|loan	he
+289	train	he talked about the market near the station nobody expected the news to travel so fast.	finance	market|market	he
+290	train	they said it was a long day in the city they asked whether the patient would change soon.	health	patient|vaccine	they
+291	train	he talked about the drizzle near the station he said it was a long day in the city.	weather	drizzle|forecast	he
+292	train	a new loan story appeared next to the dividend column he said it was a long day in the city.	finance	loan|dividend	he
+293	train	people in the neighbourhood talked about it all week the drizzle and the drizzle were in every conversation.	weather	drizzle|drizzle	he
+294	train	he talked about the market near the station nobody expected the news to travel so fast the local paper printed a brief update.	finance	market|market	he
+295	train	people in the neighbourhood talked about it all week the local paper printed a brief update he asked whether the stock would change soon.	finance	stock|market	he
+296	train	people in the neighbourhood talked about it all week the mortgage and the mortgage were in every conversation.	finance	mortgage|mortgage	they
+297	train	the local paper printed a brief update she talked about the doctor near the station she wrote a short note about the meeting someone also mentioned the rain.	health	doctor|patient	she
+298	train	nobody expected the news to travel so fast a new hurricane story appeared next to the hurricane column.	weather	hurricane|hurricane	he
+299	train	he asked whether the rain would change soon the report was shared with the team after lunch he said it was a long day in the city.	weather	rain|rain	he
+300	train	the mortgage and the market were in every conversation they read the article twice before replying.	finance	mortgage|market	they
+301	train	he read the article twice before replying he asked whether the nurse would change soon.	health	nurse|vaccine	he
+302	train	they talked about the patient near the station people in the neighbourhood talked about it all week.	health	patient|vaccine	they
+303	train	the local paper printed a brief update they talked about the snowfall near the station.	weather	snowfall|rain	they
+304	train	the local paper printed a brief update she read the article twice before replying she asked whether the forecast would change soon.	weather	forecast|humidity	she
+305	train	the local paper printed a brief update they said it was a long day in the city they asked whether the market would change soon.	finance	market|bank	they
+306	train	people in the neighbourhood talked about it all week the nurse and the clinic were in every conversation.	health	nurse|clinic	she
+307	train	a new credit story appeared next to the mortgage column nobody expected the news to travel so fast.	finance	credit|mortgage	he
+308	train	she read the article twice before replying people in the neighbourhood talked about it all week a new clinic story appeared next to the patient column.	health	clinic|patient	she
+309	train	he wrote a short note about the meeting he talked about the doctor near the station.	health	doctor|surgery	he
+310	train	a new patient story appeared next to the nurse column she said it was a long day in the city.	health	patient|nurse	she
+311	train	the surgery and the surgery were in every conversation the local paper printed a brief update people in the neighbourhood talked about it all week.	health	surgery|surgery	he
+312	train	he said it was a long day in the city he talked about the drizzle near the station.	weather	drizzle|drizzle	he
+313	train	they read the article twice before replying they asked whether the mortgage would change soon they read the article twice before replying.	finance	mortgage|credit	they
+314	train	they asked whether the storm would change soon the local paper printed a brief update nobody expected the news to travel so fast.	weather	storm|rain	they
+315	train	a new bank story appeared next to the market column the local paper printed a brief update they said it was a long day in the city.	finance	bank|market	they
+316	train	she said it was a long day in the city a new humidity story appeared next to the thunder column.	weather	humidity|thunder	she
+317	train	nobody expected the news to travel so fast he talked about the hurricane near the station.	weather	hurricane|forecast	he
+318	train	the hospital and the vaccine were in every conversation the report was shared with the team after lunch she read the article twice before replying.	health	hospital|vaccine	she
+319	train	a new vaccine story appeared next to the medicine column nobody expected the news to travel so fast.	health	vaccine|medicine	she
+320	train	they asked whether the market would change soon they said it was a long day in the city they read the article twice before replying.	finance	market|market	they
+321	train	the report was shared with the team after lunch a new market story appeared next to the stock column.	finance	market|stock	they
+322	train	he talked about the forecast near the station the report was shared with the team after lunch.	weather	forecast|snowfall	he
+323	train	the market and the mortgage were in every conversation he mentioned it again on the radio this morning.	finance	market|mortgage	he
+324	train	he read the article twice before replying he mentioned it again on the radio this morning he asked whether the mortgage would change soon.	finance	mortgage|loan	he
+325	train	the report was shared with the team after lunch he wrote a short note about the meeting he asked whether the hospital would change soon someone also mentioned the dividend.	health	hospital|nurse	he
+326	train	people in the neighbourhood talked about it all week she talked about the snowfall near the station people in the neighbourhood talked about it all week.	weather	snowfall|humidity	she
+327	train	she talked about the doctor near the station she said it was a long day in the city someone also mentioned the humidity.	health	doctor|clinic	she
+328	train	people in the neighbourhood talked about it all week people in the neighbourhood talked about it all week the humidity and the hurricane were in every conversation.	weather	humidity|hurricane	she
+329	train	they talked about the surgery near the station they mentioned it again on the radio this morning.	health	surgery|medicine	they
+330	train	he said it was a long day in the city he asked whether the hospital would change soon.	health	hospital|doctor	he
+331	train	they said it was a long day in the city they talked about the loan near the station.	finance	loan|stock	they
+332	train	a new credit story appeared next to the mortgage column she said it was a long day in the city the report was shared with the team after lunch.	finance	credit|mortgage	she
+333	train	the rain and the forecast were in every conversation people in the neighbourhood talked about it all week she mentioned it again on the radio this morning.	weather	rain|forecast	she
+334	train	she wrote a short note about the meeting she said it was a long day in the city she asked whether the nurse would change soon.	health	nurse|patient	she
+335	train	the report was shared with the team after lunch they asked whether the vaccine would change soon.	health	vaccine|surgery	they
+336	train	they mentioned it again on the radio this morning the report was shared with the team after lunch the snowfall and the thunder were in every conversation.	weather	snowfall|thunder	they
+337	train	a new hurricane story appeared next to the snowfall column the report was shared with the team after lunch nobody expected the news to travel so fast.	weather	hurricane|snowfall	she
+338	train	they mentioned it again on the radio this morning a new market story appeared next to the mortgage column people in the neighbourhood talked about it all week.	finance	market|mortgage	they
+339	train	people in the neighbourhood talked about it all week the local paper printed a brief update he talked about the forecast near the station.	weather	forecast|humidity	he
+340	train	they mentioned it again on the radio this morning they talked about the humidity near the station.	weather	humidity|snowfall	they
+341	train	he talked about the surgery near the station the local paper printed a brief update nobody expected the news to travel so fast.	health	surgery|patient	he
+342	train	she read the article twice before replying a new hospital story appeared next to the hospital column the local paper printed a brief update.	health	hospital|hospital	she
+343	train	he wrote a short note about the meeting a new hurricane story appeared next to the rain column.	weather	hurricane|rain	he
+344	train	they mentioned it again on the radio this morning people in the neighbourhood talked about it all week a new rain story appeared next to the thunder column someone also mentioned the stock.	weather	rain|thunder	they
+345	train	he wrote a short note about the meeting people in the neighbourhood talked about it all week the dividend and the credit were in every conversation.	finance	dividend|credit	he
+346	train	she asked whether the investor would change soon people in the neighbourhood talked about it all week.	finance	investor|mortgage	she
+347	train	he mentioned it again on the radio this morning the market and the market were in every conversation.	finance	market|market	he
+348	train	she talked about the vaccine near the station the local paper printed a brief update.	health	vaccine|nurse	she
+349	train	he said it was a long day in the city a new loan story appeared next to the credit column the report was shared with the team after lunch.	finance	loan|credit	he
+350	train	the surgery and the clinic were in every conversation she read the article twice before replying.	health	surgery|clinic	she
+351	train	she said it was a long day in the city a new market story appeared next to the stock column.	finance	market|stock	she
+352	train	they talked about the investor near the station the local paper printed a brief update someone also mentioned the patient.	finance	investor|dividend	they
+353	train	they asked whether the surgery would change soon they read the article twice before replying they said it was a long day in the city.	health	surgery|surgery	they
+354	train	they wrote a short note about the meeting they wrote a short note about the meeting they asked whether the rain would change soon.	weather	rain|thunder	they
+355	train	the local paper printed a brief update they talked about the drizzle near the station.	weather	drizzle|rain	they
+356	train	the mortgage and the stock were in every conversation he said it was a long day in the city nobody expected the news to travel so fast.	finance	mortgage|stock	he
+357	train	she read the article twice before replying a new market story appeared next to the mortgage column.	finance	market|mortgage	she
+358	train	she mentioned it again on the radio this morning she wrote a short note about the meeting a new forecast story appeared next to the humidity column.	weather	forecast|humidity	she
+359	train	the rain and the humidity were in every conversation they said it was a long day in the city.	weather	rain|humidity	they
+360	train	people in the neighbourhood talked about it all week a new nurse story appeared next to the patient column.	health	nurse|patient	she
+361	train	he talked about the market near the station people in the neighbourhood talked about it all week.	finance	market|mortgage	he
+362	train	he wrote a short note about the meeting the surgery and the hospital were in every conversation he wrote a short note about the meeting.	health	surgery|hospital	he
+363	train	they talked about the rain near the station people in the neighbourhood talked about it all week someone also mentioned the market.	weather	rain|drizzle	they
+364	train	a new thunder story appeared next to the hurricane column they read the article twice before replying they read the article twice before replying.	weather	thunder|hurricane	they
+365	train	she said it was a long day in the city people in the neighbourhood talked about it all week a new humidity story appeared next to the hurricane column.	weather	humidity|hurricane	she
+366	train	the local paper printed a brief update he talked about the nurse near the station nobody expected the news to travel so fast.	health	nurse|patient	he
+367	train	he wrote a short note about the meeting a new hurricane story appeared next to the storm column.	weather	hurricane|storm	he
+368	train	the report was shared with the team after lunch they wrote a short note about the meeting they asked whether the clinic would change soon someone also mentioned the rain.	health	clinic|clinic	they
+369	train	the local paper printed a brief update the clinic and the vaccine were in every conversation.	health	clinic|vaccine	he
+370	train	they mentioned it again on the radio this morning the local paper printed a brief update they asked whether the credit would change soon someone also mentioned the humidity.	finance	credit|market	they
+371	train	a new medicine story appeared next to the surgery column people in the neighbourhood talked about it all week.	health	medicine|surgery	he
+372	train	she mentioned it again on the radio this morning nobody expected the news to travel so fast a new snowfall story appeared next to the humidity column someone also mentioned the nurse.	weather	snowfall|humidity	she
+373	train	people in the neighbourhood talked about it all week she talked about the doctor near the station the local paper printed a brief update.	health	doctor|hospital	she
+374	train	he read the article twice before replying he said it was a long day in the city he talked about the bank near the station someone also mentioned the snowfall.	finance	bank|bank	he
+375	train	she said it was a long day in the city she asked whether the hospital would change soon.	health	hospital|surgery	she
+376	train	they asked whether the credit would change soon nobody expected the news to travel so fast.	finance	credit|credit	they
+377	train	the local paper printed a brief update the credit and the bank were in every conversation.	finance	credit|bank	they
+378	train	a new storm story appeared next to the storm column they mentioned it again on the radio this morning.	weather	storm|storm	they
+379	train	people in the neighbourhood talked about it all week they asked whether the humidity would change soon they mentioned it again on the radio this morning someone also mentioned the vaccine.	weather	humidity|forecast	they
+380	train	they asked whether the investor would change soon they wrote a short note about the meeting.	finance	investor|investor	they
+381	train	she said it was a long day in the city she talked about the market near the station she read the article twice before replying.	finance	market|mortgage	she
+382	train	the report was shared with the team after lunch the local paper printed a brief update the forecast and the thunder were in every conversation.	weather	forecast|thunder	she
+383	train	the clinic and the medicine were in every conversation she said it was a long day in the city.	health	clinic|medicine	she
+384	train	she talked about the humidity near the station she said it was a long day in the city.	weather	humidity|snowfall	she
+385	train	the bank and the dividend were in every conversation the report was shared with the team after lunch they wrote a short note about the meeting.	finance	bank|dividend	they
+386	train	he wrote a short note about the meeting he talked about the mortgage near the station someone also mentioned the vaccine.	finance	mortgage|investor	he
+387	train	the forecast and the storm were in every conversation people in the neighbourhood talked about it all week.	weather	forecast|storm	he
+388	train	the report was shared with the team after lunch people in the neighbourhood talked about it all week the storm and the rain were in every conversation.	weather	storm|rain	he
+389	train	she read the article twice before replying a new doctor story appeared next to the patient column someone also mentioned the mortgage.	health	doctor|patient	she
+390	train	they asked whether the nurse would change soon nobody expected the news to travel so fast they said it was a long day in the city.	health	nurse|nurse	they
+391	train	she said it was a long day in the city she mentioned it again on the radio this morning she asked whether the stock would change soon someone also mentioned the patient.	finance	stock|dividend	she
+392	train	nobody expected the news to travel so fast they said it was a long day in the city they asked whether the patient would change soon.	health	patient|patient	they
+393	train	people in the neighbourhood talked about it all week she wrote a short note about the meeting she asked whether the nurse would change soon.	health	nurse|nurse	she
+394	train	the local paper printed a brief update a new hospital story appeared next to the vaccine column someone also mentioned the credit.	health	hospital|vaccine	they
+395	train	they said it was a long day in the city they talked about the drizzle near the station people in the neighbourhood talked about it all week.	weather	drizzle|snowfall	they
+396	train	the report was shared with the team after lunch he read the article twice before replying the hospital and the clinic were in every conversation.	health	hospital|clinic	he
+397	train	she asked whether the stock would change soon nobody expected the news to travel so fast the local paper printed a brief update.	finance	stock|mortgage	she
+398	train	a new credit story appeared next to the bank column she said it was a long day in the city.	finance	credit|bank	she
+399	train	they read the article twice before replying they read the article twice before replying a new vaccine story appeared next to the vaccine column.	health	vaccine|vaccine	they
+400	train	she talked about the nurse near the station nobody expected the news to travel so fast she wrote a short note about the meeting.	health	nurse|surgery	she
+401	train	a new stock story appeared next to the investor column he read the article twice before replying he wrote a short note about the meeting someone also mentioned the forecast.	finance	stock|investor	he
+402	train	he talked about the humidity near the station nobody expected the news to travel so fast he said it was a long day in the city.	weather	humidity|drizzle	he
+403	train	the local paper printed a brief update he asked whether the forecast would change soon.	weather	forecast|drizzle	he
+404	train	he read the article twice before replying the medicine and the vaccine were in every conversation someone also mentioned the mortgage.	health	medicine|vaccine	he
+405	train	a new nurse story appeared next to the patient column they read the article twice before replying.	health	nurse|patient	they
+406	train	they talked about the snowfall near the station the report was shared with the team after lunch they said it was a long day in the city.	weather	snowfall|drizzle	they
+407	train	nobody expected the news to travel so fast he talked about the bank near the station.	finance	bank|credit	he
+408	train	the report was shared with the team after lunch she asked whether the stock would change soon the local paper printed a brief update.	finance	stock|market	she
+409	train	the local paper printed a brief update the market and the bank were in every conversation they wrote a short note about the meeting someone also mentioned the nurse.	finance	market|bank	they
+410	train	they read the article twice before replying the clinic and the nurse were in every conversation someone also mentioned the dividend.	health	clinic|nurse	they
+411	train	the local paper printed a brief update she talked about the market near the station.	finance	market|market	she
+412	train	they read the article twice before replying the report was shared with the team after lunch the loan and the mortgage were in every conversation.	finance	loan|mortgage	they
+413	train	they mentioned it again on the radio this morning they mentioned it again on the radio this morning they talked about the drizzle near the station.	weather	drizzle|storm	they
+414	train	the report was shared with the team after lunch she wrote a short note about the meeting she talked about the snowfall near the station.	weather	snowfall|thunder	she
+415	train	they mentioned it again on the radio this morning they asked whether the surgery would change soon they mentioned it again on the radio this morning.	health	surgery|doctor	they
+416	train	he read the article twice before replying he talked about the patient near the station people in the neighbourhood talked about it all week someone also mentioned the stock.	health	patient|vaccine	he
+417	train	the credit and the mortgage were in every conversation she read the article twice before replying.	finance	credit|mortgage	she
+418	train	they read the article twice before replying they mentioned it again on the radio this morning they talked about the thunder near the station.	weather	thunder|humidity	they
+419	train	the local paper printed a brief update a new storm story appeared next to the storm column.	weather	storm|storm	they
+420	train	people in the neighbourhood talked about it all week a new snowfall story appeared next to the snowfall column.	weather	snowfall|snowfall	she
+421	train	the storm and the snowfall were in every conversation the local paper printed a brief update.	weather	storm|snowfall	they
+422	train	she mentioned it again on the radio this morning the stock and the mortgage were in every conversation.	finance	stock|mortgage	she
+423	train	the report was shared with the team after lunch she asked whether the stock would change soon.	finance	stock|stock	she
+424	train	nobody expected the news to travel so fast the local paper printed a brief update he asked whether the rain would change soon.	weather	rain|hurricane	he
+425	train	he wrote a short note about the meeting he wrote a short note about the meeting he asked whether the nurse would change soon.	health	nurse|doctor	he
+426	train	a new loan story appeared next to the dividend column the report was shared with the team after lunch he wrote a short note about the meeting.	finance	loan|dividend	he
+427	train	a new snowfall story appeared next to the hurricane column they wrote a short note about the meeting.	weather	snowfall|hurricane	they
+428	train	they talked about the patient near the station they said it was a long day in the city someone also mentioned the investor.	health	patient|medicine	they
+429	train	she said it was a long day in the city she talked about the forecast near the station she wrote a short note about the meeting.	weather	forecast|storm	she
+430	train	they talked about the loan near the station the report was shared with the team after lunch they read the article twice before replying.	finance	loan|credit	they
+431	train	he mentioned it again on the radio this morning the mortgage and the loan were in every conversation people in the neighbourhood talked about it all week.	finance	mortgage|loan	he
+432	train	she talked about the investor near the station she read the article twice before replying.	finance	investor|credit	she
+433	train	the local paper printed a brief update the local paper printed a brief update they talked about the forecast near the station.	weather	forecast|humidity	they
+434	train	she wrote a short note about the meeting she read the article twice before replying the humidity and the storm were in every conversation.	weather	humidity|storm	she
+435	train	the report was shared with the team after lunch he read the article twice before replying a new patient story appeared next to the vaccine column.	health	patient|vaccine	he
+436	train	the local paper printed a brief update they asked whether the market would change soon.	finance	market|dividend	they
+437	train	he talked about the hospital near the station he said it was a long day in the city.	health	hospital|nurse	he
+438	train	the local paper printed a brief update he read the article twice before replying he talked about the patient near the station.	health	patient|clinic	he
+439	train	the local paper printed a brief update she asked whether the bank would change soon.	finance	bank|stock	she
+440	train	he talked about the thunder near the station he said it was a long day in the city.	weather	thunder|forecast	he
+441	train	a new forecast story appeared next to the hurricane column nobody expected the news to travel so fast.	weather	forecast|hurricane	she
+442	train	he wrote a short note about the meeting he said it was a long day in the city he talked about the rain near the station someone also mentioned the market.	weather	rain|snowfall	he
+443	train	he asked whether the medicine would change soon people in the neighbourhood talked about it all week.	health	medicine|clinic	he
+444	train	they talked about the forecast near the station the report was shared with the team after lunch they said it was a long day in the city.	weather	forecast|rain	they
+445	train	she said it was a long day in the city the local paper printed a brief update the medicine and the surgery were in every conversation someone also mentioned the mortgage.	health	medicine|surgery	she
+446	train	they talked about the stock near the station the report was shared with the team after lunch.	finance	stock|dividend	they
+447	train	she asked whether the doctor would change soon she wrote a short note about the meeting.	health	doctor|vaccine	she
+448	train	she asked whether the forecast would change soon she wrote a short note about the meeting.	weather	forecast|snowfall	she
+449	train	a new surgery story appeared next to the hospital column people in the neighbourhood talked about it all week she read the article twice before replying.	health	surgery|hospital	she
+450	train	they said it was a long day in the city they talked about the rain near the station someone also mentioned the loan.	weather	rain|rain	they
+451	train	the local paper printed a brief update a new clinic story appeared next to the medicine column he read the article twice before replying.	health	clinic|medicine	he
+452	train	the report was shared with the team after lunch a new market story appeared next to the bank column.	finance	market|bank	they
+453	train	a new surgery story appeared next to the doctor column she wrote a short note about the meeting.	health	surgery|doctor	she
+454	train	he read the article twice before replying the drizzle and the humidity were in every conversation.	weather	drizzle|humidity	he
+455	train	he talked about the patient near the station the report was shared with the team after lunch.	health	patient|vaccine	he
+456	train	the report was shared with the team after lunch the report was shared with the team after lunch the bank and the stock were in every conversation.	finance	bank|stock	he
+457	train	she wrote a short note about the meeting she asked whether the drizzle would change soon the local paper printed a brief update.	weather	drizzle|drizzle	she
+458	train	he mentioned it again on the radio this morning the loan and the loan were in every conversation nobody expected the news to travel so fast.	finance	loan|loan	he
+459	train	the report was shared with the team after lunch she read the article twice before replying the snowfall and the thunder were in every conversation someone also mentioned the dividend.	weather	snowfall|thunder	she
+460	train	he said it was a long day in the city he talked about the loan near the station.	finance	loan|market	he
+461	train	he mentioned it again on the radio this morning he said it was a long day in the city the rain and the rain were in every conversation.	weather	rain|rain	he
+462	train	the loan and the mortgage were in every conversation nobody expected the news to travel so fast.	finance	loan|mortgage	he
+463	train	he asked whether the credit would change soon people in the neighbourhood talked about it all week he wrote a short note about the meeting.	finance	credit|credit	he
+464	train	a new storm story appeared next to the forecast column she read the article twice before replying someone also mentioned the hospital.	weather	storm|forecast	she
+465	train	he talked about the doctor near the station he wrote a short note about the meeting he said it was a long day in the city someone also mentioned the stock.	health	doctor|vaccine	he
+466	train	she asked whether the investor would change soon she mentioned it again on the radio this morning people in the neighbourhood talked about it all week.	finance	investor|loan	she
+467	train	the local paper printed a brief update he wrote a short note about the meeting a new drizzle story appeared next to the forecast column.	weather	drizzle|forecast	he
+468	train	the thunder and the forecast were in every conversation nobody expected the news to travel so fast.	weather	thunder|forecast	he
+469	train	she mentioned it again on the radio this morning she talked about the rain near the station someone also mentioned the bank.	weather	rain|drizzle	she
+470	train	they asked whether the dividend would change soon the report was shared with the team after lunch people in the neighbourhood talked about it all week someone also mentioned the humidity.	finance	dividend|mortgage	they
+471	train	nobody expected the news to travel so fast the report was shared with the team after lunch they talked about the doctor near the station.	health	doctor|doctor	they
+472	train	the local paper printed a brief update she asked whether the stock would change soon she mentioned it again on the radio this morning.	finance	stock|dividend	she
+473	train	they talked about the snowfall near the station they mentioned it again on the radio this morning someone also mentioned the doctor.	weather	snowfall|snowfall	they
+474	train	people in the neighbourhood talked about it all week he talked about the thunder near the station.	weather	thunder|forecast	he
+475	train	they read the article twice before replying they asked whether the forecast would change soon.	weather	forecast|drizzle	they
+476	train	they read the article twice before replying they asked whether the storm would change soon the local paper printed a brief update.	weather	storm|rain	they
+477	train	nobody expected the news to travel so fast people in the neighbourhood talked about it all week the surgery and the hospital were in every conversation.	health	surgery|hospital	they
+478	train	the storm and the thunder were in every conversation people in the neighbourhood talked about it all week.	weather	storm|thunder	he
+479	train	she wrote a short note about the meeting the report was shared with the team after lunch she asked whether the clinic would change soon.	health	clinic|vaccine	she
+480	train	she asked whether the stock would change soon she read the article twice before replying.	finance	stock|loan	she
+481	train	the stock and the loan were in every conversation people in the neighbourhood talked about it all week.	finance	stock|loan	she
+482	train	the bank and the stock were in every conversation he said it was a long day in the city he mentioned it again on the radio this morning.	finance	bank|stock	he
+483	train	she wrote a short note about the meeting a new investor story appeared next to the loan column.	finance	investor|loan	she
+484	train	they asked whether the clinic would change soon they read the article twice before replying.	health	clinic|nurse	they
+485	train	nobody expected the news to travel so fast the medicine and the nurse were in every conversation.	health	medicine|nurse	they
+486	train	he read the article twice before replying he asked whether the stock would change soon.	finance	stock|mortgage	he
+487	train	they talked about the bank near the station they mentioned it again on the radio this morning someone also mentioned the nurse.	finance	bank|credit	they
+488	train	nobody expected the news to travel so fast the thunder and the snowfall were in every conversation the local paper printed a brief update.	weather	thunder|snowfall	they
+489	train	the local paper printed a brief update nobody expected the news to travel so fast she asked whether the forecast would change soon.	weather	forecast|drizzle	she
+490	train	the nurse and the doctor were in every conversation he wrote a short note about the meeting.	health	nurse|doctor	he
+491	train	he talked about the hurricane near the station the report was shared with the team after lunch.	weather	hurricane|humidity	he
+492	train	they wrote a short note about the meeting they talked about the loan near the station.	finance	loan|credit	they
+493	train	a new bank story appeared next to the dividend column they mentioned it again on the radio this morning they read the article twice before replying.	finance	bank|dividend	they
+494	train	the mortgage and the mortgage were in every conversation she said it was a long day in the city.	finance	mortgage|mortgage	she
+495	train	people in the neighbourhood talked about it all week the hospital and the patient were in every conversation.	health	hospital|patient	they
+496	train	she talked about the dividend near the station the report was shared with the team after lunch.	finance	dividend|stock	she
+497	train	nobody expected the news to travel so fast he asked whether the loan would change soon the report was shared with the team after lunch.	finance	loan|bank	he
+498	train	they said it was a long day in the city they asked whether the dividend would change soon.	finance	dividend|market	they
+499	train	a new hurricane story appeared next to the forecast column she said it was a long day in the city.	weather	hurricane|forecast	she
+500	train	he said it was a long day in the city the report was shared with the team after lunch the loan and the investor were in every conversation.	finance	loan|investor	he
+501	train	he mentioned it again on the radio this morning he asked whether the dividend would change soon.	finance	dividend|bank	he
+502	train	he asked whether the dividend would change soon people in the neighbourhood talked about it all week.	finance	dividend|investor	he
+503	train	the nurse and the clinic were in every conversation she mentioned it again on the radio this morning she wrote a short note about the meeting.	health	nurse|clinic	she
+504	train	the local paper printed a brief update the hospital and the patient were in every conversation people in the neighbourhood talked about it all week.	health	hospital|patient	they
+505	train	he asked whether the humidity would change soon the local paper printed a brief update.	weather	humidity|storm	he
+506	train	a new loan story appeared next to the market column the local paper printed a brief update.	finance	loan|market	he
+507	train	a new storm story appeared next to the snowfall column she read the article twice before replying.	weather	storm|snowfall	she
+508	train	a new thunder story appeared next to the hurricane column people in the neighbourhood talked about it all week someone also mentioned the credit.	weather	thunder|hurricane	they
+509	train	they mentioned it again on the radio this morning they asked whether the credit would change soon people in the neighbourhood talked about it all week.	finance	credit|bank	they
+510	train	nobody expected the news to travel so fast nobody expected the news to travel so fast they asked whether the market would change soon.	finance	market|mortgage	they
+511	train	they said it was a long day in the city the local paper printed a brief update they asked whether the surgery would change soon.	health	surgery|medicine	they
+512	train	a new snowfall story appeared next to the hurricane column they mentioned it again on the radio this morning.	weather	snowfall|hurricane	they
+513	train	they mentioned it again on the radio this morning they talked about the thunder near the station nobody expected the news to travel so fast someone also mentioned the medicine.	weather	thunder|humidity	they
+514	train	he talked about the rain near the station he read the article twice before replying.	weather	rain|thunder	he
+515	train	the report was shared with the team after lunch she wrote a short note about the meeting she asked whether the stock would change soon.	finance	stock|credit	she
+516	train	the report was shared with the team after lunch the snowfall and the drizzle were in every conversation.	weather	snowfall|drizzle	they
+517	train	she wrote a short note about the meeting a new thunder story appeared next to the drizzle column.	weather	thunder|drizzle	she
+518	train	people in the neighbourhood talked about it all week the credit and the market were in every conversation.	finance	credit|market	they
+519	train	the hurricane and the drizzle were in every conversation he mentioned it again on the radio this morning people in the neighbourhood talked about it all week.	weather	hurricane|drizzle	he
+520	train	nobody expected the news to travel so fast she talked about the market near the station she wrote a short note about the meeting.	finance	market|market	she
+521	train	they wrote a short note about the meeting the dividend and the bank were in every conversation they wrote a short note about the meeting someone also mentioned the vaccine.	finance	dividend|bank	they
+522	train	the medicine and the patient were in every conversation he mentioned it again on the radio this morning.	health	medicine|patient	he
+523	train	she said it was a long day in the city she asked whether the hospital would change soon.	health	hospital|clinic	she
+524	train	nobody expected the news to travel so fast they asked whether the humidity would change soon the local paper printed a brief update.	weather	humidity|thunder	they
+525	train	he mentioned it again on the radio this morning a new patient story appeared next to the clinic column.	health	patient|clinic	he
+526	train	they said it was a long day in the city the storm and the hurricane were in every conversation.	weather	storm|hurricane	they
+527	train	a new surgery story appeared next to the clinic column she wrote a short note about the meeting.	health	surgery|clinic	she
+528	train	she talked about the hospital near the station nobody expected the news to travel so fast she wrote a short note about the meeting someone also mentioned the storm.	health	hospital|vaccine	she
+529	train	the report was shared with the team after lunch he talked about the vaccine near the station.	health	vaccine|nurse	he
+530	train	she talked about the market near the station she read the article twice before replying people in the neighbourhood talked about it all week.	finance	market|market	she
+531	train	the storm and the hurricane were in every conversation people in the neighbourhood talked about it all week.	weather	storm|hurricane	she
+532	train	she read the article twice before replying people in the neighbourhood talked about it all week she talked about the clinic near the station.	health	clinic|patient	she
+533	train	he wrote a short note about the meeting he asked whether the credit would change soon.	finance	credit|mortgage	he
+534	train	people in the neighbourhood talked about it all week a new nurse story appeared next to the nurse column someone also mentioned the hurricane.	health	nurse|nurse	he
+535	train	he read the article twice before replying a new stock story appeared next to the loan column he read the article twice before replying.	finance	stock|loan	he
+536	train	the humidity and the storm were in every conversation the local paper printed a brief update.	weather	humidity|storm	he
+537	train	he talked about the investor near the station the local paper printed a brief update.	finance	investor|loan	he
+538	train	he asked whether the drizzle would change soon the report was shared with the team after lunch someone also mentioned the stock.	weather	drizzle|forecast	he
+539	train	nobody expected the news to travel so fast they wrote a short note about the meeting a new investor story appeared next to the credit column.	finance	investor|credit	they
+540	train	they mentioned it again on the radio this morning the stock and the credit were in every conversation.	finance	stock|credit	they
+541	train	the vaccine and the medicine were in every conversation nobody expected the news to travel so fast.	health	vaccine|medicine	she
+542	train	she talked about the credit near the station the local paper printed a brief update.	finance	credit|loan	she
+543	train	nobody expected the news to travel so fast she asked whether the forecast would change soon.	weather	forecast|drizzle	she
+544	train	a new rain story appeared next to the storm column he mentioned it again on the radio this morning.	weather	rain|storm	he
+545	train	the rain and the snowfall were in every conversation people in the neighbourhood talked about it all week.	weather	rain|snowfall	they
+546	train	she talked about the credit near the station she said it was a long day in the city people in the neighbourhood talked about it all week.	finance	credit|bank	she
+547	train	they said it was a long day in the city they mentioned it again on the radio this morning the investor and the loan were in every conversation.	finance	investor|loan	they
+548	train	the rain and the storm were in every conversation she said it was a long day in the city she read the article twice before replying.	weather	rain|storm	she
+549	train	nobody expected the news to travel so fast she asked whether the hospital would change soon she read the article twice before replying.	health	hospital|vaccine	she
+550	train	they asked whether the medicine would change soon the local paper printed a brief update the local paper printed a brief update.	health	medicine|medicine	they
+551	train	she wrote a short note about the meeting people in the neighbourhood talked about it all week a new hurricane story appeared next to the hurricane column.	weather	hurricane|hurricane	she
+552	train	she asked whether the storm would change soon the local paper printed a brief update nobody expected the news to travel so fast.	weather	storm|thunder	she
+553	train	a new credit story appeared next to the bank column she wrote a short note about the meeting she mentioned it again on the radio this morning.	finance	credit|bank	she
+554	train	the report was shared with the team after lunch she read the article twice before replying she asked whether the mortgage would change soon.	finance	mortgage|stock	she
+555	train	they said it was a long day in the city they talked about the investor near the station.	finance	investor|credit	they
+556	train	the report was shared with the team after lunch they talked about the doctor near the station nobody expected the news to travel so fast.	health	doctor|doctor	they
+557	train	she talked about the storm near the station she wrote a short note about the meeting the local paper printed a brief update.	weather	storm|hurricane	she
+558	train	the report was shared with the team after lunch the forecast and the forecast were in every conversation.	weather	forecast|forecast	they
+559	train	he mentioned it again on the radio this morning a new storm story appeared next to the storm column.	weather	storm|storm	he
+560	train	the report was shared with the team after lunch the hurricane and the rain were in every conversation people in the neighbourhood talked about it all week.	weather	hurricane|rain	he
+561	train	a new credit story appeared next to the credit column he mentioned it again on the radio this morning.	finance	credit|credit	he
+562	train	they read the article twice before replying the thunder and the hurricane were in every conversation someone also mentioned the dividend.	weather	thunder|hurricane	they
+563	train	he talked about the mortgage near the station the report was shared with the team after lunch.	finance	mortgage|credit	he
+564	train	nobody expected the news to travel so fast they wrote a short note about the meeting they asked whether the forecast would change soon.	weather	forecast|snowfall	they
+565	train	the local paper printed a brief update she said it was a long day in the city she talked about the credit near the station.	finance	credit|bank	she
+566	train	the local paper printed a brief update he mentioned it again on the radio this morning he asked whether the bank would change soon.	finance	bank|credit	he
+567	train	people in the neighbourhood talked about it all week he talked about the bank near the station someone also mentioned the rain.	finance	bank|loan	he
+568	train	the local paper printed a brief update a new thunder story appeared next to the humidity column nobody expected the news to travel so fast.	weather	thunder|humidity	he
+569	train	they read the article twice before replying they asked whether the storm would change soon.	weather	storm|drizzle	they
+570	train	she read the article twice before replying she talked about the medicine near the station.	health	medicine|patient	she
+571	train	she asked whether the dividend would change soon people in the neighbourhood talked about it all week.	finance	dividend|investor	she
+572	train	the report was shared with the team after lunch the forecast and the snowfall were in every conversation.	weather	forecast|snowfall	he
+573	train	the nurse and the nurse were in every conversation the local paper printed a brief update.	health	nurse|nurse	she
+574	train	she talked about the loan near the station she read the article twice before replying someone also mentioned the surgery.	finance	loan|loan	she
+575	train	she asked whether the hospital would change soon she said it was a long day in the city people in the neighbourhood talked about it all week.	health	hospital|hospital	she
+576	train	the mortgage and the market were in every conversation she wrote a short note about the meeting she read the article twice before replying.	finance	mortgage|market	she
+577	train	the local paper printed a brief update she mentioned it again on the radio this morning the thunder and the snowfall were in every conversation.	weather	thunder|snowfall	she
+578	train	she talked about the investor near the station she read the article twice before replying someone also mentioned the thunder.	finance	investor|dividend	she
+579	train	they wrote a short note about the meeting they asked whether the doctor would change soon.	health	doctor|medicine	they
+580	train	people in the neighbourhood talked about it all week they talked about the hospital near the station.	health	hospital|nurse	they
+581	train	the local paper printed a brief update he talked about the forecast near the station.	weather	forecast|hurricane	he
+582	train	nobody expected the news to travel so fast he talked about the humidity near the station someone also mentioned the investor.	weather	humidity|thunder	he
+583	train	a new credit story appeared next to the market column nobody expected the news to travel so fast.	finance	credit|market	she
+584	train	the local paper printed a brief update she asked whether the vaccine would change soon nobody expected the news to travel so fast.	health	vaccine|doctor	she
+585	train	she asked whether the vaccine would change soon she read the article twice before replying.	health	vaccine|surgery	she
+586	train	she mentioned it again on the radio this morning she asked whether the drizzle would change soon someone also mentioned the stock.	weather	drizzle|snowfall	she
+587	train	a new storm story appeared next to the humidity column she said it was a long day in the city she wrote a short note about the meeting.	weather	storm|humidity	she
+588	train	the bank and the dividend were in every conversation people in the neighbourhood talked about it all week the local paper printed a brief update.	finance	bank|dividend	she
+589	train	people in the neighbourhood talked about it all week a new patient story appeared next to the surgery column.	health	patient|surgery	he
+590	train	she read the article twice before replying a new patient story appeared next to the nurse column she mentioned it again on the radio this morning.	health	patient|nurse	she
+591	train	the dividend and the stock were in every conversation they said it was a long day in the city.	finance	dividend|stock	they
+592	train	nobody expected the news to travel so fast he wrote a short note about the meeting he asked whether the storm would change soon.	weather	storm|snowfall	he
+593	train	people in the neighbourhood talked about it all week they said it was a long day in the city they asked whether the nurse would change soon.	health	nurse|vaccine	they
+594	train	the hospital and the clinic were in every conversation he said it was a long day in the city someone also mentioned the storm.	health	hospital|clinic	he
+595	train	they wrote a short note about the meeting they asked whether the vaccine would change soon the report was shared with the team after lunch someone also mentioned the dividend.	health	vaccine|hospital	they
+596	train	nobody expected the news to travel so fast they talked about the hurricane near the station.	weather	hurricane|forecast	they
+597	train	they talked about the credit near the station they wrote a short note about the meeting.	finance	credit|bank	they
+598	train	the report was shared with the team after lunch they talked about the humidity near the station someone also mentioned the clinic.	weather	humidity|rain	they
+599	train	they mentioned it again on the radio this morning the hospital and the medicine were in every conversation.	health	hospital|medicine	they
+600	train	she talked about the stock near the station nobody expected the news to travel so fast someone also mentioned the nurse.	finance	stock|investor	she
+601	train	they read the article twice before replying nobody expected the news to travel so fast they talked about the vaccine near the station.	health	vaccine|nurse	they
+602	train	the mortgage and the credit were in every conversation he mentioned it again on the radio this morning.	finance	mortgage|credit	he
+603	train	he mentioned it again on the radio this morning the stock and the bank were in every conversation.	finance	stock|bank	he
+604	train	the doctor and the medicine were in every conversation he mentioned it again on the radio this morning nobody expected the news to travel so fast someone also mentioned the forecast.	health	doctor|medicine	he
+605	train	the local paper printed a brief update he read the article twice before replying he talked about the storm near the station.	weather	storm|storm	he
+606	train	the humidity and the humidity were in every conversation the local paper printed a brief update.	weather	humidity|humidity	she
+607	train	the local paper printed a brief update he talked about the nurse near the station.	health	nurse|nurse	he
+608	train	the stock and the market were in every conversation he wrote a short note about the meeting.	finance	stock|market	he
+609	train	she asked whether the rain would change soon she read the article twice before replying.	weather	rain|thunder	she
+610	train	the mortgage and the bank were in every conversation he wrote a short note about the meeting he wrote a short note about the meeting.	finance	mortgage|bank	he
+611	train	a new medicine story appeared next to the clinic column she mentioned it again on the radio this morning.	health	medicine|clinic	she
+612	train	the report was shared with the team after lunch people in the neighbourhood talked about it all week she asked whether the snowfall would change soon.	weather	snowfall|thunder	she
+613	train	he read the article twice before replying he talked about the market near the station.	finance	market|dividend	he
+614	train	he talked about the nurse near the station the local paper printed a brief update he mentioned it again on the radio this morning someone also mentioned the drizzle.	health	nurse|patient	he
+615	train	the report was shared with the team after lunch the report was shared with the team after lunch the thunder and the snowfall were in every conversation.	weather	thunder|snowfall	they
+616	train	people in the neighbourhood talked about it all week she mentioned it again on the radio this morning she talked about the patient near the station.	health	patient|medicine	she
+617	train	the hurricane and the storm were in every conversation he said it was a long day in the city.	weather	hurricane|storm	he
+618	train	she asked whether the investor would change soon people in the neighbourhood talked about it all week she wrote a short note about the meeting someone also mentioned the hurricane.	finance	investor|mortgage	she
+619	train	the local paper printed a brief update she asked whether the forecast would change soon nobody expected the news to travel so fast.	weather	forecast|humidity	she
+620	train	she said it was a long day in the city a new nurse story appeared next to the patient column.	health	nurse|patient	she
+621	train	nobody expected the news to travel so fast she asked whether the clinic would change soon.	health	clinic|patient	she
+622	train	the report was shared with the team after lunch people in the neighbourhood talked about it all week the loan and the loan were in every conversation.	finance	loan|loan	she
+623	train	he read the article twice before replying he asked whether the nurse would change soon someone also mentioned the credit.	health	nurse|doctor	he
+624	train	they wrote a short note about the meeting the snowfall and the hurricane were in every conversation.	weather	snowfall|hurricane	they
+625	train	he asked whether the nurse would change soon people in the neighbourhood talked about it all week.	health	nurse|vaccine	he
+626	train	nobody expected the news to travel so fast the report was shared with the team after lunch the market and the credit were in every conversation someone also mentioned the clinic.	finance	market|credit	they
+627	train	a new credit story appeared next to the market column the report was shared with the team after lunch.	finance	credit|market	he
+628	train	the report was shared with the team after lunch the local paper printed a brief update he asked whether the mortgage would change soon.	finance	mortgage|dividend	he
+629	train	she read the article twice before replying the hurricane and the drizzle were in every conversation people in the neighbourhood talked about it all week.	weather	hurricane|drizzle	she
+630	train	people in the neighbourhood talked about it all week the patient and the patient were in every conversation they wrote a short note about the meeting.	health	patient|patient	they
+631	train	a new surgery story appeared next to the nurse column she said it was a long day in the city the local paper printed a brief update.	health	surgery|nurse	she
+632	train	people in the neighbourhood talked about it all week the vaccine and the nurse were in every conversation.	health	vaccine|nurse	she
+633	train	they said it was a long day in the city the local paper printed a brief update a new humidity story appeared next to the storm column.	weather	humidity|storm	they
+634	train	he said it was a long day in the city the market and the investor were in every conversation.	finance	market|investor	he
+635	train	they mentioned it again on the radio this morning the report was shared with the team after lunch the investor and the bank were in every conversation.	finance	investor|bank	they
+636	train	nobody expected the news to travel so fast she talked about the clinic near the station someone also mentioned the thunder.	health	clinic|nurse	she
+637	train	people in the neighbourhood talked about it all week he asked whether the vaccine would change soon the report was shared with the team after lunch.	health	vaccine|clinic	he
+638	train	she asked whether the doctor would change soon she mentioned it again on the radio this morning.	health	doctor|vaccine	she
+639	train	a new investor story appeared next to the mortgage column the report was shared with the team after lunch.	finance	investor|mortgage	she
+640	train	people in the neighbourhood talked about it all week nobody expected the news to travel so fast they talked about the humidity near the station.	weather	humidity|hurricane	they
+641	train	nobody expected the news to travel so fast they asked whether the drizzle would change soon the report was shared with the team after lunch.	weather	drizzle|storm	they
+642	train	she asked whether the drizzle would change soon she wrote a short note about the meeting someone also mentioned the investor.	weather	drizzle|hurricane	she
+643	train	he asked whether the bank would change soon people in the neighbourhood talked about it all week nobody expected the news to travel so fast.	finance	bank|investor	he
+644	train	he talked about the drizzle near the station he wrote a short note about the meeting he said it was a long day in the city.	weather	drizzle|rain	he
+645	train	he talked about the hurricane near the station he said it was a long day in the city.	weather	hurricane|hurricane	he
+646	train	they asked whether the vaccine would change soon they mentioned it again on the radio this morning.	health	vaccine|vaccine	they
+647	train	the report was shared with the team after lunch the clinic and the vaccine were in every conversation.	health	clinic|vaccine	they
+648	train	nobody expected the news to travel so fast he said it was a long day in the city he talked about the bank near the station.	finance	bank|stock	he
+649	train	the local paper printed a brief update she mentioned it again on the radio this morning she talked about the storm near the station.	weather	storm|forecast	she
+650	train	a new clinic story appeared next to the nurse column people in the neighbourhood talked about it all week.	health	clinic|nurse	he
+651	train	they talked about the medicine near the station they mentioned it again on the radio this morning someone also mentioned the snowfall.	health	medicine|clinic	they
+652	train	people in the neighbourhood talked about it all week he read the article twice before replying a new patient story appeared next to the patient column.	health	patient|patient	he
+653	train	the dividend and the stock were in every conversation people in the neighbourhood talked about it all week.	finance	dividend|stock	they
+654	train	the patient and the surgery were in every conversation they wrote a short note about the meeting.	health	patient|surgery	they
+655	train	he mentioned it again on the radio this morning he talked about the forecast near the station.	weather	forecast|forecast	he
+656	train	a new clinic story appeared next to the doctor column she mentioned it again on the radio this morning.	health	clinic|doctor	she
+657	train	people in the neighbourhood talked about it all week a new forecast story appeared next to the snowfall column they mentioned it again on the radio this morning.	weather	forecast|snowfall	they
+658	train	the local paper printed a brief update the humidity and the snowfall were in every conversation.	weather	humidity|snowfall	they
+659	train	he wrote a short note about the meeting a new dividend story appeared next to the market column.	finance	dividend|market	he
+660	train	a new bank story appeared next to the stock column they mentioned it again on the radio this morning.	finance	bank|stock	they
+661	train	nobody expected the news to travel so fast they wrote a short note about the meeting they asked whether the loan would change soon someone also mentioned the doctor.	finance	loan|market	they
+662	train	a new medicine story appeared next to the vaccine column nobody expected the news to travel so fast they wrote a short note about the meeting.	health	medicine|vaccine	they
+663	train	the local paper printed a brief update he talked about the rain near the station.	weather	rain|forecast	he
+664	train	people in the neighbourhood talked about it all week she talked about the investor near the station.	finance	investor|investor	she
+665	train	the credit and the dividend were in every conversation he wrote a short note about the meeting.	finance	credit|dividend	he
+666	train	people in the neighbourhood talked about it all week they talked about the clinic near the station.	health	clinic|doctor	they
+667	train	they asked whether the medicine would change soon nobody expected the news to travel so fast.	health	medicine|doctor	they
+668	train	people in the neighbourhood talked about it all week the dividend and the dividend were in every conversation.	finance	dividend|dividend	they
+669	train	people in the neighbourhood talked about it all week a new surgery story appeared next to the doctor column nobody expected the news to travel so fast.	health	surgery|doctor	they
+670	train	a new credit story appeared next to the bank column people in the neighbourhood talked about it all week someone also mentioned the humidity.	finance	credit|bank	she
+671	train	she read the article twice before replying a new surgery story appeared next to the vaccine column the report was shared with the team after lunch.	health	surgery|vaccine	she
+672	train	he said it was a long day in the city he asked whether the bank would change soon someone also mentioned the nurse.	finance	bank|dividend	he
+673	train	she read the article twice before replying she talked about the hurricane near the station.	weather	hurricane|drizzle	she
+674	train	the market and the credit were in every conversation nobody expected the news to travel so fast the local paper printed a brief update.	finance	market|credit	she
+675	train	she read the article twice before replying people in the neighbourhood talked about it all week she talked about the hurricane near the station.	weather	hurricane|snowfall	she
+676	train	a new storm story appeared next to the humidity column the report was shared with the team after lunch he mentioned it again on the radio this morning.	weather	storm|humidity	he
+677	train	they asked whether the storm would change soon nobody expected the news to travel so fast nobody expected the news to travel so fast someone also mentioned the investor.	weather	storm|hurricane	they
+678	train	the surgery and the nurse were in every conversation she mentioned it again on the radio this morning.	health	surgery|nurse	she
+679	train	nobody expected the news to travel so fast they asked whether the bank would change soon.	finance	bank|investor	they
+680	train	she asked whether the investor would change soon nobody expected the news to travel so fast someone also mentioned the nurse.	finance	investor|credit	she
+681	train	they said it was a long day in the city they talked about the hospital near the station.	health	hospital|hospital	they
+682	train	they asked whether the snowfall would change soon they read the article twice before replying.	weather	snowfall|forecast	they
+683	train	a new vaccine story appeared next to the doctor column she wrote a short note about the meeting.	health	vaccine|doctor	she
+684	train	the local paper printed a brief update she asked whether the market would change soon.	finance	market|investor	she
+685	train	people in the neighbourhood talked about it all week a new hurricane story appeared next to the humidity column people in the neighbourhood talked about it all week.	weather	hurricane|humidity	they
+686	train	he mentioned it again on the radio this morning nobody expected the news to travel so fast he asked whether the medicine would change soon.	health	medicine|nurse	he
+687	train	she read the article twice before replying she talked about the hospital near the station she wrote a short note about the meeting.	health	hospital|clinic	she
+688	train	he said it was a long day in the city a new drizzle story appeared next to the snowfall column.	weather	drizzle|snowfall	he
+689	train	the report was shared with the team after lunch he talked about the hospital near the station he wrote a short note about the meeting.	health	hospital|clinic	he
+690	train	she wrote a short note about the meeting she asked whether the snowfall would change soon someone also mentioned the loan.	weather	snowfall|storm	she
+691	train	they read the article twice before replying a new medicine story appeared next to the surgery column.	health	medicine|surgery	they
+692	train	the report was shared with the team after lunch the surgery and the surgery were in every conversation.	health	surgery|surgery	she
+693	train	the bank and the loan were in every conversation she read the article twice before replying someone also mentioned the medicine.	finance	bank|loan	she
+694	train	people in the neighbourhood talked about it all week the credit and the investor were in every conversation someone also mentioned the hurricane.	finance	credit|investor	she
+695	train	she asked whether the mortgage would change soon she wrote a short note about the meeting the report was shared with the team after lunch someone also mentioned the humidity.	finance	mortgage|market	she
+696	train	she asked whether the loan would change soon she mentioned it again on the radio this morning she mentioned it again on the radio this morning.	finance	loan|bank	she
+697	train	the report was shared with the team after lunch people in the neighbourhood talked about it all week he talked about the mortgage near the station.	finance	mortgage|credit	he
+698	train	she read the article twice before replying she talked about the medicine near the station the report was shared with the team after lunch someone also mentioned the thunder.	health	medicine|vaccine	she
+699	train	he read the article twice before replying he asked whether the clinic would change soon he mentioned it again on the radio this morning.	health	clinic|hospital	he
+700	train	a new medicine story appeared next to the clinic column the local paper printed a brief update they wrote a short note about the meeting.	health	medicine|clinic	they
+701	train	the local paper printed a brief update nobody expected the news to travel so fast he talked about the dividend near the station.	finance	dividend|stock	he
+702	train	the report was shared with the team after lunch she asked whether the storm would change soon.	weather	storm|drizzle	she
+703	train	the patient and the doctor were in every conversation they said it was a long day in the city someone also mentioned the humidity.	health	patient|doctor	they
+704	train	she wrote a short note about the meeting a new hurricane story appeared next to the snowfall column.	weather	hurricane|snowfall	she
+705	train	they talked about the patient near the station they said it was a long day in the city.	health	patient|surgery	they
+706	train	a new hurricane story appeared next to the snowfall column he said it was a long day in the city he said it was a long day in the city.	weather	hurricane|snowfall	he
+707	train	she read the article twice before replying the investor and the dividend were in every conversation nobody expected the news to travel so fast.	finance	investor|dividend	she
+708	train	people in the neighbourhood talked about it all week he read the article twice before replying a new mortgage story appeared next to the dividend column.	finance	mortgage|dividend	he
+709	train	they talked about the clinic near the station they read the article twice before replying they read the article twice before replying.	health	clinic|surgery	they
+710	train	he read the article twice before replying he said it was a long day in the city he asked whether the dividend would change soon.	finance	dividend|investor	he
+711	train	they mentioned it again on the radio this morning they wrote a short note about the meeting the storm and the rain were in every conversation.	weather	storm|rain	they
+712	train	they asked whether the storm would change soon nobody expected the news to travel so fast.	weather	storm|forecast	they
+713	train	he mentioned it again on the radio this morning the clinic and the patient were in every conversation someone also mentioned the thunder.	health	clinic|patient	he
+714	train	they talked about the loan near the station they read the article twice before replying the local paper printed a brief update someone also mentioned the humidity.	finance	loan|loan	they
+715	train	nobody expected the news to travel so fast she talked about the medicine near the station.	health	medicine|medicine	she
+716	train	they said it was a long day in the city people in the neighbourhood talked about it all week a new market story appeared next to the credit column.	finance	market|credit	they
+717	train	she read the article twice before replying she mentioned it again on the radio this morning a new forecast story appeared next to the rain column.	weather	forecast|rain	she
+718	train	a new hospital story appeared next to the surgery column they mentioned it again on the radio this morning someone also mentioned the humidity.	health	hospital|surgery	they
+719	train	a new hurricane story appeared next to the drizzle column she read the article twice before replying people in the neighbourhood talked about it all week.	weather	hurricane|drizzle	she
+720	train	nobody expected the news to travel so fast they talked about the investor near the station they wrote a short note about the meeting.	finance	investor|mortgage	they
+721	train	they wrote a short note about the meeting they talked about the clinic near the station.	health	clinic|doctor	they
+722	train	they mentioned it again on the radio this morning a new vaccine story appeared next to the vaccine column.	health	vaccine|vaccine	they
+723	train	a new mortgage story appeared next to the credit column the report was shared with the team after lunch.	finance	mortgage|credit	she
+724	train	a new drizzle story appeared next to the hurricane column they said it was a long day in the city.	weather	drizzle|hurricane	they
+725	train	the surgery and the patient were in every conversation he read the article twice before replying.	health	surgery|patient	he
+726	train	people in the neighbourhood talked about it all week she asked whether the snowfall would change soon.	weather	snowfall|forecast	she
+727	train	she talked about the nurse near the station nobody expected the news to travel so fast the local paper printed a brief update someone also mentioned the humidity.	health	nurse|hospital	she
+728	train	she wrote a short note about the meeting a new forecast story appeared next to the hurricane column.	weather	forecast|hurricane	she
+729	train	she read the article twice before replying people in the neighbourhood talked about it all week the forecast and the storm were in every conversation someone also mentioned the dividend.	weather	forecast|storm	she
+730	train	she talked about the rain near the station she wrote a short note about the meeting.	weather	rain|humidity	she
+731	train	the report was shared with the team after lunch the doctor and the doctor were in every conversation.	health	doctor|doctor	he
+732	train	he talked about the credit near the station the report was shared with the team after lunch.	finance	credit|mortgage	he
+733	train	he read the article twice before replying a new hurricane story appeared next to the snowfall column.	weather	hurricane|snowfall	he
+734	train	he said it was a long day in the city the dividend and the dividend were in every conversation people in the neighbourhood talked about it all week.	finance	dividend|dividend	he
+735	train	he wrote a short note about the meeting a new clinic story appeared next to the surgery column.	health	clinic|surgery	he
+736	train	he asked whether the doctor would change soon the local paper printed a brief update the report was shared with the team after lunch.	health	doctor|patient	he
+737	train	they said it was a long day in the city the local paper printed a brief update the stock and the investor were in every conversation someone also mentioned the doctor.	finance	stock|investor	they
+738	train	he asked whether the patient would change soon the local paper printed a brief update.	health	patient|vaccine	he
+739	train	a new bank story appeared next to the loan column the local paper printed a brief update.	finance	bank|loan	they
+740	train	the local paper printed a brief update the doctor and the hospital were in every conversation.	health	doctor|hospital	they
+741	train	he talked about the patient near the station the local paper printed a brief update.	health	patient|clinic	he
+742	train	they mentioned it again on the radio this morning the patient and the clinic were in every conversation.	health	patient|clinic	they
+743	train	the local paper printed a brief update nobody expected the news to travel so fast a new dividend story appeared next to the investor column someone also mentioned the hurricane.	finance	dividend|investor	they
+744	train	he wrote a short note about the meeting he asked whether the hurricane would change soon.	weather	hurricane|rain	he
+745	train	she talked about the hurricane near the station she mentioned it again on the radio this morning.	weather	hurricane|thunder	she
+746	train	people in the neighbourhood talked about it all week a new rain story appeared next to the storm column.	weather	rain|storm	they
+747	train	the vaccine and the patient were in every conversation she read the article twice before replying.	health	vaccine|patient	she
+748	train	a new hurricane story appeared next to the rain column the local paper printed a brief update.	weather	hurricane|rain	he
+749	train	he mentioned it again on the radio this morning the snowfall and the hurricane were in every conversation.	weather	snowfall|hurricane	he
+750	train	they read the article twice before replying a new humidity story appeared next to the storm column they read the article twice before replying someone also mentioned the vaccine.	weather	humidity|storm	they
+751	train	he mentioned it again on the radio this morning he talked about the credit near the station.	finance	credit|market	he
+752	train	they talked about the nurse near the station they mentioned it again on the radio this morning.	health	nurse|doctor	they
+753	train	she wrote a short note about the meeting she said it was a long day in the city she talked about the dividend near the station.	finance	dividend|mortgage	she
+754	train	she mentioned it again on the radio this morning nobody expected the news to travel so fast she talked about the dividend near the station someone also mentioned the medicine.	finance	dividend|mortgage	she
+755	train	he asked whether the market would change soon the local paper printed a brief update.	finance	market|dividend	he
+756	train	people in the neighbourhood talked about it all week she asked whether the clinic would change soon she wrote a short note about the meeting.	health	clinic|hospital	she
+757	train	he said it was a long day in the city nobody expected the news to travel so fast the humidity and the forecast were in every conversation someone also mentioned the patient.	weather	humidity|forecast	he
+758	train	a new thunder story appeared next to the rain column she read the article twice before replying.	weather	thunder|rain	she
+759	train	a new mortgage story appeared next to the mortgage column she mentioned it again on the radio this morning.	finance	mortgage|mortgage	she
+760	train	they read the article twice before replying they wrote a short note about the meeting they asked whether the vaccine would change soon.	health	vaccine|hospital	they
+761	train	they wrote a short note about the meeting the rain and the hurricane were in every conversation people in the neighbourhood talked about it all week.	weather	rain|hurricane	they
+762	train	he asked whether the patient would change soon he mentioned it again on the radio this morning the local paper printed a brief update.	health	patient|patient	he
+763	train	the doctor and the hospital were in every conversation nobody expected the news to travel so fast.	health	doctor|hospital	she
+764	train	people in the neighbourhood talked about it all week the humidity and the snowfall were in every conversation.	weather	humidity|snowfall	they
+765	train	he asked whether the humidity would change soon he read the article twice before replying someone also mentioned the vaccine.	weather	humidity|hurricane	he
+766	train	a new credit story appeared next to the market column he read the article twice before replying people in the neighbourhood talked about it all week.	finance	credit|market	he
+767	train	the report was shared with the team after lunch the local paper printed a brief update she asked whether the credit would change soon.	finance	credit|investor	she
+768	train	the report was shared with the team after lunch people in the neighbourhood talked about it all week a new hurricane story appeared next to the hurricane column.	weather	hurricane|hurricane	he
+769	train	she mentioned it again on the radio this morning the credit and the stock were in every conversation nobody expected the news to travel so fast someone also mentioned the hurricane.	finance	credit|stock	she
+770	train	the bank and the mortgage were in every conversation the report was shared with the team after lunch.	finance	bank|mortgage	he
+771	train	he said it was a long day in the city he mentioned it again on the radio this morning the patient and the doctor were in every conversation.	health	patient|doctor	he
+772	train	he wrote a short note about the meeting the local paper printed a brief update the bank and the stock were in every conversation someone also mentioned the drizzle.	finance	bank|stock	he
+773	train	the local paper printed a brief update people in the neighbourhood talked about it all week she asked whether the thunder would change soon.	weather	thunder|humidity	she
+774	train	a new forecast story appeared next to the forecast column she read the article twice before replying she said it was a long day in the city.	weather	forecast|forecast	she
+775	train	the storm and the storm were in every conversation people in the neighbourhood talked about it all week the report was shared with the team after lunch.	weather	storm|storm	she
+776	train	people in the neighbourhood talked about it all week he asked whether the stock would change soon he wrote a short note about the meeting.	finance	stock|market	he
+777	train	nobody expected the news to travel so fast the local paper printed a brief update the investor and the mortgage were in every conversation.	finance	investor|mortgage	he
+778	train	she read the article twice before replying she talked about the clinic near the station she said it was a long day in the city.	health	clinic|surgery	she
+779	train	she mentioned it again on the radio this morning people in the neighbourhood talked about it all week she talked about the mortgage near the station.	finance	mortgage|loan	she
+780	train	he talked about the vaccine near the station people in the neighbourhood talked about it all week.	health	vaccine|patient	he
+781	train	nobody expected the news to travel so fast nobody expected the news to travel so fast the dividend and the credit were in every conversation.	finance	dividend|credit	they
+782	train	they read the article twice before replying the drizzle and the snowfall were in every conversation they said it was a long day in the city.	weather	drizzle|snowfall	they
+783	train	nobody expected the news to travel so fast the doctor and the vaccine were in every conversation.	health	doctor|vaccine	they
+784	train	they read the article twice before replying nobody expected the news to travel so fast the rain and the hurricane were in every conversation.	weather	rain|hurricane	they
+785	train	people in the neighbourhood talked about it all week they talked about the patient near the station they read the article twice before replying.	health	patient|clinic	they
+786	train	she read the article twice before replying she asked whether the surgery would change soon.	health	surgery|vaccine	she
+787	train	she mentioned it again on the radio this morning she asked whether the dividend would change soon the report was shared with the team after lunch.	finance	dividend|dividend	she
+788	train	a new surgery story appeared next to the hospital column she wrote a short note about the meeting she read the article twice before replying.	health	surgery|hospital	she
+789	train	she asked whether the rain would change soon people in the neighbourhood talked about it all week nobody expected the news to travel so fast.	weather	rain|storm	she
+790	train	a new investor story appeared next to the dividend column they wrote a short note about the meeting they read the article twice before replying.	finance	investor|dividend	they
+791	train	she mentioned it again on the radio this morning nobody expected the news to travel so fast a new vaccine story appeared next to the medicine column.	health	vaccine|medicine	she
+792	train	they wrote a short note about the meeting they asked whether the rain would change soon they wrote a short note about the meeting.	weather	rain|forecast	they
+793	train	she said it was a long day in the city she talked about the storm near the station.	weather	storm|storm	she
+794	train	she asked whether the market would change soon she read the article twice before replying she said it was a long day in the city.	finance	market|bank	she
+795	train	they said it was a long day in the city they asked whether the surgery would change soon.	health	surgery|medicine	they
+796	train	nobody expected the news to travel so fast the surgery and the surgery were in every conversation she wrote a short note about the meeting.	health	surgery|surgery	she
+797	train	people in the neighbourhood talked about it all week the storm and the storm were in every conversation.	weather	storm|storm	they
+798	train	she said it was a long day in the city the vaccine and the medicine were in every conversation.	health	vaccine|medicine	she
+799	train	nobody expected the news to travel so fast the credit and the investor were in every conversation the report was shared with the team after lunch.	finance	credit|investor	he
+800	test	he wrote a short note about the meeting he read the article twice before replying he asked whether the drizzle would change soon.	weather	drizzle|forecast	he
+801	test	she read the article twice before replying she talked about the vaccine near the station she read the article twice before replying.	health	vaccine|medicine	she
+802	test	she talked about the dividend near the station people in the neighbourhood talked about it all week.	finance	dividend|investor	she
+803	test	the local paper printed a brief update they talked about the credit near the station.	finance	credit|dividend	they
+804	test	a new thunder story appeared next to the snowfall column nobody expected the news to travel so fast.	weather	thunder|snowfall	she
+805	test	she asked whether the medicine would change soon the report was shared with the team after lunch.	health	medicine|patient	she
+806	test	she said it was a long day in the city she asked whether the investor would change soon she said it was a long day in the city.	finance	investor|loan	she
+807	test	he asked whether the rain would change soon he wrote a short note about the meeting.	weather	rain|hurricane	he
+808	test	he wrote a short note about the meeting he asked whether the surgery would change soon the local paper printed a brief update.	health	surgery|vaccine	he
+809	test	he wrote a short note about the meeting the loan and the market were in every conversation.	finance	loan|market	he
+810	test	a new dividend story appeared next to the dividend column nobody expected the news to travel so fast.	finance	dividend|dividend	they
+811	test	people in the neighbourhood talked about it all week they asked whether the investor would change soon people in the neighbourhood talked about it all week.	finance	investor|investor	they
+812	test	a new humidity story appeared next to the snowfall column he wrote a short note about the meeting he said it was a long day in the city.	weather	humidity|snowfall	he
+813	test	they talked about the loan near the station the report was shared with the team after lunch.	finance	loan|investor	they
+814	test	people in the neighbourhood talked about it all week the doctor and the hospital were in every conversation.	health	doctor|hospital	she
+815	test	the loan and the stock were in every conversation people in the neighbourhood talked about it all week people in the neighbourhood talked about it all week.	finance	loan|stock	she
+816	test	he talked about the investor near the station he read the article twice before replying.	finance	investor|stock	he
+817	test	the local paper printed a brief update the nurse and the patient were in every conversation.	health	nurse|patient	she
+818	test	a new snowfall story appeared next to the hurricane column nobody expected the news to travel so fast.	weather	snowfall|hurricane	they
+819	test	they mentioned it again on the radio this morning they said it was a long day in the city a new patient story appeared next to the doctor column.	health	patient|doctor	they
+820	test	a new doctor story appeared next to the clinic column the local paper printed a brief update the local paper printed a brief update.	health	doctor|clinic	they
+821	test	they talked about the forecast near the station they read the article twice before replying they wrote a short note about the meeting.	weather	forecast|humidity	they
+822	test	she asked whether the dividend would change soon she wrote a short note about the meeting the local paper printed a brief update.	finance	dividend|loan	she
+823	test	they said it was a long day in the city a new surgery story appeared next to the hospital column.	health	surgery|hospital	they
+824	test	people in the neighbourhood talked about it all week a new hurricane story appeared next to the hurricane column.	weather	hurricane|hurricane	they
+825	test	the loan and the bank were in every conversation the local paper printed a brief update someone also mentioned the clinic.	finance	loan|bank	she
+826	test	the report was shared with the team after lunch a new bank story appeared next to the stock column nobody expected the news to travel so fast.	finance	bank|stock	she
+827	test	the vaccine and the hospital were in every conversation nobody expected the news to travel so fast someone also mentioned the storm.	health	vaccine|hospital	she
+828	test	people in the neighbourhood talked about it all week the dividend and the stock were in every conversation people in the neighbourhood talked about it all week.	finance	dividend|stock	he
+829	test	the drizzle and the forecast were in every conversation they said it was a long day in the city.	weather	drizzle|forecast	they
+830	test	they read the article twice before replying a new snowfall story appeared next to the drizzle column someone also mentioned the investor.	weather	snowfall|drizzle	they
+831	test	she mentioned it again on the radio this morning she talked about the stock near the station.	finance	stock|bank	she
+832	test	he talked about the forecast near the station nobody expected the news to travel so fast.	weather	forecast|thunder	he
+833	test	the vaccine and the surgery were in every conversation the report was shared with the team after lunch people in the neighbourhood talked about it all week.	health	vaccine|surgery	she
+834	test	a new vaccine story appeared next to the doctor column she read the article twice before replying.	health	vaccine|doctor	she
+835	test	they wrote a short note about the meeting nobody expected the news to travel so fast they talked about the dividend near the station someone also mentioned the rain.	finance	dividend|mortgage	they
+836	test	the mortgage and the market were in every conversation she said it was a long day in the city she mentioned it again on the radio this morning.	finance	mortgage|market	she
+837	test	she read the article twice before replying a new rain story appeared next to the rain column.	weather	rain|rain	she
+838	test	she read the article twice before replying she asked whether the loan would change soon she said it was a long day in the city.	finance	loan|market	she
+839	test	the report was shared with the team after lunch he read the article twice before replying a new drizzle story appeared next to the rain column.	weather	drizzle|rain	he
+840	test	they asked whether the medicine would change soon they wrote a short note about the meeting.	health	medicine|hospital	they
+841	test	the report was shared with the team after lunch she talked about the storm near the station she wrote a short note about the meeting someone also mentioned the medicine.	weather	storm|humidity	she
+842	test	she mentioned it again on the radio this morning she talked about the hurricane near the station nobody expected the news to travel so fast.	weather	hurricane|storm	she
+843	test	he said it was a long day in the city he talked about the investor near the station someone also mentioned the forecast.	finance	investor|market	he
+844	test	she mentioned it again on the radio this morning the surgery and the doctor were in every conversation.	health	surgery|doctor	she
+845	test	they said it was a long day in the city they talked about the vaccine near the station.	health	vaccine|doctor	they
+846	test	he mentioned it again on the radio this morning he talked about the doctor near the station.	health	doctor|medicine	he
+847	test	she read the article twice before replying she talked about the credit near the station.	finance	credit|credit	she
+848	test	the report was shared with the team after lunch a new loan story appeared next to the stock column.	finance	loan|stock	she
+849	test	they asked whether the thunder would change soon they mentioned it again on the radio this morning someone also mentioned the clinic.	weather	thunder|hurricane	they
+850	test	the report was shared with the team after lunch they asked whether the bank would change soon.	finance	bank|investor	they
+851	test	a new hurricane story appeared next to the snowfall column the local paper printed a brief update the report was shared with the team after lunch.	weather	hurricane|snowfall	she
+852	test	she wrote a short note about the meeting the medicine and the clinic were in every conversation nobody expected the news to travel so fast.	health	medicine|clinic	she
+853	test	the bank and the credit were in every conversation he wrote a short note about the meeting he wrote a short note about the meeting.	finance	bank|credit	he
+854	test	she asked whether the humidity would change soon she mentioned it again on the radio this morning the local paper printed a brief update.	weather	humidity|drizzle	she
+855	test	people in the neighbourhood talked about it all week they asked whether the market would change soon the local paper printed a brief update.	finance	market|mortgage	they
+856	test	they talked about the mortgage near the station they wrote a short note about the meeting someone also mentioned the hurricane.	finance	mortgage|mortgage	they
+857	test	she read the article twice before replying the market and the dividend were in every conversation she read the article twice before replying.	finance	market|dividend	she
+858	test	nobody expected the news to travel so fast a new investor story appeared next to the credit column people in the neighbourhood talked about it all week.	finance	investor|credit	she
+859	test	he talked about the forecast near the station the local paper printed a brief update he said it was a long day in the city.	weather	forecast|hurricane	he
+860	test	nobody expected the news to travel so fast the report was shared with the team after lunch the vaccine and the doctor were in every conversation.	health	vaccine|doctor	they
+861	test	nobody expected the news to travel so fast the report was shared with the team after lunch the forecast and the thunder were in every conversation.	weather	forecast|thunder	they
+862	test	nobody expected the news to travel so fast she asked whether the storm would change soon.	weather	storm|thunder	she
+863	test	they talked about the loan near the station the local paper printed a brief update the report was shared with the team after lunch someone also mentioned the snowfall.	finance	loan|investor	they
+864	test	the report was shared with the team after lunch the medicine and the nurse were in every conversation he mentioned it again on the radio this morning.	health	medicine|nurse	he
+865	test	he mentioned it again on the radio this morning he talked about the credit near the station.	finance	credit|loan	he
+866	test	the report was shared with the team after lunch the local paper printed a brief update she asked whether the hospital would change soon.	health	hospital|clinic	she
+867	test	they mentioned it again on the radio this morning a new doctor story appeared next to the nurse column the local paper printed a brief update.	health	doctor|nurse	they
+868	test	he talked about the hurricane near the station nobody expected the news to travel so fast he wrote a short note about the meeting.	weather	hurricane|humidity	he
+869	test	she asked whether the humidity would change soon the report was shared with the team after lunch she read the article twice before replying.	weather	humidity|humidity	she
+870	test	she said it was a long day in the city she read the article twice before replying the credit and the loan were in every conversation someone also mentioned the medicine.	finance	credit|loan	she
+871	test	she mentioned it again on the radio this morning a new medicine story appeared next to the patient column.	health	medicine|patient	she
+872	test	nobody expected the news to travel so fast they asked whether the bank would change soon someone also mentioned the nurse.	finance	bank|loan	they
+873	test	he read the article twice before replying he asked whether the clinic would change soon.	health	clinic|nurse	he
+874	test	they talked about the market near the station they read the article twice before replying.	finance	market|dividend	they
+875	test	they talked about the vaccine near the station they read the article twice before replying.	health	vaccine|hospital	they
+876	test	people in the neighbourhood talked about it all week he mentioned it again on the radio this morning the thunder and the thunder were in every conversation.	weather	thunder|thunder	he
+877	test	the report was shared with the team after lunch the report was shared with the team after lunch the investor and the bank were in every conversation.	finance	investor|bank	he
+878	test	he wrote a short note about the meeting he mentioned it again on the radio this morning he asked whether the rain would change soon someone also mentioned the nurse.	weather	rain|rain	he
+879	test	the local paper printed a brief update the credit and the market were in every conversation.	finance	credit|market	she
+880	test	he talked about the mortgage near the station he wrote a short note about the meeting the report was shared with the team after lunch.	finance	mortgage|loan	he
+881	test	he talked about the thunder near the station he mentioned it again on the radio this morning.	weather	thunder|forecast	he
+882	test	a new medicine story appeared next to the patient column the local paper printed a brief update someone also mentioned the drizzle.	health	medicine|patient	he
+883	test	a new clinic story appeared next to the medicine column he read the article twice before replying.	health	clinic|medicine	he
+884	test	they talked about the bank near the station they read the article twice before replying.	finance	bank|loan	they
+885	test	she said it was a long day in the city she talked about the clinic near the station she mentioned it again on the radio this morning.	health	clinic|hospital	she
+886	test	they read the article twice before replying the local paper printed a brief update the bank and the stock were in every conversation.	finance	bank|stock	they
+887	test	she read the article twice before replying a new forecast story appeared next to the storm column.	weather	forecast|storm	she
+888	test	she talked about the rain near the station she read the article twice before replying she wrote a short note about the meeting.	weather	rain|rain	she
+889	test	she talked about the nurse near the station she mentioned it again on the radio this morning someone also mentioned the credit.	health	nurse|vaccine	she
+890	test	they talked about the humidity near the station they read the article twice before replying someone also mentioned the surgery.	weather	humidity|rain	they
+891	test	the report was shared with the team after lunch he talked about the surgery near the station he read the article twice before replying someone also mentioned the snowfall.	health	surgery|patient	he
+892	test	they wrote a short note about the meeting a new surgery story appeared next to the vaccine column they wrote a short note about the meeting.	health	surgery|vaccine	they
+893	test	she mentioned it again on the radio this morning she said it was a long day in the city a new market story appeared next to the credit column.	finance	market|credit	she
+894	test	the rain and the drizzle were in every conversation nobody expected the news to travel so fast she wrote a short note about the meeting.	weather	rain|drizzle	she
+895	test	the local paper printed a brief update the clinic and the nurse were in every conversation nobody expected the news to travel so fast.	health	clinic|nurse	she
+896	test	he said it was a long day in the city the report was shared with the team after lunch a new loan story appeared next to the loan column.	finance	loan|loan	he
+897	test	they mentioned it again on the radio this morning the report was shared with the team after lunch they asked whether the vaccine would change soon.	health	vaccine|clinic	they
+898	test	the rain and the storm were in every conversation the local paper printed a brief update.	weather	rain|storm	they
+899	test	she read the article twice before replying she asked whether the rain would change soon someone also mentioned the vaccine.	weather	rain|humidity	she
+900	test	they wrote a short note about the meeting the market and the stock were in every conversation.	finance	market|stock	they
+901	test	she mentioned it again on the radio this morning she talked about the patient near the station.	health	patient|hospital	she
+902	test	they wrote a short note about the meeting a new dividend story appeared next to the mortgage column.	finance	dividend|mortgage	they
+903	test	the dividend and the credit were in every conversation the local paper printed a brief update.	finance	dividend|credit	they
+904	test	people in the neighbourhood talked about it all week the report was shared with the team after lunch the investor and the dividend were in every conversation.	finance	investor|dividend	she
+905	test	a new doctor story appeared next to the doctor column they mentioned it again on the radio this morning they said it was a long day in the city.	health	doctor|doctor	they
+906	test	she talked about the market near the station people in the neighbourhood talked about it all week she read the article twice before replying.	finance	market|loan	she
+907	test	people in the neighbourhood talked about it all week they talked about the forecast near the station.	weather	forecast|drizzle	they
+908	test	a new forecast story appeared next to the drizzle column the report was shared with the team after lunch.	weather	forecast|drizzle	he
+909	test	he read the article twice before replying a new vaccine story appeared next to the hospital column.	health	vaccine|hospital	he
+910	test	a new medicine story appeared next to the medicine column he read the article twice before replying.	health	medicine|medicine	he
+911	test	the local paper printed a brief update a new vaccine story appeared next to the nurse column.	health	vaccine|nurse	they
+912	test	he wrote a short note about the meeting a new loan story appeared next to the dividend column.	finance	loan|dividend	he
+913	test	a new credit story appeared next to the stock column she mentioned it again on the radio this morning people in the neighbourhood talked about it all week.	finance	credit|stock	she
+914	test	people in the neighbourhood talked about it all week nobody expected the news to travel so fast she asked whether the medicine would change soon.	health	medicine|clinic	she
+915	test	people in the neighbourhood talked about it all week she asked whether the thunder would change soon.	weather	thunder|drizzle	she
+916	test	they read the article twice before replying a new market story appeared next to the bank column nobody expected the news to travel so fast.	finance	market|bank	they
+917	test	the report was shared with the team after lunch the nurse and the nurse were in every conversation he mentioned it again on the radio this morning.	health	nurse|nurse	he
+918	test	they said it was a long day in the city people in the neighbourhood talked about it all week the market and the market were in every conversation.	finance	market|market	they
+919	test	he talked about the credit near the station the local paper printed a brief update.	finance	credit|market	he
+920	test	he mentioned it again on the radio this morning a new patient story appeared next to the clinic column.	health	patient|clinic	he
+921	test	people in the neighbourhood talked about it all week the report was shared with the team after lunch they talked about the market near the station.	finance	market|mortgage	they
+922	test	she read the article twice before replying the local paper printed a brief update a new mortgage story appeared next to the bank column someone also mentioned the hospital.	finance	mortgage|bank	she
+923	test	the local paper printed a brief update he wrote a short note about the meeting he talked about the thunder near the station.	weather	thunder|humidity	he
+924	test	people in the neighbourhood talked about it all week he said it was a long day in the city he talked about the market near the station.	finance	market|loan	he
+925	test	the report was shared with the team after lunch a new hurricane story appeared next to the humidity column.	weather	hurricane|humidity	he
+926	test	a new hurricane story appeared next to the snowfall column she mentioned it again on the radio this morning.	weather	hurricane|snowfall	she
+927	test	the medicine and the vaccine were in every conversation the report was shared with the team after lunch they wrote a short note about the meeting.	health	medicine|vaccine	they
+928	test	he wrote a short note about the meeting a new credit story appeared next to the mortgage column he read the article twice before replying.	finance	credit|mortgage	he
+929	test	she said it was a long day in the city she asked whether the rain would change soon.	weather	rain|forecast	she
+930	test	he read the article twice before replying he asked whether the mortgage would change soon the local paper printed a brief update.	finance	mortgage|loan	he
+931	test	the surgery and the clinic were in every conversation people in the neighbourhood talked about it all week she wrote a short note about the meeting.	health	surgery|clinic	she
+932	test	the report was shared with the team after lunch the drizzle and the snowfall were in every conversation the local paper printed a brief update.	weather	drizzle|snowfall	they
+933	test	the local paper printed a brief update the local paper printed a brief update they asked whether the vaccine would change soon.	health	vaccine|clinic	they
+934	test	he said it was a long day in the city people in the neighbourhood talked about it all week he talked about the mortgage near the station.	finance	mortgage|dividend	he
+935	test	she wrote a short note about the meeting she asked whether the dividend would change soon.	finance	dividend|stock	she
+936	test	the local paper printed a brief update he asked whether the clinic would change soon someone also mentioned the rain.	health	clinic|surgery	he
+937	test	the local paper printed a brief update they asked whether the dividend would change soon.	finance	dividend|credit	they
+938	test	they asked whether the surgery would change soon the local paper printed a brief update people in the neighbourhood talked about it all week.	health	surgery|doctor	they
+939	test	people in the neighbourhood talked about it all week they talked about the clinic near the station.	health	clinic|clinic	they
+940	test	a new vaccine story appeared next to the doctor column the local paper printed a brief update someone also mentioned the bank.	health	vaccine|doctor	they
+941	test	a new drizzle story appeared next to the drizzle column nobody expected the news to travel so fast the local paper printed a brief update.	weather	drizzle|drizzle	they
+942	test	he talked about the loan near the station nobody expected the news to travel so fast.	finance	loan|loan	he
+943	test	they talked about the mortgage near the station nobody expected the news to travel so fast.	finance	mortgage|dividend	they
+944	test	she read the article twice before replying she talked about the doctor near the station.	health	doctor|medicine	she
+945	test	a new dividend story appeared next to the loan column people in the neighbourhood talked about it all week.	finance	dividend|loan	they
+946	test	he said it was a long day in the city nobody expected the news to travel so fast the drizzle and the drizzle were in every conversation.	weather	drizzle|drizzle	he
+947	test	the report was shared with the team after lunch a new dividend story appeared next to the loan column someone also mentioned the clinic.	finance	dividend|loan	he
+948	test	she talked about the thunder near the station she said it was a long day in the city.	weather	thunder|storm	she
+949	test	she read the article twice before replying nobody expected the news to travel so fast a new clinic story appeared next to the hospital column.	health	clinic|hospital	she
+950	test	nobody expected the news to travel so fast a new humidity story appeared next to the forecast column the local paper printed a brief update.	weather	humidity|forecast	she
+951	test	they read the article twice before replying they talked about the nurse near the station.	health	nurse|hospital	they
+952	test	nobody expected the news to travel so fast a new hospital story appeared next to the clinic column.	health	hospital|clinic	they
+953	test	he said it was a long day in the city a new patient story appeared next to the vaccine column the local paper printed a brief update.	health	patient|vaccine	he
+954	test	a new dividend story appeared next to the dividend column the local paper printed a brief update.	finance	dividend|dividend	they
+955	test	she talked about the storm near the station she read the article twice before replying she said it was a long day in the city.	weather	storm|storm	she
+956	test	she asked whether the snowfall would change soon she mentioned it again on the radio this morning.	weather	snowfall|humidity	she
+957	test	they asked whether the surgery would change soon the report was shared with the team after lunch nobody expected the news to travel so fast.	health	surgery|clinic	they
+958	test	the loan and the bank were in every conversation people in the neighbourhood talked about it all week they said it was a long day in the city.	finance	loan|bank	they
+959	test	she mentioned it again on the radio this morning she asked whether the humidity would change soon she wrote a short note about the meeting.	weather	humidity|thunder	she
+960	test	the local paper printed a brief update he read the article twice before replying he asked whether the hospital would change soon.	health	hospital|patient	he
+961	test	she talked about the hospital near the station she read the article twice before replying.	health	hospital|patient	she
+962	test	the snowfall and the hurricane were in every conversation the report was shared with the team after lunch the report was shared with the team after lunch.	weather	snowfall|hurricane	he
+963	test	she talked about the market near the station nobody expected the news to travel so fast nobody expected the news to travel so fast.	finance	market|stock	she
+964	test	a new forecast story appeared next to the thunder column the report was shared with the team after lunch.	weather	forecast|thunder	she
+965	test	he read the article twice before replying a new thunder story appeared next to the rain column nobody expected the news to travel so fast.	weather	thunder|rain	he
+966	test	he said it was a long day in the city a new credit story appeared next to the mortgage column the report was shared with the team after lunch someone also mentioned the surgery.	finance	credit|mortgage	he
+967	test	they asked whether the snowfall would change soon nobody expected the news to travel so fast.	weather	snowfall|humidity	they
+968	test	the market and the bank were in every conversation he read the article twice before replying he read the article twice before replying.	finance	market|bank	he
+969	test	she wrote a short note about the meeting she asked whether the dividend would change soon.	finance	dividend|investor	she
+970	test	he wrote a short note about the meeting he asked whether the snowfall would change soon.	weather	snowfall|forecast	he
+971	test	he said it was a long day in the city he asked whether the thunder would change soon.	weather	thunder|snowfall	he
+972	test	the local paper printed a brief update they talked about the vaccine near the station.	health	vaccine|hospital	they
+973	test	she mentioned it again on the radio this morning she talked about the thunder near the station.	weather	thunder|thunder	she
+974	test	people in the neighbourhood talked about it all week he talked about the medicine near the station people in the neighbourhood talked about it all week.	health	medicine|doctor	he
+975	test	she wrote a short note about the meeting a new bank story appeared next to the credit column.	finance	bank|credit	she
+976	test	they talked about the drizzle near the station they said it was a long day in the city they wrote a short note about the meeting.	weather	drizzle|rain	they
+977	test	a new patient story appeared next to the hospital column people in the neighbourhood talked about it all week they wrote a short note about the meeting someone also mentioned the credit.	health	patient|hospital	they
+978	test	they asked whether the nurse would change soon the report was shared with the team after lunch the report was shared with the team after lunch.	health	nurse|doctor	they
+979	test	people in the neighbourhood talked about it all week a new surgery story appeared next to the medicine column she wrote a short note about the meeting someone also mentioned the stock.	health	surgery|medicine	she
+980	test	they wrote a short note about the meeting the local paper printed a brief update the hurricane and the forecast were in every conversation.	weather	hurricane|forecast	they
+981	test	she talked about the medicine near the station she read the article twice before replying.	health	medicine|vaccine	she
+982	test	people in the neighbourhood talked about it all week he talked about the snowfall near the station.	weather	snowfall|storm	he
+983	test	she asked whether the investor would change soon she wrote a short note about the meeting she read the article twice before replying someone also mentioned the patient.	finance	investor|credit	she
+984	test	they said it was a long day in the city the medicine and the doctor were in every conversation.	health	medicine|doctor	they
+985	test	she wrote a short note about the meeting people in the neighbourhood talked about it all week she asked whether the hospital would change soon someone also mentioned the market.	health	hospital|surgery	she
+986	test	she said it was a long day in the city she read the article twice before replying a new vaccine story appeared next to the clinic column.	health	vaccine|clinic	she
+987	test	nobody expected the news to travel so fast they wrote a short note about the meeting they talked about the doctor near the station.	health	doctor|doctor	they
+988	test	people in the neighbourhood talked about it all week they talked about the bank near the station.	finance	bank|dividend	they
+989	test	he talked about the thunder near the station he mentioned it again on the radio this morning he wrote a short note about the meeting.	weather	thunder|thunder	he
+990	test	the clinic and the surgery were in every conversation they wrote a short note about the meeting.	health	clinic|surgery	they
+991	test	they asked whether the market would change soon people in the neighbourhood talked about it all week.	finance	market|stock	they
+992	test	she mentioned it again on the radio this morning she asked whether the clinic would change soon.	health	clinic|hospital	she
+993	test	they talked about the investor near the station they read the article twice before replying.	finance	investor|credit	they
+994	test	they talked about the mortgage near the station people in the neighbourhood talked about it all week.	finance	mortgage|market	they
+995	test	people in the neighbourhood talked about it all week he said it was a long day in the city a new surgery story appeared next to the hospital column.	health	surgery|hospital	he
+996	test	she talked about the market near the station she read the article twice before replying.	finance	market|bank	she
+997	test	a new dividend story appeared next to the bank column nobody expected the news to travel so fast someone also mentioned the vaccine.	finance	dividend|bank	she
+998	test	she asked whether the snowfall would change soon she wrote a short note about the meeting.	weather	snowfall|rain	she
+999	test	a new credit story appeared next to the credit column people in the neighbourhood talked about it all week someone also mentioned the clinic.	finance	credit|credit	she
+1000	test	they talked about the vaccine near the station they wrote a short note about the meeting they said it was a long day in the city.	health	vaccine|surgery	they
+1001	test	the report was shared with the team after lunch the vaccine and the patient were in every conversation someone also mentioned the mortgage.	health	vaccine|patient	he
+1002	test	the report was shared with the team after lunch the loan and the mortgage were in every conversation they wrote a short note about the meeting.	finance	loan|mortgage	they
+1003	test	she talked about the patient near the station the local paper printed a brief update the local paper printed a brief update.	health	patient|surgery	she
+1004	test	the report was shared with the team after lunch she asked whether the dividend would change soon.	finance	dividend|investor	she
+1005	test	they asked whether the patient would change soon the local paper printed a brief update someone also mentioned the loan.	health	patient|vaccine	they
+1006	test	nobody expected the news to travel so fast the local paper printed a brief update he asked whether the drizzle would change soon.	weather	drizzle|storm	he
+1007	test	nobody expected the news to travel so fast the local paper printed a brief update they talked about the thunder near the station.	weather	thunder|forecast	they
+1008	test	they talked about the surgery near the station they wrote a short note about the meeting.	health	surgery|vaccine	they
+1009	test	he said it was a long day in the city he talked about the rain near the station.	weather	rain|thunder	he
+1010	test	they asked whether the clinic would change soon they said it was a long day in the city.	health	clinic|clinic	they
+1011	test	he talked about the vaccine near the station he read the article twice before replying someone also mentioned the credit.	health	vaccine|vaccine	he
+1012	test	they talked about the market near the station the report was shared with the team after lunch.	finance	market|investor	they
+1013	test	they talked about the doctor near the station they wrote a short note about the meeting.	health	doctor|doctor	they
+1014	test	people in the neighbourhood talked about it all week the humidity and the forecast were in every conversation.	weather	humidity|forecast	she
+1015	test	people in the neighbourhood talked about it all week she asked whether the storm would change soon the report was shared with the team after lunch.	weather	storm|snowfall	she
+1016	test	the report was shared with the team after lunch they wrote a short note about the meeting they talked about the mortgage near the station.	finance	mortgage|mortgage	they
+1017	test	she wrote a short note about the meeting the rain and the snowfall were in every conversation.	weather	rain|snowfall	she
+1018	test	the doctor and the surgery were in every conversation they wrote a short note about the meeting.	health	doctor|surgery	they
+1019	test	she wrote a short note about the meeting she talked about the rain near the station she wrote a short note about the meeting someone also mentioned the vaccine.	weather	rain|storm	she
+1020	test	a new market story appeared next to the stock column people in the neighbourhood talked about it all week someone also mentioned the forecast.	finance	market|stock	he
+1021	test	the report was shared with the team after lunch he asked whether the clinic would change soon.	health	clinic|hospital	he
+1022	test	he asked whether the forecast would change soon he wrote a short note about the meeting.	weather	forecast|drizzle	he
+1023	test	they mentioned it again on the radio this morning the report was shared with the team after lunch they talked about the stock near the station.	finance	stock|dividend	they
+1024	test	she asked whether the thunder would change soon nobody expected the news to travel so fast.	weather	thunder|hurricane	she
+1025	test	nobody expected the news to travel so fast they asked whether the surgery would change soon.	health	surgery|hospital	they
+1026	test	he asked whether the vaccine would change soon he said it was a long day in the city someone also mentioned the mortgage.	health	vaccine|doctor	he
+1027	test	he wrote a short note about the meeting the report was shared with the team after lunch he asked whether the credit would change soon.	finance	credit|bank	he
+1028	test	they asked whether the humidity would change soon the report was shared with the team after lunch.	weather	humidity|snowfall	they
+1029	test	the local paper printed a brief update the local paper printed a brief update the mortgage and the investor were in every conversation.	finance	mortgage|investor	she
+1030	test	she asked whether the snowfall would change soon the report was shared with the team after lunch.	weather	snowfall|humidity	she
+1031	test	he asked whether the bank would change soon people in the neighbourhood talked about it all week.	finance	bank|mortgage	he
+1032	test	the report was shared with the team after lunch she talked about the bank near the station people in the neighbourhood talked about it all week.	finance	bank|credit	she
+1033	test	people in the neighbourhood talked about it all week the local paper printed a brief update he talked about the dividend near the station.	finance	dividend|stock	he
+1034	test	he asked whether the investor would change soon he mentioned it again on the radio this morning.	finance	investor|dividend	he
+1035	test	the market and the investor were in every conversation he mentioned it again on the radio this morning someone also mentioned the hurricane.	finance	market|investor	he
+1036	test	they talked about the thunder near the station they said it was a long day in the city.	weather	thunder|thunder	they
+1037	test	she read the article twice before replying she asked whether the doctor would change soon.	health	doctor|patient	she
+1038	test	she read the article twice before replying she wrote a short note about the meeting she asked whether the hospital would change soon.	health	hospital|vaccine	she
+1039	test	she talked about the investor near the station she said it was a long day in the city.	finance	investor|mortgage	she
+1040	test	the report was shared with the team after lunch a new humidity story appeared next to the rain column.	weather	humidity|rain	he
+1041	test	nobody expected the news to travel so fast a new patient story appeared next to the patient column the local paper printed a brief update.	health	patient|patient	she
+1042	test	he asked whether the doctor would change soon he read the article twice before replying.	health	doctor|doctor	he
+1043	test	she mentioned it again on the radio this morning she asked whether the market would change soon.	finance	market|mortgage	she
+1044	test	nobody expected the news to travel so fast he asked whether the storm would change soon.	weather	storm|storm	he
+1045	test	the snowfall and the storm were in every conversation she wrote a short note about the meeting.	weather	snowfall|storm	she
+1046	test	the hospital and the hospital were in every conversation nobody expected the news to travel so fast he read the article twice before replying someone also mentioned the thunder.	health	hospital|hospital	he
+1047	test	they read the article twice before replying a new stock story appeared next to the bank column.	finance	stock|bank	they
+1048	test	the local paper printed a brief update he said it was a long day in the city the credit and the investor were in every conversation someone also mentioned the rain.	finance	credit|investor	he
+1049	test	they said it was a long day in the city they talked about the investor near the station the local paper printed a brief update.	finance	investor|bank	they
+1050	test	he read the article twice before replying he said it was a long day in the city he asked whether the clinic would change soon.	health	clinic|vaccine	he
+1051	test	nobody expected the news to travel so fast the forecast and the hurricane were in every conversation.	weather	forecast|hurricane	they
+1052	test	the report was shared with the team after lunch nobody expected the news to travel so fast they talked about the hurricane near the station.	weather	hurricane|snowfall	they
+1053	test	they said it was a long day in the city a new drizzle story appeared next to the hurricane column they read the article twice before replying.	weather	drizzle|hurricane	they
+1054	test	nobody expected the news to travel so fast a new drizzle story appeared next to the humidity column.	weather	drizzle|humidity	they
+1055	test	the report was shared with the team after lunch they asked whether the thunder would change soon the local paper printed a brief update.	weather	thunder|hurricane	they
+1056	test	he read the article twice before replying he talked about the patient near the station.	health	patient|surgery	he
+1057	test	he wrote a short note about the meeting a new surgery story appeared next to the doctor column he said it was a long day in the city.	health	surgery|doctor	he
+1058	test	a new loan story appeared next to the credit column people in the neighbourhood talked about it all week.	finance	loan|credit	she
+1059	test	people in the neighbourhood talked about it all week a new thunder story appeared next to the humidity column.	weather	thunder|humidity	he
+1060	test	she wrote a short note about the meeting she mentioned it again on the radio this morning she asked whether the dividend would change soon.	finance	dividend|dividend	she
+1061	test	the local paper printed a brief update he asked whether the drizzle would change soon.	weather	drizzle|forecast	he
+1062	test	they wrote a short note about the meeting they asked whether the loan would change soon.	finance	loan|investor	they
+1063	test	a new hurricane story appeared next to the drizzle column the report was shared with the team after lunch.	weather	hurricane|drizzle	she
+1064	test	she read the article twice before replying she mentioned it again on the radio this morning a new drizzle story appeared next to the humidity column.	weather	drizzle|humidity	she
+1065	test	a new dividend story appeared next to the market column they mentioned it again on the radio this morning.	finance	dividend|market	they
+1066	test	nobody expected the news to travel so fast the drizzle and the thunder were in every conversation.	weather	drizzle|thunder	she
+1067	test	the investor and the market were in every conversation nobody expected the news to travel so fast someone also mentioned the medicine.	finance	investor|market	they
+1068	test	they wrote a short note about the meeting they asked whether the drizzle would change soon.	weather	drizzle|forecast	they
+1069	test	the report was shared with the team after lunch a new clinic story appeared next to the patient column.	health	clinic|patient	he
+1070	test	the report was shared with the team after lunch they asked whether the hurricane would change soon.	weather	hurricane|forecast	they
+1071	test	the forecast and the hurricane were in every conversation he wrote a short note about the meeting the report was shared with the team after lunch.	weather	forecast|hurricane	he
+1072	test	she wrote a short note about the meeting she talked about the snowfall near the station the report was shared with the team after lunch.	weather	snowfall|storm	she
+1073	test	she wrote a short note about the meeting she talked about the stock near the station nobody expected the news to travel so fast.	finance	stock|investor	she
+1074	test	people in the neighbourhood talked about it all week he wrote a short note about the meeting the rain and the hurricane were in every conversation.	weather	rain|hurricane	he
+1075	test	they said it was a long day in the city they talked about the vaccine near the station.	health	vaccine|hospital	they
+1076	test	she wrote a short note about the meeting she read the article twice before replying she asked whether the bank would change soon.	finance	bank|credit	she
+1077	test	she mentioned it again on the radio this morning a new rain story appeared next to the thunder column people in the neighbourhood talked about it all week.	weather	rain|thunder	she
+1078	test	nobody expected the news to travel so fast the doctor and the patient were in every conversation.	health	doctor|patient	she
+1079	test	he asked whether the loan would change soon he mentioned it again on the radio this morning the report was shared with the team after lunch someone also mentioned the forecast.	finance	loan|market	he
+1080	test	he talked about the vaccine near the station he wrote a short note about the meeting.	health	vaccine|patient	he
+1081	test	she talked about the thunder near the station she read the article twice before replying people in the neighbourhood talked about it all week.	weather	thunder|forecast	she
+1082	test	people in the neighbourhood talked about it all week a new dividend story appeared next to the loan column she mentioned it again on the radio this morning.	finance	dividend|loan	she
+1083	test	she wrote a short note about the meeting she said it was a long day in the city a new dividend story appeared next to the dividend column.	finance	dividend|dividend	she
+1084	test	the report was shared with the team after lunch the report was shared with the team after lunch the rain and the humidity were in every conversation.	weather	rain|humidity	they
+1085	test	she asked whether the hospital would change soon she said it was a long day in the city she read the article twice before replying.	health	hospital|hospital	she
+1086	test	they read the article twice before replying a new doctor story appeared next to the clinic column.	health	doctor|clinic	they
+1087	test	they asked whether the forecast would change soon the report was shared with the team after lunch.	weather	forecast|rain	they
+1088	test	people in the neighbourhood talked about it all week a new snowfall story appeared next to the drizzle column he mentioned it again on the radio this morning.	weather	snowfall|drizzle	he
+1089	test	nobody expected the news to travel so fast they talked about the nurse near the station.	health	nurse|nurse	they
+1090	test	the patient and the vaccine were in every conversation the local paper printed a brief update.	health	patient|vaccine	they
+1091	test	they asked whether the dividend would change soon they read the article twice before replying.	finance	dividend|dividend	they
+1092	test	nobody expected the news to travel so fast the rain and the humidity were in every conversation.	weather	rain|humidity	they
+1093	test	the report was shared with the team after lunch a new humidity story appeared next to the forecast column she said it was a long day in the city.	weather	humidity|forecast	she
+1094	test	people in the neighbourhood talked about it all week he talked about the hospital near the station.	health	hospital|patient	he
+1095	test	he asked whether the hospital would change soon nobody expected the news to travel so fast he wrote a short note about the meeting.	health	hospital|hospital	he
+1096	test	he asked whether the forecast would change soon people in the neighbourhood talked about it all week the local paper printed a brief update someone also mentioned the stock.	weather	forecast|rain	he
+1097	test	he read the article twice before replying he talked about the dividend near the station.	finance	dividend|stock	he
+1098	test	nobody expected the news to travel so fast the dividend and the stock were in every conversation.	finance	dividend|stock	they
+1099	test	she wrote a short note about the meeting she talked about the doctor near the station.	health	doctor|medicine	she
+1100	test	the report was shared with the team after lunch they said it was a long day in the city they talked about the forecast near the station.	weather	forecast|rain	they
+1101	test	he mentioned it again on the radio this morning people in the neighbourhood talked about it all week he talked about the credit near the station.	finance	credit|dividend	he
+1102	test	he wrote a short note about the meeting nobody expected the news to travel so fast a new doctor story appeared next to the nurse column.	health	doctor|nurse	he
+1103	test	the snowfall and the humidity were in every conversation nobody expected the news to travel so fast.	weather	snowfall|humidity	they
+1104	test	the local paper printed a brief update a new rain story appeared next to the humidity column.	weather	rain|humidity	he
+1105	test	he wrote a short note about the meeting he mentioned it again on the radio this morning he talked about the surgery near the station someone also mentioned the snowfall.	health	surgery|medicine	he
+1106	test	the report was shared with the team after lunch they talked about the clinic near the station someone also mentioned the drizzle.	health	clinic|vaccine	they
+1107	test	she asked whether the patient would change soon people in the neighbourhood talked about it all week the local paper printed a brief update.	health	patient|medicine	she
+1108	test	people in the neighbourhood talked about it all week she talked about the hospital near the station she read the article twice before replying.	health	hospital|clinic	she
+1109	test	the market and the stock were in every conversation he mentioned it again on the radio this morning he said it was a long day in the city.	finance	market|stock	he
+1110	test	they wrote a short note about the meeting they mentioned it again on the radio this morning they asked whether the medicine would change soon.	health	medicine|nurse	they
+1111	test	a new doctor story appeared next to the doctor column she read the article twice before replying the report was shared with the team after lunch.	health	doctor|doctor	she
+1112	test	the investor and the investor were in every conversation nobody expected the news to travel so fast the report was shared with the team after lunch.	finance	investor|investor	he
+1113	test	people in the neighbourhood talked about it all week they talked about the hospital near the station someone also mentioned the mortgage.	health	hospital|patient	they
+1114	test	he said it was a long day in the city the local paper printed a brief update a new thunder story appeared next to the storm column.	weather	thunder|storm	he
+1115	test	she talked about the bank near the station she mentioned it again on the radio this morning.	finance	bank|loan	she
+1116	test	he mentioned it again on the radio this morning he talked about the vaccine near the station he wrote a short note about the meeting.	health	vaccine|doctor	he
+1117	test	they wrote a short note about the meeting the storm and the rain were in every conversation the report was shared with the team after lunch.	weather	storm|rain	they
+1118	test	he talked about the snowfall near the station people in the neighbourhood talked about it all week he read the article twice before replying.	weather	snowfall|rain	he
+1119	test	she read the article twice before replying she asked whether the credit would change soon she read the article twice before replying.	finance	credit|credit	she
+1120	test	the patient and the hospital were in every conversation she read the article twice before replying.	health	patient|hospital	she
+1121	test	he read the article twice before replying he talked about the investor near the station people in the neighbourhood talked about it all week.	finance	investor|credit	he
+1122	test	she said it was a long day in the city she talked about the rain near the station.	weather	rain|rain	she
+1123	test	he asked whether the hospital would change soon he read the article twice before replying people in the neighbourhood talked about it all week.	health	hospital|clinic	he
+1124	test	she talked about the drizzle near the station the local paper printed a brief update nobody expected the news to travel so fast.	weather	drizzle|thunder	she
+1125	test	the local paper printed a brief update a new hospital story appeared next to the clinic column.	health	hospital|clinic	she
+1126	test	they wrote a short note about the meeting a new credit story appeared next to the credit column they mentioned it again on the radio this morning.	finance	credit|credit	they
+1127	test	the loan and the stock were in every conversation he read the article twice before replying he mentioned it again on the radio this morning someone also mentioned the hospital.	finance	loan|stock	he
+1128	test	she mentioned it again on the radio this morning she asked whether the mortgage would change soon.	finance	mortgage|mortgage	she
+1129	test	he asked whether the mortgage would change soon people in the neighbourhood talked about it all week.	finance	mortgage|investor	he
+1130	test	people in the neighbourhood talked about it all week he mentioned it again on the radio this morning a new rain story appeared next to the drizzle column.	weather	rain|drizzle	he
+1131	test	a new bank story appeared next to the stock column they said it was a long day in the city the report was shared with the team after lunch.	finance	bank|stock	they
+1132	test	the investor and the bank were in every conversation people in the neighbourhood talked about it all week he wrote a short note about the meeting.	finance	investor|bank	he
+1133	test	nobody expected the news to travel so fast she talked about the drizzle near the station.	weather	drizzle|rain	she
+1134	test	she wrote a short note about the meeting she wrote a short note about the meeting she asked whether the thunder would change soon.	weather	thunder|snowfall	she
+1135	test	they asked whether the hospital would change soon they mentioned it again on the radio this morning.	health	hospital|doctor	they
+1136	test	they mentioned it again on the radio this morning they asked whether the patient would change soon they mentioned it again on the radio this morning.	health	patient|surgery	they
+1137	test	she said it was a long day in the city she talked about the patient near the station someone also mentioned the loan.	health	patient|doctor	she
+1138	test	he talked about the vaccine near the station people in the neighbourhood talked about it all week the local paper printed a brief update.	health	vaccine|surgery	he
+1139	test	nobody expected the news to travel so fast he talked about the hurricane near the station he wrote a short note about the meeting.	weather	hurricane|thunder	he
+1140	test	she said it was a long day in the city the report was shared with the team after lunch the investor and the loan were in every conversation someone also mentioned the doctor.	finance	investor|loan	she
+1141	test	she asked whether the rain would change soon the local paper printed a brief update.	weather	rain|forecast	she
+1142	test	the local paper printed a brief update the vaccine and the doctor were in every conversation.	health	vaccine|doctor	she
+1143	test	she talked about the patient near the station the report was shared with the team after lunch.	health	patient|surgery	she
+1144	test	people in the neighbourhood talked about it all week a new medicine story appeared next to the vaccine column.	health	medicine|vaccine	they
+1145	test	the clinic and the clinic were in every conversation they said it was a long day in the city the report was shared with the team after lunch.	health	clinic|clinic	they
+1146	test	people in the neighbourhood talked about it all week she talked about the forecast near the station.	weather	forecast|thunder	she
+1147	test	the local paper printed a brief update they said it was a long day in the city they asked whether the medicine would change soon.	health	medicine|doctor	they
+1148	test	she mentioned it again on the radio this morning the snowfall and the humidity were in every conversation.	weather	snowfall|humidity	she
+1149	test	he asked whether the rain would change soon he said it was a long day in the city.	weather	rain|snowfall	he
+1150	test	the report was shared with the team after lunch she talked about the humidity near the station the report was shared with the team after lunch.	weather	humidity|hurricane	she
+1151	test	she asked whether the market would change soon people in the neighbourhood talked about it all week.	finance	market|stock	she
+1152	test	they mentioned it again on the radio this morning a new rain story appeared next to the snowfall column.	weather	rain|snowfall	they
+1153	test	the investor and the dividend were in every conversation the report was shared with the team after lunch.	finance	investor|dividend	he
+1154	test	they asked whether the doctor would change soon the local paper printed a brief update.	health	doctor|medicine	they
+1155	test	she read the article twice before replying the forecast and the rain were in every conversation.	weather	forecast|rain	she
+1156	test	she said it was a long day in the city she asked whether the hurricane would change soon.	weather	hurricane|humidity	she
+1157	test	she mentioned it again on the radio this morning a new humidity story appeared next to the drizzle column.	weather	humidity|drizzle	she
+1158	test	he asked whether the forecast would change soon the local paper printed a brief update.	weather	forecast|snowfall	he
+1159	test	the local paper printed a brief update the credit and the dividend were in every conversation he said it was a long day in the city.	finance	credit|dividend	he
+1160	test	they read the article twice before replying the drizzle and the storm were in every conversation.	weather	drizzle|storm	they
+1161	test	they asked whether the mortgage would change soon they said it was a long day in the city they wrote a short note about the meeting.	finance	mortgage|credit	they
+1162	test	she mentioned it again on the radio this morning she asked whether the surgery would change soon.	health	surgery|doctor	she
+1163	test	people in the neighbourhood talked about it all week a new drizzle story appeared next to the forecast column she mentioned it again on the radio this morning someone also mentioned the doctor.	weather	drizzle|forecast	she
+1164	test	she talked about the surgery near the station she wrote a short note about the meeting someone also mentioned the stock.	health	surgery|vaccine	she
+1165	test	they mentioned it again on the radio this morning they talked about the drizzle near the station.	weather	drizzle|forecast	they
+1166	test	she read the article twice before replying she asked whether the loan would change soon.	finance	loan|market	she
+1167	test	she said it was a long day in the city she asked whether the credit would change soon.	finance	credit|investor	she
+1168	test	a new investor story appeared next to the market column the report was shared with the team after lunch.	finance	investor|market	she
+1169	test	they talked about the doctor near the station they said it was a long day in the city they mentioned it again on the radio this morning.	health	doctor|medicine	they
+1170	test	a new clinic story appeared next to the medicine column the report was shared with the team after lunch.	health	clinic|medicine	they
+1171	test	nobody expected the news to travel so fast she asked whether the clinic would change soon.	health	clinic|hospital	she
+1172	test	he talked about the vaccine near the station nobody expected the news to travel so fast someone also mentioned the snowfall.	health	vaccine|vaccine	he
+1173	test	the drizzle and the thunder were in every conversation she read the article twice before replying the local paper printed a brief update.	weather	drizzle|thunder	she
+1174	test	the credit and the dividend were in every conversation the local paper printed a brief update nobody expected the news to travel so fast.	finance	credit|dividend	he
+1175	test	she asked whether the humidity would change soon she mentioned it again on the radio this morning she said it was a long day in the city.	weather	humidity|storm	she
+1176	test	the report was shared with the team after lunch they talked about the medicine near the station people in the neighbourhood talked about it all week.	health	medicine|hospital	they
+1177	test	the surgery and the nurse were in every conversation people in the neighbourhood talked about it all week.	health	surgery|nurse	he
+1178	test	nobody expected the news to travel so fast the report was shared with the team after lunch she asked whether the forecast would change soon.	weather	forecast|forecast	she
+1179	test	she asked whether the credit would change soon she read the article twice before replying.	finance	credit|mortgage	she
+1180	test	a new rain story appeared next to the drizzle column she said it was a long day in the city the report was shared with the team after lunch.	weather	rain|drizzle	she
+1181	test	they asked whether the investor would change soon nobody expected the news to travel so fast.	finance	investor|market	they
+1182	test	a new dividend story appeared next to the credit column she read the article twice before replying nobody expected the news to travel so fast.	finance	dividend|credit	she
+1183	test	they talked about the drizzle near the station they mentioned it again on the radio this morning they said it was a long day in the city.	weather	drizzle|thunder	they
+1184	test	nobody expected the news to travel so fast she talked about the medicine near the station.	health	medicine|nurse	she
+1185	test	she read the article twice before replying she asked whether the storm would change soon.	weather	storm|hurricane	she
+1186	test	a new stock story appeared next to the market column people in the neighbourhood talked about it all week.	finance	stock|market	he
+1187	test	the local paper printed a brief update the surgery and the medicine were in every conversation the report was shared with the team after lunch someone also mentioned the humidity.	health	surgery|medicine	they
+1188	test	they read the article twice before replying nobody expected the news to travel so fast a new surgery story appeared next to the vaccine column.	health	surgery|vaccine	they
+1189	test	nobody expected the news to travel so fast she wrote a short note about the meeting a new forecast story appeared next to the thunder column someone also mentioned the bank.	weather	forecast|thunder	she
+1190	test	the report was shared with the team after lunch a new snowfall story appeared next to the rain column.	weather	snowfall|rain	he
+1191	test	a new nurse story appeared next to the surgery column the local paper printed a brief update.	health	nurse|surgery	he
+1192	test	nobody expected the news to travel so fast they read the article twice before replying they asked whether the medicine would change soon.	health	medicine|surgery	they
+1193	test	the local paper printed a brief update a new snowfall story appeared next to the rain column he said it was a long day in the city someone also mentioned the nurse.	weather	snowfall|rain	he
+1194	test	a new snowfall story appeared next to the rain column she read the article twice before replying she said it was a long day in the city.	weather	snowfall|rain	she
+1195	test	they said it was a long day in the city people in the neighbourhood talked about it all week the drizzle and the snowfall were in every conversation.	weather	drizzle|snowfall	they
+1196	test	a new snowfall story appeared next to the drizzle column she mentioned it again on the radio this morning someone also mentioned the nurse.	weather	snowfall|drizzle	she
+1197	test	the nurse and the doctor were in every conversation nobody expected the news to travel so fast the local paper printed a brief update.	health	nurse|doctor	he
+1198	test	the loan and the stock were in every conversation he wrote a short note about the meeting.	finance	loan|stock	he
+1199	test	he asked whether the bank would change soon he wrote a short note about the meeting.	finance	bank|dividend	he

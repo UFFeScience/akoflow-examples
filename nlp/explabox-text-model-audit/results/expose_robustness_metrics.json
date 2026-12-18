@@ -1,0 +1,174 @@
+{
+ "perturbation": "add_typos",
+ "explabox_compare_metric": {
+  "label_metrics": [
+   {
+    "label": "health",
+    "attribute": "with_typos",
+    "metrics": {
+     "accuracy": 0.785,
+     "confusion_matrix": "         health  ~health\nhealth       97       49\n~health      37      217",
+     "f1": 0.6928571428571428,
+     "false_negatives": 49,
+     "false_positives": 37,
+     "neg_label": null,
+     "pos_label": "health",
+     "precision": 0.7238805970149254,
+     "recall": 0.6643835616438356,
+     "true_negatives": 217,
+     "true_positives": 97,
+     "wss": 0.32938356164383564
+    }
+   },
+   {
+    "label": "weather",
+    "attribute": "with_typos",
+    "metrics": {
+     "accuracy": 0.81,
+     "confusion_matrix": "          weather  ~weather\nweather        86        29\n~weather       47       238",
+     "f1": 0.6935483870967741,
+     "false_negatives": 29,
+     "false_positives": 47,
+     "neg_label": null,
+     "pos_label": "weather",
+     "precision": 0.6466165413533834,
+     "recall": 0.7478260869565218,
+     "true_negatives": 238,
+     "true_positives": 86,
+     "wss": 0.41532608695652173
+    }
+   },
+   {
+    "label": "finance",
+    "attribute": "with_typos",
+    "metrics": {
+     "accuracy": 0.785,
+     "confusion_matrix": "          finance  ~finance\nfinance        93        46\n~finance       40       221",
+     "f1": 0.6838235294117647,
+     "false_negatives": 46,
+     "false_positives": 40,
+     "neg_label": null,
+     "pos_label": "finance",
+     "precision": 0.6992481203007519,
+     "recall": 0.6690647482014388,
+     "true_negatives": 221,
+     "true_positives": 93,
+     "wss": 0.3365647482014388
+    }
+   },
+   {
+    "label": "health",
+    "attribute": "without_typos",
+    "metrics": {
+     "accuracy": 0.975,
+     "confusion_matrix": "         health  ~health\nhealth      131        7\n~health       3      259",
+     "f1": 0.9632352941176471,
+     "false_negatives": 7,
+     "false_positives": 3,
+     "neg_label": null,
+     "pos_label": "health",
+     "precision": 0.9776119402985075,
+     "recall": 0.9492753623188406,
+     "true_negatives": 259,
+     "true_positives": 131,
+     "wss": 0.6142753623188406
+    }
+   },
+   {
+    "label": "weather",
+    "attribute": "without_typos",
+    "metrics": {
+     "accuracy": 0.9725,
+     "confusion_matrix": "          weather  ~weather\nweather       127         5\n~weather        6       262",
+     "f1": 0.958490566037736,
+     "false_negatives": 5,
+     "false_positives": 6,
+     "neg_label": null,
+     "pos_label": "weather",
+     "precision": 0.9548872180451128,
+     "recall": 0.9621212121212122,
+     "true_negatives": 262,
+     "true_positives": 127,
+     "wss": 0.6296212121212121
+    }
+   },
+   {
+    "label": "finance",
+    "attribute": "without_typos",
+    "metrics": {
+     "accuracy": 0.9875,
+     "confusion_matrix": "          finance  ~finance\nfinance       129         1\n~finance        4       266",
+     "f1": 0.9809885931558935,
+     "false_negatives": 1,
+     "false_positives": 4,
+     "neg_label": null,
+     "pos_label": "finance",
+     "precision": 0.9699248120300752,
+     "recall": 0.9923076923076923,
+     "true_negatives": 266,
+     "true_positives": 129,
+     "wss": 0.6598076923076923
+    }
+   }
+  ],
+  "metrics": [
+   "accuracy",
+   "confusion_matrix",
+   "f1",
+   "false_negatives",
+   "false_positives",
+   "neg_label",
+   "pos_label",
+   "precision",
+   "recall",
+   "true_negatives",
+   "true_positives",
+   "wss"
+  ]
+ },
+ "clean_accuracy": 0.9675,
+ "clean_macro_f1": 0.9675714844370921,
+ "perturbed_accuracy": 0.69,
+ "perturbed_macro_f1": 0.6900763531218939,
+ "delta_accuracy": -0.2775000000000001,
+ "delta_macro_f1": -0.2774951313151982,
+ "fraction_changed_texts": 1.0,
+ "n_perturbed_instances": 400,
+ "perturbed_per_original": 1.0,
+ "examples": [
+  {
+   "original": "they talked about the market near the station the report was shared with the team after lunch.",
+   "perturbed": "tM2y tal.#d about the Jwrket Jezr the station the report was shared with the team aftFg luBcT."
+  },
+  {
+   "original": "she read the article twice before replying the local paper printed a brief update a new mortgage story appeared next to the bank column someone also mentioned the hospital.",
+   "perturbed": "she read the ZrR(cle twice before eepl5inf the loxa> 9apeG printed a Geief update a new morfTZge story aLpea%eV hfxt to the bajM column someone also mentioned the hospital."
+  },
+  {
+   "original": "she talked about the thunder near the station she read the article twice before replying people in the neighbourhood talked about it all week.",
+   "perturbed": "she GaOked about the thunder nwqr the station she FeaS the aFtixke twice before replying peoO?e in the n$7ghbo65hood tal<es aboI$ it all week."
+  },
+  {
+   "original": "she wrote a short note about the meeting a new bank story appeared next to the credit column.",
+   "perturbed": "she wrote a chIrt note about the K@e5ing a new bajL sFLry appeared bedt to the credit dolumM."
+  },
+  {
+   "original": "people in the neighbourhood talked about it all week the local paper printed a brief update he talked about the dividend near the station.",
+   "perturbed": "p4oppe in the nelgUbouDhooe talked abKjt it all week the local paper )Tint#d a brief updaHF he %alkeX Zbou4 the dividend near the syWt8on."
+  },
+  {
+   "original": "they talked about the mortgage near the station people in the neighbourhood talked about it all week.",
+   "perturbed": "they talked about the <irtgate near the station peIole in the Bfighbourhk9d GWlked abo6h it all wseM."
+  },
+  {
+   "original": "the local paper printed a brief update the credit and the dividend were in every conversation he said it was a long day in the city.",
+   "perturbed": "the locs> 0apfr printed a brief update the Xrewit and the dividend ww4e in eF$ry Donve$say9on he Da9d it was a /oJg day in the xitJ."
+  },
+  {
+   "original": "the report was shared with the team after lunch the local paper printed a brief update she asked whether the hospital would change soon.",
+   "perturbed": "the report was sjWred w8Yh the team after luGDh the /ocwl paper p4jn4ed a bG9ef updX$e she asked wh3tNRr the hospital would change soon."
+  }
+ ],
+ "seconds": 5.273,
+ "peak_rss_mib": 291.0
+}

@@ -1,0 +1,21 @@
+{
+ "synthetic": true,
+ "seed": 42,
+ "n_train": 800,
+ "n_test": 400,
+ "class_counts_train": {
+  "weather": 267,
+  "finance": 267,
+  "health": 266
+ },
+ "class_counts_test": {
+  "health": 134,
+  "weather": 133,
+  "finance": 133
+ },
+ "null_label_agreement_with_truth": 0.35625,
+ "vocabulary_size": 92,
+ "corpus_sha256": "80a53aafb5ad33c0644b5c48ac1c0e17db91440f1505d89ee8927a3b2b02de36",
+ "seconds": 6.943,
+ "peak_rss_mib": 148.8
+}

@@ -1,0 +1,23 @@
+{
+ "method": "lime",
+ "k": 30,
+ "reference_lime_recall_at_3": 1.0,
+ "reference_per_class_recall_at_3": {
+  "health": 1.0,
+  "finance": 1.0,
+  "weather": 1.0
+ },
+ "mean_keyword_removal_prob_drop": 0.39019480000000006,
+ "median_max_abs_explabox_weight": 0.0677845,
+ "median_max_abs_reference_weight": 0.3104835,
+ "lime_n_samples": 500,
+ "keyword_attribution_recall_at_3": 0.03333333333333333,
+ "per_class_recall_at_3": {
+  "health": 0.0,
+  "finance": 0.0,
+  "weather": 0.1
+ },
+ "label_key_mismatch_instances": 30,
+ "seconds": 9.21,
+ "peak_rss_mib": 292.5
+}

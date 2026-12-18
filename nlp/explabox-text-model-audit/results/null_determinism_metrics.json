@@ -1,0 +1,97 @@
+{
+ "null_accuracy": 0.4175,
+ "null_macro_f1": 0.4175122148806359,
+ "null_examine_performance": {
+  "labels": [
+   "health",
+   "weather",
+   "finance"
+  ],
+  "label_metrics": [
+   {
+    "label": "health",
+    "metrics": {
+     "accuracy": 0.61,
+     "confusion_matrix": "         health  ~health\nhealth       57       77\n~health      79      187",
+     "f1": 0.4222222222222222,
+     "false_negatives": 77,
+     "false_positives": 79,
+     "neg_label": null,
+     "pos_label": "health",
+     "precision": 0.41911764705882354,
+     "recall": 0.4253731343283582,
+     "true_negatives": 187,
+     "true_positives": 57,
+     "wss": 0.08537313432835825
+    }
+   },
+   {
+    "label": "weather",
+    "metrics": {
+     "accuracy": 0.6,
+     "confusion_matrix": "          weather  ~weather\nweather        53        80\n~weather       80       187",
+     "f1": 0.39849624060150374,
+     "false_negatives": 80,
+     "false_positives": 80,
+     "neg_label": null,
+     "pos_label": "weather",
+     "precision": 0.39849624060150374,
+     "recall": 0.39849624060150374,
+     "true_negatives": 187,
+     "true_positives": 53,
+     "wss": 0.06599624060150378
+    }
+   },
+   {
+    "label": "finance",
+    "metrics": {
+     "accuracy": 0.625,
+     "confusion_matrix": "          finance  ~finance\nfinance        57        76\n~finance       74       193",
+     "f1": 0.43181818181818177,
+     "false_negatives": 76,
+     "false_positives": 74,
+     "neg_label": null,
+     "pos_label": "finance",
+     "precision": 0.4351145038167939,
+     "recall": 0.42857142857142855,
+     "true_negatives": 193,
+     "true_positives": 57,
+     "wss": 0.10107142857142859
+    }
+   }
+  ],
+  "metrics": [
+   "accuracy",
+   "confusion_matrix",
+   "f1",
+   "false_negatives",
+   "false_positives",
+   "neg_label",
+   "pos_label",
+   "precision",
+   "recall",
+   "true_negatives",
+   "true_positives",
+   "wss"
+  ]
+ },
+ "determinism_runs": [
+  {
+   "accuracy": 0.9675,
+   "macro_f1": 0.9675714844370921,
+   "wrong_n": 13,
+   "pred_sha256": "b2c137c9972e8b7053a7bc8e16227453a0e18620c60c6132ce0ceeace4e619e4"
+  },
+  {
+   "accuracy": 0.9675,
+   "macro_f1": 0.9675714844370921,
+   "wrong_n": 13,
+   "pred_sha256": "b2c137c9972e8b7053a7bc8e16227453a0e18620c60c6132ce0ceeace4e619e4"
+  }
+ ],
+ "abs_accuracy_diff": 0.0,
+ "same_wrong_n": true,
+ "retrain_identical_predictions": true,
+ "seconds": 5.986,
+ "peak_rss_mib": 293.7
+}

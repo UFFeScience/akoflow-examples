@@ -1,0 +1,89 @@
+{
+  "activities": [
+    {
+      "activityId": "community-explabox-text-audit-v2-prepare-corpus-and-train-models",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797626438.0044255,
+      "startedAt": 1797626424.6916265,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-explabox-text-audit-v2-explore-and-examine",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797626458.2441182,
+      "startedAt": 1797626449.5759695,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-explabox-text-audit-v2-expose-robustness",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797626475.3596957,
+      "startedAt": 1797626468.0033898,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-explabox-text-audit-v2-explain-local-lime",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797626495.7968402,
+      "startedAt": 1797626484.5709047,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-explabox-text-audit-v2-negative-control-and-determinism",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797626515.7110686,
+      "startedAt": 1797626507.4656558,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-explabox-text-audit-v2-aggregate-and-validate",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797626537.8421233,
+      "startedAt": 1797626536.4326901,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-explabox-text-audit-v2-render-figures",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797626556.880175,
+      "startedAt": 1797626552.4748523,
+      "status": "completed"
+    }
+  ],
+  "run": {
+    "activityCount": 7,
+    "breakdown": {
+      "computeSeconds": 54.62335777282715,
+      "interferenceSeconds": 0,
+      "overheadSeconds": 0,
+      "queueSeconds": 0,
+      "transferSeconds": 10.760437250137329
+    },
+    "completedActivityCount": 7,
+    "cost": 0,
+    "environmentNames": [
+      "Community Docker \u00b7 4 CPU slots \u00b7 960 MiB each"
+    ],
+    "finishedAt": "2026-12-18T20:42:40Z",
+    "id": "community-explabox-one-slot-r3",
+    "kind": "workflow",
+    "makespanSeconds": 132.1885485649109,
+    "mode": "real",
+    "schedulePlanId": "community-explabox-one-slot-v2",
+    "seed": 0,
+    "startedAt": "2026-12-18T20:32:15Z",
+    "status": "completed",
+    "title": "community-explabox-one-slot-r3",
+    "transferredBytes": 1196728,
+    "workflowId": "community-explabox-text-audit-v2",
+    "workflowName": "community-explabox-text-audit-v2",
+    "workflowVersionId": "community-explabox-text-audit-v2-v1"
+  }
+}

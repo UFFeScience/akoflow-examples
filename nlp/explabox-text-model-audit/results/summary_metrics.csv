@@ -1,0 +1,17 @@
+step,metric,value
+explore_examine,accuracy,0.9675
+explore_examine,macro_f1,0.9675714844370921
+explore_examine,wrongly_classified,13
+expose,clean_accuracy,0.9675
+expose,perturbed_accuracy,0.69
+expose,clean_macro_f1,0.9675714844370921
+expose,perturbed_macro_f1,0.6900763531218939
+expose,delta_accuracy,-0.2775000000000001
+expose,delta_macro_f1,-0.2774951313151982
+explain,keyword_recall_at_3,0.03333333333333333
+explain,reference_lime_recall_at_3,1.0
+explain,label_key_mismatch_instances,30
+explain,mean_keyword_removal_prob_drop,0.39019480000000006
+null,accuracy,0.4175
+null,macro_f1,0.4175122148806359
+determinism,abs_accuracy_diff,0.0

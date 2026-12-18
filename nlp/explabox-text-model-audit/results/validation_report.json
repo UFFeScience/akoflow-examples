@@ -1,0 +1,62 @@
+{
+ "criteria": [
+  {
+   "id": "C1",
+   "criterion": "accuracy >= 0.90 and macro-F1 >= 0.90, no NaN/Inf, valid explore + wrongly_classified",
+   "passed": true,
+   "observed": "accuracy=0.9675, macro_f1=0.9676, wrong=13"
+  },
+  {
+   "id": "C2",
+   "criterion": "add_typos: perturbed_acc <= clean_acc + 0.01, perturbed_acc >= 0.50, drop <= 0.45",
+   "passed": true,
+   "observed": "clean=0.9675, perturbed=0.6900, delta=-0.2775, changed=1.00"
+  },
+  {
+   "id": "C3",
+   "criterion": "LIME Keyword Attribution Recall@3 >= 0.75 on K=30",
+   "passed": false,
+   "observed": "recall@3=0.033 (k=30)"
+  },
+  {
+   "id": "C3-ref",
+   "criterion": "(diagnostic, not pre-registered) reference LIME Recall@3 on the same model and instances",
+   "passed": null,
+   "observed": "reference recall@3=1.000; Explabox label keys mismatched on 30/30"
+  },
+  {
+   "id": "C4",
+   "criterion": "null accuracy in [0.25, 0.42] and real - null >= 0.50",
+   "passed": true,
+   "observed": "null=0.4175, gap=0.5500"
+  },
+  {
+   "id": "C5",
+   "criterion": "determinism: |acc1-acc2| <= 1e-12 and same misclassified count",
+   "passed": true,
+   "observed": "diff=0.00e+00, same_wrong=True"
+  },
+  {
+   "id": "C6a",
+   "criterion": "all activities exit 0 with artifacts and SHA-256 checksums",
+   "passed": true,
+   "observed": "checked by the daemon run (all activities completed)"
+  },
+  {
+   "id": "C6b",
+   "criterion": "2-slot speedup >= 1.25x",
+   "passed": null,
+   "observed": "not measured (only the 1-slot reference run was executed)"
+  }
+ ],
+ "sha256": {
+  "corpus.tsv": "80a53aafb5ad33c0644b5c48ac1c0e17db91440f1505d89ee8927a3b2b02de36",
+  "explain_lime_instances.csv": "b475e94e60695e560344585290a49fe4a1d5eab6d650f67c5b1d3cff80cfce5e",
+  "explain_lime_metrics.json": "36a052caddba45f63f8b04776d0138944944c24905a95c5b189e946b83e709fc",
+  "explore_examine_metrics.json": "934dbc1071316497fd61431c9f35751b4a4cb939af25c54e97fe701f89495884",
+  "expose_robustness_metrics.json": "5d4a6c6a26fef37fb47a37eab8fbba4f5d7cea531e46b9b24f73b6e4ec8ca77e",
+  "null_determinism_metrics.json": "8f4fb79b8460a75d8b195c2f7599b60e94d0e72f8e8c5f46249203c022bd5326",
+  "prepare_meta.json": "6acb1706d4e35184785674b59d9b8aed24220750851d77e5e2e255b63e0e2a6a"
+ },
+ "synthetic_data": true
+}

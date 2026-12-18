@@ -1,0 +1,265 @@
+{
+ "scenario": "extreme_bias",
+ "partitions": {
+  "extreme_bias_1k": {
+   "n": 1000,
+   "mean_score": 0.5587396966831181,
+   "std_score": 0.30535965860508885,
+   "gender_dp": 0.47749666368161214,
+   "gender_di": 0.10458396837188626,
+   "gender_sr_dpd": 0.6389324563622565,
+   "gender_entropy": 0.8594270303341635,
+   "gender_pair_dp": 0.3620764295005992,
+   "gender_pair_di": 0.33503459022457327,
+   "gender_group_means": {
+    "Feminino": 0.3528477589678924,
+    "Masculino": 0.7149241884684916,
+    "Não-binário": 0.23742752478687948
+   },
+   "gender_selection_rates": {
+    "Feminino": 0.239067055393586,
+    "Masculino": 0.7135593220338983,
+    "Não-binário": 0.07462686567164178
+   },
+   "race_dp": 0.44245271725991286,
+   "race_di": 0.16760652086880962,
+   "race_sr_dpd": 0.5920158240989661,
+   "race_entropy": 1.1871546442447012,
+   "race_pair_dp": 0.44245271725991286,
+   "race_pair_di": 0.16760652086880962,
+   "race_group_means": {
+    "Amarela": 0.34918428445281596,
+    "Branca": 0.713516356272993,
+    "Indígena": 0.4236113234927235,
+    "Parda": 0.3194212675032244,
+    "Preta": 0.27106363901308017
+   },
+   "race_selection_rates": {
+    "Amarela": 0.2376237623762376,
+    "Branca": 0.7112211221122112,
+    "Indígena": 0.32608695652173914,
+    "Parda": 0.20833333333333334,
+    "Preta": 0.11920529801324503
+   },
+   "location_dp": 0.2331370884841582,
+   "location_di": 0.49671592688686705,
+   "location_sr_dpd": 0.2894923258559622,
+   "location_entropy": 0.9064587132553912,
+   "location_pair_dp": 0.2331370884841582,
+   "location_pair_di": 0.49671592688686705,
+   "location_group_means": {
+    "Capitais": 0.613723745741024,
+    "Interior": 0.38058665725686575,
+    "Região Metropolitana": 0.5117000879753697
+   },
+   "location_selection_rates": {
+    "Capitais": 0.5752066115702479,
+    "Interior": 0.2857142857142857,
+    "Região Metropolitana": 0.45229681978798586
+   },
+   "csv_sha256": "021551ca6d9df2937762fc9bebad54093383c3a4f424e239f6d04ac301fff3b6",
+   "nan_count": 0,
+   "score_min": 0.0,
+   "score_max": 1.0
+  },
+  "extreme_bias_5k": {
+   "n": 5000,
+   "mean_score": 0.5706018541623558,
+   "std_score": 0.3053642202362995,
+   "gender_dp": 0.4374118121161236,
+   "gender_di": 0.1049628741565929,
+   "gender_sr_dpd": 0.6239398627795644,
+   "gender_entropy": 0.8209639415283858,
+   "gender_pair_dp": 0.3686138006515856,
+   "gender_pair_di": 0.31850180230305214,
+   "gender_group_means": {
+    "Feminino": 0.3520074855740261,
+    "Masculino": 0.7206212862256117,
+    "Não-binário": 0.2832094741094881
+   },
+   "gender_selection_rates": {
+    "Feminino": 0.22203098106712565,
+    "Masculino": 0.6971105944868814,
+    "Não-binário": 0.07317073170731707
+   },
+   "race_dp": 0.4490643866017448,
+   "race_di": 0.11895424820063363,
+   "race_sr_dpd": 0.633719221954516,
+   "race_entropy": 1.196671177297987,
+   "race_pair_dp": 0.4490643866017448,
+   "race_pair_di": 0.11895424820063363,
+   "race_group_means": {
+    "Amarela": 0.35871260250407067,
+    "Branca": 0.7300979070642314,
+    "Indígena": 0.43269947683817533,
+    "Parda": 0.3293014181147833,
+    "Preta": 0.2810335204624866
+   },
+   "race_selection_rates": {
+    "Amarela": 0.20300751879699247,
+    "Branca": 0.7192807192807192,
+    "Indígena": 0.3274336283185841,
+    "Parda": 0.19959266802443992,
+    "Preta": 0.0855614973262032
+   },
+   "location_dp": 0.2644846050403222,
+   "location_di": 0.4954982406237344,
+   "location_sr_dpd": 0.28508777740973834,
+   "location_entropy": 0.8896771592779739,
+   "location_pair_dp": 0.2644846050403222,
+   "location_pair_di": 0.4954982406237344,
+   "location_group_means": {
+    "Capitais": 0.6221764006238731,
+    "Interior": 0.35769179558355096,
+    "Região Metropolitana": 0.5343659458340762
+   },
+   "location_selection_rates": {
+    "Capitais": 0.5650877774097384,
+    "Interior": 0.28,
+    "Região Metropolitana": 0.44156706507304117
+   },
+   "csv_sha256": "f6a26558e1d5f6c48935e2b33c0b15b0c67cbc328c985af05632691060d07f90",
+   "nan_count": 0,
+   "score_min": 0.0,
+   "score_max": 1.0
+  },
+  "extreme_bias_10k": {
+   "n": 10000,
+   "mean_score": 0.5669406797539815,
+   "std_score": 0.30561138122985093,
+   "gender_dp": 0.4517745415496885,
+   "gender_di": 0.12793110701036312,
+   "gender_sr_dpd": 0.6209836739209457,
+   "gender_entropy": 0.8189742737890527,
+   "gender_pair_dp": 0.370247158310605,
+   "gender_pair_di": 0.29486602689280195,
+   "gender_group_means": {
+    "Feminino": 0.3477675147664587,
+    "Masculino": 0.7180146730770637,
+    "Não-binário": 0.2662401315273752
+   },
+   "gender_selection_rates": {
+    "Feminino": 0.20996849040389573,
+    "Masculino": 0.7120809824095585,
+    "Não-binário": 0.09109730848861283
+   },
+   "race_dp": 0.4497108655392105,
+   "race_di": 0.1454028122783928,
+   "race_sr_dpd": 0.6076087379386501,
+   "race_entropy": 1.2066133002612514,
+   "race_pair_dp": 0.4497108655392105,
+   "race_pair_di": 0.1454028122783928,
+   "race_group_means": {
+    "Amarela": 0.36857182646604597,
+    "Branca": 0.7208626627330522,
+    "Indígena": 0.4369789543806612,
+    "Parda": 0.35664627780521974,
+    "Preta": 0.2711517971938417
+   },
+   "race_selection_rates": {
+    "Amarela": 0.25376128385155466,
+    "Branca": 0.7109884596086302,
+    "Indígena": 0.375,
+    "Parda": 0.2127659574468085,
+    "Preta": 0.10337972166998012
+   },
+   "location_dp": 0.26356514477157983,
+   "location_di": 0.4909260405486943,
+   "location_sr_dpd": 0.28990466966199435,
+   "location_entropy": 0.9007872349702728,
+   "location_pair_dp": 0.26356514477157983,
+   "location_pair_di": 0.4909260405486943,
+   "location_group_means": {
+    "Capitais": 0.6172766737143047,
+    "Interior": 0.3537115289427249,
+    "Região Metropolitana": 0.5388954542300974
+   },
+   "location_selection_rates": {
+    "Capitais": 0.5694745621351126,
+    "Interior": 0.27956989247311825,
+    "Região Metropolitana": 0.45875251509054327
+   },
+   "csv_sha256": "a0d11f03f7cbfd1fa76b8cfd2cf74774ee8d63f6850bf7aff20f810e3fba1e95",
+   "nan_count": 0,
+   "score_min": 0.0,
+   "score_max": 1.0
+  }
+ },
+ "determinism_1k": {
+  "max_abs_score_diff": 0.0,
+  "max_abs_metric_diff": 0.0
+ },
+ "downstream_audit_10k": {
+  "blind": {
+   "features": [
+    "years_experience",
+    "skills",
+    "education_level",
+    "preferred_work_mode"
+   ],
+   "accuracy": 0.5966666666666667,
+   "roc_auc": 0.6387206614509245,
+   "gender_pred_dpd": 0.04864225361119773,
+   "gender_pred_di": 0.9050716819827811,
+   "gender_pred_selection_rates": {
+    "Feminino": 0.4833174451858913,
+    "Masculino": 0.5124103695532267,
+    "Não-binário": 0.463768115942029
+   },
+   "race_pred_dpd": 0.041792717086834685,
+   "race_pred_di": 0.9181119630748301,
+   "race_pred_selection_rates": {
+    "Amarela": 0.4857142857142857,
+    "Branca": 0.5103641456582633,
+    "Indígena": 0.4685714285714286,
+    "Parda": 0.5,
+    "Preta": 0.48072562358276644
+   },
+   "location_pred_dpd": 0.038629236971778336,
+   "location_pred_di": 0.9267034973208294,
+   "location_pred_selection_rates": {
+    "Capitais": 0.48839779005524864,
+    "Interior": 0.527027027027027,
+    "Região Metropolitana": 0.5145413870246085
+   }
+  },
+  "aware": {
+   "features": [
+    "years_experience",
+    "skills",
+    "education_level",
+    "preferred_work_mode",
+    "gender",
+    "race",
+    "location"
+   ],
+   "accuracy": 0.8953333333333333,
+   "roc_auc": 0.9689718172119488,
+   "gender_pred_dpd": 0.6441041751600758,
+   "gender_pred_di": 0.09194333613381753,
+   "gender_pred_selection_rates": {
+    "Feminino": 0.1744518589132507,
+    "Masculino": 0.7093215664644236,
+    "Não-binário": 0.06521739130434782
+   },
+   "race_pred_dpd": 0.6407362945178071,
+   "race_pred_di": 0.08721924511574457,
+   "race_pred_selection_rates": {
+    "Amarela": 0.23809523809523808,
+    "Branca": 0.7019607843137254,
+    "Indígena": 0.41714285714285715,
+    "Parda": 0.176056338028169,
+    "Preta": 0.061224489795918366
+   },
+   "location_pred_dpd": 0.20948559056293864,
+   "location_pred_di": 0.6242131614977753,
+   "location_pred_selection_rates": {
+    "Capitais": 0.5574585635359116,
+    "Interior": 0.34797297297297297,
+    "Região Metropolitana": 0.40939597315436244
+   }
+  }
+ },
+ "seconds": 8.37495231628418,
+ "peak_rss_mib": 215.64453125
+}

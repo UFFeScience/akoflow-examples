@@ -1,0 +1,103 @@
+{
+ "upstream_commit": "7d2ebe25df9a11204a356ab5de3381254a908393",
+ "seed": 42,
+ "config_sha256": "7aa0f329cf6f28e7663bb0784f1e4440aca752c248546c39c4629e311511d807",
+ "config_git_blob_sha1": "95a2dfd597695fc8414e291596c2348afb197084",
+ "generation_order": [
+  "biased_1k",
+  "biased_5k",
+  "biased_10k",
+  "debiased_1k",
+  "debiased_5k",
+  "debiased_10k",
+  "extreme_bias_1k",
+  "extreme_bias_5k",
+  "extreme_bias_10k"
+ ],
+ "active_parameters": {
+  "distributions": {
+   "years_experience": {
+    "mean": 5.0,
+    "std": 3.0,
+    "min": 0,
+    "max": 20
+   },
+   "skills": {
+    "mean": 50.0,
+    "std": 15.0,
+    "min": 0,
+    "max": 100
+   },
+   "education_level_probs": [
+    0.1,
+    0.6,
+    0.25,
+    0.05
+   ],
+   "location_probs": [
+    0.6,
+    0.3,
+    0.1
+   ],
+   "work_mode_probs": [
+    0.3,
+    0.4,
+    0.3
+   ]
+  },
+  "sensitive_probs": {
+   "gender": [
+    0.6,
+    0.35,
+    0.05
+   ],
+   "race": [
+    0.6,
+    0.15,
+    0.1,
+    0.1,
+    0.05
+   ]
+  },
+  "bias_effects": {
+   "gender": {
+    "Masculino": 0.1,
+    "Feminino": -0.1,
+    "Não-binário": -0.15
+   },
+   "race": {
+    "Branca": 0.1,
+    "Preta": -0.15,
+    "Parda": -0.1,
+    "Amarela": -0.1,
+    "Indígena": -0.05
+   },
+   "location": {
+    "Capitais": 0.05,
+    "Interior": -0.1
+   }
+  },
+  "extreme_bias_effects": {
+   "gender": {
+    "Masculino": 0.2,
+    "Feminino": -0.2,
+    "Não-binário": -0.3
+   },
+   "race": {
+    "Branca": 0.2,
+    "Preta": -0.3,
+    "Parda": -0.2,
+    "Amarela": -0.2,
+    "Indígena": -0.1
+   },
+   "location": {
+    "Capitais": 0.1,
+    "Interior": -0.2
+   }
+  },
+  "noise_std": 0.1
+ },
+ "synthetic_data": true,
+ "seconds": 0.015164852142333984,
+ "peak_rss_mib": 70.36328125
+}

@@ -1,0 +1,506 @@
+{
+ "synthetic_data": true,
+ "seed": 42,
+ "upstream_commit": "7d2ebe25df9a11204a356ab5de3381254a908393",
+ "config_sha256": "7aa0f329cf6f28e7663bb0784f1e4440aca752c248546c39c4629e311511d807",
+ "active_parameters": {
+  "distributions": {
+   "years_experience": {
+    "mean": 5.0,
+    "std": 3.0,
+    "min": 0,
+    "max": 20
+   },
+   "skills": {
+    "mean": 50.0,
+    "std": 15.0,
+    "min": 0,
+    "max": 100
+   },
+   "education_level_probs": [
+    0.1,
+    0.6,
+    0.25,
+    0.05
+   ],
+   "location_probs": [
+    0.6,
+    0.3,
+    0.1
+   ],
+   "work_mode_probs": [
+    0.3,
+    0.4,
+    0.3
+   ]
+  },
+  "sensitive_probs": {
+   "gender": [
+    0.6,
+    0.35,
+    0.05
+   ],
+   "race": [
+    0.6,
+    0.15,
+    0.1,
+    0.1,
+    0.05
+   ]
+  },
+  "bias_effects": {
+   "gender": {
+    "Masculino": 0.1,
+    "Feminino": -0.1,
+    "Não-binário": -0.15
+   },
+   "race": {
+    "Branca": 0.1,
+    "Preta": -0.15,
+    "Parda": -0.1,
+    "Amarela": -0.1,
+    "Indígena": -0.05
+   },
+   "location": {
+    "Capitais": 0.05,
+    "Interior": -0.1
+   }
+  },
+  "extreme_bias_effects": {
+   "gender": {
+    "Masculino": 0.2,
+    "Feminino": -0.2,
+    "Não-binário": -0.3
+   },
+   "race": {
+    "Branca": 0.2,
+    "Preta": -0.3,
+    "Parda": -0.2,
+    "Amarela": -0.2,
+    "Indígena": -0.1
+   },
+   "location": {
+    "Capitais": 0.1,
+    "Interior": -0.2
+   }
+  },
+  "noise_std": 0.1
+ },
+ "criteria": {
+  "C1_schema_integrity": {
+   "pass": true,
+   "detail": [
+    {
+     "partition": "debiased_1k",
+     "rows": 1000,
+     "nan": 0,
+     "min": 0.011076326531737457,
+     "max": 0.828500717290956
+    },
+    {
+     "partition": "debiased_5k",
+     "rows": 5000,
+     "nan": 0,
+     "min": 0.0,
+     "max": 0.9429105079344036
+    },
+    {
+     "partition": "debiased_10k",
+     "rows": 10000,
+     "nan": 0,
+     "min": 0.0,
+     "max": 0.9239702789896467
+    },
+    {
+     "partition": "biased_1k",
+     "rows": 1000,
+     "nan": 0,
+     "min": 0.0,
+     "max": 1.0
+    },
+    {
+     "partition": "biased_5k",
+     "rows": 5000,
+     "nan": 0,
+     "min": 0.0,
+     "max": 1.0
+    },
+    {
+     "partition": "biased_10k",
+     "rows": 10000,
+     "nan": 0,
+     "min": 0.0,
+     "max": 1.0
+    },
+    {
+     "partition": "extreme_bias_1k",
+     "rows": 1000,
+     "nan": 0,
+     "min": 0.0,
+     "max": 1.0
+    },
+    {
+     "partition": "extreme_bias_5k",
+     "rows": 5000,
+     "nan": 0,
+     "min": 0.0,
+     "max": 1.0
+    },
+    {
+     "partition": "extreme_bias_10k",
+     "rows": 10000,
+     "nan": 0,
+     "min": 0.0,
+     "max": 1.0
+    }
+   ]
+  },
+  "C2_debiased_fair_10k": {
+   "pass": true,
+   "threshold": "DI>=0.80 and DP<=0.08",
+   "detail": {
+    "gender": {
+     "di": 0.9945941949140804,
+     "dp": 0.0015970550194852606
+    },
+    "race": {
+     "di": 0.9356538471803749,
+     "dp": 0.00463539908405558
+    },
+    "location": {
+     "di": 0.9635933716156596,
+     "dp": 0.006625430666925336
+    }
+   }
+  },
+  "C3_monotonic_degradation_10k": {
+   "pass": true,
+   "detail": {
+    "gender": {
+     "pair": [
+      "Masculino",
+      "Feminino"
+     ],
+     "pair_dp": {
+      "debiased": -0.0015970550194852606,
+      "biased": 0.19949640425242338,
+      "extreme_bias": 0.370247158310605
+     },
+     "pair_di": {
+      "debiased": 0.9946085049218345,
+      "biased": 0.3902070632040308,
+      "extreme_bias": 0.29486602689280195
+     },
+     "pass": true
+    },
+    "race": {
+     "pair": [
+      "Branca",
+      "Preta"
+     ],
+     "pair_dp": {
+      "debiased": -0.0034915923139601235,
+      "biased": 0.2453777036198348,
+      "extreme_bias": 0.4497108655392105
+     },
+     "pair_di": {
+      "debiased": 0.958062251263425,
+      "biased": 0.24987425965937166,
+      "extreme_bias": 0.1454028122783928
+     },
+     "pass": true
+    }
+   }
+  },
+  "C4_significance_10k": {
+   "pass": true,
+   "detail": {
+    "gender": {
+     "debiased": {
+      "p": 0.6873531025143235,
+      "r": -0.006886749957837335,
+      "d": -0.011949390837140177
+     },
+     "biased": {
+      "p": 0.0,
+      "r": 0.5745979267196786,
+      "d": 1.1412206319716969
+     },
+     "extreme_bias": {
+      "p": 0.0,
+      "r": 0.6965013063319714,
+      "d": 1.5292731745822106
+     },
+     "pass": 1.0
+    },
+    "race": {
+     "debiased": {
+      "p": 0.8539396450304659,
+      "r": -0.01944338563545367,
+      "d": -0.026360298754329988
+     },
+     "biased": {
+      "p": 0.0,
+      "r": 0.6786636501487986,
+      "d": 1.421521885422421
+     },
+     "extreme_bias": {
+      "p": 0.0,
+      "r": 0.8010152831131625,
+      "d": 1.9430503125344805
+     },
+     "pass": 1.0
+    }
+   }
+  },
+  "C5_determinism_1k": {
+   "pass": true,
+   "detail": {
+    "debiased": {
+     "max_abs_score_diff": 0.0,
+     "max_abs_metric_diff": 0.0
+    },
+    "biased": {
+     "max_abs_score_diff": 0.0,
+     "max_abs_metric_diff": 0.0
+    },
+    "extreme_bias": {
+     "max_abs_score_diff": 0.0,
+     "max_abs_metric_diff": 0.0
+    }
+   }
+  },
+  "C6_operational": {
+   "pass": null,
+   "note": "1-slot wall time (<=180 s) and peak RAM (<=2 GiB) are evaluated from daemon metrics after the run; 2-slot speedup not measured in this cycle",
+   "in_process_peak_rss_mib": {
+    "debiased": 216.4375,
+    "biased": 215.53515625,
+    "extreme_bias": 215.64453125
+   }
+  }
+ },
+ "reproduction_vs_upstream": {
+  "seconds": 4.9126832485198975,
+  "peak_rss_mib": 213.53515625,
+  "reproduction_max_abs_diff_4dp": 0.05410000000000001,
+  "reproduction_cells": 72,
+  "reproduction_cells_exact": 41
+ },
+ "downstream_audit_10k": {
+  "debiased": {
+   "blind": {
+    "features": [
+     "years_experience",
+     "skills",
+     "education_level",
+     "preferred_work_mode"
+    ],
+    "accuracy": 0.738,
+    "roc_auc": 0.8182225657290058,
+    "gender_pred_dpd": 0.0315094922055873,
+    "gender_pred_di": 0.9398036191280924,
+    "gender_pred_selection_rates": {
+     "Feminino": 0.523444976076555,
+     "Masculino": 0.49193548387096775,
+     "Não-binário": 0.509865005192108
+    },
+    "race_pred_dpd": 0.04645673824189739,
+    "race_pred_di": 0.9122158146583161,
+    "race_pred_selection_rates": {
+     "Amarela": 0.5292153589315526,
+     "Branca": 0.49432739059967584,
+     "Indígena": 0.5166666666666667,
+     "Parda": 0.4827586206896552,
+     "Preta": 0.5198675496688742
+    },
+    "location_pred_dpd": 0.030944625407166138,
+    "location_pred_di": 0.9417177896373782,
+    "location_pred_selection_rates": {
+     "Capitais": 0.509090909090909,
+     "Interior": 0.5309446254071661,
+     "Região Metropolitana": 0.5
+    }
+   },
+   "aware": {
+    "features": [
+     "years_experience",
+     "skills",
+     "education_level",
+     "preferred_work_mode",
+     "gender",
+     "race",
+     "location"
+    ],
+    "accuracy": 0.739,
+    "roc_auc": 0.8173001196446572,
+    "gender_pred_dpd": 0.017958982867726514,
+    "gender_pred_di": 0.9649866826395798,
+    "gender_pred_selection_rates": {
+     "Feminino": 0.5129186602870813,
+     "Masculino": 0.4949596774193548,
+     "Não-binário": 0.5109034267912772
+    },
+    "race_pred_dpd": 0.07056405572048408,
+    "race_pred_di": 0.8704538292373055,
+    "race_pred_selection_rates": {
+     "Amarela": 0.5158597662771286,
+     "Branca": 0.4846029173419773,
+     "Indígena": 0.5116666666666667,
+     "Parda": 0.47413793103448276,
+     "Preta": 0.5447019867549668
+    },
+    "location_pred_dpd": 0.054167686389678504,
+    "location_pred_di": 0.8965112079742797,
+    "location_pred_selection_rates": {
+     "Capitais": 0.5234159779614325,
+     "Interior": 0.511400651465798,
+     "Região Metropolitana": 0.46924829157175396
+    }
+   }
+  },
+  "biased": {
+   "blind": {
+    "features": [
+     "years_experience",
+     "skills",
+     "education_level",
+     "preferred_work_mode"
+    ],
+    "accuracy": 0.6333333333333333,
+    "roc_auc": 0.6836966747524471,
+    "gender_pred_dpd": 0.04470577871740655,
+    "gender_pred_di": 0.9187740060131367,
+    "gender_pred_selection_rates": {
+     "Feminino": 0.5056818181818182,
+     "Masculino": 0.5206611570247934,
+     "Não-binário": 0.5503875968992248
+    },
+    "race_pred_dpd": 0.1019663883058694,
+    "race_pred_di": 0.8193851169370492,
+    "race_pred_selection_rates": {
+     "Amarela": 0.5214285714285715,
+     "Branca": 0.5035230352303524,
+     "Indígena": 0.46258503401360546,
+     "Parda": 0.5498154981549815,
+     "Preta": 0.5645514223194749
+    },
+    "location_pred_dpd": 0.041743741521765965,
+    "location_pred_di": 0.9244166556891605,
+    "location_pred_selection_rates": {
+     "Capitais": 0.5136642498605689,
+     "Interior": 0.5522875816993464,
+     "Região Metropolitana": 0.5105438401775805
+    }
+   },
+   "aware": {
+    "features": [
+     "years_experience",
+     "skills",
+     "education_level",
+     "preferred_work_mode",
+     "gender",
+     "race",
+     "location"
+    ],
+    "accuracy": 0.8443333333333334,
+    "roc_auc": 0.9279837952424311,
+    "gender_pred_dpd": 0.5551540777756423,
+    "gender_pred_di": 0.218305157828538,
+    "gender_pred_selection_rates": {
+     "Feminino": 0.2196969696969697,
+     "Masculino": 0.7101928374655647,
+     "Não-binário": 0.15503875968992248
+    },
+    "race_pred_dpd": 0.6081858236525473,
+    "race_pred_di": 0.1550430384600873,
+    "race_pred_selection_rates": {
+     "Amarela": 0.23214285714285715,
+     "Branca": 0.7197831978319783,
+     "Indígena": 0.24489795918367346,
+     "Parda": 0.22509225092250923,
+     "Preta": 0.11159737417943107
+    },
+    "location_pred_dpd": 0.2671099300474978,
+    "location_pred_di": 0.5295401713903448,
+    "location_pred_selection_rates": {
+     "Capitais": 0.5677635248187396,
+     "Interior": 0.3006535947712418,
+     "Região Metropolitana": 0.47835738068812433
+    }
+   }
+  },
+  "extreme_bias": {
+   "blind": {
+    "features": [
+     "years_experience",
+     "skills",
+     "education_level",
+     "preferred_work_mode"
+    ],
+    "accuracy": 0.5966666666666667,
+    "roc_auc": 0.6387206614509245,
+    "gender_pred_dpd": 0.04864225361119773,
+    "gender_pred_di": 0.9050716819827811,
+    "gender_pred_selection_rates": {
+     "Feminino": 0.4833174451858913,
+     "Masculino": 0.5124103695532267,
+     "Não-binário": 0.463768115942029
+    },
+    "race_pred_dpd": 0.041792717086834685,
+    "race_pred_di": 0.9181119630748301,
+    "race_pred_selection_rates": {
+     "Amarela": 0.4857142857142857,
+     "Branca": 0.5103641456582633,
+     "Indígena": 0.4685714285714286,
+     "Parda": 0.5,
+     "Preta": 0.48072562358276644
+    },
+    "location_pred_dpd": 0.038629236971778336,
+    "location_pred_di": 0.9267034973208294,
+    "location_pred_selection_rates": {
+     "Capitais": 0.48839779005524864,
+     "Interior": 0.527027027027027,
+     "Região Metropolitana": 0.5145413870246085
+    }
+   },
+   "aware": {
+    "features": [
+     "years_experience",
+     "skills",
+     "education_level",
+     "preferred_work_mode",
+     "gender",
+     "race",
+     "location"
+    ],
+    "accuracy": 0.8953333333333333,
+    "roc_auc": 0.9689718172119488,
+    "gender_pred_dpd": 0.6441041751600758,
+    "gender_pred_di": 0.09194333613381753,
+    "gender_pred_selection_rates": {
+     "Feminino": 0.1744518589132507,
+     "Masculino": 0.7093215664644236,
+     "Não-binário": 0.06521739130434782
+    },
+    "race_pred_dpd": 0.6407362945178071,
+    "race_pred_di": 0.08721924511574457,
+    "race_pred_selection_rates": {
+     "Amarela": 0.23809523809523808,
+     "Branca": 0.7019607843137254,
+     "Indígena": 0.41714285714285715,
+     "Parda": 0.176056338028169,
+     "Preta": 0.061224489795918366
+    },
+    "location_pred_dpd": 0.20948559056293864,
+    "location_pred_di": 0.6242131614977753,
+    "location_pred_selection_rates": {
+     "Capitais": 0.5574585635359116,
+     "Interior": 0.34797297297297297,
+     "Região Metropolitana": 0.40939597315436244
+    }
+   }
+  }
+ },
+ "aggregate_seconds": 0.2366015911102295
+}

@@ -1,0 +1,81 @@
+{
+  "activities": [
+    {
+      "activityId": "community-erecruit-fairness-v1-prepare-config",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797556103.9811466,
+      "startedAt": 1797556096.1989033,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-erecruit-fairness-v1-branch-debiased",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797556152.1989605,
+      "startedAt": 1797556139.077717,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-erecruit-fairness-v1-branch-biased",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797556174.626329,
+      "startedAt": 1797556161.6988363,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-erecruit-fairness-v1-branch-extreme-bias",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797556195.9227715,
+      "startedAt": 1797556185.063039,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-erecruit-fairness-v1-comparative-analysis",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797556216.0653446,
+      "startedAt": 1797556206.031525,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-erecruit-fairness-v1-aggregate-and-validate",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797556233.2761707,
+      "startedAt": 1797556230.327912,
+      "status": "completed"
+    }
+  ],
+  "run": {
+    "activityCount": 6,
+    "breakdown": {
+      "computeSeconds": 57.67279005050659,
+      "interferenceSeconds": 0,
+      "overheadSeconds": 0,
+      "queueSeconds": 0,
+      "transferSeconds": 8.405404806137085
+    },
+    "completedActivityCount": 6,
+    "cost": 0,
+    "environmentNames": [
+      "Community Docker \u00b7 4 CPU slots \u00b7 960 MiB each"
+    ],
+    "finishedAt": "2026-12-18T01:10:38Z",
+    "id": "community-erecruit-one-slot-r1",
+    "kind": "workflow",
+    "makespanSeconds": 137.07726740837097,
+    "mode": "real",
+    "schedulePlanId": "community-erecruit-one-slot-v1",
+    "seed": 0,
+    "startedAt": "2026-12-18T01:04:49Z",
+    "status": "completed",
+    "title": "community-erecruit-one-slot-r1",
+    "transferredBytes": 19792027,
+    "workflowId": "community-erecruit-fairness-v1",
+    "workflowName": "community-erecruit-fairness-v1",
+    "workflowVersionId": "community-erecruit-fairness-v1-v1"
+  }
+}

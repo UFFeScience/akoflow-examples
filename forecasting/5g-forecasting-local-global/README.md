@@ -1,6 +1,6 @@
 # 5G throughput forecasting: local vs global CPU models and radio-covariate ablation (KDMiLe 2025)
 
-Hub version: `HUB_URI` · Public page: [hub.akoflow.com](HUB_URL)
+Hub version: `akoflow://hub/publications/422b6973-7ecd-49a2-a9b9-d5f31e0dee49/versions/1` · Public page: [hub.akoflow.com](https://hub.akoflow.com/o/akoflow/issue-1415-5g-forecasting-local-global?version=1)
 
 ## 1. Overview
 

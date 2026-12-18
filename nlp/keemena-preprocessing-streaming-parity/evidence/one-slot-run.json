@@ -1,0 +1,89 @@
+{
+  "activities": [
+    {
+      "activityId": "community-keemena-preprocessing-v1-prepare",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797606040.592041,
+      "startedAt": 1797606005.238522,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-keemena-preprocessing-v1-unicode",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797606118.6868632,
+      "startedAt": 1797606084.861703,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-keemena-preprocessing-v1-subword",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797606162.9985778,
+      "startedAt": 1797606127.4080184,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-keemena-preprocessing-v1-streaming",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797606198.1101139,
+      "startedAt": 1797606173.3710227,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-keemena-preprocessing-v1-tests",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797606307.7756438,
+      "startedAt": 1797606204.3241038,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-keemena-preprocessing-v1-aggregate",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797606332.422334,
+      "startedAt": 1797606322.0004377,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-keemena-preprocessing-v1-render",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797606358.0198586,
+      "startedAt": 1797606345.4426117,
+      "status": "completed"
+    }
+  ],
+  "run": {
+    "activityCount": 7,
+    "breakdown": {
+      "computeSeconds": 255.9590129852295,
+      "interferenceSeconds": 0,
+      "overheadSeconds": 0,
+      "queueSeconds": 0,
+      "transferSeconds": 12.014772891998291
+    },
+    "completedActivityCount": 7,
+    "cost": 0,
+    "environmentNames": [
+      "Community Docker \u00b7 4 CPU slots \u00b7 960 MiB each"
+    ],
+    "finishedAt": "2026-12-18T15:06:01Z",
+    "id": "community-keemena-one-slot-r1",
+    "kind": "workflow",
+    "makespanSeconds": 352.7813365459442,
+    "mode": "real",
+    "schedulePlanId": "community-keemena-one-slot-v1",
+    "seed": 0,
+    "startedAt": "2026-12-18T14:51:45Z",
+    "status": "completed",
+    "title": "community-keemena-one-slot-r1",
+    "transferredBytes": 5080098,
+    "workflowId": "community-keemena-preprocessing-v1",
+    "workflowName": "community-keemena-preprocessing-v1",
+    "workflowVersionId": "community-keemena-preprocessing-v1-v1"
+  }
+}

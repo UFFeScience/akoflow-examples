@@ -1,0 +1,8 @@
+criterion,description,status,observed
+C1,"offset boundary invariants (first==1, last==n+1, non-decreasing) for every recorded level",pass,"all levels checked"
+C2,"default cleaning with number replacement yields URL, email and number sentinels and strips case/control; conservative keeps case and digits",fail,"default+numbers: URL 0/1656 injected, email 0/1090, number 2816, glued 44; package default: URL 1461, email 1049; default uppercase=0, default control=0; conservative uppercase=15604, digits=3836"
+C3,"streaming (chunk 256/1024) equals in-RAM token ids and vocabulary",pass,"chunk 1024: token mismatches 0, vocab mismatches 0; chunk 256: token mismatches 0, vocab mismatches 0"
+C4,"JLD2 save/load round trip has zero differences",pass,"mismatches=0"
+C5,"subword tokenizer_native and bundle_reindexed produce non-empty streams with offsets and token type ids",pass,"native tokens=64994, reindexed tokens=64994"
+C6,"upstream tests exit 0 and two pipeline runs give identical fingerprints",pass,"tests exit=0, fingerprint diff=0"
+C7,"1 slot vs 2 slots speedup >= 1.25x",not_measured,"not measured: only the 1-slot reference run was executed"

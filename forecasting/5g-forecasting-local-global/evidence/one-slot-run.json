@@ -1,0 +1,89 @@
+{
+  "activities": [
+    {
+      "activityId": "community-5g-forecasting-local-global-v1-prepare-dataset",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797615659.5607588,
+      "startedAt": 1797615649.810047,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-5g-forecasting-local-global-v1-local-statistical",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797615782.3061907,
+      "startedAt": 1797615746.4405904,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-5g-forecasting-local-global-v1-global-no-covariates",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797615811.229093,
+      "startedAt": 1797615790.7177594,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-5g-forecasting-local-global-v1-global-with-covariates",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797615891.2773113,
+      "startedAt": 1797615819.6959531,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-5g-forecasting-local-global-v1-negative-control-determinism",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797615932.236424,
+      "startedAt": 1797615915.0619373,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-5g-forecasting-local-global-v1-aggregate-and-validate",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797615944.257128,
+      "startedAt": 1797615942.0431218,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-5g-forecasting-local-global-v1-render-gallery",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797615964.1744893,
+      "startedAt": 1797615958.074301,
+      "status": "completed"
+    }
+  ],
+  "run": {
+    "activityCount": 7,
+    "breakdown": {
+      "computeSeconds": 163.19768524169922,
+      "interferenceSeconds": 0,
+      "overheadSeconds": 0,
+      "queueSeconds": 0,
+      "transferSeconds": 11.132957220077515
+    },
+    "completedActivityCount": 7,
+    "cost": 0,
+    "environmentNames": [
+      "Community Docker \u00b7 4 CPU slots \u00b7 960 MiB each"
+    ],
+    "finishedAt": "2026-12-18T17:46:07Z",
+    "id": "community-5gfc-one-slot-r1",
+    "kind": "workflow",
+    "makespanSeconds": 314.3644423484802,
+    "mode": "real",
+    "schedulePlanId": "community-5gfc-one-slot-v1",
+    "seed": 0,
+    "startedAt": "2026-12-18T17:34:14Z",
+    "status": "completed",
+    "title": "community-5gfc-one-slot-r1",
+    "transferredBytes": 1280932,
+    "workflowId": "community-5g-forecasting-local-global-v1",
+    "workflowName": "community-5g-forecasting-local-global-v1",
+    "workflowVersionId": "community-5g-forecasting-local-global-v1-v1"
+  }
+}

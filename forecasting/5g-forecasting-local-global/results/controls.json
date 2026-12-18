@@ -1,0 +1,29 @@
+{
+ "negative_control": {
+  "method": "within-session random permutation of DL_bitrate (train and test), seed=1042",
+  "intact": {
+   "MAE": 45.82110090180575,
+   "RMSE": 62.89627197090981,
+   "sMAPE": 24.294320490483774,
+   "R2": 0.5478328937203067,
+   "n": 120,
+   "nonfinite": 0
+  },
+  "permuted": {
+   "MAE": 66.54927247404659,
+   "RMSE": 82.01093055154848,
+   "sMAPE": 27.78189757575823,
+   "R2": 0.06674083201528436,
+   "n": 120,
+   "nonfinite": 0
+  },
+  "rmse_ratio": 1.3039076559176577
+ },
+ "determinism": {
+  "model": "LightGBMModel no covariates, seed=42, n_jobs=1",
+  "max_abs_diff": 0.0,
+  "sha256_run1": "4ff5577a6722c4dccf6d9047a6e93bfc26f5bca3c2773c921c3297e0b82afd85",
+  "sha256_run2": "4ff5577a6722c4dccf6d9047a6e93bfc26f5bca3c2773c921c3297e0b82afd85"
+ },
+ "peak_rss_mib": 338.4
+}

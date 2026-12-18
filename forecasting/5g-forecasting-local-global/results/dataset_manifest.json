@@ -1,0 +1,42 @@
+{
+ "synthetic": true,
+ "generator": "study.generate (seed=42)",
+ "sessions": 6,
+ "steps": 400,
+ "rows": 2400,
+ "target": "DL_bitrate",
+ "covariates": [
+  "RSRP",
+  "RSRQ",
+  "SNR",
+  "CQI",
+  "RSSI",
+  "Speed"
+ ],
+ "units": {
+  "DL_bitrate": "Mbit/s",
+  "RSRP": "dBm",
+  "RSRQ": "dB",
+  "SNR": "dB",
+  "CQI": "index 1-15",
+  "RSSI": "dBm",
+  "Speed": "km/h"
+ },
+ "H": 5,
+ "K": 25,
+ "test_ratio": 0.1,
+ "update_interval": 10,
+ "train_steps": 360,
+ "origins": [
+  360,
+  370,
+  380,
+  390
+ ],
+ "scaler": "min-max fit on training partitions only",
+ "sha256": {
+  "dataset.csv": "24cce09f17a136e89dc29ee775a5a3d9870470c01c3e6c8092bbfd3eebb7b4d8",
+  "scaler.json": "114e2a8e0f1a7c5861016406269ec6b12199a5c1ba976d9c9eabad2ff2e78637"
+ },
+ "peak_rss_mib": 110.1
+}

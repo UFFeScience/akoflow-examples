@@ -1,0 +1,41 @@
+{
+ "rows": [
+  {
+   "family": "local",
+   "model": "NaiveMean",
+   "MAE": 58.624737937076326,
+   "RMSE": 77.50712709671889,
+   "sMAPE": 28.4883025757274,
+   "R2": 0.3133547252237545,
+   "n": 120,
+   "nonfinite": 0,
+   "fit_s": 0.0076,
+   "predict_s": 0.0037
+  },
+  {
+   "family": "local",
+   "model": "ExponentialSmoothing",
+   "MAE": 46.93038384376335,
+   "RMSE": 63.821033955954775,
+   "sMAPE": 24.85707418059629,
+   "R2": 0.5344387468634912,
+   "n": 120,
+   "nonfinite": 0,
+   "fit_s": 5.26,
+   "predict_s": 0.1733
+  },
+  {
+   "family": "local",
+   "model": "AutoARIMA",
+   "MAE": 46.64998625238783,
+   "RMSE": 60.250060494823074,
+   "sMAPE": 24.804824669597014,
+   "R2": 0.5850802272279968,
+   "n": 120,
+   "nonfinite": 0,
+   "fit_s": 18.3684,
+   "predict_s": 0.0227
+  }
+ ],
+ "peak_rss_mib": 332.2
+}

@@ -1,0 +1,81 @@
+name: community-5g-forecasting-local-global-v1
+spec:
+  namespace: community-explorer
+  activities:
+    - name: prepare-dataset
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-a2674073972a550839ab67c5d1826c07b8dd8e9ad95e0f2d6ec9e723780a25f7}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, prepare-dataset]
+    - name: local-statistical
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare-dataset]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-a2674073972a550839ab67c5d1826c07b8dd8e9ad95e0f2d6ec9e723780a25f7}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, local-statistical]
+    - name: global-no-covariates
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare-dataset]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-a2674073972a550839ab67c5d1826c07b8dd8e9ad95e0f2d6ec9e723780a25f7}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, global-no-covariates]
+    - name: global-with-covariates
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare-dataset]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-a2674073972a550839ab67c5d1826c07b8dd8e9ad95e0f2d6ec9e723780a25f7}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, global-with-covariates]
+    - name: negative-control-determinism
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare-dataset]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-a2674073972a550839ab67c5d1826c07b8dd8e9ad95e0f2d6ec9e723780a25f7}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, negative-control-determinism]
+    - name: aggregate-and-validate
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare-dataset, local-statistical, global-no-covariates, global-with-covariates, negative-control-determinism]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-a2674073972a550839ab67c5d1826c07b8dd8e9ad95e0f2d6ec9e723780a25f7}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, aggregate-and-validate]
+    - name: render-gallery
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare-dataset, local-statistical, global-no-covariates, global-with-covariates, negative-control-determinism, aggregate-and-validate]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-a2674073972a550839ab67c5d1826c07b8dd8e9ad95e0f2d6ec9e723780a25f7}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, render-gallery]
+  dataDependencies: []

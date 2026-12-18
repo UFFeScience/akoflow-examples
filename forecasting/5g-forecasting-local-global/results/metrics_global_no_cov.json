@@ -1,0 +1,41 @@
+{
+ "rows": [
+  {
+   "family": "global_no_cov",
+   "model": "LinearRegressionModel",
+   "MAE": 44.13262241852526,
+   "RMSE": 59.81165802502648,
+   "sMAPE": 23.663660336408,
+   "R2": 0.5910964887207115,
+   "n": 120,
+   "nonfinite": 0,
+   "fit_s": 0.0237,
+   "predict_s": 0.0202
+  },
+  {
+   "family": "global_no_cov",
+   "model": "RandomForest",
+   "MAE": 45.73866347333333,
+   "RMSE": 62.51465075578859,
+   "sMAPE": 24.180130368720096,
+   "R2": 0.5533032678555923,
+   "n": 120,
+   "nonfinite": 0,
+   "fit_s": 8.6892,
+   "predict_s": 0.2427
+  },
+  {
+   "family": "global_no_cov",
+   "model": "LightGBMModel",
+   "MAE": 45.82110090180575,
+   "RMSE": 62.89627197090981,
+   "sMAPE": 24.294320490483774,
+   "R2": 0.5478328937203067,
+   "n": 120,
+   "nonfinite": 0,
+   "fit_s": 2.2855,
+   "predict_s": 0.1558
+  }
+ ],
+ "peak_rss_mib": 364.6
+}

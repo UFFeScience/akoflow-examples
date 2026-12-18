@@ -1,6 +1,6 @@
 # Reading Brazil: offline re-scoring of 14 open OCR engines on Brazilian Portuguese documents (ENIAC 2026)
 
-Hub version: `HUB_URI` · Public page: [hub.akoflow.com](HUB_URL)
+Hub version: `akoflow://hub/publications/6c0dade8-0073-4518-b246-77e29e746acf/versions/1` · Public page: [hub.akoflow.com](https://hub.akoflow.com/o/akoflow/community-explorer-issue-1405-reading-brazil-ocr-ptbr?version=1)
 
 ![Degradation heatmap of 14 open OCR engines on degraded Portuguese scans](assets/fig2_degradation_heatmap.png)
 

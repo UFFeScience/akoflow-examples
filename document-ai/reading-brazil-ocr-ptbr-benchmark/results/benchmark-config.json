@@ -1,0 +1,17 @@
+{
+ "upstream": "https://github.com/CristhianKapelinski/ocr-ptbr-benchmark",
+ "commit": "23327eab0c1668d8380e28e1a13950bf2ad16b2d",
+ "license": "MIT",
+ "files": 7709,
+ "bytes": 61065963,
+ "versions": {
+  "python": "3.11.18",
+  "rapidfuzz": "3.14.3"
+ },
+ "bootstrap_seed": 20260609,
+ "headline_reference": {
+  "surya_ids_fvr": 0.921,
+  "qwen25vl_forms_fvr": 0.97,
+  "qwen25vl_hyb_ned": 97.53
+ }
+}

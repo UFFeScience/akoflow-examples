@@ -1,0 +1,81 @@
+name: community-reading-brazil-ocr-v1
+spec:
+  namespace: community-explorer
+  activities:
+    - name: prepare
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-c995e3f97fc1540ec51c82d14bc6bb116b3dab27027a8b9b411da89e4461183c}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, prepare]
+    - name: branch-reproduce
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-c995e3f97fc1540ec51c82d14bc6bb116b3dab27027a8b9b411da89e4461183c}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, branch-reproduce]
+    - name: branch-degradation
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-c995e3f97fc1540ec51c82d14bc6bb116b3dab27027a8b9b411da89e4461183c}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, branch-degradation]
+    - name: branch-tables
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-c995e3f97fc1540ec51c82d14bc6bb116b3dab27027a8b9b411da89e4461183c}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, branch-tables]
+    - name: branch-frontier
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-c995e3f97fc1540ec51c82d14bc6bb116b3dab27027a8b9b411da89e4461183c}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, branch-frontier]
+    - name: aggregate
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare, branch-reproduce, branch-degradation, branch-tables, branch-frontier]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-c995e3f97fc1540ec51c82d14bc6bb116b3dab27027a8b9b411da89e4461183c}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, aggregate]
+    - name: render
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare, branch-reproduce, branch-degradation, branch-tables, branch-frontier, aggregate]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-c995e3f97fc1540ec51c82d14bc6bb116b3dab27027a8b9b411da89e4461183c}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, render]
+  dataDependencies: []

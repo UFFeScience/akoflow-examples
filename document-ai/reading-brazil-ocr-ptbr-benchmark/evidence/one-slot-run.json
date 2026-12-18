@@ -1,0 +1,89 @@
+{
+  "activities": [
+    {
+      "activityId": "community-reading-brazil-ocr-v1-prepare",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797588251.817115,
+      "startedAt": 1797588249.3969097,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-reading-brazil-ocr-v1-branch-reproduce",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797588404.011699,
+      "startedAt": 1797588276.078417,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-reading-brazil-ocr-v1-branch-degradation",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797588648.6783848,
+      "startedAt": 1797588411.6830487,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-reading-brazil-ocr-v1-branch-tables",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797588894.475847,
+      "startedAt": 1797588656.1327286,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-reading-brazil-ocr-v1-branch-frontier",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797589024.9318726,
+      "startedAt": 1797588901.9137328,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-reading-brazil-ocr-v1-aggregate",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797590118.1852453,
+      "startedAt": 1797589033.9568746,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-reading-brazil-ocr-v1-render",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797590138.7049098,
+      "startedAt": 1797590133.3808084,
+      "status": "completed"
+    }
+  ],
+  "run": {
+    "activityCount": 7,
+    "breakdown": {
+      "computeSeconds": 1818.262553691864,
+      "interferenceSeconds": 0,
+      "overheadSeconds": 0,
+      "queueSeconds": 0,
+      "transferSeconds": 11.18401288986206
+    },
+    "completedActivityCount": 7,
+    "cost": 0,
+    "environmentNames": [
+      "Community Docker \u00b7 4 CPU slots \u00b7 960 MiB each"
+    ],
+    "finishedAt": "2026-12-18T10:35:41Z",
+    "id": "community-reading-brazil-one-slot-r1",
+    "kind": "workflow",
+    "makespanSeconds": 1889.308000087738,
+    "mode": "real",
+    "schedulePlanId": "community-reading-brazil-one-slot-v1",
+    "seed": 0,
+    "startedAt": "2026-12-18T10:00:59Z",
+    "status": "completed",
+    "title": "community-reading-brazil-one-slot-r1",
+    "transferredBytes": 5818108,
+    "workflowId": "community-reading-brazil-ocr-v1",
+    "workflowName": "community-reading-brazil-ocr-v1",
+    "workflowVersionId": "community-reading-brazil-ocr-v1-v1"
+  }
+}

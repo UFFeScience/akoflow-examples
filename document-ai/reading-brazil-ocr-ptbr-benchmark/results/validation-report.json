@@ -1,0 +1,70 @@
+{
+ "C1_macro_fidelity": {
+  "pass": true,
+  "observed": [
+   "OK: all 257 regenerated macros match results_macros.reference.tex"
+  ]
+ },
+ "C2_bootstrap_CIs_within_tolerance": {
+  "pass": true,
+  "observed": {
+   "ids_surya_vs_deepseek": {
+    "ci_excludes_zero": true
+   },
+   "forms_qwen25vl_vs_glmocr": {
+    "ci_excludes_zero": false
+   },
+   "ids_surya_vs_rapidocr": {
+    "ci_excludes_zero": true
+   },
+   "hyb_qwen25vl_vs_surya": {
+    "ci_excludes_zero": true
+   }
+  }
+ },
+ "C3_headline_metrics": {
+  "pass": true,
+  "observed": {
+   "surya_ids_fvr": 0.921,
+   "qwen25vl_forms_fvr": 0.97,
+   "qwen25vl_hyb_ned": 97.53
+  },
+  "reference": {
+   "surya_ids_fvr": 0.921,
+   "qwen25vl_forms_fvr": 0.97,
+   "qwen25vl_hyb_ned": 97.53
+  }
+ },
+ "C4_unit_tests": {
+  "pass": true,
+  "observed": "29 passed in 1079.29s (0:17:59)"
+ },
+ "C5_determinism": {
+  "status": "evaluated by comparing the daemon run with an independent local re-run (README)"
+ },
+ "C6_two_slot_speedup": {
+  "status": "not measured (1-slot reference run only)"
+ },
+ "branch_timing": {
+  "reproduce": {
+   "rc": 0,
+   "wall_s": 126.87,
+   "peak_child_rss_mib": 26.2
+  },
+  "degradation": {
+   "rc": 0,
+   "wall_s": 235.85,
+   "peak_child_rss_mib": 28.6
+  },
+  "tables": {
+   "rc": 0,
+   "wall_s": 237.34,
+   "peak_child_rss_mib": 26.1
+  },
+  "frontier": {
+   "rc": 0,
+   "wall_s": 121.65,
+   "peak_child_rss_mib": 57.8
+  }
+ }
+}

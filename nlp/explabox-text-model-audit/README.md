@@ -1,6 +1,6 @@
 # Explabox: four-step audit (Explore, Examine, Expose, Explain) of a CPU text classifier (JOSS 2025)
 
-Hub version: `HUB_URI` · Public page: [hub.akoflow.com](HUB_URL)
+Hub version: `akoflow://hub/publications/709da0d9-8f99-43f1-b034-b479898899ee/versions/1` · Public page: [hub.akoflow.com](https://hub.akoflow.com/o/akoflow/issue-1418-explabox-text-model-audit?version=1)
 
 ## 1. Overview
 

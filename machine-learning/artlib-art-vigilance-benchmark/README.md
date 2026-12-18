@@ -1,6 +1,6 @@
 # artlib: vigilance-controlled ART clustering (FuzzyART, GaussianART, HypersphereART) on an offline CPU benchmark (JOSS 2025)
 
-Hub version: `HUB_URI` · Public page: [hub.akoflow.com](HUB_URL)
+Hub version: `akoflow://hub/publications/4aea5e42-2d45-4309-a234-866490a4de00/versions/1` · Public page: [hub.akoflow.com](https://hub.akoflow.com/o/akoflow/issue-1419-artlib-art-vigilance-benchmark?version=1)
 
 ## 1. Overview
 

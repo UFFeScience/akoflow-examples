@@ -1,6 +1,6 @@
 # IKPLS vs scikit-learn NIPALS: numerical equivalence and CPU timing of partial least squares and fast cross-validation (JOSS 2024)
 
-Hub version: `HUB_URI` · Public page: [hub.akoflow.com](HUB_URL)
+Hub version: `akoflow://hub/publications/64474cde-f952-422f-b2bc-3870a4665ad0/versions/1` · Public page: [hub.akoflow.com](https://hub.akoflow.com/o/akoflow/community-explorer-issue-1403-ikpls-fast-cv-benchmark?version=1)
 
 ## 1. Overview
 

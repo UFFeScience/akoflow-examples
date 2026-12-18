@@ -1,6 +1,6 @@
 # sklearn-migrator: cross-version migration of 13 scikit-learn models from 1.4.2 to 1.6.1 with a negative control and a pickle baseline (JOSS 2026)
 
-Hub version: `HUB_URI` · Public page: [hub.akoflow.com](HUB_URL)
+Hub version: `akoflow://hub/publications/f4d159f0-38f6-40ce-bbd9-28a265e72f90/versions/1` · Public page: [hub.akoflow.com](https://hub.akoflow.com/o/akoflow/issue-1412-sklearn-migrator-cross-version?version=1)
 
 ## 1. Overview
 

@@ -1,0 +1,6 @@
+model,family,version_in,version_out,deserialize_s,max_abs_drift,label_agreement,error,passed_tol
+DecisionTreeClassifier,classification,1.4.2,1.6.1,0.0007,0.0,,predict() AttributeError: 'list' object has no attribute 'take',True
+RandomForestClassifier,classification,1.4.2,1.6.1,0.0833,0.0,,predict() AttributeError: 'list' object has no attribute 'take',True
+GradientBoostingClassifier,classification,1.4.2,1.6.1,,,,"ValueError: operands could not be broadcast together with shapes (500,3) (500,2) ",False
+LogisticRegression,classification,1.4.2,1.6.1,0.0002,0.0,1.0,,True
+SVC,classification,1.4.2,1.6.1,,,,ValueError: This implementation supports only binary classification (len(classes_)==2).,False

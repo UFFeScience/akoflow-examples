@@ -1,0 +1,6 @@
+model,family,version_in,version_out,deserialize_s,max_abs_drift,label_agreement,error,passed_tol
+DecisionTreeClassifier,classification,1.4.2,1.6.1,0.1585,0.0,,predict() AttributeError: 'list' object has no attribute 'take',True
+RandomForestClassifier,classification,1.4.2,1.6.1,0.0954,0.0,,predict() AttributeError: 'list' object has no attribute 'take',True
+GradientBoostingClassifier,classification,1.4.2,1.6.1,0.0118,1.1102230246251565e-16,,predict() TypeError: only integer scalar arrays can be converted to a scalar index,True
+LogisticRegression,classification,1.4.2,1.6.1,0.0006,0.0,1.0,,True
+SVC,classification,1.4.2,1.6.1,0.0015,1.662558979376172e-13,1.0,,True

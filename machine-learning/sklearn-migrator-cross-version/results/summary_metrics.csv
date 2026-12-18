@@ -1,0 +1,14 @@
+model,family,json_bytes,fit_s,serialize_s,deserialize_s,max_abs_drift,label_agreement,migration_error,perturbed_drift,pickle_status,pickle_drift,pickle_warnings,deterministic_json
+DecisionTreeClassifier,classification,14662,0.0486,0.0032,0.1585,0.0,,predict() AttributeError: 'list' object has no attribute 'take',1.0,loaded,0.0,InconsistentVersionWarning,True
+RandomForestClassifier,classification,1927548,0.9072,0.7771,0.0954,0.0,,predict() AttributeError: 'list' object has no attribute 'take',0.09278531613008745,loaded,0.0,InconsistentVersionWarning,True
+GradientBoostingClassifier,classification,222029,2.1484,0.0625,0.0118,1.1102230246251565e-16,,predict() TypeError: only integer scalar arrays can be converted to a scalar index,0.359466593593622,error AttributeError: Can't get attribute '__pyx_unpickle_CyHalfBinomialLoss' on <module 'sklearn._loss._loss' from '/venv/dst/lib/python3.11/site-packages/sklearn/_loss/_loss.cpython-311-x86_64-linux,,,True
+LogisticRegression,classification,1191,0.0079,0.0004,0.0006,0.0,1.0,,0.18015202577618017,loaded,0.0,InconsistentVersionWarning,True
+SVC,classification,216604,0.0797,0.0332,0.0015,1.662558979376172e-13,1.0,,0.9997607348935125,loaded,0.0,InconsistentVersionWarning,True
+RandomForestRegressor,regression,7461820,3.5043,3.0895,0.4247,0.0,,,32.9384584610951,loaded,0.0,InconsistentVersionWarning,True
+GradientBoostingRegressor,regression,223727,2.0763,0.0662,0.0124,0.0,,,61.86100802821371,error AttributeError: Can't get attribute '__pyx_unpickle_CyHalfSquaredError' on <module 'sklearn._loss._loss' from '/venv/dst/lib/python3.11/site-packages/sklearn/_loss/_loss.cpython-311-x86_64-linux,,,True
+AdaBoostRegressor,regression,112773,0.6325,0.032,0.0051,0.0,,,70.27128032528287,loaded,0.0,InconsistentVersionWarning,True
+Ridge,regression,655,0.0017,0.0002,0.0011,0.0,,,51.524805306045565,loaded,0.0,InconsistentVersionWarning,True
+MLPRegressor,regression,73670,4.859,0.0083,0.0049,0.0,,,30.191915674375593,loaded,0.0,InconsistentVersionWarning,True
+KMeans,unsupervised,6169,0.0243,0.0006,0.1764,0.0,1.0,,1.9073215099194485,loaded,0.0,InconsistentVersionWarning,True
+MiniBatchKMeans,unsupervised,6319,0.0181,0.0007,0.0006,0.0,1.0,,1.182593238865719,loaded,0.0,InconsistentVersionWarning,True
+PCA,unsupervised,1665,0.004,0.0003,0.0008,1.0658141036401503e-14,,,1.4013974092389923,loaded,1.0658141036401503e-14,InconsistentVersionWarning,True

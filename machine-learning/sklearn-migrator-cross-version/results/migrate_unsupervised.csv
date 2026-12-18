@@ -1,0 +1,4 @@
+model,family,version_in,version_out,deserialize_s,max_abs_drift,label_agreement,error,passed_tol
+KMeans,unsupervised,1.4.2,1.6.1,0.1764,0.0,1.0,,True
+MiniBatchKMeans,unsupervised,1.4.2,1.6.1,0.0006,0.0,1.0,,True
+PCA,unsupervised,1.4.2,1.6.1,0.0008,1.0658141036401503e-14,,,True

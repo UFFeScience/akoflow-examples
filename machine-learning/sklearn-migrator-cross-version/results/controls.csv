@@ -1,0 +1,14 @@
+model,family,pickle_status,pickle_drift,pickle_warnings,inconsistent_version_warning,perturbed_drift,perturb_error,negative_control_detected
+DecisionTreeClassifier,classification,loaded,0.0,InconsistentVersionWarning,True,1.0,,True
+RandomForestClassifier,classification,loaded,0.0,InconsistentVersionWarning,True,0.09278531613008745,,True
+GradientBoostingClassifier,classification,error AttributeError: Can't get attribute '__pyx_unpickle_CyHalfBinomialLoss' on <module 'sklearn._loss._loss' from '/venv/dst/lib/python3.11/site-packages/sklearn/_loss/_loss.cpython-311-x86_64-linux,,,False,0.359466593593622,,True
+LogisticRegression,classification,loaded,0.0,InconsistentVersionWarning,True,0.18015202577618017,,True
+SVC,classification,loaded,0.0,InconsistentVersionWarning,True,0.9997607348935125,,True
+RandomForestRegressor,regression,loaded,0.0,InconsistentVersionWarning,True,32.9384584610951,,True
+GradientBoostingRegressor,regression,error AttributeError: Can't get attribute '__pyx_unpickle_CyHalfSquaredError' on <module 'sklearn._loss._loss' from '/venv/dst/lib/python3.11/site-packages/sklearn/_loss/_loss.cpython-311-x86_64-linux,,,False,61.86100802821371,,True
+AdaBoostRegressor,regression,loaded,0.0,InconsistentVersionWarning,True,70.27128032528287,,True
+Ridge,regression,loaded,0.0,InconsistentVersionWarning,True,51.524805306045565,,True
+MLPRegressor,regression,loaded,0.0,InconsistentVersionWarning,True,30.191915674375593,,True
+KMeans,unsupervised,loaded,0.0,InconsistentVersionWarning,True,1.9073215099194485,,True
+MiniBatchKMeans,unsupervised,loaded,0.0,InconsistentVersionWarning,True,1.182593238865719,,True
+PCA,unsupervised,loaded,1.0658141036401503e-14,InconsistentVersionWarning,True,1.4013974092389923,,True

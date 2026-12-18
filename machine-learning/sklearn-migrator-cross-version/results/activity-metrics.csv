@@ -1,0 +1,8 @@
+profile,run_id,activity,status,slot,runtime_s,samples,cpu_seconds_estimate,average_cpu_cores,observed_peak_memory_mib
+one-slot,community-sklmig-one-slot-r1,train-and-serialize,completed,0,62.056,6,49.232,0.919,157.5
+one-slot,community-sklmig-one-slot-r1,migrate-classification,completed,0,4.497,1,not collected,not collected,32.8
+one-slot,community-sklmig-one-slot-r1,migrate-regression,completed,0,4.132,1,not collected,not collected,33.9
+one-slot,community-sklmig-one-slot-r1,migrate-unsupervised,completed,0,3.450,1,not collected,not collected,30.9
+one-slot,community-sklmig-one-slot-r1,pickle-and-negative-control,completed,0,6.265,1,not collected,not collected,34.1
+one-slot,community-sklmig-one-slot-r1,aggregate-and-validate,completed,0,5.308,1,not collected,not collected,24.5
+one-slot,community-sklmig-one-slot-r1,generate-gallery,completed,0,13.902,2,10.263,1.004,108.0

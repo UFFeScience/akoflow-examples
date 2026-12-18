@@ -1,0 +1,81 @@
+name: community-sklearn-migrator-cross-version-v1
+spec:
+  namespace: community-explorer
+  activities:
+    - name: train-and-serialize
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-dacf95b35b169dd738346120608460d92e340df41e4732323dfcc2f1a3ed2c77}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: /venv/src/bin/python
+        arguments: [/app/study.py, train-and-serialize]
+    - name: migrate-classification
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [train-and-serialize]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-dacf95b35b169dd738346120608460d92e340df41e4732323dfcc2f1a3ed2c77}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: /venv/dst/bin/python
+        arguments: [/app/study.py, migrate-classification]
+    - name: migrate-regression
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [train-and-serialize]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-dacf95b35b169dd738346120608460d92e340df41e4732323dfcc2f1a3ed2c77}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: /venv/dst/bin/python
+        arguments: [/app/study.py, migrate-regression]
+    - name: migrate-unsupervised
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [train-and-serialize]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-dacf95b35b169dd738346120608460d92e340df41e4732323dfcc2f1a3ed2c77}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: /venv/dst/bin/python
+        arguments: [/app/study.py, migrate-unsupervised]
+    - name: pickle-and-negative-control
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [train-and-serialize]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-dacf95b35b169dd738346120608460d92e340df41e4732323dfcc2f1a3ed2c77}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: /venv/dst/bin/python
+        arguments: [/app/study.py, pickle-and-negative-control]
+    - name: aggregate-and-validate
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [train-and-serialize, migrate-classification, migrate-regression, migrate-unsupervised, pickle-and-negative-control]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-dacf95b35b169dd738346120608460d92e340df41e4732323dfcc2f1a3ed2c77}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: /venv/dst/bin/python
+        arguments: [/app/study.py, aggregate-and-validate]
+    - name: generate-gallery
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [train-and-serialize, migrate-classification, migrate-regression, migrate-unsupervised, pickle-and-negative-control, aggregate-and-validate]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-dacf95b35b169dd738346120608460d92e340df41e4732323dfcc2f1a3ed2c77}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: /venv/dst/bin/python
+        arguments: [/app/study.py, generate-gallery]
+  dataDependencies: []

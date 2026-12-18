@@ -1,0 +1,84 @@
+{
+ "criteria": [
+  {
+   "id": "C1",
+   "criterion": "all 13 migrated models max|y_in-y_out| < 1e-2",
+   "passed": true,
+   "observed": {
+    "max_over_models": 1.662558979376172e-13,
+    "failed": []
+   }
+  },
+  {
+   "id": "C2",
+   "criterion": "classifier/cluster label agreement = 100%",
+   "passed": false,
+   "observed": {
+    "min_agreement": 1.0,
+    "predict_failed": [
+     "DecisionTreeClassifier",
+     "RandomForestClassifier",
+     "GradientBoostingClassifier"
+    ]
+   }
+  },
+  {
+   "id": "C3",
+   "criterion": "negative control (10% float perturbation) drift > 1e-2 for every model",
+   "passed": true,
+   "observed": {
+    "detected": 13,
+    "of": 13,
+    "not_detected": []
+   }
+  },
+  {
+   "id": "C4",
+   "criterion": "JSON SHA-256 identical across two seeded trainings",
+   "passed": true,
+   "observed": {
+    "identical": 13,
+    "of": 13,
+    "differing": []
+   }
+  },
+  {
+   "id": "P1",
+   "criterion": "probe (not a pre-declared criterion): 3-class classifiers migrate within 1e-2",
+   "passed": false,
+   "observed": {
+    "DecisionTreeClassifier": "0.0",
+    "RandomForestClassifier": "0.0",
+    "GradientBoostingClassifier": "ValueError: operands could not be broadcast together with shapes (500,3) (500,2) ",
+    "LogisticRegression": "0.0",
+    "SVC": "ValueError: This implementation supports only binary classification (len(classes_)==2)."
+   }
+  },
+  {
+   "id": "C5",
+   "criterion": "pickle path outcome (informational)",
+   "passed": true,
+   "observed": {
+    "loaded": 11,
+    "errors": 2,
+    "inconsistent_version_warning": 11
+   }
+  }
+ ],
+ "all_passed": false,
+ "tolerance": 0.01,
+ "source_env": {
+  "synthetic": true,
+  "seed": 42,
+  "sklearn": "1.4.2",
+  "numpy": "1.26.4",
+  "scipy": "1.13.1",
+  "joblib": "1.4.2",
+  "python": "3.11.18",
+  "n_train": 1500,
+  "n_test": 500,
+  "elapsed_s": 48.15,
+  "peak_mib": 224.8
+ },
+ "target_sklearn": "1.6.1"
+}

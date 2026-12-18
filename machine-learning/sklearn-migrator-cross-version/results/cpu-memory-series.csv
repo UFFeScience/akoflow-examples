@@ -1,0 +1,14 @@
+profile,activity,seconds_since_run_start,cumulative_cpu_seconds_estimate,memory_bytes
+one-slot,train-and-serialize,2.694,0.000,15980298
+one-slot,train-and-serialize,12.818,5.633,77762396
+one-slot,train-and-serialize,23.556,16.402,114923929
+one-slot,train-and-serialize,34.446,27.312,165150720
+one-slot,train-and-serialize,45.486,38.373,135161446
+one-slot,train-and-serialize,56.260,49.232,143025766
+one-slot,migrate-classification,106.319,not collected,34372321
+one-slot,migrate-regression,120.606,not collected,35567697
+one-slot,migrate-unsupervised,135.300,not collected,32421969
+one-slot,pickle-and-negative-control,148.578,not collected,35714498
+one-slot,aggregate-and-validate,169.799,not collected,25658654
+one-slot,generate-gallery,190.633,0.000,25511854
+one-slot,generate-gallery,200.851,10.263,113246208

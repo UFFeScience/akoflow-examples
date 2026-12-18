@@ -1,0 +1,89 @@
+{
+  "activities": [
+    {
+      "activityId": "community-sklearn-migrator-cross-version-v1-train-and-serialize",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797610342.3900378,
+      "startedAt": 1797610280.3341796,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-sklearn-migrator-cross-version-v1-migrate-classification",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797610390.2149384,
+      "startedAt": 1797610385.717937,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-sklearn-migrator-cross-version-v1-migrate-regression",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797610404.0832953,
+      "startedAt": 1797610399.9517202,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-sklearn-migrator-cross-version-v1-migrate-unsupervised",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797610418.1352396,
+      "startedAt": 1797610414.684971,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-sklearn-migrator-cross-version-v1-pickle-and-negative-control",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797610434.2077305,
+      "startedAt": 1797610427.9425852,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-sklearn-migrator-cross-version-v1-aggregate-and-validate",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797610454.3524055,
+      "startedAt": 1797610449.044084,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-sklearn-migrator-cross-version-v1-generate-gallery",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797610483.6705432,
+      "startedAt": 1797610469.7680886,
+      "status": "completed"
+    }
+  ],
+  "run": {
+    "activityCount": 7,
+    "breakdown": {
+      "computeSeconds": 99.61062455177307,
+      "interferenceSeconds": 0,
+      "overheadSeconds": 0,
+      "queueSeconds": 0,
+      "transferSeconds": 30.368717670440674
+    },
+    "completedActivityCount": 7,
+    "cost": 0,
+    "environmentNames": [
+      "Community Docker \u00b7 4 CPU slots \u00b7 960 MiB each"
+    ],
+    "finishedAt": "2026-12-18T16:14:47Z",
+    "id": "community-sklmig-one-slot-r1",
+    "kind": "workflow",
+    "makespanSeconds": 203.33636355400085,
+    "mode": "real",
+    "schedulePlanId": "community-sklmig-one-slot-v1",
+    "seed": 0,
+    "startedAt": "2026-12-18T16:05:55Z",
+    "status": "completed",
+    "title": "community-sklmig-one-slot-r1",
+    "transferredBytes": 141485941,
+    "workflowId": "community-sklearn-migrator-cross-version-v1",
+    "workflowName": "community-sklearn-migrator-cross-version-v1",
+    "workflowVersionId": "community-sklearn-migrator-cross-version-v1-v1"
+  }
+}

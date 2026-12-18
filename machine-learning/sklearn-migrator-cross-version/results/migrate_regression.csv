@@ -1,0 +1,6 @@
+model,family,version_in,version_out,deserialize_s,max_abs_drift,label_agreement,error,passed_tol
+RandomForestRegressor,regression,1.4.2,1.6.1,0.4247,0.0,,,True
+GradientBoostingRegressor,regression,1.4.2,1.6.1,0.0124,0.0,,,True
+AdaBoostRegressor,regression,1.4.2,1.6.1,0.0051,0.0,,,True
+Ridge,regression,1.4.2,1.6.1,0.0011,0.0,,,True
+MLPRegressor,regression,1.4.2,1.6.1,0.0049,0.0,,,True

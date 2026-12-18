@@ -1,0 +1,14 @@
+{
+  "travel_rows": 10716,
+  "travel_cols": ["travel_year", "number_trips", "totalExpenses", "max_travelDistance", "max_tripLength"],
+  "synthetic_rows": 2000,
+  "null_rows": 2000,
+  "synthetic": "SYNTHETIC: 4 Gaussian clusters (unit sd, centres in R^4), uniform null on [0,1]^4, seed 42",
+  "sha256": {
+    "travel_csv": "ff78ab64db1bd9528f26c6a3354e25cf3b7a41b416081f7904e2c69f4c241b20",
+    "synthetic_mixture_csv": "66d0baf01779fc47a4e0241abf2d08b3ebfa1bde48d7a1f1b94839e78408db09",
+    "synthetic_null_csv": "6d09afb1dbf08de9e5db9f30191139704ee65e00885ce45aec0ae440d1adc3df"
+  },
+  "fuzzyclara_version": "1.0.1",
+  "r_version": "R version 4.4.1 (2024-06-14)"
+}

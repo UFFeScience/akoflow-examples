@@ -1,0 +1,7 @@
+"id","criterion","observed","pass"
+"C1","travel elbow finite, positive, Cp(5)<Cp(2)<Cp(1), Cp(10)<=Cp(5)","Cp(1)=1.9311 Cp(2)=1.8668 Cp(5)=1.7632 Cp(10)=1.7353",TRUE
+"C2","fuzzy memberships in [0,1], |row sum-1|<=1e-9, no NaN/Inf","min=0 max=1 max_dev=2.22e-16 non_finite=0",TRUE
+"C3","travel entropy H(1.25)<H(1.5)<H(2.0)","H=0.4914, 0.8019, 0.9692",TRUE
+"C4","synthetic ARI>=0.80 and NMI>=0.78 (hard and fuzzy)","hard ARI=0.988 NMI=0.979; fuzzy ARI=0.992 NMI=0.985",TRUE
+"C5","null silhouette<=0.25 and entropy(null)-entropy(synthetic)>=0.15","null sil=0.179; entropy null-synthetic=0.396",TRUE
+"C6","identical medoids and labels (ARI=1) on repeated travel run","same medoids=TRUE ARI=1.000 max|dU|=0.00e+00",TRUE

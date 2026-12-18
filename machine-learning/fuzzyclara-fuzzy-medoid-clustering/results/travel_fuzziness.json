@@ -1,0 +1,50 @@
+{
+  "hard": {
+    "criterion": 1.2837369190196,
+    "seconds": 13.395,
+    "sizes": [1989, 3016, 2984, 980, 1747],
+    "silhouette_subsample2000": 0.218510597698881
+  },
+  "m1.25": {
+    "m": 1.25,
+    "criterion": 1.50846092225586,
+    "seconds": 78.908,
+    "entropy": 0.491366125077885,
+    "core_share_0.8": 0.394830160507652,
+    "membership": {
+      "min": 0,
+      "max": 1,
+      "max_row_sum_dev": 2.22044604925031e-16,
+      "non_finite": 0
+    },
+    "ari_vs_hard": 0.755824166941634
+  },
+  "m1.5": {
+    "m": 1.5,
+    "criterion": 1.76322240546912,
+    "seconds": 77.159,
+    "entropy": 0.801940781765081,
+    "core_share_0.8": 0.0653228816722658,
+    "membership": {
+      "min": 0,
+      "max": 1,
+      "max_row_sum_dev": 2.22044604925031e-16,
+      "non_finite": 0
+    },
+    "ari_vs_hard": 0.367132641492195
+  },
+  "m2": {
+    "m": 2,
+    "criterion": 1.91398940707676,
+    "seconds": 77.832,
+    "entropy": 0.969217939527726,
+    "core_share_0.8": 0.00186636804777902,
+    "membership": {
+      "min": 0,
+      "max": 1,
+      "max_row_sum_dev": 1.11022302462516e-16,
+      "non_finite": 0
+    },
+    "ari_vs_hard": 0.316490851227405
+  }
+}

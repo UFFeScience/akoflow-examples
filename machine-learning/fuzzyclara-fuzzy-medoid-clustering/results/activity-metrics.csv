@@ -1,0 +1,8 @@
+profile,run_id,activity,status,slot,runtime_s,samples,cpu_seconds_estimate,average_cpu_cores,observed_peak_memory_mib
+one-slot,community-fuzzyclara-one-slot-r2,prepare-data,completed,0,5.398,1,not collected,not collected,61.1
+one-slot,community-fuzzyclara-one-slot-r2,travel-elbow,completed,0,733.646,69,724.507,0.989,633.2
+one-slot,community-fuzzyclara-one-slot-r2,travel-fuzziness,completed,0,251.919,24,248.770,1.004,481.1
+one-slot,community-fuzzyclara-one-slot-r2,synthetic-recovery,completed,0,21.761,2,10.545,1.006,280.2
+one-slot,community-fuzzyclara-one-slot-r2,null-control-determinism,completed,0,173.565,17,161.873,0.940,476.5
+one-slot,community-fuzzyclara-one-slot-r2,aggregate-and-validate,completed,0,4.110,1,not collected,not collected,66.6
+one-slot,community-fuzzyclara-one-slot-r2,render-gallery,completed,0,14.461,2,10.450,1.001,328.6

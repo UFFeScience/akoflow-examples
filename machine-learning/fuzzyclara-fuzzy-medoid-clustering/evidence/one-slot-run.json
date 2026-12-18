@@ -1,0 +1,89 @@
+{
+  "activities": [
+    {
+      "activityId": "community-fuzzyclara-medoid-v2-prepare-data",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797633135.1333904,
+      "startedAt": 1797633129.7355764,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-fuzzyclara-medoid-v2-travel-elbow",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797633911.0200422,
+      "startedAt": 1797633177.374106,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-fuzzyclara-medoid-v2-travel-fuzziness",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797634173.9473283,
+      "startedAt": 1797633922.0287642,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-fuzzyclara-medoid-v2-synthetic-recovery",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797634203.6827896,
+      "startedAt": 1797634181.9219282,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-fuzzyclara-medoid-v2-null-control-determinism",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797634385.907718,
+      "startedAt": 1797634212.3422227,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-fuzzyclara-medoid-v2-aggregate-and-validate",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797634402.4473429,
+      "startedAt": 1797634398.3370883,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-fuzzyclara-medoid-v2-render-gallery",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797634440.12294,
+      "startedAt": 1797634425.662272,
+      "status": "completed"
+    }
+  ],
+  "run": {
+    "activityCount": 7,
+    "breakdown": {
+      "computeSeconds": 1204.859593629837,
+      "interferenceSeconds": 0,
+      "overheadSeconds": 0,
+      "queueSeconds": 0,
+      "transferSeconds": 12.42606258392334
+    },
+    "completedActivityCount": 7,
+    "cost": 0,
+    "environmentNames": [
+      "Community Docker \u00b7 4 CPU slots \u00b7 960 MiB each"
+    ],
+    "finishedAt": "2026-12-18T22:54:04Z",
+    "id": "community-fuzzyclara-one-slot-r2",
+    "kind": "workflow",
+    "makespanSeconds": 1310.3873636722565,
+    "mode": "real",
+    "schedulePlanId": "community-fuzzyclara-one-slot-v2",
+    "seed": 0,
+    "startedAt": "2026-12-18T22:31:08Z",
+    "status": "completed",
+    "title": "community-fuzzyclara-one-slot-r2",
+    "transferredBytes": 13709157,
+    "workflowId": "community-fuzzyclara-medoid-v2",
+    "workflowName": "community-fuzzyclara-medoid-v2",
+    "workflowVersionId": "community-fuzzyclara-medoid-v2-v1"
+  }
+}

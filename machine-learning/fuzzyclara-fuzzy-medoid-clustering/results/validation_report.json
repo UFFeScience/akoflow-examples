@@ -1,0 +1,42 @@
+{
+  "criteria": [
+    {
+      "id": "C1",
+      "criterion": "travel elbow finite, positive, Cp(5)<Cp(2)<Cp(1), Cp(10)<=Cp(5)",
+      "observed": "Cp(1)=1.9311 Cp(2)=1.8668 Cp(5)=1.7632 Cp(10)=1.7353",
+      "pass": true
+    },
+    {
+      "id": "C2",
+      "criterion": "fuzzy memberships in [0,1], |row sum-1|<=1e-9, no NaN/Inf",
+      "observed": "min=0 max=1 max_dev=2.22e-16 non_finite=0",
+      "pass": true
+    },
+    {
+      "id": "C3",
+      "criterion": "travel entropy H(1.25)<H(1.5)<H(2.0)",
+      "observed": "H=0.4914, 0.8019, 0.9692",
+      "pass": true
+    },
+    {
+      "id": "C4",
+      "criterion": "synthetic ARI>=0.80 and NMI>=0.78 (hard and fuzzy)",
+      "observed": "hard ARI=0.988 NMI=0.979; fuzzy ARI=0.992 NMI=0.985",
+      "pass": true
+    },
+    {
+      "id": "C5",
+      "criterion": "null silhouette<=0.25 and entropy(null)-entropy(synthetic)>=0.15",
+      "observed": "null sil=0.179; entropy null-synthetic=0.396",
+      "pass": true
+    },
+    {
+      "id": "C6",
+      "criterion": "identical medoids and labels (ARI=1) on repeated travel run",
+      "observed": "same medoids=TRUE ARI=1.000 max|dU|=0.00e+00",
+      "pass": true
+    }
+  ],
+  "passed": 6,
+  "total": 6
+}

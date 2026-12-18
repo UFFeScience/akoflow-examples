@@ -1,0 +1,135 @@
+{
+ "pipeline_repr": "Pipeline(steps=[('AlphabetNormalizer', AlphabetNormalizer()), ('ArabicUnicodeNormalizer', ArabicUnicodeNormalizer()), ('DigitNormalizer', DigitNormalizer()), ('PunctuationNormalizer', PunctuationNormalizer()), ('DiacriticRemover', DiacriticMasker()), ('RepeatedLetterNormalizer', RepeatedLetterNormalizer()), ('SpacingNormalizer', Pipeline(steps=[('OrthographicSpacingNormalizer', OrthographicSpacingNormalizer()), ('PunctuationSpacingNormalizer', PunctuationSpacingNormalizer()), ('WordSpacingNormalizer', WordSpacingNormalizer()), ('VerbalSpacingNormalizer', VerbalSpacingNormalizer())])), ('YaNormalizer', YaNormalizer())])",
+ "composed_repr": "Pipeline(steps=[('AlphabetNormalizer', AlphabetNormalizer()), ('ArabicUnicodeNormalizer', ArabicUnicodeNormalizer()), ('DigitNormalizer', DigitNormalizer()), ('PunctuationNormalizer', PunctuationNormalizer()), ('DiacriticMasker', DiacriticMasker()), ('RepeatedLetterNormalizer', RepeatedLetterNormalizer()), ('OrthographicSpacingNormalizer', OrthographicSpacingNormalizer()), ('PunctuationSpacingNormalizer', PunctuationSpacingNormalizer()), ('WordSpacingNormalizer', WordSpacingNormalizer()), ('VerbalSpacingNormalizer', VerbalSpacingNormalizer()), ('YaNormalizer', YaNormalizer())])",
+ "n_texts": 1600,
+ "pipeline_equivalence": 1.0,
+ "idempotency_rate_controls": 1.0,
+ "fixed_point_rate_controls": 1.0,
+ "gold_exact_rate_noisy_orthographic": 0.8475,
+ "gold_exact_rate_compound_zwnj": 1.0,
+ "by_category": {
+  "clean_control/clean": {
+   "n": 400,
+   "exact_gold": 400,
+   "noise_removed": 400,
+   "idempotent": 400
+  },
+  "compound_zwnj/zwnj_as_space": {
+   "n": 200,
+   "exact_gold": 200,
+   "noise_removed": 200,
+   "idempotent": 200
+  },
+  "compound_zwnj/zwnj_missing": {
+   "n": 200,
+   "exact_gold": 200,
+   "noise_removed": 200,
+   "idempotent": 200
+  },
+  "noisy_orthographic/arabic_ya_kaf": {
+   "n": 160,
+   "exact_gold": 160,
+   "noise_removed": 160,
+   "idempotent": 160
+  },
+  "noisy_orthographic/diacritics": {
+   "n": 160,
+   "exact_gold": 160,
+   "noise_removed": 160,
+   "idempotent": 160
+  },
+  "noisy_orthographic/digits": {
+   "n": 160,
+   "exact_gold": 160,
+   "noise_removed": 160,
+   "idempotent": 160
+  },
+  "noisy_orthographic/kashida": {
+   "n": 160,
+   "exact_gold": 160,
+   "noise_removed": 160,
+   "idempotent": 160
+  },
+  "noisy_orthographic/repeated_letters": {
+   "n": 160,
+   "exact_gold": 38,
+   "noise_removed": 38,
+   "idempotent": 160
+  }
+ },
+ "failure_examples": [
+  {
+   "category": "repeated_letters",
+   "input": "دوستان من در سال ۱۴۰۱ ۳۷ خانه‌هاییییی کوچک را در کتابخانه می‌توانند ببینند.",
+   "output": "دوستان من در سال ۱۴۰۱ ۳۷ خانه‌هایی کوچک را در کتابخانه می‌توانند ببینند.",
+   "gold": "دوستان من در سال ۱۴۰۱ ۳۷ خانه‌های کوچک را در کتابخانه می‌توانند ببینند."
+  },
+  {
+   "category": "repeated_letters",
+   "input": "کودکان دررررر سال ۱۳۹۹ ۳۷ درس‌های جدید را در خانه می‌خوانند!",
+   "output": "کودکان درر سال ۱۳۹۹ ۳۷ درس‌های جدید را در خانه می‌خوانند!",
+   "gold": "کودکان در سال ۱۳۹۹ ۳۷ درس‌های جدید را در خانه می‌خوانند!"
+  },
+  {
+   "category": "repeated_letters",
+   "input": "دانشجویان در سال ۱۳۹۶ ۳۹ داستان‌های کوتاههههه را در خانه می‌خوانند؟",
+   "output": "دانشجویان در سال ۱۳۹۶ ۳۹ داستان‌های کوتاهه را در خانه می‌خوانند؟",
+   "gold": "دانشجویان در سال ۱۳۹۶ ۳۹ داستان‌های کوتاه را در خانه می‌خوانند؟"
+  },
+  {
+   "category": "repeated_letters",
+   "input": "پژوهشگران در سال ۱۳۹۸ ۴۵ مقاله‌های علمییییی را در خانه آوردند.",
+   "output": "پژوهشگران در سال ۱۳۹۸ ۴۵ مقاله‌های علمیی را در خانه آوردند.",
+   "gold": "پژوهشگران در سال ۱۳۹۸ ۴۵ مقاله‌های علمی را در خانه آوردند."
+  },
+  {
+   "category": "repeated_letters",
+   "input": "کودکان در ساللللل ۱۳۹۵ ۳ مقاله‌های علمی را در خانه می‌خوانند!",
+   "output": "کودکان در سالل ۱۳۹۵ ۳ مقاله‌های علمی را در خانه می‌خوانند!",
+   "gold": "کودکان در سال ۱۳۹۵ ۳ مقاله‌های علمی را در خانه می‌خوانند!"
+  },
+  {
+   "category": "repeated_letters",
+   "input": "دوستان مننننن در سال ۱۳۹۴ ۲ درس‌های جدید را در دانشگاه خریدند.",
+   "output": "دوستان منن در سال ۱۳۹۴ ۲ درس‌های جدید را در دانشگاه خریدند.",
+   "gold": "دوستان من در سال ۱۳۹۴ ۲ درس‌های جدید را در دانشگاه خریدند."
+  },
+  {
+   "category": "repeated_letters",
+   "input": "دانشجویان در سال ۱۳۹۲ ۲۸ درس‌های جدید را در دانشگاههههه فرستادند؟",
+   "output": "دانشجویان در سال ۱۳۹۲ ۲۸ درس‌های جدید را در دانشگاهه فرستادند؟",
+   "gold": "دانشجویان در سال ۱۳۹۲ ۲۸ درس‌های جدید را در دانشگاه فرستادند؟"
+  },
+  {
+   "category": "repeated_letters",
+   "input": "کارمندان در سال ۱۳۹۶ ۲۵ خانه‌های کوچک را دررررر کلاس می‌بینند!",
+   "output": "کارمندان در سال ۱۳۹۶ ۲۵ خانه‌های کوچک را درر کلاس می‌بینند!",
+   "gold": "کارمندان در سال ۱۳۹۶ ۲۵ خانه‌های کوچک را در کلاس می‌بینند!"
+  },
+  {
+   "category": "repeated_letters",
+   "input": "دانشجویان در ساللللل ۱۳۹۶ ۳ نامه‌ها را در خانه آوردند!",
+   "output": "دانشجویان در سالل ۱۳۹۶ ۳ نامه‌ها را در خانه آوردند!",
+   "gold": "دانشجویان در سال ۱۳۹۶ ۳ نامه‌ها را در خانه آوردند!"
+  },
+  {
+   "category": "repeated_letters",
+   "input": "دانشجویان در سال ۱۴۰۱ ۴۰ سیب‌های قرمز را در مدرسههههه نگه می‌دارند!",
+   "output": "دانشجویان در سال ۱۴۰۱ ۴۰ سیب‌های قرمز را در مدرسهه نگه می‌دارند!",
+   "gold": "دانشجویان در سال ۱۴۰۱ ۴۰ سیب‌های قرمز را در مدرسه نگه می‌دارند!"
+  },
+  {
+   "category": "repeated_letters",
+   "input": "کودکان در سال ۱۳۹۷ ۳۰ مقاله‌هاییییی علمی را در کتابخانه خریدند.",
+   "output": "کودکان در سال ۱۳۹۷ ۳۰ مقاله‌هایی علمی را در کتابخانه خریدند.",
+   "gold": "کودکان در سال ۱۳۹۷ ۳۰ مقاله‌های علمی را در کتابخانه خریدند."
+  },
+  {
+   "category": "repeated_letters",
+   "input": "پژوهشگران در سال ۱۳۹۴ ۱۳ مقاله‌های علمی را در کلاسسسسس فرستادند!",
+   "output": "پژوهشگران در سال ۱۳۹۴ ۱۳ مقاله‌های علمی را در کلاسس فرستادند!",
+   "gold": "پژوهشگران در سال ۱۳۹۴ ۱۳ مقاله‌های علمی را در کلاس فرستادند!"
+  }
+ ],
+ "peak_rss_mib": 124.5
+}

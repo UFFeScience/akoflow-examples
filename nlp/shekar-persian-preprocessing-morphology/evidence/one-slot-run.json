@@ -1,0 +1,89 @@
+{
+  "activities": [
+    {
+      "activityId": "community-shekar-persian-nlp-v1-prepare-persian-corpus",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797635965.7322478,
+      "startedAt": 1797635963.4395587,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-shekar-persian-nlp-v1-normalization-equivalence",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797636001.5552979,
+      "startedAt": 1797635994.0258553,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-shekar-persian-nlp-v1-tokenization-segmentation",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797636015.7179918,
+      "startedAt": 1797636011.0446713,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-shekar-persian-nlp-v1-stemming-vs-lemmatization",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797636024.3541048,
+      "startedAt": 1797636021.5175955,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-shekar-persian-nlp-v1-determinism-throughput",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797636043.2394698,
+      "startedAt": 1797636032.5676153,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-shekar-persian-nlp-v1-aggregate-and-validate",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797636054.6066802,
+      "startedAt": 1797636053.2139866,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-shekar-persian-nlp-v1-render-gallery",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797636072.8685741,
+      "startedAt": 1797636067.7916508,
+      "status": "completed"
+    }
+  ],
+  "run": {
+    "activityCount": 7,
+    "breakdown": {
+      "computeSeconds": 34.473432779312134,
+      "interferenceSeconds": 0,
+      "overheadSeconds": 0,
+      "queueSeconds": 0,
+      "transferSeconds": 11.11611533164978
+    },
+    "completedActivityCount": 7,
+    "cost": 0,
+    "environmentNames": [
+      "Community Docker \u00b7 4 CPU slots \u00b7 960 MiB each"
+    ],
+    "finishedAt": "2026-12-18T23:21:15Z",
+    "id": "community-shekar-one-slot-r1",
+    "kind": "workflow",
+    "makespanSeconds": 109.42901539802551,
+    "mode": "real",
+    "schedulePlanId": "community-shekar-one-slot-v1",
+    "seed": 0,
+    "startedAt": "2026-12-18T23:16:54Z",
+    "status": "completed",
+    "title": "community-shekar-one-slot-r1",
+    "transferredBytes": 4232466,
+    "workflowId": "community-shekar-persian-nlp-v1",
+    "workflowName": "community-shekar-persian-nlp-v1",
+    "workflowVersionId": "community-shekar-persian-nlp-v1-v1"
+  }
+}

@@ -1,0 +1,16 @@
+metric,value
+pipeline_equivalence,1.0
+idempotency_rate_controls,1.0
+fixed_point_rate_controls,1.0
+gold_exact_rate_noisy_orthographic,0.8475
+gold_exact_rate_compound_zwnj,1.0
+sentence_boundary_accuracy,1.0
+zwnj_preservation_on_gold,1.0
+zwnj_preservation_after_normalizing_noisy,0.994788
+stemmer_acc,0.35
+lemmatizer_acc,0.9675
+stemmer_verb_acc,0.248538
+lemmatizer_verb_acc,0.97076
+determinism_agreement,1.0
+normalize_texts_per_s_pass1,643.431026
+lemmatize_tokens_per_s_pass1,17014.762059

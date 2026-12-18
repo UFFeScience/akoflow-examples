@@ -1,0 +1,31 @@
+{
+ "agreement": 1.0,
+ "sha256_pass1": "237ada8324109707efd80b2623fec92ece6450f907f337c5720c87a08d8571cc",
+ "sha256_pass2": "237ada8324109707efd80b2623fec92ece6450f907f337c5720c87a08d8571cc",
+ "hash_equal": true,
+ "stages": {
+  "1": {
+   "normalize_s": 2.4866690209892113,
+   "tokenize_s": 0.08125875299447216,
+   "lemmatize_s": 1.455089404975297,
+   "n_texts": 1600,
+   "n_tokens": 24758,
+   "normalize_texts_per_s": 643.431026202076,
+   "tokenize_texts_per_s": 19690.18648500358,
+   "lemmatize_tokens_per_s": 17014.76205884429,
+   "tracemalloc_peak_mib": 3.3772354125976562
+  },
+  "2": {
+   "normalize_s": 2.4173868620127905,
+   "tokenize_s": 0.07995155098615214,
+   "lemmatize_s": 1.4008999410143588,
+   "n_texts": 1600,
+   "n_tokens": 24758,
+   "normalize_texts_per_s": 661.8717198900431,
+   "tokenize_texts_per_s": 20012.119593241223,
+   "lemmatize_tokens_per_s": 17672.925292632473,
+   "tracemalloc_peak_mib": 3.374269485473633
+  }
+ },
+ "peak_rss_mib": 133.7
+}

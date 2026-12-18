@@ -1,0 +1,11 @@
+# Validation report (#1422, synthetic corpus)
+
+- C1 PASS: Normalizer() vs composed 8-operator pipeline equivalence >= 0.99 (observed 1.0)
+- C2 PASS: Idempotency on clean controls == 1.0 (observed 1.0)
+- C3 FAIL: Gold exact normalization on noisy orthographic subset >= 0.95 (observed 0.8475)
+- C4 PASS: WordTokenizer keeps gold ZWNJ compounds intact >= 0.98 (observed 1.0)
+- C5 PASS: Lemmatizer exact match on morphology gold >= 0.95 (observed 0.9675)
+- C6 PASS: Lemmatizer verb accuracy > Stemmer verb accuracy (observed {'lemmatizer': 0.9707602339181286, 'stemmer': 0.24853801169590642})
+- C7 PASS: Determinism: agreement == 1.0 and equal SHA-256 (observed {'agreement': 1.0, 'hash_equal': True})
+- C8 N/A: 2-slot speedup >= 1.25x (observed not measured (1-slot reference run only))
+- C9 PASS: Artifacts exist and are non-empty (observed ['corpus.jsonl', 'normalization_by_category.csv', 'tokenization_by_subset.csv', 'morphology_predictions.csv', 'throughput_by_stage.csv'])

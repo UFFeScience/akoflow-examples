@@ -1,0 +1,35 @@
+{
+ "n": 400,
+ "n_unique_forms": 196,
+ "stemmer_acc": 0.35,
+ "lemmatizer_acc": 0.9675,
+ "stemmer_verb_acc": 0.24853801169590642,
+ "lemmatizer_verb_acc": 0.9707602339181286,
+ "lemmatizer_acc_unique": 0.9540816326530612,
+ "stem_lemma_divergence": 0.84,
+ "vocab_compression_stemmer": 0.8010204081632653,
+ "vocab_compression_lemmatizer": 0.17857142857142858,
+ "by_kind": {
+  "noun_plural": {
+   "n": 58,
+   "stemmer_acc": 0.9482758620689655,
+   "lemmatizer_acc": 0.9482758620689655
+  },
+  "verb_negative": {
+   "n": 32,
+   "stemmer_acc": 0.0,
+   "lemmatizer_acc": 1.0
+  },
+  "verb_past": {
+   "n": 166,
+   "stemmer_acc": 0.5120481927710844,
+   "lemmatizer_acc": 1.0
+  },
+  "verb_present_prefixed": {
+   "n": 144,
+   "stemmer_acc": 0.0,
+   "lemmatizer_acc": 0.9305555555555556
+  }
+ },
+ "peak_rss_mib": 103.8
+}

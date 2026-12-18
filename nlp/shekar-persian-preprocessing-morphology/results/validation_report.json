@@ -1,0 +1,78 @@
+{
+ "criteria": [
+  {
+   "id": "C1",
+   "criterion": "Normalizer() vs composed 8-operator pipeline equivalence >= 0.99",
+   "passed": true,
+   "observed": 1.0
+  },
+  {
+   "id": "C2",
+   "criterion": "Idempotency on clean controls == 1.0",
+   "passed": true,
+   "observed": 1.0
+  },
+  {
+   "id": "C3",
+   "criterion": "Gold exact normalization on noisy orthographic subset >= 0.95",
+   "passed": false,
+   "observed": 0.8475
+  },
+  {
+   "id": "C4",
+   "criterion": "WordTokenizer keeps gold ZWNJ compounds intact >= 0.98",
+   "passed": true,
+   "observed": 1.0
+  },
+  {
+   "id": "C5",
+   "criterion": "Lemmatizer exact match on morphology gold >= 0.95",
+   "passed": true,
+   "observed": 0.9675
+  },
+  {
+   "id": "C6",
+   "criterion": "Lemmatizer verb accuracy > Stemmer verb accuracy",
+   "passed": true,
+   "observed": {
+    "lemmatizer": 0.9707602339181286,
+    "stemmer": 0.24853801169590642
+   }
+  },
+  {
+   "id": "C7",
+   "criterion": "Determinism: agreement == 1.0 and equal SHA-256",
+   "passed": true,
+   "observed": {
+    "agreement": 1.0,
+    "hash_equal": true
+   }
+  },
+  {
+   "id": "C8",
+   "criterion": "2-slot speedup >= 1.25x",
+   "passed": null,
+   "observed": "not measured (1-slot reference run only)"
+  },
+  {
+   "id": "C9",
+   "criterion": "Artifacts exist and are non-empty",
+   "passed": true,
+   "observed": [
+    "corpus.jsonl",
+    "normalization_by_category.csv",
+    "tokenization_by_subset.csv",
+    "morphology_predictions.csv",
+    "throughput_by_stage.csv"
+   ]
+  }
+ ],
+ "synthetic_data": true,
+ "sha256": {
+  "corpus.jsonl": "f36caec5d02fc1f9b0b592779ae9dc312b2ef412b6894d38a3c9a4749057b5ba",
+  "normalization_by_category.csv": "9d35174bd59f4915d8247595e1376a300003a22b9402460c03048b3a92bcdcf8",
+  "tokenization_by_subset.csv": "71a7f955821b125d64700fbdf43554edf23f19d38c68bd6c07ed88be8eb66c03",
+  "morphology_predictions.csv": "f583e621000310a6d46c65d5e38ec32aac031bab99298a8aea34fa94df3090fa",
+  "throughput_by_stage.csv": "33bb1d0698f431685477228becf5aba515df3be312fc12acd2b5ae872e2eaccb"
+ }
+}

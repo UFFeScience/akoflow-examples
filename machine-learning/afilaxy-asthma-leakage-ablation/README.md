@@ -1,6 +1,6 @@
 # Asthma exacerbation screening: label-leakage ablation of four CPU classifiers (Afilaxy, ENIAC 2026)
 
-Hub version: `HUB_URI` · Public page: [hub.akoflow.com](HUB_URL)
+Hub version: `akoflow://hub/publications/13154d2e-612f-4f49-a45c-1deec798df23/versions/1` · Public page: [hub.akoflow.com](https://hub.akoflow.com/o/akoflow/community-explorer-issue-1400-afilaxy-asthma-leakage-ablation?version=1)
 
 ## 1. Overview
 

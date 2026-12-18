@@ -1,0 +1,56 @@
+{
+ "model": "FuzzyART",
+ "params": {
+  "alpha": 0.01,
+  "beta": 1.0
+ },
+ "sweep": [
+  {
+   "model": "FuzzyART",
+   "rho": 0.3,
+   "ari": 0.309797986707026,
+   "nmi": 0.4630889419733106,
+   "n_clusters": 5,
+   "fit_seconds": 2.8796,
+   "finite": true
+  },
+  {
+   "model": "FuzzyART",
+   "rho": 0.5,
+   "ari": 0.5175636650993567,
+   "nmi": 0.6904670527694393,
+   "n_clusters": 10,
+   "fit_seconds": 0.0856,
+   "finite": true
+  },
+  {
+   "model": "FuzzyART",
+   "rho": 0.7,
+   "ari": 0.8171427206609226,
+   "nmi": 0.9076936818196348,
+   "n_clusters": 6,
+   "fit_seconds": 0.078,
+   "finite": true
+  },
+  {
+   "model": "FuzzyART",
+   "rho": 0.85,
+   "ari": 0.999000165944101,
+   "nmi": 0.9985380735896233,
+   "n_clusters": 7,
+   "fit_seconds": 0.0786,
+   "finite": true
+  }
+ ],
+ "best": {
+  "model": "FuzzyART",
+  "rho": 0.85,
+  "ari": 0.999000165944101,
+  "nmi": 0.9985380735896233,
+  "n_clusters": 7,
+  "fit_seconds": 0.0786,
+  "finite": true
+ },
+ "activity_seconds": 7.768,
+ "peak_rss_mib": 260.3
+}

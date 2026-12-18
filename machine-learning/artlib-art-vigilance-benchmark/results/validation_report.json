@@ -1,0 +1,92 @@
+{
+ "criteria": [
+  {
+   "id": 1,
+   "criterion": ">=2 of 3 families best ARI>=0.80 and NMI>=0.82; 0 NaN/Inf",
+   "passed": true,
+   "observed": {
+    "passing": [
+     "FuzzyART",
+     "GaussianART",
+     "HypersphereART"
+    ],
+    "finite": true,
+    "FuzzyART": {
+     "rho": 0.85,
+     "ari": 0.999,
+     "nmi": 0.9985
+    },
+    "GaussianART": {
+     "rho": 0.3,
+     "ari": 0.9417,
+     "nmi": 0.942
+    },
+    "HypersphereART": {
+     "rho": 0.7,
+     "ari": 1.0,
+     "nmi": 1.0
+    }
+   }
+  },
+  {
+   "id": 2,
+   "criterion": "n_clusters(0.85) >= n_clusters(0.30) for FuzzyART and HypersphereART",
+   "passed": true,
+   "observed": {
+    "FuzzyART": {
+     "n_0.30": 5,
+     "n_0.85": 7
+    },
+    "HypersphereART": {
+     "n_0.30": 5,
+     "n_0.85": 6
+    }
+   }
+  },
+  {
+   "id": 3,
+   "criterion": "null ARI<=0.05, NMI<=0.08, ARI_best-ARI_null>=0.75 (best configuration)",
+   "passed": false,
+   "observed": {
+    "model": "HypersphereART",
+    "rho": 0.7,
+    "ari_null": 0.0005,
+    "nmi_null": 0.0887,
+    "margin": 0.9995,
+    "max_null_ari_any_config": 0.0005
+   }
+  },
+  {
+   "id": 4,
+   "criterion": "FuzzyART repeat: ARI between runs == 1.0, max_abs_diff <= 1e-12",
+   "passed": true,
+   "observed": {
+    "ari_between_runs": 1.0,
+    "max_abs_diff": 0.0
+   }
+  },
+  {
+   "id": 5,
+   "criterion": "2-slot makespan speedup >= 1.25x",
+   "passed": null,
+   "observed": "not measured (only the 1-slot reference run was executed)"
+  },
+  {
+   "id": 6,
+   "criterion": "all expected tables exist and are non-empty (figures checked by render-gallery)",
+   "passed": true,
+   "observed": [
+    "dataset_real.csv",
+    "dataset_null.csv",
+    "dataset_manifest.json",
+    "control_determinism_metrics.json",
+    "fuzzy_art_metrics.json",
+    "gaussian_art_metrics.json",
+    "hypersphere_art_metrics.json"
+   ]
+  }
+ ],
+ "best_model": "HypersphereART",
+ "best_key": "hypersphere_art",
+ "peak_rss_mib": 35.3
+}

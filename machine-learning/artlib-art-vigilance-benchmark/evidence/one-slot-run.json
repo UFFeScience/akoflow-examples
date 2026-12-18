@@ -1,0 +1,89 @@
+{
+  "activities": [
+    {
+      "activityId": "community-artlib-art-vigilance-v1-prepare-dataset",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797627854.7399733,
+      "startedAt": 1797627846.671219,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-artlib-art-vigilance-v1-fuzzy-art",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797627905.2494557,
+      "startedAt": 1797627895.7624357,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-artlib-art-vigilance-v1-gaussian-art",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797627919.8701794,
+      "startedAt": 1797627913.7688835,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-artlib-art-vigilance-v1-hypersphere-art",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797627931.636327,
+      "startedAt": 1797627926.3162274,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-artlib-art-vigilance-v1-null-control-determinism",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797627969.189232,
+      "startedAt": 1797627937.9429297,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-artlib-art-vigilance-v1-aggregate-and-validate",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797627980.1797123,
+      "startedAt": 1797627978.836377,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-artlib-art-vigilance-v1-render-gallery",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797628000.451053,
+      "startedAt": 1797627993.7132854,
+      "status": "completed"
+    }
+  ],
+  "run": {
+    "activityCount": 7,
+    "breakdown": {
+      "computeSeconds": 68.30457496643066,
+      "interferenceSeconds": 0,
+      "overheadSeconds": 0,
+      "queueSeconds": 0,
+      "transferSeconds": 10.365280628204346
+    },
+    "completedActivityCount": 7,
+    "cost": 0,
+    "environmentNames": [
+      "Community Docker \u00b7 4 CPU slots \u00b7 960 MiB each"
+    ],
+    "finishedAt": "2026-12-18T21:06:43Z",
+    "id": "community-artlib-one-slot-r1",
+    "kind": "workflow",
+    "makespanSeconds": 153.77983379364014,
+    "mode": "real",
+    "schedulePlanId": "community-artlib-one-slot-v1",
+    "seed": 0,
+    "startedAt": "2026-12-18T20:59:44Z",
+    "status": "completed",
+    "title": "community-artlib-one-slot-r1",
+    "transferredBytes": 869941,
+    "workflowId": "community-artlib-art-vigilance-v1",
+    "workflowName": "community-artlib-art-vigilance-v1",
+    "workflowVersionId": "community-artlib-art-vigilance-v1-v1"
+  }
+}

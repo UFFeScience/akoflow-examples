@@ -1,0 +1,81 @@
+name: community-artlib-art-vigilance-v1
+spec:
+  namespace: community-explorer
+  activities:
+    - name: prepare-dataset
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-0f9ff3e5dbb6c1a6b8261f9d6ad2dfbfdaef07560666caa0af18e7e5cf54f230}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, prepare-dataset]
+    - name: fuzzy-art
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare-dataset]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-0f9ff3e5dbb6c1a6b8261f9d6ad2dfbfdaef07560666caa0af18e7e5cf54f230}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, fuzzy-art]
+    - name: gaussian-art
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare-dataset]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-0f9ff3e5dbb6c1a6b8261f9d6ad2dfbfdaef07560666caa0af18e7e5cf54f230}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, gaussian-art]
+    - name: hypersphere-art
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare-dataset]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-0f9ff3e5dbb6c1a6b8261f9d6ad2dfbfdaef07560666caa0af18e7e5cf54f230}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, hypersphere-art]
+    - name: null-control-determinism
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare-dataset]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-0f9ff3e5dbb6c1a6b8261f9d6ad2dfbfdaef07560666caa0af18e7e5cf54f230}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, null-control-determinism]
+    - name: aggregate-and-validate
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare-dataset, fuzzy-art, gaussian-art, hypersphere-art, null-control-determinism]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-0f9ff3e5dbb6c1a6b8261f9d6ad2dfbfdaef07560666caa0af18e7e5cf54f230}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, aggregate-and-validate]
+    - name: render-gallery
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare-dataset, fuzzy-art, gaussian-art, hypersphere-art, null-control-determinism, aggregate-and-validate]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: recipe-build-0f9ff3e5dbb6c1a6b8261f9d6ad2dfbfdaef07560666caa0af18e7e5cf54f230}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, render-gallery]
+  dataDependencies: []

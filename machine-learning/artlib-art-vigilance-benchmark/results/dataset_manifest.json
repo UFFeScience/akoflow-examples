@@ -1,0 +1,24 @@
+{
+ "synthetic": true,
+ "generator": "sklearn.datasets.make_blobs",
+ "n_samples": 1200,
+ "centers": 6,
+ "n_features": 4,
+ "cluster_std": 0.45,
+ "random_state": 42,
+ "normalisation": "min-max to [0,1]",
+ "null_control": "each column permuted independently, numpy default_rng(123)",
+ "class_counts": [
+  200,
+  200,
+  200,
+  200,
+  200,
+  200
+ ],
+ "sha256": {
+  "dataset_real.csv": "28b56c50beb46aef6b22f22b46119d744a1a31f349ed6d823cb8d44ffbea4464",
+  "dataset_null.csv": "be42bd9556bdac30e2f58e4825c66ebf03789df949a00972ddf8df406d0facc1"
+ },
+ "peak_rss_mib": 117.6
+}

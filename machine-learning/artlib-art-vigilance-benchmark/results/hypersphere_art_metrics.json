@@ -1,0 +1,57 @@
+{
+ "model": "HypersphereART",
+ "params": {
+  "alpha": 0.01,
+  "beta": 1.0,
+  "r_hat": 0.8
+ },
+ "sweep": [
+  {
+   "model": "HypersphereART",
+   "rho": 0.3,
+   "ari": 0.8229212819376753,
+   "nmi": 0.9310809437291901,
+   "n_clusters": 5,
+   "fit_seconds": 0.127,
+   "finite": true
+  },
+  {
+   "model": "HypersphereART",
+   "rho": 0.5,
+   "ari": 0.8229212819376753,
+   "nmi": 0.9310809437291901,
+   "n_clusters": 5,
+   "fit_seconds": 0.1284,
+   "finite": true
+  },
+  {
+   "model": "HypersphereART",
+   "rho": 0.7,
+   "ari": 1.0,
+   "nmi": 1.0,
+   "n_clusters": 6,
+   "fit_seconds": 0.1519,
+   "finite": true
+  },
+  {
+   "model": "HypersphereART",
+   "rho": 0.85,
+   "ari": 1.0,
+   "nmi": 1.0,
+   "n_clusters": 6,
+   "fit_seconds": 0.134,
+   "finite": true
+  }
+ ],
+ "best": {
+  "model": "HypersphereART",
+  "rho": 0.7,
+  "ari": 1.0,
+  "nmi": 1.0,
+  "n_clusters": 6,
+  "fit_seconds": 0.1519,
+  "finite": true
+ },
+ "activity_seconds": 3.527,
+ "peak_rss_mib": 197.6
+}

@@ -1,0 +1,139 @@
+{
+ "null": [
+  {
+   "model": "FuzzyART",
+   "rho": 0.3,
+   "ari": -0.0018774207660536546,
+   "nmi": 0.007127106625638643,
+   "n_clusters": 12,
+   "fit_seconds": 2.7519,
+   "finite": true
+  },
+  {
+   "model": "FuzzyART",
+   "rho": 0.5,
+   "ari": 0.0003128427331197327,
+   "nmi": 0.03677975612144439,
+   "n_clusters": 41,
+   "fit_seconds": 0.1324,
+   "finite": true
+  },
+  {
+   "model": "FuzzyART",
+   "rho": 0.7,
+   "ari": -0.0003047245085115668,
+   "nmi": 0.08153945553444329,
+   "n_clusters": 111,
+   "fit_seconds": 0.2418,
+   "finite": true
+  },
+  {
+   "model": "FuzzyART",
+   "rho": 0.85,
+   "ari": 0.00016033589280173237,
+   "nmi": 0.1609367274339358,
+   "n_clusters": 244,
+   "fit_seconds": 0.4724,
+   "finite": true
+  },
+  {
+   "model": "GaussianART",
+   "rho": 0.3,
+   "ari": -6.903617911358033e-05,
+   "nmi": 0.04947954470384044,
+   "n_clusters": 61,
+   "fit_seconds": 1.2429,
+   "finite": true
+  },
+  {
+   "model": "GaussianART",
+   "rho": 0.5,
+   "ari": -0.00021728668882359768,
+   "nmi": 0.0767694253323115,
+   "n_clusters": 103,
+   "fit_seconds": 2.4949,
+   "finite": true
+  },
+  {
+   "model": "GaussianART",
+   "rho": 0.7,
+   "ari": -0.00027181988471820426,
+   "nmi": 0.10544090009331857,
+   "n_clusters": 152,
+   "fit_seconds": 5.0875,
+   "finite": true
+  },
+  {
+   "model": "GaussianART",
+   "rho": 0.85,
+   "ari": 0.00022928537540124942,
+   "nmi": 0.15095588412767605,
+   "n_clusters": 227,
+   "fit_seconds": 10.07,
+   "finite": true
+  },
+  {
+   "model": "HypersphereART",
+   "rho": 0.3,
+   "ari": -0.0016765097007845411,
+   "nmi": 0.011155775578736373,
+   "n_clusters": 15,
+   "fit_seconds": 0.228,
+   "finite": true
+  },
+  {
+   "model": "HypersphereART",
+   "rho": 0.5,
+   "ari": -0.0004115941676644523,
+   "nmi": 0.034124625006588784,
+   "n_clusters": 40,
+   "fit_seconds": 0.3982,
+   "finite": true
+  },
+  {
+   "model": "HypersphereART",
+   "rho": 0.7,
+   "ari": 0.0005057971249841852,
+   "nmi": 0.08868330259270565,
+   "n_clusters": 117,
+   "fit_seconds": 0.8829,
+   "finite": true
+  },
+  {
+   "model": "HypersphereART",
+   "rho": 0.85,
+   "ari": -0.000443727210730561,
+   "nmi": 0.19293881962314963,
+   "n_clusters": 362,
+   "fit_seconds": 2.2216,
+   "finite": true
+  }
+ ],
+ "determinism": {
+  "model": "FuzzyART",
+  "rho": 0.7,
+  "run_a": {
+   "model": "FuzzyART",
+   "rho": 0.7,
+   "ari": 0.8171427206609226,
+   "nmi": 0.9076936818196348,
+   "n_clusters": 6,
+   "fit_seconds": 0.0759,
+   "finite": true
+  },
+  "run_b": {
+   "model": "FuzzyART",
+   "rho": 0.7,
+   "ari": 0.8171427206609226,
+   "nmi": 0.9076936818196348,
+   "n_clusters": 6,
+   "fit_seconds": 0.0755,
+   "finite": true
+  },
+  "ari_between_runs": 1.0,
+  "labels_identical": true,
+  "max_abs_diff": 0.0
+ },
+ "activity_seconds": 27.328,
+ "peak_rss_mib": 260.2
+}

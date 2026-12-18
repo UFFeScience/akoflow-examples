@@ -1,0 +1,61 @@
+{
+ "model": "GaussianART",
+ "params": {
+  "sigma_init": [
+   0.5,
+   0.5,
+   0.5,
+   0.5
+  ],
+  "alpha": 1e-10
+ },
+ "sweep": [
+  {
+   "model": "GaussianART",
+   "rho": 0.3,
+   "ari": 0.9417212234449289,
+   "nmi": 0.942047429104614,
+   "n_clusters": 11,
+   "fit_seconds": 0.2535,
+   "finite": true
+  },
+  {
+   "model": "GaussianART",
+   "rho": 0.5,
+   "ari": 0.8056490739130114,
+   "nmi": 0.8741525815507283,
+   "n_clusters": 13,
+   "fit_seconds": 0.2806,
+   "finite": true
+  },
+  {
+   "model": "GaussianART",
+   "rho": 0.7,
+   "ari": 0.6141318244543527,
+   "nmi": 0.8082148859530371,
+   "n_clusters": 18,
+   "fit_seconds": 0.3277,
+   "finite": true
+  },
+  {
+   "model": "GaussianART",
+   "rho": 0.85,
+   "ari": 0.39588357956975767,
+   "nmi": 0.7202014501501478,
+   "n_clusters": 33,
+   "fit_seconds": 0.566,
+   "finite": true
+  }
+ ],
+ "best": {
+  "model": "GaussianART",
+  "rho": 0.3,
+  "ari": 0.9417212234449289,
+  "nmi": 0.942047429104614,
+  "n_clusters": 11,
+  "fit_seconds": 0.2535,
+  "finite": true
+ },
+ "activity_seconds": 4.467,
+ "peak_rss_mib": 197.2
+}

@@ -1,0 +1,81 @@
+name: community-sentinel-signal-validation-anomaly-v1
+spec:
+  namespace: community-explorer
+  activities:
+    - name: prepare
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: RECIPE_BUILD_ID}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, prepare]
+    - name: branch-signal-validation
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: RECIPE_BUILD_ID}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, branch-signal-validation]
+    - name: branch-rolling-transformation
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: RECIPE_BUILD_ID}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, branch-rolling-transformation]
+    - name: branch-anomaly-detection
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: RECIPE_BUILD_ID}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, branch-anomaly-detection]
+    - name: branch-streaming-tests
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: RECIPE_BUILD_ID}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, branch-streaming-tests]
+    - name: aggregate
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare, branch-signal-validation, branch-rolling-transformation, branch-anomaly-detection, branch-streaming-tests]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: RECIPE_BUILD_ID}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, aggregate]
+    - name: validate
+      runtime: community-docker-balanced-local
+      cpuLimit: "1"
+      memoryLimit: 960Mi
+      dependsOn: [prepare, branch-signal-validation, branch-rolling-transformation, branch-anomaly-detection, branch-streaming-tests, aggregate]
+      command:
+        executable:
+          source: {type: build, artifactBuildRef: RECIPE_BUILD_ID}
+          delivery: {strategy: auto, targetFormat: oci}
+        entrypoint: python
+        arguments: [/app/study.py, validate]
+  dataDependencies: []

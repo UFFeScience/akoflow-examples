@@ -1,0 +1,26 @@
+{
+ "rows": [
+  {
+   "window": 5,
+   "n_new_columns": 12,
+   "rows": 2000,
+   "rows_after_warmup": 1996,
+   "nan_after_warmup": 0,
+   "inf_values": 0,
+   "warmup_nan_rows": 4,
+   "columns": "cpu_usage_w5_mean;cpu_usage_w5_std;cpu_usage_w5_max;memory_mb_w5_mean;memory_mb_w5_std;memory_mb_w5_max;latency_ms_w5_mean;latency_ms_w5_std;latency_ms_w5_max;error_count_w5_mean;error_count_w5_std;error_count_w5_max"
+  },
+  {
+   "window": 15,
+   "n_new_columns": 12,
+   "rows": 2000,
+   "rows_after_warmup": 1986,
+   "nan_after_warmup": 0,
+   "inf_values": 0,
+   "warmup_nan_rows": 14,
+   "columns": "cpu_usage_w15_mean;cpu_usage_w15_std;cpu_usage_w15_max;memory_mb_w15_mean;memory_mb_w15_std;memory_mb_w15_max;latency_ms_w15_mean;latency_ms_w15_std;latency_ms_w15_max;error_count_w15_mean;error_count_w15_std;error_count_w15_max"
+  }
+ ],
+ "seconds": 0.254,
+ "peak_mib": 138.2
+}

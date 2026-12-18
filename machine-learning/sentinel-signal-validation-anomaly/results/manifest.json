@@ -1,0 +1,25 @@
+{
+ "synthetic": true,
+ "note": "All datasets are SYNTHETIC, generated with numpy RandomState(42).",
+ "upstream": "bancolombia/sentinel@300214cb322673c04ac72bceeec88882f8dc7c0c (Apache-2.0)",
+ "files": {
+  "signal_rich.csv": {
+   "sha256": "d054b340d91d69370cd22be82c04701bcf037faa9682df748d9ce6b9317827ee",
+   "rows": 500
+  },
+  "degraded.csv": {
+   "sha256": "6b6cc019277ac067b4440442dfdd35800928072e833b951dac9ecf84e957d612",
+   "rows": 500
+  },
+  "event_log.csv": {
+   "sha256": "fcb4e3c1fac975707a951d0dc60202957a8ad958e140087b9b006fba0139837c",
+   "rows": 2000
+  },
+  "if_benchmark.csv": {
+   "sha256": "01f554696a178aeb7c2c0a3f5eb8cd2e51cf5cab84bb381f3d84923107ebdb5d",
+   "rows": 210
+  }
+ },
+ "seconds": 0.198,
+ "peak_mib": 72.2
+}

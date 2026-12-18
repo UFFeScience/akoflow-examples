@@ -1,0 +1,12 @@
+id,criterion,pass,observed
+C1a,signal-rich: predictive_power recall >= 0.80 for cpu_usage and memory_mb,True,"{""cpu_usage"": {""recall"": 1.0}, ""memory_mb"": {""recall"": 1.0}}"
+C1b,signal-rich: passes quality_report(Thresholds.relaxed()),True,[]
+C1c,degraded: fails at least one relaxed quality check,True,"[""cpu_usage:min_non_null_pct"", ""cpu_usage:min_variance"", ""cpu_usage:anomaly_pct"", ""memory_mb:min_non_null_pct"", ""memory_mb:min_variance"", ""memory_mb:anomaly_pct"", ""cpu_usage:correlation"", ""memory_mb:correlation""]"
+C2a,"benchmark (seed 42, c=0.05): F1 >= 0.85",False,0.666666666667
+C2b,benchmark: mean outlier proba > mean inlier proba + 0.25,False,"[0.495799484916, 0.547805485781]"
+D1,diagnostic (not pre-registered): predict_proba ranks outliers above inliers (ROC AUC > 0.5),False,"{""roc_auc_predict_proba"": 0.014, ""roc_auc_minus_decision_function"": 0.986}"
+C3a,"rolling: non-empty tables, expected columns, 0 Inf, no NaN after warm-up",True,"[{""window"": 5, ""n_new_columns"": 12, ""inf_values"": 0, ""nan_after_warmup"": 0}, {""window"": 15, ""n_new_columns"": 12, ""inf_values"": 0, ""nan_after_warmup"": 0}]"
+C3b,streaming: all chunks processed with valid flags,True,"{""chunks"": 40, ""chunks_scored"": 38, ""bursts_detected"": 5, ""bursts_total"": 5}"
+C4,core pytest suite exit code 0,True,"""22 passed, 1 skipped in 3.59s"""
+C5,determinism: repeated run max abs diff <= 1e-10 and identical streaming flags,True,0.0
+C7,all expected outputs exist and are non-empty,True,"[""signal_validation_metrics.json"", ""rolling_features_summary.csv"", ""detector_metrics.csv"", ""streaming_results.json"", ""signal_validation_comparison.png"", ""anomaly_detection_timeseries.png"", ""contamination_sensitivity.png""]"

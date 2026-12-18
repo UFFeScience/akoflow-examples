@@ -1,0 +1,89 @@
+{
+  "activities": [
+    {
+      "activityId": "community-sentinel-signal-validation-anomaly-v1-prepare",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797602530.6282926,
+      "startedAt": 1797602521.5817475,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-sentinel-signal-validation-anomaly-v1-branch-signal-validation",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797602574.5304062,
+      "startedAt": 1797602568.5547712,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-sentinel-signal-validation-anomaly-v1-branch-rolling-transformation",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797602586.168149,
+      "startedAt": 1797602582.5667663,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-sentinel-signal-validation-anomaly-v1-branch-anomaly-detection",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797602605.8620684,
+      "startedAt": 1797602594.0493457,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-sentinel-signal-validation-anomaly-v1-branch-streaming-tests",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797602636.9657712,
+      "startedAt": 1797602615.4610882,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-sentinel-signal-validation-anomaly-v1-aggregate",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797602658.3907092,
+      "startedAt": 1797602649.309414,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-sentinel-signal-validation-anomaly-v1-validate",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797602674.5883272,
+      "startedAt": 1797602672.5409079,
+      "status": "completed"
+    }
+  ],
+  "run": {
+    "activityCount": 7,
+    "breakdown": {
+      "computeSeconds": 63.06968307495117,
+      "interferenceSeconds": 0,
+      "overheadSeconds": 0,
+      "queueSeconds": 0,
+      "transferSeconds": 12.511474609375
+    },
+    "completedActivityCount": 7,
+    "cost": 0,
+    "environmentNames": [
+      "Community Docker \u00b7 4 CPU slots \u00b7 960 MiB each"
+    ],
+    "finishedAt": "2026-12-18T14:04:37Z",
+    "id": "community-sentinel-one-slot-r1",
+    "kind": "workflow",
+    "makespanSeconds": 153.00657963752747,
+    "mode": "real",
+    "schedulePlanId": "community-sentinel-one-slot-v1",
+    "seed": 0,
+    "startedAt": "2026-12-18T13:56:45Z",
+    "status": "completed",
+    "title": "community-sentinel-one-slot-r1",
+    "transferredBytes": 3535266,
+    "workflowId": "community-sentinel-signal-validation-anomaly-v1",
+    "workflowName": "community-sentinel-signal-validation-anomaly-v1",
+    "workflowVersionId": "community-sentinel-signal-validation-anomaly-v1-v1"
+  }
+}

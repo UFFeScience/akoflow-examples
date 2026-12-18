@@ -1,0 +1,31 @@
+{
+ "chunks": 40,
+ "chunks_scored": 38,
+ "all_flags_valid": true,
+ "rows_scored": 1900,
+ "flagged": 668,
+ "true_positive_rows": 60,
+ "false_positive_rows": 608,
+ "burst_detected": [
+  1,
+  1,
+  1,
+  1,
+  1
+ ],
+ "bursts_detected": 5,
+ "bursts_total": 5,
+ "determinism_identical_flags": true,
+ "determinism_max_abs_score_diff": 0.0,
+ "unit_tests": {
+  "exit_code": 0,
+  "summary": "22 passed, 1 skipped in 3.59s",
+  "ignored": [
+   "test_autoencoder_persistence_regression.py (torch)",
+   "test_rrcf_array_like_input.py (rrcf)",
+   "test_shap_dependency_compatibility.py (shap)"
+  ]
+ },
+ "seconds": 19.255,
+ "peak_mib": 183.1
+}

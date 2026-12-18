@@ -1,0 +1,237 @@
+{
+ "signal_rich": {
+  "summary": {
+   "cpu_usage": {
+    "count": 500,
+    "null_pct": 0.0,
+    "mean": 51.941344710032084,
+    "std": 12.963394379343185,
+    "variance": 168.0495938343865,
+    "q25": 43.71695421483273,
+    "q50": 50.71948432704897,
+    "q75": 57.4845346201414,
+    "iqr_anomaly_count": 23,
+    "iqr_anomaly_pct": 4.6
+   },
+   "memory_mb": {
+    "count": 500,
+    "null_pct": 0.0,
+    "mean": 2254.34729882221,
+    "std": 1000.1850926760121,
+    "variance": 1000370.219611323,
+    "q25": 1901.7023431597654,
+    "q50": 2071.386952244977,
+    "q75": 2239.369460573021,
+    "iqr_anomaly_count": 22,
+    "iqr_anomaly_pct": 4.4
+   }
+  },
+  "quality_passed": true,
+  "quality_score": 1.0,
+  "checks": [
+   {
+    "name": "min_entries",
+    "column": "cpu_usage",
+    "passed": true,
+    "value": 500.0,
+    "threshold": 100.0
+   },
+   {
+    "name": "min_non_null_pct",
+    "column": "cpu_usage",
+    "passed": true,
+    "value": 100.0,
+    "threshold": 80.0
+   },
+   {
+    "name": "min_variance",
+    "column": "cpu_usage",
+    "passed": true,
+    "value": 168.0495938343865,
+    "threshold": 0.001
+   },
+   {
+    "name": "anomaly_pct",
+    "column": "cpu_usage",
+    "passed": true,
+    "value": 4.6,
+    "threshold": 1.0
+   },
+   {
+    "name": "min_entries",
+    "column": "memory_mb",
+    "passed": true,
+    "value": 500.0,
+    "threshold": 100.0
+   },
+   {
+    "name": "min_non_null_pct",
+    "column": "memory_mb",
+    "passed": true,
+    "value": 100.0,
+    "threshold": 80.0
+   },
+   {
+    "name": "min_variance",
+    "column": "memory_mb",
+    "passed": true,
+    "value": 1000370.219611323,
+    "threshold": 0.001
+   },
+   {
+    "name": "anomaly_pct",
+    "column": "memory_mb",
+    "passed": true,
+    "value": 4.3999999999999995,
+    "threshold": 1.0
+   },
+   {
+    "name": "correlation",
+    "column": "cpu_usage",
+    "passed": true,
+    "value": 0.6715011171917563,
+    "threshold": 0.1
+   },
+   {
+    "name": "correlation",
+    "column": "memory_mb",
+    "passed": true,
+    "value": 0.9691007587568052,
+    "threshold": 0.1
+   }
+  ],
+  "failed_checks": [],
+  "interpretation": "SIGNAL DETECTED \u2014 All 10 checks passed (score: 100%).\nThe data has sufficient volume, variance, and anomaly presence to proceed with anomaly detection.",
+  "predictive_power": {
+   "cpu_usage": {
+    "recall": 1.0
+   },
+   "memory_mb": {
+    "recall": 1.0
+   }
+  }
+ },
+ "degraded": {
+  "summary": {
+   "cpu_usage": {
+    "count": 207,
+    "null_pct": 58.6,
+    "mean": 50.0,
+    "std": 0.0,
+    "variance": 0.0,
+    "q25": 50.0,
+    "q50": 50.0,
+    "q75": 50.0,
+    "iqr_anomaly_count": 0,
+    "iqr_anomaly_pct": 0.0
+   },
+   "memory_mb": {
+    "count": 260,
+    "null_pct": 48.0,
+    "mean": 2048.000166216637,
+    "std": 0.005161646207769588,
+    "variance": 2.6642591574182164e-05,
+    "q25": 2047.9968015821678,
+    "q50": 2048.0000808691775,
+    "q75": 2048.0035427697176,
+    "iqr_anomaly_count": 2,
+    "iqr_anomaly_pct": 0.4
+   }
+  },
+  "quality_passed": false,
+  "quality_score": 0.2,
+  "checks": [
+   {
+    "name": "min_entries",
+    "column": "cpu_usage",
+    "passed": true,
+    "value": 207.0,
+    "threshold": 100.0
+   },
+   {
+    "name": "min_non_null_pct",
+    "column": "cpu_usage",
+    "passed": false,
+    "value": 41.4,
+    "threshold": 80.0
+   },
+   {
+    "name": "min_variance",
+    "column": "cpu_usage",
+    "passed": false,
+    "value": 0.0,
+    "threshold": 0.001
+   },
+   {
+    "name": "anomaly_pct",
+    "column": "cpu_usage",
+    "passed": false,
+    "value": 0.0,
+    "threshold": 1.0
+   },
+   {
+    "name": "min_entries",
+    "column": "memory_mb",
+    "passed": true,
+    "value": 260.0,
+    "threshold": 100.0
+   },
+   {
+    "name": "min_non_null_pct",
+    "column": "memory_mb",
+    "passed": false,
+    "value": 52.0,
+    "threshold": 80.0
+   },
+   {
+    "name": "min_variance",
+    "column": "memory_mb",
+    "passed": false,
+    "value": 2.6642591574182164e-05,
+    "threshold": 0.001
+   },
+   {
+    "name": "anomaly_pct",
+    "column": "memory_mb",
+    "passed": false,
+    "value": 0.4,
+    "threshold": 1.0
+   },
+   {
+    "name": "correlation",
+    "column": "cpu_usage",
+    "passed": false,
+    "value": null,
+    "threshold": 0.1
+   },
+   {
+    "name": "correlation",
+    "column": "memory_mb",
+    "passed": false,
+    "value": null,
+    "threshold": 0.1
+   }
+  ],
+  "failed_checks": [
+   "cpu_usage:min_non_null_pct",
+   "cpu_usage:min_variance",
+   "cpu_usage:anomaly_pct",
+   "memory_mb:min_non_null_pct",
+   "memory_mb:min_variance",
+   "memory_mb:anomaly_pct",
+   "cpu_usage:correlation",
+   "memory_mb:correlation"
+  ],
+  "interpretation": "INSUFFICIENT SIGNAL \u2014 8/10 checks failed (score: 20%).\n\n  [min_non_null_pct] Failed for: cpu_usage, memory_mb\n    \u2192 Too many missing values. Consider imputation, dropping sparse columns, or investigating the data source.\n\n  [min_variance] Failed for: cpu_usage, memory_mb\n    \u2192 Near-constant signal. The column has very low variance, meaning there is little variation for a detector to learn from. Check if the column is informative or if the data needs a different time range.\n\n  [anomaly_pct] Failed for: cpu_usage, memory_mb\n    \u2192 Too few IQR outliers detected. The data distribution may be too uniform, or the anomalies are subtle. Consider domain-specific feature engineering or a different detection method.\n\n  [correlation] Failed for: cpu_usage, memory_mb\n    \u2192 Weak correlation between features and the label. The features may not be predictive of the anomaly class. Consider adding more informative features or reviewing the labeling criteria.\n\nRecommendation: Review whether low-variance columns carry useful information. Drop or transform them before detection.",
+  "predictive_power_non_missing_rows": {
+   "cpu_usage": {
+    "recall": 0.0
+   },
+   "memory_mb": {
+    "recall": 0.0
+   }
+  }
+ },
+ "seconds": 3.397,
+ "peak_mib": 145.3
+}

@@ -1,6 +1,6 @@
 # BART-Survival: Bayesian tree survival vs Cox PH and Kaplan-Meier under non-proportional hazards (JOSS 2025)
 
-Hub version: `HUB_URI` · Public page: [hub.akoflow.com](HUB_URL)
+Hub version: `akoflow://hub/publications/62c42c25-2213-4c71-b87c-ede1781efc53/versions/1` · Public page: [hub.akoflow.com](https://hub.akoflow.com/o/akoflow/issue-1423-bart-survival-nonph-benchmark?version=1)
 
 ## 1. Overview
 

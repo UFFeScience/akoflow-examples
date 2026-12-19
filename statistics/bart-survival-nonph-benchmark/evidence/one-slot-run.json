@@ -1,0 +1,89 @@
+{
+  "activities": [
+    {
+      "activityId": "community-bart-survival-nonph-v2-generate-data",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797638801.578645,
+      "startedAt": 1797638784.0545444,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-bart-survival-nonph-v2-ph-benchmark",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797638890.541687,
+      "startedAt": 1797638850.475701,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-bart-survival-nonph-v2-nonph-benchmark",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797638967.774231,
+      "startedAt": 1797638923.4091003,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-bart-survival-nonph-v2-negative-control",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797639035.6673448,
+      "startedAt": 1797638995.9319215,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-bart-survival-nonph-v2-determinism-invariants",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797639089.017262,
+      "startedAt": 1797639045.112715,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-bart-survival-nonph-v2-aggregate-and-validate",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797639107.6059535,
+      "startedAt": 1797639104.8995585,
+      "status": "completed"
+    },
+    {
+      "activityId": "community-bart-survival-nonph-v2-render-gallery",
+      "allocatedResourceId": "community-docker-balanced-slot-0",
+      "attempt": 1,
+      "finishedAt": 1797639126.4337907,
+      "startedAt": 1797639119.6654556,
+      "status": "completed"
+    }
+  ],
+  "run": {
+    "activityCount": 7,
+    "breakdown": {
+      "computeSeconds": 195.06991744041443,
+      "interferenceSeconds": 0,
+      "overheadSeconds": 0,
+      "queueSeconds": 0,
+      "transferSeconds": 10.865417957305908
+    },
+    "completedActivityCount": 7,
+    "cost": 0,
+    "environmentNames": [
+      "Community Docker \u00b7 4 CPU slots \u00b7 960 MiB each"
+    ],
+    "finishedAt": "2026-12-19T00:12:11Z",
+    "id": "community-bartsurv-one-slot-r2",
+    "kind": "workflow",
+    "makespanSeconds": 342.3792462348938,
+    "mode": "real",
+    "schedulePlanId": "community-bartsurv-one-slot-v2",
+    "seed": 0,
+    "startedAt": "2026-12-18T23:59:35Z",
+    "status": "completed",
+    "title": "community-bartsurv-one-slot-r2",
+    "transferredBytes": 1001811,
+    "workflowId": "community-bart-survival-nonph-v2",
+    "workflowName": "community-bart-survival-nonph-v2",
+    "workflowVersionId": "community-bart-survival-nonph-v2-v1"
+  }
+}

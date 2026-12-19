@@ -1,0 +1,103 @@
+{
+ "synthetic": true,
+ "generator": "bart_survival.simulation.simulate_survival (Weibull)",
+ "n_train": 300,
+ "n_test": 150,
+ "source": "twj8CDC/bart_survival_paper@32c1d0e80a484ae0b3c6085e6effe3fe0b531c2f src/config/scenarios.py (MIT)",
+ "end_of_study": 180,
+ "time_scale": 18,
+ "intervals": 10,
+ "seed": 42,
+ "dgp": {
+  "ph": {
+   "x_vars": 9,
+   "VAR_CLASS": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+   ],
+   "VAR_PROB": [
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5
+   ],
+   "scale": "np.exp(3 + 0.1*(x_mat[:,0] + x_mat[:,1] + x_mat[:,2] + x_mat[:,3] + x_mat[:,4] + x_mat[:,5]) + x_mat[:,6])",
+   "shape": "2",
+   "cens_scale": 3.5,
+   "label": "complex_1: proportional hazards (Weibull shape 2)",
+   "censoring_train": 0.23333333333333328,
+   "censoring_test": 0.18666666666666665,
+   "true_survival_grid": [
+    18,
+    36,
+    54,
+    72,
+    90,
+    108,
+    126,
+    144,
+    162,
+    180
+   ],
+   "sha256": "87f97b28808d4e6d23241406ef3ddfc78fee2ede7f527d6da58d6c72f88bb0cb"
+  },
+  "nonph": {
+   "x_vars": 10,
+   "VAR_CLASS": [
+    2,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "VAR_PROB": [
+    0.5,
+    0.5,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "scale": "50 + 100*x_mat[:,0] - 100*x_mat[:,1]*x_mat[:,0] + 10*x_mat[:,2] + 20*np.power(x_mat[:,3],2) + 20 * x_mat[:,3] * x_mat[:,4]",
+   "shape": "1 + 2*x_mat[:,0] + 1*x_mat[:,1]*x_mat[:,0] + .1*x_mat[:,1]*np.power(x_mat[:,4],2)",
+   "cens_scale": 2.5,
+   "label": "complex_3: non-proportional hazards (shape 1 + 2x0 + x0x1 + 0.1x1x4^2)",
+   "censoring_train": 0.33999999999999997,
+   "censoring_test": 0.24,
+   "true_survival_grid": [
+    18,
+    36,
+    54,
+    72,
+    90,
+    108,
+    126,
+    144,
+    162,
+    180
+   ],
+   "sha256": "661b989445892d70ead81b54da672cb798f34d12dd36a2cea06931f89106eff7"
+  }
+ }
+}

@@ -1,0 +1,18 @@
+plan:
+  id: community-bartsurv-one-slot-v2
+  workflowVersionId: community-bart-survival-nonph-v2-v1
+  executionScopeId: community-docker-balanced-scope
+  networkTopologyId: community-docker-balanced-topology
+  source: imported
+  algorithm: manual
+  algorithmVersion: "1"
+  objective: custom
+  predicted: {makespanSeconds: 600, cost: 0, feasible: true}
+  assignments:
+    - {id: community-bartsurv-one-slot-v2-000, activityId: community-bart-survival-nonph-v2-generate-data, resourceId: community-docker-balanced-slot-0, orderOnResource: 0, priority: 0, metadata: {runtimeId: community-docker-balanced-local}}
+    - {id: community-bartsurv-one-slot-v2-001, activityId: community-bart-survival-nonph-v2-ph-benchmark, resourceId: community-docker-balanced-slot-0, orderOnResource: 1, priority: 1, metadata: {runtimeId: community-docker-balanced-local}}
+    - {id: community-bartsurv-one-slot-v2-002, activityId: community-bart-survival-nonph-v2-nonph-benchmark, resourceId: community-docker-balanced-slot-0, orderOnResource: 2, priority: 2, metadata: {runtimeId: community-docker-balanced-local}}
+    - {id: community-bartsurv-one-slot-v2-003, activityId: community-bart-survival-nonph-v2-negative-control, resourceId: community-docker-balanced-slot-0, orderOnResource: 3, priority: 3, metadata: {runtimeId: community-docker-balanced-local}}
+    - {id: community-bartsurv-one-slot-v2-004, activityId: community-bart-survival-nonph-v2-determinism-invariants, resourceId: community-docker-balanced-slot-0, orderOnResource: 4, priority: 4, metadata: {runtimeId: community-docker-balanced-local}}
+    - {id: community-bartsurv-one-slot-v2-005, activityId: community-bart-survival-nonph-v2-aggregate-and-validate, resourceId: community-docker-balanced-slot-0, orderOnResource: 5, priority: 5, metadata: {runtimeId: community-docker-balanced-local}}
+    - {id: community-bartsurv-one-slot-v2-006, activityId: community-bart-survival-nonph-v2-render-gallery, resourceId: community-docker-balanced-slot-0, orderOnResource: 6, priority: 6, metadata: {runtimeId: community-docker-balanced-local}}

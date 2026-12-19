@@ -1,0 +1,67 @@
+{
+ "criteria": [
+  {
+   "id": "C1a",
+   "criterion": "PH: Cox and SurvBART C-index >= 0.70",
+   "passed": true,
+   "observed": "SurvBART 0.744, Cox 0.755"
+  },
+  {
+   "id": "C1b",
+   "criterion": "PH: Cox and SurvBART survival RMSE <= 0.12",
+   "passed": true,
+   "observed": "SurvBART 0.0589, Cox 0.0447"
+  },
+  {
+   "id": "C1c",
+   "criterion": "PH: both beat Kaplan-Meier on RMSE",
+   "passed": true,
+   "observed": "KM 0.1576"
+  },
+  {
+   "id": "C2a",
+   "criterion": "Non-PH: RMSE_SurvBART <= RMSE_Cox - 0.02",
+   "passed": true,
+   "observed": "SurvBART 0.0825, Cox 0.1640, gap 0.0815"
+  },
+  {
+   "id": "C2b",
+   "criterion": "Non-PH: SurvBART C-index >= 0.68",
+   "passed": false,
+   "observed": "0.670"
+  },
+  {
+   "id": "C2c",
+   "criterion": "Non-PH: SurvBART 95% CI coverage in [0.80, 0.99]",
+   "passed": true,
+   "observed": "0.830"
+  },
+  {
+   "id": "C3a",
+   "criterion": "Permuted outcome: SurvBART C-index in [0.42, 0.58]",
+   "passed": false,
+   "observed": "0.407"
+  },
+  {
+   "id": "C3b",
+   "criterion": "Permuted outcome: RMSE worse than unpermuted Non-PH",
+   "passed": true,
+   "observed": "0.2535 vs 0.0825"
+  },
+  {
+   "id": "C4a",
+   "criterion": "Same seed twice: max |diff| of mean curves <= 1e-6",
+   "passed": false,
+   "observed": "0.158"
+  },
+  {
+   "id": "C4b",
+   "criterion": "All posterior survival curves in [0,1] and non-increasing",
+   "passed": true,
+   "observed": "30000 draw-curves, max step -1.33e-09"
+  }
+ ],
+ "passed": 7,
+ "total": 10,
+ "synthetic_data": true
+}
